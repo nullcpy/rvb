@@ -1,4 +1,15 @@
 {
-  "stable": {},
+  "stable": {
+    "Quranify-hxreborn": {
+      "reason": "retry",
+      "arches": [
+        "arm-v7a"
+      ],
+      "attempts": 1,
+      "parked": false,
+      "run": 46309549443,
+      "ts": "2026-11-29T21:13:21Z"
+    }
+  },
   "beta": {}
 }
