@@ -133,8 +133,8 @@
   },
   "crimera/piko": {
     "beta": {
-      "com.instagram.android": "b411d6d004de490fc51bdbf92d2ab2d6",
-      "com.twitter.android": "321bd110b16a8d1f2da94e0e71866d67",
+      "com.instagram.android": "bee9beb90d9aa1b0d8e0f4c08eb1580b",
+      "com.twitter.android": "46dd6205e533a54b186c660635e1997e",
       "shared": "c01db3a472f6fb27f437ac8d68f14db5"
     },
     "stable": {
@@ -755,7 +755,10 @@
     }
   },
   "wchill/patcheddit": {
-    "beta": {},
+    "beta": {
+      "com.rubenmayayo.reddit": "b7c27cc85956cf84a493bae8c99c9e41",
+      "shared": "0ec62f559e01ad106dafe340aea0b1a4"
+    },
     "stable": {
       "com.rubenmayayo.reddit": "1d249c6b2a18b86383030afe5044f7c5",
       "shared": "036db719979584d768acee87b6d3c9ab"
