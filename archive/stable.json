@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-11-29T21:15:20Z"
+    "publishedAt": "2026-11-29T22:54:33Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -15434,64 +15434,6 @@
       "originBuild": "260297",
       "publishedAt": "2026-10-17T07:27:12Z"
     },
-    "proton-pass-hxreborn-v1.41.4-arm64-v8a.apk": {
-      "name": "proton-pass-hxreborn",
-      "version": "1.41.4",
-      "appKey": "protonpass",
-      "appName": "Proton Pass",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "proton.android.pass",
-      "patchSources": [
-        "hxreborn/patches-1.56.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.56.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide promotional messages",
-        "Hide upgrade promotions",
-        "Material 3 switches"
-      ],
-      "originBuild": "260321",
-      "publishedAt": "2026-10-20T04:47:41Z"
-    },
-    "proton-pass-hxreborn-v1.41.4-arm-v7a.apk": {
-      "name": "proton-pass-hxreborn",
-      "version": "1.41.4",
-      "appKey": "protonpass",
-      "appName": "Proton Pass",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "proton.android.pass",
-      "patchSources": [
-        "hxreborn/patches-1.56.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.56.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide promotional messages",
-        "Hide upgrade promotions",
-        "Material 3 switches"
-      ],
-      "originBuild": "260321",
-      "publishedAt": "2026-10-20T04:47:41Z"
-    },
     "capcut-riky-v9.0.0-arm64-v8a.apk": {
       "name": "capcut-riky",
       "version": "9.0.0",
@@ -19557,74 +19499,6 @@
       ],
       "originBuild": "260427",
       "publishedAt": "2026-10-31T17:47:02Z"
-    },
-    "proton-mail-hxreborn-v7.11.12-arm64-v8a.apk": {
-      "name": "proton-mail-hxreborn",
-      "version": "7.11.12",
-      "appKey": "protonmail",
-      "appName": "Proton Mail",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonmail.android",
-      "patchSources": [
-        "hxreborn/patches-1.82.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.82.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide upgrade promotions",
-        "M3E loading indicator",
-        "Material 3 switches",
-        "Remove 'Sent from' signature",
-        "Remove free accounts limit",
-        "Scheduled Trash and Spam deletion",
-        "Swipe to switch accounts",
-        "Unlock custom time picker"
-      ],
-      "originBuild": "260566",
-      "publishedAt": "2026-11-18T13:58:09Z"
-    },
-    "proton-mail-hxreborn-v7.11.12-arm-v7a.apk": {
-      "name": "proton-mail-hxreborn",
-      "version": "7.11.12",
-      "appKey": "protonmail",
-      "appName": "Proton Mail",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonmail.android",
-      "patchSources": [
-        "hxreborn/patches-1.82.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.82.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide upgrade promotions",
-        "M3E loading indicator",
-        "Material 3 switches",
-        "Remove 'Sent from' signature",
-        "Remove free accounts limit",
-        "Scheduled Trash and Spam deletion",
-        "Swipe to switch accounts",
-        "Unlock custom time picker"
-      ],
-      "originBuild": "260566",
-      "publishedAt": "2026-11-18T13:58:09Z"
     },
     "ticktick-paresh-v8.2.4.0-arm-v7a.apk": {
       "name": "ticktick-paresh",
@@ -27386,102 +27260,6 @@
       "originBuild": "260562",
       "publishedAt": "2026-11-18T02:38:06Z"
     },
-    "nova-launcher-hyzor-v89700-arm-v7a.apk": {
-      "name": "nova-launcher-hyzor",
-      "version": "89700",
-      "appKey": "novalauncher",
-      "appName": "Nova Launcher",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hyzor",
-      "brandName": "hyzor",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.teslacoilsw.launcher",
-      "patchSources": [
-        "hyzor/patches-1.10.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.10.0"
-      ],
-      "appliedPatches": [
-        "Enable Prime"
-      ],
-      "originBuild": "260563",
-      "publishedAt": "2026-11-18T04:13:06Z"
-    },
-    "nova-launcher-hyzor-module-v89700-arm-v7a.zip": {
-      "name": "nova-launcher-hyzor",
-      "version": "89700",
-      "appKey": "novalauncher",
-      "appName": "Nova Launcher",
-      "arch": "arm",
-      "fileType": "Module",
-      "brandKey": "hyzor",
-      "brandName": "hyzor",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.teslacoilsw.launcher",
-      "patchSources": [
-        "hyzor/patches-1.10.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.10.0"
-      ],
-      "appliedPatches": [
-        "Enable Prime"
-      ],
-      "originBuild": "260563",
-      "publishedAt": "2026-11-18T04:13:06Z"
-    },
-    "nova-launcher-hyzor-v89700-arm64-v8a.apk": {
-      "name": "nova-launcher-hyzor",
-      "version": "89700",
-      "appKey": "novalauncher",
-      "appName": "Nova Launcher",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hyzor",
-      "brandName": "hyzor",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.teslacoilsw.launcher",
-      "patchSources": [
-        "hyzor/patches-1.10.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.10.0"
-      ],
-      "appliedPatches": [
-        "Enable Prime"
-      ],
-      "originBuild": "260563",
-      "publishedAt": "2026-11-18T04:13:06Z"
-    },
-    "nova-launcher-hyzor-module-v89700-arm64-v8a.zip": {
-      "name": "nova-launcher-hyzor",
-      "version": "89700",
-      "appKey": "novalauncher",
-      "appName": "Nova Launcher",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "hyzor",
-      "brandName": "hyzor",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.teslacoilsw.launcher",
-      "patchSources": [
-        "hyzor/patches-1.10.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.10.0"
-      ],
-      "appliedPatches": [
-        "Enable Prime"
-      ],
-      "originBuild": "260563",
-      "publishedAt": "2026-11-18T04:13:06Z"
-    },
     "tiktok-hushfeed-v47.8.3-arm-v7a.apk": {
       "name": "tiktok-hushfeed",
       "version": "47.8.3",
@@ -31803,10 +31581,10 @@
       "subVariant": null,
       "packageName": "com.pinterest",
       "patchSources": [
-        "browzomje/patches-1.21.1.mpp"
+        "browzomje/patches-1.21.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.1"
+        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.2"
       ],
       "appliedPatches": [
         "Choose startup tab",
@@ -31847,8 +31625,8 @@
         "Show pin image information",
         "Use the system share sheet"
       ],
-      "originBuild": "260643",
-      "publishedAt": "2026-11-29T21:14:32Z"
+      "originBuild": "260645",
+      "publishedAt": "2026-11-29T22:54:18Z"
     },
     "pinterest-browzomje-v14.45.0-arm-v7a.apk": {
       "name": "pinterest-browzomje",
@@ -31863,10 +31641,10 @@
       "subVariant": null,
       "packageName": "com.pinterest",
       "patchSources": [
-        "browzomje/patches-1.21.1.mpp"
+        "browzomje/patches-1.21.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.1"
+        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.2"
       ],
       "appliedPatches": [
         "Choose startup tab",
@@ -31907,8 +31685,8 @@
         "Show pin image information",
         "Use the system share sheet"
       ],
-      "originBuild": "260643",
-      "publishedAt": "2026-11-29T21:14:32Z"
+      "originBuild": "260645",
+      "publishedAt": "2026-11-29T22:54:18Z"
     },
     "telegram-hushtelegram-foss-v13.3.1-arm-v7a.apk": {
       "name": "telegram-hushtelegram-foss",
