@@ -1,0 +1,9 @@
+[TitaniumBrowser-dh6k]
+enabled = true
+pkg-name = "io.github.jqssun.helium"
+app-name = "Titanium Browser"
+brand = "dh6k"
+patches-source = "dh6k/morphe-patches"
+included-patches = "'Keep Titanium Extensions Child Processes Alive' 'Force highest refresh rate'"
+apkpure-dlurl = "https://apkpure.com/helium-browser/io.github.jqssun.helium"
+apkcombo-dlurl = "https://apkcombo.com/titanium-browser/io.github.jqssun.helium"
