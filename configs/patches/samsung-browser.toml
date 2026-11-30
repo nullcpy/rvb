@@ -1,0 +1,14 @@
+[SamsungBrowser-SBrowserX]
+enabled = true
+pkg-name = "com.sec.android.app.sbrowser"
+app-name = "Samsung Browser"
+brand = "SBrowserX"
+arch = "arm64-v8a"
+patches-source = "vortexnode/SBrowserX"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/samsung-electronics-co-ltd/samsung-internet-for-android"
+uptodown-dlurl = "https://internet.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/samsung-browser/com.sec.android.app.sbrowser"
+apkcombo-dlurl = "https://apkcombo.com/samsung-internet/com.sec.android.app.sbrowser"
+
+
+
