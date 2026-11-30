@@ -25,7 +25,7 @@ jobs:
           delete_releases: true
           delete_tags: true
           releases_keep_latest: 98
-          delete_workflows: true
+          delete_workflows: false
           workflows_keep_day: 30
           releases_keep_keyword: stable/beta
           gh_token: ${{ secrets.GITHUB_TOKEN }}
