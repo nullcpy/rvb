@@ -20,5 +20,15 @@ uptodown-dlurl = "https://chess-play-and-learn.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/chess-play-and-learn-online/com.chess"
 apkcombo-dlurl = "https://apkcombo.com/chess/com.chess"
 
+[ChessDotCom-Quwis]
+enabled = true
+pkg-name = "com.chess"
+app-name = "Chess.com"
+brand = "Quwis"
+patches-source = "salmanbappi/Quwis-Patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/chess-com/chess-play-learn"
+uptodown-dlurl = "https://chess-play-and-learn.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/chess-play-and-learn-online/com.chess"
+apkcombo-dlurl = "https://apkcombo.com/chess/com.chess"
 
 
