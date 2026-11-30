@@ -3,7 +3,7 @@
   "Automate-BholeyKaBhakt": {
     "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
     "brand": "BholeyKaBhakt",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.llamalab.automate",
     "app-name": "Automate",
     "build-mode": "both",
@@ -13,7 +13,7 @@
   "Speedtest-BholeyKaBhakt": {
     "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
     "brand": "BholeyKaBhakt",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.zwanoo.android.speedtest",
     "app-name": "Speedtest",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/ookla/speedtest",
@@ -22,7 +22,7 @@
   "Autosync-BholeyKaBhakt": {
     "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
     "brand": "BholeyKaBhakt",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.ttxapps.autosync",
     "app-name": "Autosync",
     "arch": "arm64-v8a",
@@ -32,7 +32,7 @@
   "Inshorts-BholeyKaBhakt": {
     "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
     "brand": "BholeyKaBhakt",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.nis.app",
     "app-name": "Inshorts",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/inshorts-formerly-news-in-shorts/inshorts-news-in-60-words-2",
@@ -41,7 +41,7 @@
   "VPNify-BholeyKaBhakt": {
     "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
     "brand": "BholeyKaBhakt",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.vpn.free.hotspot.secure.vpnify",
     "app-name": "VPNify",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/vpnify/vpnify-unlimited-vpn-proxy",
@@ -51,7 +51,7 @@
   "Backdrops-BholeyKaBhakt": {
     "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
     "brand": "BholeyKaBhakt",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.backdrops.wallpapers",
     "app-name": "Backdrops",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/backdrops/backdrops-wallpapers",
@@ -93,7 +93,7 @@
     "apkpure-dlurl": "https://apkpure.com/acalendar-your-calendar/org.withouthat.acalendar"
   },
   "aCalendar-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.withouthat.acalendar",
     "app-name": "aCalendar",
     "patches-source": "hxreborn/morphe-patches",
@@ -259,7 +259,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/netflix-tv/com.netflix.ninja"
   },
   "AlboSaveAndOrganize-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.thesortdapp.sortd",
     "app-name": "Albo: Save & Organize",
     "brand": "hxreborn",
@@ -281,7 +281,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/aliexpress-shopping-app/com.alibaba.aliexpresshd"
   },
   "AliExpress-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.alibaba.aliexpresshd",
     "app-name": "AliExpress",
     "brand": "hxreborn",
@@ -292,7 +292,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/aliexpress-shopping-app/com.alibaba.aliexpresshd"
   },
   "Athan-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.athan",
     "app-name": "Athan",
     "brand": "hxreborn",
@@ -350,6 +350,62 @@
     "excluded-patches": "'Spoof client'",
     "github-dlurl": "https://github.com/rubenmayayo/boost-for-reddit",
     "github-regex": "^boost-for-reddit-.*\\.apk$"
+  },
+  "BraveBrowser-dh6k-Beta": {
+    "enabled": false,
+    "pkg-name": "com.brave.browser_beta",
+    "app-name": "Brave Browser",
+    "variant": "Beta",
+    "brand": "dh6k",
+    "patches-source": "dh6k/morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/brave-software/brave-browser-beta",
+    "uptodown-dlurl": "https://brave-browser-beta.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/brave-browser-beta/com.brave.browser_beta",
+    "apkcombo-dlurl": "https://apkcombo.com/brave-beta/com.brave.browser_beta",
+    "github-dlurl": "https://github.com/brave/brave-browser",
+    "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
+  },
+  "BraveBrowser-dh6k-Nightly": {
+    "enabled": false,
+    "pkg-name": "com.brave.browser_nightly",
+    "app-name": "Brave Browser",
+    "variant": "Nightly",
+    "brand": "dh6k",
+    "patches-source": "dh6k/morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/brave-software/brave-browser-nightly",
+    "uptodown-dlurl": "https://brave-browser-nightly.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/brave-nightly/com.brave.browser_nightly",
+    "apkcombo-dlurl": "https://apkcombo.com/brave-nightly/com.brave.browser_nightly",
+    "github-dlurl": "https://github.com/brave/brave-browser",
+    "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
+  },
+  "BraveBrowser-kveld9": {
+    "enabled": false,
+    "pkg-name": "com.brave.browser",
+    "app-name": "Brave Browser",
+    "brand": "kveld9",
+    "patches-source": "kveld9/kveld-morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/brave-software/brave-browser",
+    "uptodown-dlurl": "https://brave-software-brave.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/brave-browser-private-ads-block/com.brave.browser",
+    "apkcombo-dlurl": "https://apkcombo.com/brave-browser/com.brave.browser",
+    "github-dlurl": "https://github.com/brave/brave-browser",
+    "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
+  },
+  "BraveBrowser-heval99": {
+    "enabled": true,
+    "pkg-name": "com.brave.browser",
+    "app-name": "Brave Browser",
+    "brand": "heval99",
+    "patches-source": "heval99/Heval-Morphe-Patches",
+    "included-patches": "'Disable ads' 'Disable telemetry' 'Hide promotional prompts'",
+    "preferred-format": "apkm",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/brave-software/brave-browser",
+    "uptodown-dlurl": "https://brave-software-brave.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/brave-browser-private-ads-block/com.brave.browser",
+    "apkcombo-dlurl": "https://apkcombo.com/brave-browser/com.brave.browser",
+    "github-dlurl": "https://github.com/brave/brave-browser",
+    "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
   },
   "komoot-brosssh": {
     "patches-source": "brosssh/morphe-patches",
@@ -425,6 +481,17 @@
     "apkpure-dlurl": "https://apkpure.com/chess-play-and-learn-online/com.chess",
     "apkcombo-dlurl": "https://apkcombo.com/chess/com.chess"
   },
+  "ChessDotCom-Quwis": {
+    "enabled": true,
+    "pkg-name": "com.chess",
+    "app-name": "Chess.com",
+    "brand": "Quwis",
+    "patches-source": "salmanbappi/Quwis-Patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/chess-com/chess-play-learn",
+    "uptodown-dlurl": "https://chess-play-and-learn.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/chess-play-and-learn-online/com.chess",
+    "apkcombo-dlurl": "https://apkcombo.com/chess/com.chess"
+  },
   "Meesho-debakarr": {
     "enabled": false,
     "pkg-name": "com.meesho.supply",
@@ -491,44 +558,6 @@
     "pkg-name": "com.strava",
     "app-name": "Strava",
     "apkcombo-dlurl": "https://apkcombo.com/it/strava/com.strava"
-  },
-  "BraveBrowser-dh6k-Beta": {
-    "patches-source": "dh6k/morphe-patches",
-    "brand": "dh6k",
-    "enabled": false,
-    "pkg-name": "com.brave.browser_beta",
-    "app-name": "Brave Browser",
-    "variant": "Beta",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/brave-software/brave-browser-beta",
-    "uptodown-dlurl": "https://brave-browser-beta.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/brave-browser-beta/com.brave.browser_beta",
-    "apkcombo-dlurl": "https://apkcombo.com/brave-beta/com.brave.browser_beta",
-    "github-dlurl": "https://github.com/brave/brave-browser",
-    "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
-  },
-  "BraveBrowser-dh6k-Nightly": {
-    "patches-source": "dh6k/morphe-patches",
-    "brand": "dh6k",
-    "enabled": false,
-    "pkg-name": "com.brave.browser_nightly",
-    "app-name": "Brave Browser",
-    "variant": "Nightly",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/brave-software/brave-browser-nightly",
-    "uptodown-dlurl": "https://brave-browser-nightly.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/brave-nightly/com.brave.browser_nightly",
-    "apkcombo-dlurl": "https://apkcombo.com/brave-nightly/com.brave.browser_nightly",
-    "github-dlurl": "https://github.com/brave/brave-browser",
-    "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
-  },
-  "TitaniumBrowser-dh6k": {
-    "patches-source": "dh6k/morphe-patches",
-    "brand": "dh6k",
-    "enabled": false,
-    "pkg-name": "io.github.jqssun.helium",
-    "app-name": "Titanium Browser",
-    "included-patches": "'Keep Titanium Extensions Child Processes Alive' 'Force highest refresh rate'",
-    "apkpure-dlurl": "https://apkpure.com/helium-browser/io.github.jqssun.helium",
-    "apkcombo-dlurl": "https://apkcombo.com/titanium-browser/io.github.jqssun.helium"
   },
   "Discord-revenge": {
     "enabled": false,
@@ -711,7 +740,7 @@
     "apkpure-dlurl": "https://apkpure.com/offline-games-no-wifi-games/com.JindoBlu.OfflineGames"
   },
   "Gmail-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.gm",
     "app-name": "Gmail",
     "brand": "bearinmindcat",
@@ -722,7 +751,7 @@
     "apkpure-dlurl": "https://apkpure.com/gmail/com.google.android.gm"
   },
   "GoogleMaps-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -736,7 +765,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
   },
   "GoogleMaps-bearinmindcat-UnGoogled": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -748,7 +777,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
   },
   "GoogleMaps-bearinmindcat-UnGoogled-MicroG": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -1134,7 +1163,7 @@
   "Showly-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.michaldrabik.showly2",
     "app-name": "Showly",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/trakt/showly",
@@ -1145,7 +1174,7 @@
   "AtvTools-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "dev.vodik7.atvtools",
     "app-name": "atvTools",
     "apkpure-dlurl": "https://apkpure.com/atvtools/dev.vodik7.atvtools",
@@ -1154,7 +1183,7 @@
   "PocketWhip-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.greenstone.pocketwhip",
     "app-name": "Pocket Whip",
     "uptodown-dlurl": "https://com-greenstone-pocketwhip.en.uptodown.com/android",
@@ -1164,7 +1193,7 @@
   "Terabox-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.dubox.drive",
     "app-name": "TeraBox",
     "patch-folder": "terabox",
@@ -1175,7 +1204,7 @@
   "ProtonPass-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "proton.android.pass",
     "app-name": "Proton Pass",
     "patch-folder": "protonpass",
@@ -1184,7 +1213,7 @@
     "apkpure-dlurl": "https://apkpure.com/password-manager-proton-pass/proton.android.pass"
   },
   "iLovePDF-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.ilovepdf.www",
     "app-name": "iLovePDF",
     "brand": "hxreborn",
@@ -1274,7 +1303,7 @@
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
   "Instagram-HushGram": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "SysAdminDoc/HushGram",
@@ -1286,7 +1315,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-HushGram-Clone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "SysAdminDoc/HushGram",
@@ -1298,7 +1327,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "InternetSpeedMeterLite-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.internet.speed.meter.lite",
     "app-name": "Internet Speed Meter Lite",
     "brand": "hxreborn",
@@ -1348,7 +1377,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/jiostar-india-private-limited/jiohotstar-4"
   },
   "Kick-Lurk": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.kick.mobile",
     "app-name": "Kick",
     "brand": "Lurk",
@@ -1367,19 +1396,6 @@
     "uptodown-dlurl": "https://fatsecret-calorie-counter.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/calorie-counter-by-fatsecret/com.fatsecret.android",
     "apkcombo-dlurl": "https://apkcombo.com/fatsecret/com.fatsecret.android"
-  },
-  "BraveBrowser-kveld9": {
-    "patches-source": "kveld9/kveld-morphe-patches",
-    "brand": "kveld9",
-    "enabled": false,
-    "pkg-name": "com.brave.browser",
-    "app-name": "Brave Browser",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/brave-software/brave-browser",
-    "uptodown-dlurl": "https://brave-software-brave.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/brave-browser-private-ads-block/com.brave.browser",
-    "apkcombo-dlurl": "https://apkcombo.com/brave-browser/com.brave.browser",
-    "github-dlurl": "https://github.com/brave/brave-browser",
-    "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
   },
   "Letterboxd-mvaishak": {
     "enabled": false,
@@ -1530,7 +1546,7 @@
     "apkpure-dlurl": "https://apkpure.com/microsoft-word-edit-documents/com.microsoft.office.word"
   },
   "Musicolet-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "in.krosbits.musicolet",
     "app-name": "Musicolet",
     "brand": "hxreborn",
@@ -1540,7 +1556,7 @@
     "apkpure-dlurl": "https://apkpure.com/musicolet-music-player-app/in.krosbits.musicolet"
   },
   "MusicoletCastPlugin-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "in.krosbits.castplugin",
     "app-name": "Musicolet Cast Plugin",
     "brand": "hxreborn",
@@ -1706,7 +1722,7 @@
     "apkpure-dlurl": "https://apkpure.com/pinterest/com.pinterest"
   },
   "Pinterest-browzomje": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.pinterest",
     "app-name": "Pinterest",
     "patches-source": "browzomje/browzomje-patches",
@@ -1810,7 +1826,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/projectivy-launcher/com.spocky.projengmenu/"
   },
   "ProtonLumo-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "me.proton.android.lumo",
     "app-name": "Proton Lumo",
     "brand": "hxreborn",
@@ -1820,7 +1836,7 @@
     "github-regex": "lumo-v{version}-release\\.apk"
   },
   "ProtonMail-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "ch.protonmail.android",
     "app-name": "Proton Mail",
     "brand": "hxreborn",
@@ -1878,7 +1894,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/proton-vpn/ch.protonvpn.android"
   },
   "ProtonVPN-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "ch.protonvpn.android",
     "app-name": "Proton VPN",
     "patches-source": "hxreborn/morphe-patches",
@@ -1908,16 +1924,17 @@
     "uptodown-dlurl": "https://microsoft-edge.en.uptodown.com/android"
   },
   "Quranify-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.mchutov.Quranify",
     "app-name": "Quranify",
     "brand": "hxreborn",
+    "arch": "arm64-v8a",
     "patches-source": "hxreborn/morphe-patches",
     "uptodown-dlurl": "https://quranify.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/quranify-quran-audio-player/com.mchutov.Quranify"
   },
   "ReadEra-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.readera",
     "app-name": "ReadEra",
     "brand": "hxreborn",
@@ -1976,7 +1993,7 @@
     "apkpure-dlurl": "https://apkpure.com/remote-for-android-tv/tech.simha.androidtvremote"
   },
   "RidmikKeyboard-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "ridmik.keyboard",
     "app-name": "Ridmik Keyboard",
     "brand": "hxreborn",
@@ -1997,7 +2014,7 @@
     "apkpure-dlurl": "https://apkpure.com/rumble-app/com.rumble.battles"
   },
   "Rumble-Lurk": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.rumble.battles",
     "app-name": "Rumble",
     "brand": "Lurk",
@@ -2188,6 +2205,18 @@
     "uptodown-dlurl": "https://serverauditor.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/termius-modern-ssh-client/com.server.auditor.ssh.client"
   },
+  "SamsungBrowser-SBrowserX": {
+    "enabled": true,
+    "pkg-name": "com.sec.android.app.sbrowser",
+    "app-name": "Samsung Browser",
+    "brand": "SBrowserX",
+    "arch": "arm64-v8a",
+    "patches-source": "vortexnode/SBrowserX",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/samsung-electronics-co-ltd/samsung-internet-for-android",
+    "uptodown-dlurl": "https://internet.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/samsung-browser/com.sec.android.app.sbrowser",
+    "apkcombo-dlurl": "https://apkcombo.com/samsung-internet/com.sec.android.app.sbrowser"
+  },
   "SDMaid-Paresh": {
     "enabled": false,
     "pkg-name": "eu.darken.sdmse",
@@ -2254,7 +2283,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/solid-explorer/pl.solidexplorer2"
   },
   "SonyMusic-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.sonyericsson.music",
     "app-name": "Sony Music",
     "brand": "bearinmindcat",
@@ -2580,6 +2609,16 @@
     "uptodown-dlurl": "https://tiktok-lite-musically-go.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/tiktok-lite-app/com.ss.android.ugc.tiktok.lite"
   },
+  "TitaniumBrowser-dh6k": {
+    "enabled": false,
+    "pkg-name": "io.github.jqssun.helium",
+    "app-name": "Titanium Browser",
+    "brand": "dh6k",
+    "patches-source": "dh6k/morphe-patches",
+    "included-patches": "'Keep Titanium Extensions Child Processes Alive' 'Force highest refresh rate'",
+    "apkpure-dlurl": "https://apkpure.com/helium-browser/io.github.jqssun.helium",
+    "apkcombo-dlurl": "https://apkcombo.com/titanium-browser/io.github.jqssun.helium"
+  },
   "TouchTheNotch-epxec": {
     "enabled": false,
     "pkg-name": "com.notch.touch",
@@ -2670,7 +2709,7 @@
     "apkpure-dlurl": "https://apkpure.com/twitch-livestream-multiplayer-games-esports-app/tv.twitch.android.app"
   },
   "Twitch-Lurk": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "tv.twitch.android.app",
     "app-name": "Twitch",
     "patches-source": "jordanwoodson/lurk-morphe-patches",
@@ -2717,18 +2756,19 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Twitter-Piko-NewX": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
-    "patches-source": "crimera/piko-newx",
     "brand": "Piko",
     "variant": "NewX",
+    "version": "new",
+    "patches-source": "crimera/piko",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter",
     "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Waze-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.waze",
     "app-name": "Waze",
     "brand": "bearinmindcat",
@@ -2761,7 +2801,7 @@
     "apkpure-dlurl": "https://apkpure.com/whatsapp-android/com.whatsapp"
   },
   "XPloreFileManager-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.lonelycatgames.Xplore",
     "app-name": "X-plore File Manager",
     "brand": "hxreborn",
@@ -2773,7 +2813,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-plore-file-manager-app/com.lonelycatgames.Xplore"
   },
   "XiaomiRecorder-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.android.soundrecorder",
     "app-name": "Xiaomi Recorder",
     "brand": "bearinmindcat",
@@ -2784,7 +2824,7 @@
     "apkpure-dlurl": "https://apkpure.com/xiaomi-recorder/com.android.soundrecorder"
   },
   "XiaomiScreenRecorder-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.miui.screenrecorder",
     "app-name": "Xiaomi Screen Recorder",
     "brand": "bearinmindcat",
@@ -2933,7 +2973,7 @@
     "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube"
   },
   "Yuka-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "io.yuka.android",
     "app-name": "Yuka - Food & Cosmetic Scanner",
     "brand": "hxreborn",

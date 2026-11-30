@@ -1,16 +1,55 @@
 {
   "stable": {
-    "Quranify-hxreborn": {
-      "reason": "retry",
+    "BraveBrowser-heval99": {
+      "reason": "new",
       "arches": [
-        "arm-v7a"
+        "arm-v7a",
+        "arm64-v8a"
       ],
-      "attempts": 5,
-      "parked": true,
-      "run": 46459456513,
-      "ts": "2026-11-30T16:52:49Z",
-      "cfg": "e81a25aa700e4e5c3798f87de32d5c28557e3b8c"
+      "attempts": 0,
+      "parked": false,
+      "cfg": "2bd95e683010ccaee9bc72fb9364b054dce61a6c"
+    },
+    "ChessDotCom-Quwis": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "af29558a5a86bc7abf475e1a6da93b1007e9b53c"
+    },
+    "SamsungBrowser-SBrowserX": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "0ec599dc5b167986c473c0c4dd3eef39c18aab92"
+    },
+    "Twitter-Piko-NewX": {
+      "reason": "config",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "ff72e84d979942a3763b2fd4dc1b7c419c6c52d3"
     }
   },
-  "beta": {}
+  "beta": {
+    "Twitter-Piko-NewX": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "ff72e84d979942a3763b2fd4dc1b7c419c6c52d3"
+    }
+  }
 }

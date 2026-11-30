@@ -75,10 +75,11 @@
     "stable": {
       "com.android.soundrecorder": "1c735904bcf29bd7fba766c4c4ab7d28",
       "com.google.android.apps.maps": "97162041f3c0be92113a7e10440a6f84",
+      "com.google.android.gm": "9688161eb7b93ee173d90a2792593c1a",
       "com.miui.screenrecorder": "77415904a7b8640e021e4cfd0659cd63",
       "com.sonyericsson.music": "0708582858c9ce095cecc46b5642a0f5",
       "com.waze": "f1fad8f456a77adb941c24a575a88839",
-      "shared": "9cb52e51214a14f78120cd24098fe63b"
+      "shared": "c63f07c314989943536bdb445115d004"
     }
   },
   "bholeykabhakt/revanced-patches-xtra": {
@@ -413,10 +414,10 @@
   "jordanwoodson/lurk-morphe-patches": {
     "beta": {},
     "stable": {
-      "com.kick.mobile": "e12ed3cda0bf3f7daf02fb258c1b06bc",
-      "com.rumble.battles": "a77c5e11055307d6d903983cbeca7ce3",
-      "shared": "9f2d3d40a30c94c55450c5c70050d987",
-      "tv.twitch.android.app": "5ea5243d863ab7eeaf8fe078a8b8e3a3"
+      "com.kick.mobile": "a47dc08edac713dd79131d98cb3da9d5",
+      "com.rumble.battles": "9682effc62ee474aa2dba354bdd5b9fb",
+      "shared": "bd268568addccfd6c18be9be0f34edab",
+      "tv.twitch.android.app": "4cb0feb8335bdaeb874c8cf2e426fcef"
     }
   },
   "kinoosaki/kinos-patches": {
@@ -648,6 +649,13 @@
       "shared": "3feee68e9fca7acb1461160dc0edc12a"
     }
   },
+  "salmanbappi/quwis-patches": {
+    "beta": {},
+    "stable": {
+      "com.chess": "b3a4aca4126b4b6130e60214e74445e3",
+      "shared": "a575af82d95100926643d1af5f5f79a4"
+    }
+  },
   "sapitosucio/froggomorphepatches": {
     "beta": {},
     "stable": {
@@ -745,6 +753,13 @@
     "stable": {
       "com.discord": "6bacc5f932d8870523b4ac59d9c5f82a",
       "shared": "9b1c9a22435cf7362a9e7de7e8eca429"
+    }
+  },
+  "vortexnode/sbrowserx": {
+    "beta": {},
+    "stable": {
+      "com.sec.android.app.sbrowser": "45f2e78edeaed38587b20ef58f9b52a8",
+      "shared": "6d4a5a111c2975603e3d7a44220ad01c"
     }
   },
   "waggbr/wagg13patch_morphe": {
