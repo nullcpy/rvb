@@ -2870,13 +2870,14 @@
         "arm64-v8a"
       ],
       "cfg": {
-        "patches-source": "crimera/piko-newx",
+        "patches-source": "crimera/piko",
         "brand": "Piko",
         "variant": "NewX",
         "app-name": "Twitter",
         "pkg-name": "com.twitter.android",
         "arch": "both",
-        "build-mode": "apk"
+        "build-mode": "apk",
+        "version": "new"
       }
     },
     "MyExpenses-hoodles": {
@@ -3833,7 +3834,7 @@
         "brand": "hxreborn",
         "app-name": "Quranify",
         "pkg-name": "com.mchutov.Quranify",
-        "arch": "both",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -3981,6 +3982,49 @@
         "pkg-name": "net.dinglisch.android.taskerm",
         "included-patches": "'Enable Full Version' 'GmsCore support'",
         "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "BraveBrowser-heval99": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "heval99/Heval-Morphe-Patches",
+        "brand": "heval99",
+        "app-name": "Brave Browser",
+        "pkg-name": "com.brave.browser",
+        "included-patches": "'Disable ads' 'Disable telemetry' 'Hide promotional prompts'",
+        "arch": "both",
+        "build-mode": "apk",
+        "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
+      }
+    },
+    "ChessDotCom-Quwis": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "salmanbappi/Quwis-Patches",
+        "brand": "Quwis",
+        "app-name": "Chess.com",
+        "pkg-name": "com.chess",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "SamsungBrowser-SBrowserX": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "vortexnode/SBrowserX",
+        "brand": "SBrowserX",
+        "app-name": "Samsung Browser",
+        "pkg-name": "com.sec.android.app.sbrowser",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     }
