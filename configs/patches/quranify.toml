@@ -3,6 +3,7 @@ enabled = true
 pkg-name = "com.mchutov.Quranify"
 app-name = "Quranify"
 brand = "hxreborn"
+arch = "arm64-v8a"
 patches-source = "hxreborn/morphe-patches"
 uptodown-dlurl = "https://quranify.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/quranify-quran-audio-player/com.mchutov.Quranify"
