@@ -1077,8 +1077,12 @@ semver_validate() {
 	local ac="${a//[.0-9]/}"
 	[ -n "$a" ] && [ ${#ac} = 0 ]
 }
+# $9 selects the rule: "auto" (default) ranks by patch count, "new" takes the
+# highest advertised version. Both read the same listing shape; "new" never asks
+# for -x, so experimental versions cannot reach it
+# ([decisions/0019](docs/decisions/0019-new-version-keyword-selects-highest-advertised.md)).
 get_patch_last_supported_ver() {
-	local cache_key="${1}_${2}_${3:-}_${4:-}_${5:-}_${6:-}_${7:-}_${8:-}"
+	local cache_key="${1}_${2}_${3:-}_${4:-}_${5:-}_${6:-}_${7:-}_${8:-}_${9:-}"
 	if [ -n "${__PATCH_VER_CACHE__["$cache_key"]:-}" ]; then
 		echo "${__PATCH_VER_CACHE__["$cache_key"]}"
 		return 0
@@ -1090,20 +1094,25 @@ get_patch_last_supported_ver() {
 }
 
 _get_patch_last_supported_ver() {
-	local list_patches=$1 pkg_name=$2 inc_sel=${3:-} _exc_sel=${4:-} _exclusive=${5:-} cli_source=${6:-} cli_jar=${7:-} patches_jar=${8:-}
-	local op
+	local list_patches=$1 pkg_name=$2 inc_sel=${3:-} _exc_sel=${4:-} _exclusive=${5:-} cli_source=${6:-} cli_jar=${7:-} patches_jar=${8:-} sel_mode=${9:-auto}
+	local op no_exp=false
+	if [ "$sel_mode" = new ]; then no_exp=true; fi
 	if [ "$inc_sel" ]; then
 		# Rank the versions the named patches declare - the table carries one occurrence
-		# per declaring patch, so this still prefers the version the most patches agree
-		# on - and takes the two highest. It is read from the same listing the
-		# compatibility gate consults, so a version can never be advertised here and
-		# rejected there.
+		# per declaring patch, so auto still prefers the version the most patches agree
+		# on - and takes the two highest. "new" takes the highest instead. It is read
+		# from the same listing the compatibility gate consults, so a version can never
+		# be advertised here and rejected there.
 		local _vs="" _ev=""
-		if _ev=$(_effective_patch_versions "$cli_jar" "$patches_jar" "$pkg_name" "$cli_source" named "$inc_sel"); then
-			_vs=$(cut -f1 <<<"$_ev" | sed -e '/^$/d' -e '/^Any$/d' | sort | uniq -c | sort -k1,1nr | awk '
-					NR==1 { max=$1; print $2; next }
-					$1==max { print $2 }
-				' | sort_vers) || _vs=""
+		if _ev=$(_effective_patch_versions "$cli_jar" "$patches_jar" "$pkg_name" "$cli_source" named "$inc_sel" "$no_exp"); then
+			if [ "$sel_mode" = new ]; then
+				_vs=$(cut -f1 <<<"$_ev" | sed -e '/^$/d' -e '/^Any$/d' | sort -u | sort -Vr | sed -n '1p') || _vs=""
+			else
+				_vs=$(cut -f1 <<<"$_ev" | sed -e '/^$/d' -e '/^Any$/d' | sort | uniq -c | sort -k1,1nr | awk '
+						NR==1 { max=$1; print $2; next }
+						$1==max { print $2 }
+					' | sort_vers) || _vs=""
+			fi
 		fi
 		if [ -n "$_vs" ]; then
 			echo "$_vs"
@@ -1115,6 +1124,16 @@ _get_patch_last_supported_ver() {
 	op=$(patches_list_versions "$cli_jar" "$patches_jar" "$pkg_name" "$cli_source") || return 1
 	op=$(sed -n '/Most common compatible versions:/,$p' <<<"$op" | sed '1d' | awk '{$1=$1}1')
 	if [ "$op" = "Any" ]; then return; fi
+	if [ "$sel_mode" = new ]; then
+		# A mixed bundle can advertise an old build supported by many legacy patches
+		# and a newer build supported by the new ones (piko 3.12.0-dev.7: 12.19.1
+		# with 74 patches vs 12.46.1 with 47). "new" ignores the counts and takes the
+		# highest version; no -x above keeps experimental versions out.
+		local newest
+		newest=$(sed -e 's/ (.*//' -e 's/ \[.*//' <<<"$op" | grep -E '^[vV]?[0-9]' | sort -Vr | sed -n '1p' || true)
+		if [ -n "$newest" ]; then printf '%s\n' "$newest"; fi
+		return 0
+	fi
 	pcount=$(head -1 <<<"$op") pcount=${pcount#*(} pcount=${pcount% *}
 	if [ -z "$pcount" ]; then
 		return
@@ -1396,8 +1415,10 @@ _failed_from_result() {
 	jq -r '[.failedPatches[]? | if type=="object" then (.name // .patch // tostring) else . end] | join(", ")' "$1" 2>/dev/null || :
 }
 
+# $5 = true drops Morphe's -x from list-patches: experimental versions must never
+# reach the `new` resolver's table (exp is the only keyword that asks for them).
 patches_list() {
-	local cache_key="${1}_${2}_${3}_${4}"
+	local cache_key="${1}_${2}_${3}_${4}_${5:-}"
 	if [ -n "${__PATCHES_LIST_CACHE__["$cache_key"]:-}" ]; then
 		echo "${__PATCHES_LIST_CACHE__["$cache_key"]}"
 		return 0
@@ -1440,7 +1461,7 @@ _instafel_shadow_core() {
 }
 
 _patches_list() {
-	local cli_jar=$1 patches_jar=$2 pkg_name=$3 cli_source=$4 op
+	local cli_jar=$1 patches_jar=$2 pkg_name=$3 cli_source=$4 no_exp=${5:-false} op
 	resolve_patcher "$cli_source"
 	if [ "$PATCHER_FLOW" = xposed-module ]; then
 		echo "Name: xposed-module-dummy"
@@ -1470,11 +1491,12 @@ _patches_list() {
 		return 0
 	fi
 	if [ "$PATCHER_KIND" = morphe ]; then
-		local p_args_morphe=""
+		local p_args_morphe="" xflag="-x"
+		if [ "$no_exp" = true ]; then xflag=""; fi
 		for j in "${p_jars[@]}"; do
 			p_args_morphe+="--patches '$j' "
 		done
-		if ! op=$(eval java -jar "'$cli_jar'" list-patches $p_args_morphe -f "'$pkg_name'" --with-versions --with-packages -x 2>&1); then
+		if ! op=$(eval java -jar "'$cli_jar'" list-patches $p_args_morphe -f "'$pkg_name'" --with-versions --with-packages $xflag 2>&1); then
 			epr "Could not get patches list $cli_jar: '$op'"
 			return 1
 		fi
@@ -1569,12 +1591,12 @@ _striplibs_keep_of_arch() { # $1=build arch
 # rc: 0 table | 1 no listing (CLI failed / printed nothing: caller stays permissive)
 #     2 the CLI answered but declares no version (caller runs its own logic)
 _effective_patch_versions() {
-	local cli_jar=$1 patches_jar=$2 pkg_name=$3 cli_source=$4 mode=${5:-named} inc=${6:-}
+	local cli_jar=$1 patches_jar=$2 pkg_name=$3 cli_source=$4 mode=${5:-named} inc=${6:-} no_exp=${7:-false}
 	[ -n "$cli_jar" ] && [ -n "$patches_jar" ] && [ -n "$pkg_name" ] || return 1
 	resolve_patcher "$cli_source"
 	[ "${PATCHER_HAS_PATCH_LIST:-false}" = true ] || return 1
 
-	local key="${mode}|${cli_jar}|${patches_jar}|${pkg_name}|${cli_source}|${inc}"
+	local key="${mode}|${cli_jar}|${patches_jar}|${pkg_name}|${cli_source}|${inc}|${no_exp}"
 	local cached="${__EFF_PATCH_VER_CACHE__["$key"]:-}"
 	if [ -n "$cached" ]; then
 		[ "$cached" = "@fail" ] && return 1
@@ -1586,7 +1608,7 @@ _effective_patch_versions() {
 	local listing out
 	if [ "$mode" = named ]; then
 		[ -n "$inc" ] || { __EFF_PATCH_VER_CACHE__["$key"]="@fail"; return 1; }
-		if ! listing=$(patches_list "$cli_jar" "$patches_jar" "$pkg_name" "$cli_source"); then
+		if ! listing=$(patches_list "$cli_jar" "$patches_jar" "$pkg_name" "$cli_source" "$no_exp"); then
 			__EFF_PATCH_VER_CACHE__["$key"]="@fail"
 			return 1
 		fi
@@ -1635,7 +1657,9 @@ _effective_patch_versions() {
 			}
 			END { flush() }')
 	else
-		if ! listing=$(patches_list_versions "$cli_jar" "$patches_jar" "$pkg_name" "$cli_source" "$PATCHER_LIST_X"); then
+		local lv_extra="$PATCHER_LIST_X"
+		if [ "$no_exp" = true ]; then lv_extra=""; fi
+		if ! listing=$(patches_list_versions "$cli_jar" "$patches_jar" "$pkg_name" "$cli_source" "$lv_extra"); then
 			__EFF_PATCH_VER_CACHE__["$key"]="@fail"
 			return 1
 		fi
@@ -4221,7 +4245,7 @@ get_github_resp() {
 	if [ "$tag" = "${repo##*/}" ]; then
 		if [ -n "${resolved_version:-}" ]; then
 			tag="v${resolved_version#v}"
-		elif [ -n "${version:-}" ] && ! isoneof "$version" auto latest beta exp; then
+		elif [ -n "${version:-}" ] && ! isoneof "$version" auto latest beta exp new; then
 			tag="v${version#v}"
 		else
 			tag="latest"
@@ -5556,10 +5580,10 @@ _resolve_list_and_version() {
 		fi
 	fi
 	if [ -z "$resolved_version" ]; then
-		if [ "$version_mode" = auto ]; then
+		if isoneof "$version_mode" auto new; then
 			if ! resolved_version=$(get_patch_last_supported_ver "$list_patches" "$pkg_name" \
-				"${args[included_patches]:-}" "${args[excluded_patches]:-}" "${args[exclusive_patches]:-}" "${args[cli_source]:-}" "$cli_jar" "$patches_jar"); then
-				epr "get_patch_last_supported_ver failed for '$pkg_name'"
+				"${args[included_patches]:-}" "${args[excluded_patches]:-}" "${args[exclusive_patches]:-}" "${args[cli_source]:-}" "$cli_jar" "$patches_jar" "$version_mode"); then
+				epr "get_patch_last_supported_ver failed for '$pkg_name' ($version_mode)"
 				return 2
 			fi
 			# A bundle can also advertise no version at all ("Any" — see
@@ -5593,6 +5617,17 @@ _resolve_list_and_version() {
 		fi
 	fi
 	return 0
+}
+
+# Morphe's -f turns the compatibility check off. Bundle-advertised versions
+# (auto/exp/new) keep it: a mixed bundle then skips the patches meant for a
+# different build instead of force-applying them and aborting the patch
+# ([decisions/0019](docs/decisions/0019-new-version-keyword-selects-highest-advertised.md)).
+_patch_force_needed() { # $1=version_mode
+	case "$1" in
+	auto | exp | new) return 1 ;;
+	*) return 0 ;;
+	esac
 }
 
 build_rv() {
@@ -5769,7 +5804,7 @@ build_rv() {
 	fi
 
 	local p_patcher_args=()
-	if isoneof "$version_mode" latest beta || [ "$version_mode" != "auto" -a "$version_mode" != "exp" ]; then
+	if _patch_force_needed "$version_mode"; then
 		p_patcher_args+=("-f")
 	fi
 

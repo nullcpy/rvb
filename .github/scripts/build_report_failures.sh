@@ -106,7 +106,7 @@ md_clean() { printf '%s' "$1" | tr -d '[]`'; }
 version_label() { # $1=version — hide the unhelpful placeholder values
 	local v="${1:-}"
 	case "$v" in
-	'' | auto | latest | beta | exp) printf '' ;;
+	'' | auto | latest | beta | exp | new) printf '' ;;
 	*) printf 'v%s' "${v#v}" ;;
 	esac
 }

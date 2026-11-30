@@ -57,11 +57,13 @@ arch = "both"        # 'both', 'auto', 'all', 'arm64-v8a', 'arm-v7a', 'x86_64', 
 # arm64-only app publishes only its arm64 artifact and no arm-v7a file, and the
 # reverse. Universal bundles serve both channels from one fetch.
 
-# 'auto' option gets the latest possible version supported by all the included patches
+# 'auto' picks the version the most patches advertise (the tested compatibility guarantee)
+# 'new' picks the highest version the patches advertise, ignoring how many patches support it
+# - use it when one bundle contains a legacy build and a newer build of the same app.
 # 'exp' gets the latest experimental version from patches.json. falls back to 'latest' if none found.
 # 'latest' gets the latest stable without checking patches support. 'beta' gets the latest beta/alpha
 # whitespace seperated list of patches to exclude. default: ""
-version = "auto"     # 'auto', 'exp', 'latest', 'beta' or a version number (e.g. '17.40.41'). default: auto
+version = "auto"     # 'auto', 'new', 'exp', 'latest', 'beta' or a version number (e.g. '17.40.41'). default: auto
 # target Android versionCode. 'auto' automatically resolves the supported versionCode from patch metadata (e.g. Morphe Desktop).
 # can also be set to an explicit versionCode (e.g. '473623755') or mapped per-architecture ('arm64-v8a: 473623755 | arm-v7a: 473623748').
 # used by APKMirror and the cache repo to pick the exact build variant, and enforced on

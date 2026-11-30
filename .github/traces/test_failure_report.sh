@@ -121,4 +121,14 @@ msg=$(cat "$t/out")
 grep -qF 'GhostApp-brand_zz' <<< "$msg" && fail "unknown suffix leaked into an app name"
 grep -qF 'GhostApp-brand*' <<< "$msg" || fail "an unclassified record stopped being reported at all: $msg"
 
+# ---- 6. the `new` keyword is a placeholder, not a version tag -----------------
+rm -f "$t/work/temp/failures/"*.json
+jq -n '{type:"build_failed", app:"Twitter-Piko-NewX (arm64-v8a)", version:"new", vc:"",
+        arch:"arm64-v8a", patches_src:"crimera/piko"}' \
+	> "$t/work/temp/failures/twitter_new_keyword.json"
+run_report new_keyword
+msg=$(cat "$t/out")
+grep -qF 'Twitter-Piko-NewX*' <<< "$msg" || fail "the new-keyword record stopped being reported: $msg"
+grep -qF 'vnew' <<< "$msg" && fail "the 'new' keyword was rendered as a version tag: $msg"
+
 echo "failure report: all cases passed"

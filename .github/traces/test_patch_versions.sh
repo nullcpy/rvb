@@ -309,4 +309,84 @@ fi
 # A single candidate with an unknown arch (all/auto) is never filtered.
 [[ -z "$(_candidate_arch_verdict 1.2.3 all '1.2.3')" ]] || fail "arch=all must not pin or filter"
 
+# --------------------------------------------------- version keyword selection
+# The resolver reads the same listing as before; only the pick rule differs. The
+# canned blob is the shape piko 3.12.0-dev.7 prints: an old build supported by
+# many legacy patches and a new build supported by fewer, newer patches.
+reset_ver_cache() { __EFF_PATCH_VER_CACHE__=(); __PATCH_VER_CACHE__=(); }
+# The stubs run inside $( ), so a plain global assignment would die in the
+# subshell. Record the flag they were handed in a file instead.
+ARGS_FILE=$(mktemp)
+trap 'rm -f "$ARGS_FILE"' EXIT
+: > "$ARGS_FILE"
+LV_BLOB=$'INFO: Package name: com.twitter.android\nMost common compatible versions:\n\t12.19.1-release.0 (74 patches)\n\t12.45.1-prod.01 (47 patches)\n\t12.46.1-prod.01 (47 patches)\n'
+patches_list_versions() { printf '%s\n' "${5:-}" >> "$ARGS_FILE"; printf '%s\n' "$LV_BLOB"; }
+patches_list() { printf '%s\n' "${5:-}" >> "$ARGS_FILE"; printf '%s\n' "$LP_BLOB"; }
+
+resolve() { get_patch_last_supported_ver "" com.twitter.android "" "" "" "$SRC" cli.jar bundle.mpp "$1"; }
+reset_ver_cache
+got=$(resolve auto) || fail "auto resolver failed (rc=$?)"
+[[ "$got" == "12.19.1-release.0" ]] || fail "auto must keep the most-supported version: got [$got]"
+: > "$ARGS_FILE"
+reset_ver_cache
+got=$(resolve new) || fail "new resolver failed (rc=$?)"
+[[ "$got" == "12.46.1-prod.01" ]] || fail "new must pick the highest advertised version: got [$got]"
+# Negative controls: each rule must fail on the other one's answer.
+[[ "$got" != "12.19.1-release.0" ]] || fail "new returned the old most-supported version"
+reset_ver_cache
+got2=$(resolve auto) || fail "auto resolver failed on repeat (rc=$?)"
+[[ "$got2" != "12.46.1-prod.01" ]] || fail "auto changed into a highest-version resolver: got [$got2]"
+# No -x may reach the listing: experimental versions are the exp keyword's business.
+[[ -z "$(cat "$ARGS_FILE")" ]] || fail "resolver leaked -x into list-versions: [$(cat "$ARGS_FILE")]"
+
+# The named (included-patches) path applies the same rule. These two patches
+# declare 1.2.3 and 1.2.0, one occurrence each.
+LP_BLOB=$(printf '%s\n' \
+	'INFO: Index: 2' \
+	'Name: House ad only' \
+	'Enabled: false' \
+	'Compatible packages:' \
+	'	Package name: com.example.disabled' \
+	'	Compatible versions:' \
+	'		1.2.0' \
+	'' \
+	'Index: 3' \
+	'Name: Fast startup' \
+	'Enabled: false' \
+	'Compatible packages:' \
+	'	Package name: com.example.disabled' \
+	'	Compatible versions:' \
+	'		1.2.3')
+reset_ver_cache
+got=$(get_patch_last_supported_ver "" "$PKG" "'House ad only' 'Fast startup'" "" "" "$SRC" cli.jar bundle.mpp auto) ||
+	fail "named auto resolver failed (rc=$?)"
+[[ "$got" == $'1.2.3\n1.2.0' ]] || fail "named auto ranking: got [$got]"
+: > "$ARGS_FILE"
+reset_ver_cache
+got=$(get_patch_last_supported_ver "" "$PKG" "'House ad only' 'Fast startup'" "" "" "$SRC" cli.jar bundle.mpp new) ||
+	fail "named new resolver failed (rc=$?)"
+[[ "$got" == "1.2.3" ]] || fail "named new must pick the highest declared version: got [$got]"
+# Negative control: the no-experimental flag must be passed for new, and not for auto.
+[[ "$(cat "$ARGS_FILE")" == "true" ]] || fail "new named lookup did not request a no-experimental listing: [$(cat "$ARGS_FILE")]"
+: > "$ARGS_FILE"
+reset_ver_cache
+get_patch_last_supported_ver "" "$PKG" "'House ad only' 'Fast startup'" "" "" "$SRC" cli.jar bundle.mpp auto > /dev/null ||
+	fail "named auto resolver failed on repeat (rc=$?)"
+[[ "$(cat "$ARGS_FILE")" != "true" ]] || fail "auto named lookup must keep its original listing: [$(cat "$ARGS_FILE")]"
+# The gate's own table still uses -x (negative control for the flag plumbing).
+: > "$ARGS_FILE"
+reset_ver_cache
+_effective_patch_versions cli.jar bundle.mpp "$PKG" "$SRC" default > /dev/null || :
+[[ "$(cat "$ARGS_FILE")" == "-x" ]] || fail "default table lost its original -x flag: [$(cat "$ARGS_FILE")]"
+
+# ----------------------------------------------------------- the -f decision
+# Bundle-advertised versions keep Morphe's compatibility check; live/latest and
+# explicit pins still turn it off. Negative controls cover both sides.
+for m in auto exp new; do
+	if _patch_force_needed "$m"; then fail "version '$m' must not add -f"; fi
+done
+for m in latest beta 12.46.1-prod.01 ""; do
+	if ! _patch_force_needed "$m"; then fail "version '$m' must still add -f"; fi
+done
+
 echo "PATCH VERSION HELPERS: PASS"

@@ -237,10 +237,15 @@ for adding surface without a measured gain
    what makes apostrophes in patch names survivable) and `|`-separated per
    bundle, so multi-source apps can address each bundle individually.
 3. **Version resolution** — `_resolve_list_and_version` implements the
-   precedence: explicit `version` from the config (a tag, or `exp`/`latest`/`beta`)
-   → the version the patch bundle advertises under `auto` (a tested compatibility
-   guarantee) → `state/app_versions.json` (only when the CLI advertises nothing) →
-   live latest from the source. What the bundle "advertises" is the version set of
+   precedence: explicit `version` from the config (a tag, or
+   `new`/`exp`/`latest`/`beta`) → the version the patch bundle advertises under
+   `auto` (a tested compatibility guarantee) → `state/app_versions.json` (only
+   when the CLI advertises nothing) → live latest from the source. `new` reads the
+   same advertised table as `auto` but takes the highest version instead of the
+   one the most patches support — for a bundle holding both a legacy and a new
+   build of one app, that is what selects the new build. It never passes `-x` to
+   the listing, so experimental versions cannot reach it (`exp` is the only
+   keyword that asks for those). What the bundle "advertises" is the version set of
    the patches that will actually be applied: `_effective_patch_versions` reads
    `list-patches` restricted to the `included-patches` names when they are set (they
    reach the CLI as `-e` and apply even when the bundle ships them `Enabled: false`)

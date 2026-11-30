@@ -104,8 +104,10 @@ Full detail:
 
 ## Version resolution precedence (highest first)
 
-1. Explicit `version` in the app's TOML — a tag, or `exp` / `latest` / `beta`.
-2. The version the patch bundle advertises under `auto` — a tested compatibility
+1. Explicit `version` in the app's TOML - a tag, or `new` / `exp` / `latest` / `beta`.
+   `new` takes the highest version the bundle advertises (no experimental versions);
+   `auto` takes the one most patches support.
+2. The version the patch bundle advertises under `auto` - a tested compatibility
    guarantee, unlike chasing upstream latest.
 3. `state/app_versions.json`, reached only when the CLI advertises nothing.
 4. Live latest from the configured download source.
