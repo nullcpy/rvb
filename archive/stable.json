@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-11-30T21:33:38Z"
+    "publishedAt": "2026-12-01T03:30:26Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -1721,17 +1721,17 @@
       "subVariant": null,
       "packageName": "com.wbd.hbomax",
       "patchSources": [
-        "ajstrick81/patches-1.61.2.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.61.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "HBO Max - Disable Ads",
         "HBO Max - Prefer Ad-Free Stream"
       ],
-      "originBuild": "260619",
-      "publishedAt": "2026-11-26T00:39:15Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all.apk": {
       "name": "disney-ajstrick81-android-tv",
@@ -1746,16 +1746,16 @@
       "subVariant": null,
       "packageName": "com.disney.disneyplus",
       "patchSources": [
-        "ajstrick81/patches-1.45.0.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.45.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Disney+ Android TV"
       ],
-      "originBuild": "260402",
-      "publishedAt": "2026-10-28T21:22:56Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "netflix-ajstrick81-android-tv-v13.0.1build25028-arm-v7a.apk": {
       "name": "netflix-ajstrick81-android-tv",
@@ -1770,10 +1770,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.55.0.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.55.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -1781,8 +1781,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260552",
-      "publishedAt": "2026-11-16T22:55:48Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "prime-video-ajstrick81-android-tv-clone-v6.23.23+v15.5.0.70-armv7a-arm-v7a.apk": {
       "name": "prime-video-ajstrick81-android-tv-clone",
@@ -2715,18 +2715,18 @@
       "subVariant": null,
       "packageName": "tv.pluto.android",
       "patchSources": [
-        "ajstrick81/patches-1.61.2.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.61.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Mask live ad breaks (black screen + mute)",
         "Skip ads"
       ],
-      "originBuild": "260619",
-      "publishedAt": "2026-11-26T00:39:15Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "twitch-ajstrick81-android-tv-v13.0.0.2-all.apk": {
       "name": "twitch-ajstrick81-android-tv",
@@ -2741,16 +2741,16 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "ajstrick81/patches-1.61.2.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.61.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Block TV ads"
       ],
-      "originBuild": "260619",
-      "publishedAt": "2026-11-26T00:39:15Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "facebook-andrewliang25-v577.0.0.50.72-arm-v7a.apk": {
       "name": "facebook-andrewliang25",
@@ -11813,17 +11813,17 @@
       "subVariant": null,
       "packageName": "com.peacocktv.peacockandroid",
       "patchSources": [
-        "ajstrick81/patches-1.61.2.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.61.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Skip ads"
       ],
-      "originBuild": "260619",
-      "publishedAt": "2026-11-26T00:39:15Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "tubi-ajstrick81-android-tv-v10.36.5000-all.apk": {
       "name": "tubi-ajstrick81-android-tv",
@@ -16538,16 +16538,16 @@
       "subVariant": null,
       "packageName": "com.tubitv",
       "patchSources": [
-        "ajstrick81/patches-1.61.1.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.61.1"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Skip ads"
       ],
-      "originBuild": "260604",
-      "publishedAt": "2026-11-24T03:07:27Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "block-blast-imnoammm-v10.8.1-all.apk": {
       "name": "block-blast-imnoammm",
@@ -17782,16 +17782,16 @@
       "subVariant": null,
       "packageName": "com.firsty.app",
       "patchSources": [
-        "Trimpsuz/patches-1.1.0.mpp"
+        "Trimpsuz/patches-1.2.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/Trimpsuz/morphe-patches/releases/tag/v1.1.0"
+        "https://github.com/Trimpsuz/morphe-patches/releases/tag/v1.2.0"
       ],
       "appliedPatches": [
         "Auto-claim free data"
       ],
-      "originBuild": "260406",
-      "publishedAt": "2026-10-29T06:46:20Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "discord-venus-v350.8-Stable-all.apk": {
       "name": "discord-venus",
@@ -20177,144 +20177,6 @@
       "originBuild": "260465",
       "publishedAt": "2026-11-04T20:25:05Z"
     },
-    "twitter-piko-newx-v12.40.1-prod.01-arm64-v8a.apk": {
-      "name": "twitter-piko-newx",
-      "version": "12.40.1-prod.01",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "NewX",
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.74.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko-newx/releases/tag/v3.74.0"
-      ],
-      "appliedPatches": [
-        "NewX: Crash logs",
-        "NewX: Custom font",
-        "NewX: Custom sharing domain",
-        "NewX: Customize drawer items",
-        "NewX: Customize inline actions",
-        "NewX: Customize media menu items",
-        "NewX: Customize navigation bar",
-        "NewX: Customize post menu items",
-        "NewX: Customize profile tabs",
-        "NewX: Customize timeline tabs",
-        "NewX: Disable automatic timeline refresh",
-        "NewX: Disable blur effects",
-        "NewX: Disable video player scrolling",
-        "NewX: Enable quality-of-life feature flags",
-        "NewX: Feature switch overrides",
-        "NewX: Filter For You by topic",
-        "NewX: Filter posts by keyword",
-        "NewX: Gallery profile Photos tab",
-        "NewX: Hide AI-generated posts",
-        "NewX: Hide Discover more",
-        "NewX: Hide Spaces bar",
-        "NewX: Hide compose button",
-        "NewX: Hide new posts pill",
-        "NewX: Hide post author actions",
-        "NewX: Hide post reply bar",
-        "NewX: Hide posts by verified account type",
-        "NewX: Hide premium upsell",
-        "NewX: Hide timeline tabs bar",
-        "NewX: Hide who to follow",
-        "NewX: Inline download button",
-        "NewX: Open canonical URLs",
-        "NewX: Permanent share links",
-        "NewX: Redirect downloads to chosen folder",
-        "NewX: Remove ads",
-        "NewX: Remove share tracking parameters",
-        "NewX: Restore pinned home tab",
-        "NewX: Restore timeline position",
-        "NewX: Set default media tab",
-        "NewX: Set default profile post sorting",
-        "NewX: Set default reply sorting",
-        "NewX: Show poll results",
-        "NewX: Show sensitive media",
-        "NewX: Theme",
-        "NewX: Translator",
-        "NewX: Unlock color customization",
-        "NewX: Unlock downloads"
-      ],
-      "originBuild": "260469",
-      "publishedAt": "2026-11-05T13:11:54Z"
-    },
-    "twitter-piko-newx-v12.40.1-prod.01-arm-v7a.apk": {
-      "name": "twitter-piko-newx",
-      "version": "12.40.1-prod.01",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "NewX",
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.74.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko-newx/releases/tag/v3.74.0"
-      ],
-      "appliedPatches": [
-        "NewX: Crash logs",
-        "NewX: Custom font",
-        "NewX: Custom sharing domain",
-        "NewX: Customize drawer items",
-        "NewX: Customize inline actions",
-        "NewX: Customize media menu items",
-        "NewX: Customize navigation bar",
-        "NewX: Customize post menu items",
-        "NewX: Customize profile tabs",
-        "NewX: Customize timeline tabs",
-        "NewX: Disable automatic timeline refresh",
-        "NewX: Disable blur effects",
-        "NewX: Disable video player scrolling",
-        "NewX: Enable quality-of-life feature flags",
-        "NewX: Feature switch overrides",
-        "NewX: Filter For You by topic",
-        "NewX: Filter posts by keyword",
-        "NewX: Gallery profile Photos tab",
-        "NewX: Hide AI-generated posts",
-        "NewX: Hide Discover more",
-        "NewX: Hide Spaces bar",
-        "NewX: Hide compose button",
-        "NewX: Hide new posts pill",
-        "NewX: Hide post author actions",
-        "NewX: Hide post reply bar",
-        "NewX: Hide posts by verified account type",
-        "NewX: Hide premium upsell",
-        "NewX: Hide timeline tabs bar",
-        "NewX: Hide who to follow",
-        "NewX: Inline download button",
-        "NewX: Open canonical URLs",
-        "NewX: Permanent share links",
-        "NewX: Redirect downloads to chosen folder",
-        "NewX: Remove ads",
-        "NewX: Remove share tracking parameters",
-        "NewX: Restore pinned home tab",
-        "NewX: Restore timeline position",
-        "NewX: Set default media tab",
-        "NewX: Set default profile post sorting",
-        "NewX: Set default reply sorting",
-        "NewX: Show poll results",
-        "NewX: Show sensitive media",
-        "NewX: Theme",
-        "NewX: Translator",
-        "NewX: Unlock color customization",
-        "NewX: Unlock downloads"
-      ],
-      "originBuild": "260469",
-      "publishedAt": "2026-11-05T13:11:54Z"
-    },
     "threads-hushthreads-v454.0.0.54.79-arm64-v8a.apk": {
       "name": "threads-hushthreads",
       "version": "454.0.0.54.79",
@@ -20740,10 +20602,10 @@
       "subVariant": "Clone",
       "packageName": "com.amazon.amazonvideo.livingroom.mod",
       "patchSources": [
-        "ajstrick81/patches-1.61.2.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.61.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -20753,8 +20615,8 @@
         "Skip ads",
         "Clone Prime Video"
       ],
-      "originBuild": "260619",
-      "publishedAt": "2026-11-26T00:39:15Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "twitter-piko-newx-v12.41.0-prod.01-arm-v7a.apk": {
       "name": "twitter-piko-newx",
@@ -22339,17 +22201,17 @@
       "subVariant": null,
       "packageName": "com.univision.prendetv",
       "patchSources": [
-        "ajstrick81/patches-1.61.2.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.61.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Override certificate pinning",
         "Skip ads"
       ],
-      "originBuild": "260619",
-      "publishedAt": "2026-11-26T00:39:15Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "sofascore-heval99-v26.11.03-arm64-v8a.apk": {
       "name": "sofascore-heval99",
@@ -30045,10 +29907,10 @@
       "subVariant": null,
       "packageName": "com.amazon.amazonvideo.livingroom",
       "patchSources": [
-        "ajstrick81/patches-1.61.2.mpp"
+        "ajstrick81/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.61.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -30057,8 +29919,8 @@
         "Prime Video extension",
         "Skip ads"
       ],
-      "originBuild": "260619",
-      "publishedAt": "2026-11-26T00:39:15Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "discord-rain-v355.10-Stable-arm-v7a.apk": {
       "name": "discord-rain",
@@ -32807,10 +32669,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.6.1.mpp"
+        "lokesh-sparrow/patches-3.7.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.6.1"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.7.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -32834,8 +32696,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260635",
-      "publishedAt": "2026-11-28T14:04:14Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "linkedin-lokesh-v4.1.1276-arm-v7a.apk": {
       "name": "linkedin-lokesh",
@@ -32850,10 +32712,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.6.1.mpp"
+        "lokesh-sparrow/patches-3.7.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.6.1"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.7.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -32877,8 +32739,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260635",
-      "publishedAt": "2026-11-28T14:04:14Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "readera-hxreborn-v26.11.06+2360-all.apk": {
       "name": "readera-hxreborn",
@@ -35219,10 +35081,10 @@
       "subVariant": null,
       "packageName": "sbrowserx.com.sec.android.app.sbrowser",
       "patchSources": [
-        "vortexnode/patches-1.4.2.mpp"
+        "vortexnode/patches-1.4.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.4.2"
+        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.4.3"
       ],
       "appliedPatches": [
         "AMOLED Black & Bottom Bar Transparency",
@@ -35242,8 +35104,8 @@
         "Unlock Compact Layout",
         "Unlock Debug settings menu"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260654",
+      "publishedAt": "2026-12-01T03:29:52Z"
     },
     "twitter-piko-newx-v12.19.1-release.0-arm64-v8a.apk": {
       "name": "twitter-piko-newx",
