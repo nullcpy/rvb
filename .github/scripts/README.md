@@ -110,10 +110,12 @@ cell rather than a `0`, because no data is not the same as nobody downloading.
 default, so a hub move cannot leave a stale link advertising itself, and
 `ARCHIVE_SITE_BASE` sets the page links, which are always absolute because a
 relative link 404s for a logged-out reader. When `ARCHIVE_PAGES_BASE` is set it also
-writes the `index.md` mirror that Pages (Jekyll) renders, front matter included,
-linking at that base, with continuation pages named `page-2.md` rather than `2.md` so
-the two surfaces cannot overwrite each other. A continuation-page footer keeps the
-arrows where they are and swaps the labels: `← newer builds` then `older builds →`.
+writes the `index.md` mirror that Pages (Jekyll) renders, front matter included
+with a quoted title (a name like `Albo: Save & Organize` would otherwise break the
+YAML header), linking at that base, with continuation pages named `page-2.md` rather
+than `2.md` so the two surfaces cannot overwrite each other. A continuation-page
+footer keeps the arrows where they are and swaps the labels: `← newer builds` then
+`older builds →`.
 The archive workflow commits the README surface to `main`, the index surface plus a
 synced copy of the chrome to `site`, and builds Jekyll from `site`. Run by the archive
 repo's own `pages.yml`, which imports it from a sparse clone of `main` exactly like

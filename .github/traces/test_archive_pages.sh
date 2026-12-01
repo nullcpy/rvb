@@ -270,4 +270,24 @@ sed -e 's#https://github.com/nullcpy/archive/blob/main/apps/youtube/#BASE#g' \
 	"$t/two/apps/youtube/README.md" > "$t/b_readme"
 cmp -s "$t/b_index" "$t/b_readme" || fail "index.md and README.md bodies diverged"
 
+# A title containing ": " must be a quoted YAML scalar. Unquoted, Jekyll drops
+# the front matter and derives a double-escaped title from the H1 instead.
+yaml_fix="$t/yaml-manifests"
+mkdir -p "$yaml_fix"
+python3 - "$FIX/260001.json" "$yaml_fix" <<'PY'
+import json, os, sys
+src, dest = sys.argv[1], sys.argv[2]
+m = json.load(open(src, encoding="utf-8"))
+for e in m["files"].values():
+    e["appName"] = "Albo: Save & Organize"
+with open(os.path.join(dest, "260001.json"), "w", encoding="utf-8", newline="\n") as fh:
+    json.dump(m, fh, indent=2, ensure_ascii=False)
+    fh.write("\n")
+PY
+ARCHIVE_PAGES_BASE="$PAGES" python3 "$GEN" --manifests "$yaml_fix" --out "$t/yaml-out" >/dev/null \
+	|| fail "generator failed on a YAML-hostile app name"
+title=$(sed -n '2p' "$t/yaml-out/apps/youtube/index.md")
+[ "$title" = 'title: "Albo: Save & Organize"' ] \
+	|| fail "front matter title is not a quoted YAML scalar: $title"
+
 echo "PASS: archive page generation"
