@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-01T03:30:26Z"
+    "publishedAt": "2026-12-01T16:20:22Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -19426,17 +19426,17 @@
       "subVariant": null,
       "packageName": "com.byairapp.android",
       "patchSources": [
-        "franticg33k/patches-1.7.0.mpp"
+        "franticg33k/patches-1.8.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.7.0"
+        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.8.1"
       ],
       "appliedPatches": [
         "Enable Pro",
         "Remove Update Prompt"
       ],
-      "originBuild": "260427",
-      "publishedAt": "2026-10-31T17:47:02Z"
+      "originBuild": "260656",
+      "publishedAt": "2026-12-01T16:19:52Z"
     },
     "byair-franticg33k-v2.42.0-arm-v7a.apk": {
       "name": "byair-franticg33k",
@@ -19451,17 +19451,17 @@
       "subVariant": null,
       "packageName": "com.byairapp.android",
       "patchSources": [
-        "franticg33k/patches-1.7.0.mpp"
+        "franticg33k/patches-1.8.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.7.0"
+        "https://github.com/franticg33k/morphe-patches/releases/tag/v1.8.1"
       ],
       "appliedPatches": [
         "Enable Pro",
         "Remove Update Prompt"
       ],
-      "originBuild": "260427",
-      "publishedAt": "2026-10-31T17:47:02Z"
+      "originBuild": "260656",
+      "publishedAt": "2026-12-01T16:19:52Z"
     },
     "ticktick-paresh-v8.2.4.0-arm-v7a.apk": {
       "name": "ticktick-paresh",
@@ -32669,10 +32669,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.7.0.mpp"
+        "lokesh-sparrow/patches-3.7.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.7.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.7.1"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -32696,8 +32696,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260654",
-      "publishedAt": "2026-12-01T03:29:52Z"
+      "originBuild": "260656",
+      "publishedAt": "2026-12-01T16:19:52Z"
     },
     "linkedin-lokesh-v4.1.1276-arm-v7a.apk": {
       "name": "linkedin-lokesh",
@@ -32712,10 +32712,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.7.0.mpp"
+        "lokesh-sparrow/patches-3.7.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.7.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.7.1"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -32739,8 +32739,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260654",
-      "publishedAt": "2026-12-01T03:29:52Z"
+      "originBuild": "260656",
+      "publishedAt": "2026-12-01T16:19:52Z"
     },
     "readera-hxreborn-v26.11.06+2360-all.apk": {
       "name": "readera-hxreborn",
@@ -35107,195 +35107,91 @@
       "originBuild": "260654",
       "publishedAt": "2026-12-01T03:29:52Z"
     },
-    "twitter-piko-newx-v12.19.1-release.0-arm64-v8a.apk": {
-      "name": "twitter-piko-newx",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "NewX",
-      "subVariant": null,
-      "packageName": "com.twitter.android",
-      "patchSources": [
-        "crimera/patches-3.11.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.11.1"
-      ],
-      "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Support external downloader",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
-    },
-    "twitter-piko-newx-v12.19.1-release.0-arm-v7a.apk": {
-      "name": "twitter-piko-newx",
-      "version": "12.19.1-release.0",
-      "appKey": "twitter",
-      "appName": "Twitter",
+    "chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk": {
+      "name": "chess-com-prathxm",
+      "version": "4.10.29-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
       "arch": "arm",
       "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": "NewX",
+      "brandKey": "prathxm",
+      "brandName": "Prathxm",
+      "variant": null,
       "subVariant": null,
-      "packageName": "com.twitter.android",
+      "packageName": "com.chess",
       "patchSources": [
-        "crimera/patches-3.11.1.mpp"
+        "PrathxmOp/patches-1.16.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.11.1"
+        "https://github.com/PrathxmOp/Prathxm-Patches/releases/tag/v1.16.0"
       ],
       "appliedPatches": [
-        "Add ability to copy media link",
-        "Block redirecting to X Lite",
-        "Block update screen",
-        "Change app icon",
-        "Clear tracking params",
-        "Control video auto scroll",
-        "Custom download folder",
-        "Custom emoji font",
-        "Custom font",
-        "Custom share menu",
-        "Custom sharing domain",
-        "Customise post font size",
-        "Customize Inline action Bar items",
-        "Customize Navigation Bar items",
-        "Customize default reply sorting",
-        "Customize explore tabs",
-        "Customize notification tabs",
-        "Customize profile tabs",
-        "Customize search suggestions",
-        "Customize search tab items",
-        "Customize side bar items",
-        "Customize timeline top bar",
-        "Delete from database",
-        "Disable auto timeline scroll on launch",
-        "Disable chirp font",
-        "Download patch",
-        "Enable PiP mode automatically",
-        "Enable Undo Posts",
-        "Enable debug menu for posts",
-        "Enable force HD videos",
-        "Force enable translate",
-        "Handle custom twitter links",
-        "Hide Banner",
-        "Hide Community Notes",
-        "Hide FAB",
-        "Hide FAB Menu Buttons",
-        "Hide Live Threads",
-        "Hide Recommended Users",
-        "Hide badges from navigation bar icons",
-        "Hide bookmark icon in timeline",
-        "Hide community badges",
-        "Hide followed by context",
-        "Hide hidden replies",
-        "Hide immersive player",
-        "Hide nudge button",
-        "Hide post metrics",
-        "Hide promote button",
-        "Hide recommendation items",
-        "Hook feature flag",
-        "Import/Export login token",
-        "Legacy share links",
-        "Log server response",
-        "More information on profile",
-        "Native downloader",
-        "Native reader mode",
-        "Native translator",
-        "No shortened URL",
-        "Pause search suggestions",
-        "Remove Ads",
-        "Remove premium upsell",
-        "Remove search suggestions",
-        "Remove view count",
-        "Restore legacy follower lists",
-        "Round off numbers",
-        "Selectable Text",
-        "Share Tweet as Image",
-        "Show changelogs",
-        "Show poll results",
-        "Show post source label",
-        "Show sensitive media",
-        "Support external downloader",
-        "Disable Play Store updates"
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Global Crash Handler",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Prathxm Patches settings",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260656",
+      "publishedAt": "2026-12-01T16:19:52Z"
+    },
+    "chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk": {
+      "name": "chess-com-prathxm",
+      "version": "4.10.29-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "prathxm",
+      "brandName": "Prathxm",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "PrathxmOp/patches-1.16.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/PrathxmOp/Prathxm-Patches/releases/tag/v1.16.0"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Global Crash Handler",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Prathxm Patches settings",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots"
+      ],
+      "originBuild": "260656",
+      "publishedAt": "2026-12-01T16:19:52Z"
     }
   }
 }
