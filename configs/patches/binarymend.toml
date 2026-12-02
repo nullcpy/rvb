@@ -1,13 +1,6 @@
 patches-source = "binarymend/morphe-patches"
 brand = "binarymend"
 
-[MoonPlusReader-binarymend]
-enabled = true
-pkg-name = "com.flyersoft.moonreader"
-app-name = "Moon+ Reader"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/moon/moon-reader"
-uptodown-dlurl = "https://moon-reader.en.uptodown.com/android"
-
 [Symfonium-binarymend]
 enabled = true
 pkg-name = "app.symfonik.music.player"
