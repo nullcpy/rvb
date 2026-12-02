@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-02T12:01:40Z"
+    "publishedAt": "2026-12-02T16:11:15Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -19280,118 +19280,6 @@
       "originBuild": "260574",
       "publishedAt": "2026-11-19T14:42:27Z"
     },
-    "google-photos-akashsriram-v7.99.0.1007655401-arm64-v8a.apk": {
-      "name": "google-photos-akashsriram",
-      "version": "7.99.0.1007655401",
-      "appKey": "googlephotos",
-      "appName": "Google Photos",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "akashsriram",
-      "brandName": "AkashSriram",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.google.android.apps.photos",
-      "patchSources": [
-        "Akash-Sriram/patches-1.18.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.18.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "DCIM & backup control",
-        "Flag manager & Toolkit",
-        "Media engine & AI fixes",
-        "Spoof features"
-      ],
-      "originBuild": "260546",
-      "publishedAt": "2026-11-16T06:23:33Z"
-    },
-    "google-photos-akashsriram-v7.99.0.1007655401-arm-v7a.apk": {
-      "name": "google-photos-akashsriram",
-      "version": "7.99.0.1007655401",
-      "appKey": "googlephotos",
-      "appName": "Google Photos",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "akashsriram",
-      "brandName": "AkashSriram",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.google.android.apps.photos",
-      "patchSources": [
-        "Akash-Sriram/patches-1.18.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.18.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "DCIM & backup control",
-        "Flag manager & Toolkit",
-        "Media engine & AI fixes",
-        "Spoof features"
-      ],
-      "originBuild": "260546",
-      "publishedAt": "2026-11-16T06:23:33Z"
-    },
-    "google-photos-akashsriram-module-v7.99.0.1007655401-arm-v7a.zip": {
-      "name": "google-photos-akashsriram",
-      "version": "7.99.0.1007655401",
-      "appKey": "googlephotos",
-      "appName": "Google Photos",
-      "arch": "arm",
-      "fileType": "Module",
-      "brandKey": "akashsriram",
-      "brandName": "AkashSriram",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.google.android.apps.photos",
-      "patchSources": [
-        "Akash-Sriram/patches-1.18.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.18.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "DCIM & backup control",
-        "Flag manager & Toolkit",
-        "Media engine & AI fixes",
-        "Spoof features"
-      ],
-      "originBuild": "260546",
-      "publishedAt": "2026-11-16T06:23:33Z"
-    },
-    "google-photos-akashsriram-module-v7.99.0.1007655401-arm64-v8a.zip": {
-      "name": "google-photos-akashsriram",
-      "version": "7.99.0.1007655401",
-      "appKey": "googlephotos",
-      "appName": "Google Photos",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "akashsriram",
-      "brandName": "AkashSriram",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.google.android.apps.photos",
-      "patchSources": [
-        "Akash-Sriram/patches-1.18.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.18.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "DCIM & backup control",
-        "Flag manager & Toolkit",
-        "Media engine & AI fixes",
-        "Spoof features"
-      ],
-      "originBuild": "260546",
-      "publishedAt": "2026-11-16T06:23:33Z"
-    },
     "remote-for-android-tv-xbadfellax-v6.1.0-all.apk": {
       "name": "remote-for-android-tv-xbadfellax",
       "version": "6.1.0",
@@ -35521,6 +35409,94 @@
       ],
       "originBuild": "260662",
       "publishedAt": "2026-12-02T12:00:37Z"
+    },
+    "discord-rain-v356.11-Stable-arm64-v8a.apk": {
+      "name": "discord-rain",
+      "version": "356.11-Stable",
+      "appKey": "discord",
+      "appName": "Discord",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rain",
+      "brandName": "rain",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.discord",
+      "patchSources": [
+        "raincord/app-release.apk"
+      ],
+      "changelogs": [
+        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
+      ],
+      "appliedPatches": [],
+      "originBuild": "260663",
+      "publishedAt": "2026-12-02T16:10:35Z"
+    },
+    "discord-rain-v356.11-Stable-arm-v7a.apk": {
+      "name": "discord-rain",
+      "version": "356.11-Stable",
+      "appKey": "discord",
+      "appName": "Discord",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rain",
+      "brandName": "rain",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.discord",
+      "patchSources": [
+        "raincord/app-release.apk"
+      ],
+      "changelogs": [
+        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
+      ],
+      "appliedPatches": [],
+      "originBuild": "260663",
+      "publishedAt": "2026-12-02T16:10:35Z"
+    },
+    "discord-revenge-v356.11-Stable-arm-v7a.apk": {
+      "name": "discord-revenge",
+      "version": "356.11-Stable",
+      "appKey": "discord",
+      "appName": "Discord",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "revenge",
+      "brandName": "revenge",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.discord",
+      "patchSources": [
+        "revenge-mod/app-release.apk"
+      ],
+      "changelogs": [
+        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
+      ],
+      "appliedPatches": [],
+      "originBuild": "260663",
+      "publishedAt": "2026-12-02T16:10:35Z"
+    },
+    "discord-revenge-v356.11-Stable-arm64-v8a.apk": {
+      "name": "discord-revenge",
+      "version": "356.11-Stable",
+      "appKey": "discord",
+      "appName": "Discord",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "revenge",
+      "brandName": "revenge",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.discord",
+      "patchSources": [
+        "revenge-mod/app-release.apk"
+      ],
+      "changelogs": [
+        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
+      ],
+      "appliedPatches": [],
+      "originBuild": "260663",
+      "publishedAt": "2026-12-02T16:10:35Z"
     }
   }
 }
