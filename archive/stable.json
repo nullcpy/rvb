@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-01T23:37:32Z"
+    "publishedAt": "2026-12-02T05:57:13Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -17148,10 +17148,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-4.5.0.mpp"
+        "jasonwu1994/patches-4.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.5.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.6.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -17187,11 +17187,12 @@
         "Long-Press Editing Shortcuts",
         "Quick Insert",
         "Rounded Keyboard Panel",
+        "Second Toolbar Row",
         "Settings Homepage Override",
         "Shift + Backspace Forward Delete",
         "Simple Calculator",
+        "Snippets & Scripts",
         "Swipe Down to Dismiss Keyboard",
-        "Swipeable Custom Top Row",
         "Toolbar Editing Buttons",
         "Top Toolbar Item Count",
         "Use Bluetooth Microphone",
@@ -17201,8 +17202,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260622",
-      "publishedAt": "2026-11-26T14:47:31Z"
+      "originBuild": "260660",
+      "publishedAt": "2026-12-02T05:56:17Z"
     },
     "google-keyboard-jasonwu1994-module-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -17217,10 +17218,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-4.5.0.mpp"
+        "jasonwu1994/patches-4.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.5.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.6.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -17256,11 +17257,12 @@
         "Long-Press Editing Shortcuts",
         "Quick Insert",
         "Rounded Keyboard Panel",
+        "Second Toolbar Row",
         "Settings Homepage Override",
         "Shift + Backspace Forward Delete",
         "Simple Calculator",
+        "Snippets & Scripts",
         "Swipe Down to Dismiss Keyboard",
-        "Swipeable Custom Top Row",
         "Toolbar Editing Buttons",
         "Top Toolbar Item Count",
         "Use Bluetooth Microphone",
@@ -17269,8 +17271,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260622",
-      "publishedAt": "2026-11-26T14:47:31Z"
+      "originBuild": "260660",
+      "publishedAt": "2026-12-02T05:56:17Z"
     },
     "google-keyboard-jasonwu1994-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -17285,10 +17287,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-4.5.0.mpp"
+        "jasonwu1994/patches-4.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.5.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.6.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -17324,11 +17326,12 @@
         "Long-Press Editing Shortcuts",
         "Quick Insert",
         "Rounded Keyboard Panel",
+        "Second Toolbar Row",
         "Settings Homepage Override",
         "Shift + Backspace Forward Delete",
         "Simple Calculator",
+        "Snippets & Scripts",
         "Swipe Down to Dismiss Keyboard",
-        "Swipeable Custom Top Row",
         "Toolbar Editing Buttons",
         "Top Toolbar Item Count",
         "Use Bluetooth Microphone",
@@ -17337,8 +17340,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260622",
-      "publishedAt": "2026-11-26T14:47:31Z"
+      "originBuild": "260660",
+      "publishedAt": "2026-12-02T05:56:17Z"
     },
     "musicolet-hxreborn-v6.14.1build540-arm-v7a.apk": {
       "name": "musicolet-hxreborn",
@@ -24963,33 +24966,6 @@
       "originBuild": "260592",
       "publishedAt": "2026-11-22T19:26:57Z"
     },
-    "albo-save-organize-hxreborn-v1.25.6-arm64-v8a.apk": {
-      "name": "albo-save-organize-hxreborn",
-      "version": "1.25.6",
-      "appKey": "albosaveorganize",
-      "appName": "Albo: Save & Organize",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.thesortdapp.sortd",
-      "patchSources": [
-        "hxreborn/patches-1.84.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.84.0"
-      ],
-      "appliedPatches": [
-        "Enable guest sign-in",
-        "GmsCore support",
-        "Remove bulk import limit",
-        "Unlock premium"
-      ],
-      "originBuild": "260581",
-      "publishedAt": "2026-11-20T17:31:19Z"
-    },
     "jiohotstar-paresh-v26.04.27.10-all.apk": {
       "name": "jiohotstar-paresh",
       "version": "26.04.27.10",
@@ -27845,40 +27821,6 @@
       "originBuild": "260581",
       "publishedAt": "2026-11-20T17:31:19Z"
     },
-    "terabox-hxreborn-v4.28.5-arm-v7a.apk": {
-      "name": "terabox-hxreborn",
-      "version": "4.28.5",
-      "appKey": "terabox",
-      "appName": "TeraBox",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.dubox.drive",
-      "patchSources": [
-        "hxreborn/patches-1.84.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.84.0"
-      ],
-      "appliedPatches": [
-        "Fix Google login",
-        "Fix transfers over VPN",
-        "Hide ads",
-        "Hide consent form",
-        "Hide home shortcuts",
-        "Hide promotions",
-        "Hide video recommendations",
-        "Remove recent panel",
-        "Show backup count",
-        "Sort by original date",
-        "Unlock Premium Plus"
-      ],
-      "originBuild": "260581",
-      "publishedAt": "2026-11-20T17:31:19Z"
-    },
     "whatsapp-mightymich-v2.26.45.93-arm-v7a.apk": {
       "name": "whatsapp-mightymich",
       "version": "2.26.45.93",
@@ -30251,10 +30193,10 @@
       "subVariant": null,
       "packageName": "com.pinterest",
       "patchSources": [
-        "browzomje/patches-1.21.3.mpp"
+        "browzomje/patches-1.21.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.3"
+        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.5"
       ],
       "appliedPatches": [
         "Choose startup tab",
@@ -30292,11 +30234,12 @@
         "Sanitize copied links",
         "Sanitize shared links",
         "Set pin as wallpaper",
+        "Show image download button",
         "Show pin image information",
         "Use the system share sheet"
       ],
-      "originBuild": "260650",
-      "publishedAt": "2026-11-30T16:54:11Z"
+      "originBuild": "260660",
+      "publishedAt": "2026-12-02T05:56:17Z"
     },
     "pinterest-browzomje-v14.45.0-arm-v7a.apk": {
       "name": "pinterest-browzomje",
@@ -30311,10 +30254,10 @@
       "subVariant": null,
       "packageName": "com.pinterest",
       "patchSources": [
-        "browzomje/patches-1.21.3.mpp"
+        "browzomje/patches-1.21.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.3"
+        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.5"
       ],
       "appliedPatches": [
         "Choose startup tab",
@@ -30352,11 +30295,12 @@
         "Sanitize copied links",
         "Sanitize shared links",
         "Set pin as wallpaper",
+        "Show image download button",
         "Show pin image information",
         "Use the system share sheet"
       ],
-      "originBuild": "260650",
-      "publishedAt": "2026-11-30T16:54:11Z"
+      "originBuild": "260660",
+      "publishedAt": "2026-12-02T05:56:17Z"
     },
     "telegram-hushtelegram-foss-v13.3.1-arm-v7a.apk": {
       "name": "telegram-hushtelegram-foss",
@@ -35079,10 +35023,10 @@
       "subVariant": null,
       "packageName": "sbrowserx.com.sec.android.app.sbrowser",
       "patchSources": [
-        "vortexnode/patches-1.4.3.mpp"
+        "vortexnode/patches-1.4.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.4.3"
+        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.4.4"
       ],
       "appliedPatches": [
         "AMOLED Black & Bottom Bar Transparency",
@@ -35090,7 +35034,6 @@
         "Block third-party cookies by default",
         "Built-in Google Translate engine",
         "Change package and app name",
-        "Dark Mode: Preserve Icons & Logos",
         "Disable Update Prompts & Badges",
         "External downloader support",
         "Remove 99-Tab Limit",
@@ -35102,8 +35045,8 @@
         "Unlock Compact Layout",
         "Unlock Debug settings menu"
       ],
-      "originBuild": "260654",
-      "publishedAt": "2026-12-01T03:29:52Z"
+      "originBuild": "260660",
+      "publishedAt": "2026-12-02T05:56:17Z"
     },
     "chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk": {
       "name": "chess-com-prathxm",
