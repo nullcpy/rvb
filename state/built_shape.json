@@ -3200,6 +3200,7 @@
     },
     "Musicolet-hxreborn": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -3208,12 +3209,13 @@
         "brand": "hxreborn",
         "app-name": "Musicolet",
         "pkg-name": "in.krosbits.musicolet",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "MusicoletCastPlugin-hxreborn": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -3222,7 +3224,7 @@
         "brand": "hxreborn",
         "app-name": "Musicolet Cast Plugin",
         "pkg-name": "in.krosbits.castplugin",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
@@ -4025,6 +4027,32 @@
         "app-name": "Samsung Browser",
         "pkg-name": "com.sec.android.app.sbrowser",
         "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MoonPlusReader-hxreborn": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Moon+ Reader",
+        "pkg-name": "com.flyersoft.moonreader",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "UnifiedRemote-mwbra130": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "mwbra130/Retro-Bowl-College",
+        "brand": "mwbra130",
+        "app-name": "Unified Remote",
+        "pkg-name": "com.Relmtech.Remote",
+        "arch": "all",
         "build-mode": "apk"
       }
     }

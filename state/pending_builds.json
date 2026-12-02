@@ -1,41 +1,4 @@
 {
-  "stable": {
-    "MoonPlusReader-hxreborn": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "7e8e920c245d4584626b80a1d6e2e6c1992cb4b7"
-    },
-    "Musicolet-hxreborn": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "60c4008ab333aa8969fae6962b345d8fbc54f450"
-    },
-    "MusicoletCastPlugin-hxreborn": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "2f8edbe73de850ff592e5c6cb07a0530ba39dc94"
-    },
-    "UnifiedRemote-mwbra130": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "f42303c7d4941d36b86453a39e716e25440d5534"
-    }
-  },
+  "stable": {},
   "beta": {}
 }
