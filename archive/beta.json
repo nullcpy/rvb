@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-01T23:18:27Z"
+    "publishedAt": "2026-12-02T05:50:59Z"
   },
   "files": {
     "google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
@@ -4530,10 +4530,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-4.6.0-dev.2.mpp"
+        "jasonwu1994/patches-4.7.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.6.0-dev.2"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.7.0-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -4561,6 +4561,7 @@
         "Frosted Glass",
         "G Logo on Spacebar",
         "Grammar Checker",
+        "Hide Long-Press Accents",
         "Incognito Mode Toggle",
         "Inline Suggestions",
         "Key Shape Selection",
@@ -4584,8 +4585,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260653",
-      "publishedAt": "2026-12-01T03:23:48Z"
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
     },
     "google-keyboard-jasonwu1994-module-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -4600,10 +4601,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-4.6.0-dev.2.mpp"
+        "jasonwu1994/patches-4.7.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.6.0-dev.2"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.7.0-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -4631,6 +4632,7 @@
         "Frosted Glass",
         "G Logo on Spacebar",
         "Grammar Checker",
+        "Hide Long-Press Accents",
         "Incognito Mode Toggle",
         "Inline Suggestions",
         "Key Shape Selection",
@@ -4653,8 +4655,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260653",
-      "publishedAt": "2026-12-01T03:23:48Z"
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
     },
     "google-keyboard-jasonwu1994-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -4669,10 +4671,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-4.6.0-dev.2.mpp"
+        "jasonwu1994/patches-4.7.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.6.0-dev.2"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.7.0-dev.1"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -4700,6 +4702,7 @@
         "Frosted Glass",
         "G Logo on Spacebar",
         "Grammar Checker",
+        "Hide Long-Press Accents",
         "Incognito Mode Toggle",
         "Inline Suggestions",
         "Key Shape Selection",
@@ -4722,8 +4725,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260653",
-      "publishedAt": "2026-12-01T03:23:48Z"
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
     },
     "youtube-morphe-module-v21.30.216-arm-v7a.zip": {
       "name": "youtube-morphe",
@@ -7126,20 +7129,20 @@
       "brandName": "AkashSriram",
       "variant": "Unclone",
       "subVariant": null,
-      "packageName": "com.google.android.apps.photos",
+      "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "Akash-Sriram/patches-1.19.0-dev.9.mpp"
+        "Akash-Sriram/patches-1.19.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.9"
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.10"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Morphe Core",
         "GmsCore support"
       ],
-      "originBuild": "260640",
-      "publishedAt": "2026-11-29T14:08:09Z"
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
     },
     "google-photos-akashsriram-unclone-v8.0.0.1011730683-arm64-v8a.apk": {
       "name": "google-photos-akashsriram-unclone",
@@ -7152,20 +7155,20 @@
       "brandName": "AkashSriram",
       "variant": "Unclone",
       "subVariant": null,
-      "packageName": "com.google.android.apps.photos",
+      "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "Akash-Sriram/patches-1.19.0-dev.9.mpp"
+        "Akash-Sriram/patches-1.19.0-dev.10.mpp"
       ],
       "changelogs": [
-        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.9"
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.10"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Morphe Core",
         "GmsCore support"
       ],
-      "originBuild": "260640",
-      "publishedAt": "2026-11-29T14:08:09Z"
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
     },
     "reddit-morphe-experimental-module-v2026.47.0-arm64-v8a.zip": {
       "name": "reddit-morphe-experimental",
@@ -9934,6 +9937,218 @@
       ],
       "originBuild": "260651",
       "publishedAt": "2026-11-30T21:20:27Z"
+    },
+    "google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a.apk": {
+      "name": "google-photos-akashsriram",
+      "version": "8.3.0.1032258758",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.19.0-dev.10.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.10"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Morphe Core",
+        "GmsCore support"
+      ],
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
+    },
+    "google-photos-akashsriram-module-v8.3.0.1032258758-arm-v7a.zip": {
+      "name": "google-photos-akashsriram",
+      "version": "8.3.0.1032258758",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.19.0-dev.10.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.10"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Morphe Core"
+      ],
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
+    },
+    "google-photos-akashsriram-module-v8.3.0.1032258758-arm64-v8a.zip": {
+      "name": "google-photos-akashsriram",
+      "version": "8.3.0.1032258758",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.19.0-dev.10.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.10"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Morphe Core"
+      ],
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
+    },
+    "google-photos-akashsriram-v8.3.0.1032258758-arm-v7a.apk": {
+      "name": "google-photos-akashsriram",
+      "version": "8.3.0.1032258758",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "akashsriram",
+      "brandName": "AkashSriram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "Akash-Sriram/patches-1.19.0-dev.10.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.10"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Morphe Core",
+        "GmsCore support"
+      ],
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
+    },
+    "nuvio-liongalahad-android-tv-clone-v1.1.1-arm-v7a.apk": {
+      "name": "nuvio-liongalahad-android-tv-clone",
+      "version": "1.1.1",
+      "appKey": "nuvio",
+      "appName": "Nuvio",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "liongalahad",
+      "brandName": "liongalahad",
+      "variant": "Android TV",
+      "subVariant": "Clone",
+      "packageName": "com.nuvio.morphe",
+      "patchSources": [
+        "liongalahad/patches-1.0.0-beta.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/liongalahad/nuviotv-morphe-patches/releases/tag/v1.0.0-beta.3"
+      ],
+      "appliedPatches": [
+        "Allow Importing Subs from Local Storage",
+        "Local Downloads",
+        "Local Media",
+        "Mark SDH Subtitles",
+        "Side-by-side installation"
+      ],
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
+    },
+    "nuvio-liongalahad-android-tv-clone-v1.1.1-arm64-v8a.apk": {
+      "name": "nuvio-liongalahad-android-tv-clone",
+      "version": "1.1.1",
+      "appKey": "nuvio",
+      "appName": "Nuvio",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "liongalahad",
+      "brandName": "liongalahad",
+      "variant": "Android TV",
+      "subVariant": "Clone",
+      "packageName": "com.nuvio.morphe",
+      "patchSources": [
+        "liongalahad/patches-1.0.0-beta.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/liongalahad/nuviotv-morphe-patches/releases/tag/v1.0.0-beta.3"
+      ],
+      "appliedPatches": [
+        "Allow Importing Subs from Local Storage",
+        "Local Downloads",
+        "Local Media",
+        "Mark SDH Subtitles",
+        "Side-by-side installation"
+      ],
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
+    },
+    "nuvio-liongalahad-android-tv-v1.1.1-arm64-v8a.apk": {
+      "name": "nuvio-liongalahad-android-tv",
+      "version": "1.1.1",
+      "appKey": "nuvio",
+      "appName": "Nuvio",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "liongalahad",
+      "brandName": "liongalahad",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.nuvio.tv",
+      "patchSources": [
+        "liongalahad/patches-1.0.0-beta.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/liongalahad/nuviotv-morphe-patches/releases/tag/v1.0.0-beta.3"
+      ],
+      "appliedPatches": [
+        "Allow Importing Subs from Local Storage",
+        "Local Downloads",
+        "Local Media",
+        "Mark SDH Subtitles"
+      ],
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
+    },
+    "nuvio-liongalahad-android-tv-v1.1.1-arm-v7a.apk": {
+      "name": "nuvio-liongalahad-android-tv",
+      "version": "1.1.1",
+      "appKey": "nuvio",
+      "appName": "Nuvio",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "liongalahad",
+      "brandName": "liongalahad",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.nuvio.tv",
+      "patchSources": [
+        "liongalahad/patches-1.0.0-beta.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/liongalahad/nuviotv-morphe-patches/releases/tag/v1.0.0-beta.3"
+      ],
+      "appliedPatches": [
+        "Allow Importing Subs from Local Storage",
+        "Local Downloads",
+        "Local Media",
+        "Mark SDH Subtitles"
+      ],
+      "originBuild": "260659",
+      "publishedAt": "2026-12-02T05:50:27Z"
     }
   }
 }
