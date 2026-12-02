@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-02T16:11:15Z"
+    "publishedAt": "2026-12-02T21:34:34Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -17148,10 +17148,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-4.6.0.mpp"
+        "jasonwu1994/patches-4.7.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.6.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.7.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -17179,6 +17179,7 @@
         "Frosted Glass",
         "G Logo on Spacebar",
         "Grammar Checker",
+        "Hide Long-Press Accents",
         "Incognito Mode Toggle",
         "Inline Suggestions",
         "Key Shape Selection",
@@ -17202,8 +17203,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260660",
-      "publishedAt": "2026-12-02T05:56:17Z"
+      "originBuild": "260664",
+      "publishedAt": "2026-12-02T21:33:54Z"
     },
     "google-keyboard-jasonwu1994-module-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -17218,10 +17219,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-4.6.0.mpp"
+        "jasonwu1994/patches-4.7.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.6.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.7.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -17249,6 +17250,7 @@
         "Frosted Glass",
         "G Logo on Spacebar",
         "Grammar Checker",
+        "Hide Long-Press Accents",
         "Incognito Mode Toggle",
         "Inline Suggestions",
         "Key Shape Selection",
@@ -17271,8 +17273,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260660",
-      "publishedAt": "2026-12-02T05:56:17Z"
+      "originBuild": "260664",
+      "publishedAt": "2026-12-02T21:33:54Z"
     },
     "google-keyboard-jasonwu1994-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -17287,10 +17289,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-4.6.0.mpp"
+        "jasonwu1994/patches-4.7.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.6.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.7.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -17318,6 +17320,7 @@
         "Frosted Glass",
         "G Logo on Spacebar",
         "Grammar Checker",
+        "Hide Long-Press Accents",
         "Incognito Mode Toggle",
         "Inline Suggestions",
         "Key Shape Selection",
@@ -17340,8 +17343,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260660",
-      "publishedAt": "2026-12-02T05:56:17Z"
+      "originBuild": "260664",
+      "publishedAt": "2026-12-02T21:33:54Z"
     },
     "musicolet-hxreborn-v6.14.1build540-arm-v7a.apk": {
       "name": "musicolet-hxreborn",
@@ -20493,10 +20496,10 @@
       "subVariant": "Clone",
       "packageName": "com.amazon.amazonvideo.livingroom.mod",
       "patchSources": [
-        "ajstrick81/patches-1.62.2.mpp"
+        "ajstrick81/patches-1.62.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.3"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -20506,8 +20509,8 @@
         "Skip ads",
         "Clone Prime Video"
       ],
-      "originBuild": "260658",
-      "publishedAt": "2026-12-01T23:36:41Z"
+      "originBuild": "260664",
+      "publishedAt": "2026-12-02T21:33:54Z"
     },
     "twitter-piko-newx-v12.41.0-prod.01-arm-v7a.apk": {
       "name": "twitter-piko-newx",
@@ -23955,94 +23958,6 @@
       ],
       "originBuild": "260652",
       "publishedAt": "2026-11-30T21:32:35Z"
-    },
-    "discord-rain-v354.12-Stable-arm64-v8a.apk": {
-      "name": "discord-rain",
-      "version": "354.12-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "rain",
-      "brandName": "rain",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "raincord/app-release.apk"
-      ],
-      "changelogs": [
-        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260544",
-      "publishedAt": "2026-11-15T19:20:49Z"
-    },
-    "discord-rain-v354.12-Stable-arm-v7a.apk": {
-      "name": "discord-rain",
-      "version": "354.12-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "rain",
-      "brandName": "rain",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "raincord/app-release.apk"
-      ],
-      "changelogs": [
-        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260544",
-      "publishedAt": "2026-11-15T19:20:49Z"
-    },
-    "discord-revenge-v354.12-Stable-arm-v7a.apk": {
-      "name": "discord-revenge",
-      "version": "354.12-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "revenge",
-      "brandName": "revenge",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "revenge-mod/app-release.apk"
-      ],
-      "changelogs": [
-        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260544",
-      "publishedAt": "2026-11-15T19:20:49Z"
-    },
-    "discord-revenge-v354.12-Stable-arm64-v8a.apk": {
-      "name": "discord-revenge",
-      "version": "354.12-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "revenge",
-      "brandName": "revenge",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "revenge-mod/app-release.apk"
-      ],
-      "changelogs": [
-        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260544",
-      "publishedAt": "2026-11-15T19:20:49Z"
     },
     "brave-browser-kveld9-v1.99.57-arm-v7a.apk": {
       "name": "brave-browser-kveld9",
@@ -29734,10 +29649,10 @@
       "subVariant": null,
       "packageName": "com.amazon.amazonvideo.livingroom",
       "patchSources": [
-        "ajstrick81/patches-1.62.2.mpp"
+        "ajstrick81/patches-1.62.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.3"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -29746,8 +29661,8 @@
         "Prime Video extension",
         "Skip ads"
       ],
-      "originBuild": "260658",
-      "publishedAt": "2026-12-01T23:36:41Z"
+      "originBuild": "260664",
+      "publishedAt": "2026-12-02T21:33:54Z"
     },
     "discord-rain-v355.10-Stable-arm-v7a.apk": {
       "name": "discord-rain",
@@ -34946,22 +34861,25 @@
       "subVariant": null,
       "packageName": "com.chess",
       "patchSources": [
-        "PrathxmOp/patches-1.19.1.mpp"
+        "PrathxmOp/patches-1.20.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/PrathxmOp/Prathxm-Patches/releases/tag/v1.19.1"
+        "https://github.com/PrathxmOp/Prathxm-Patches/releases/tag/v1.20.0"
       ],
       "appliedPatches": [
         "AMOLED black",
         "Accent color",
+        "All-square coordinates",
         "Arcade animations",
         "Arrows in games",
+        "Blindfold mode",
         "Board colors",
         "Custom titles",
         "Customize Home screen",
         "Customize bottom bar",
         "Global crash handler",
         "Hide Premium-only content",
+        "Keep screen on",
         "Lichess Puzzles",
         "Limits as toasts",
         "No ads",
@@ -34974,8 +34892,8 @@
         "Unlock Premium content",
         "Unlock all bots"
       ],
-      "originBuild": "260662",
-      "publishedAt": "2026-12-02T12:00:37Z"
+      "originBuild": "260664",
+      "publishedAt": "2026-12-02T21:33:54Z"
     },
     "chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk": {
       "name": "chess-com-prathxm",
@@ -34990,22 +34908,25 @@
       "subVariant": null,
       "packageName": "com.chess",
       "patchSources": [
-        "PrathxmOp/patches-1.19.1.mpp"
+        "PrathxmOp/patches-1.20.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/PrathxmOp/Prathxm-Patches/releases/tag/v1.19.1"
+        "https://github.com/PrathxmOp/Prathxm-Patches/releases/tag/v1.20.0"
       ],
       "appliedPatches": [
         "AMOLED black",
         "Accent color",
+        "All-square coordinates",
         "Arcade animations",
         "Arrows in games",
+        "Blindfold mode",
         "Board colors",
         "Custom titles",
         "Customize Home screen",
         "Customize bottom bar",
         "Global crash handler",
         "Hide Premium-only content",
+        "Keep screen on",
         "Lichess Puzzles",
         "Limits as toasts",
         "No ads",
@@ -35018,8 +34939,8 @@
         "Unlock Premium content",
         "Unlock all bots"
       ],
-      "originBuild": "260662",
-      "publishedAt": "2026-12-02T12:00:37Z"
+      "originBuild": "260664",
+      "publishedAt": "2026-12-02T21:33:54Z"
     },
     "albo-save-organize-hxreborn-v1.28.2-arm64-v8a.apk": {
       "name": "albo-save-organize-hxreborn",
