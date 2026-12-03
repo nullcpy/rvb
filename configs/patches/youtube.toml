@@ -42,8 +42,21 @@ patches-source = "anddea/revanced-patches"
 cli-source = "Reseam/reseam"
 uptodown-dlurl = "https://youtube.en.uptodown.com/android"
 apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
+apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
+apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
 
-
+[YouTube-Reseam]
+enabled = true
+pkg-name = "com.google.android.youtube"
+app-name = "YouTube"
+brand = "Reseam"
+patch-folder = "youtube"
+patches-source = "Reseam/patches"
+cli-source = "Reseam/reseam"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
+apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
+apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
 
 
 
