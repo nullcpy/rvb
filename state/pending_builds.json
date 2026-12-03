@@ -61,26 +61,5 @@
       "cfg": "f13cb7717e11a0f1d6e2f895e52f07756a5cc146"
     }
   },
-  "beta": {
-    "YouTubeMusic-anddea": {
-      "reason": "config",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "512f135856ed4ca537d046df22291a0c2fc46e4a"
-    },
-    "YouTube-anddea": {
-      "reason": "config",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "36ce42e6e3c1a01e73f98c7e3896a9490470fbeb"
-    }
-  }
+  "beta": {}
 }
