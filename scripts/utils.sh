@@ -1481,7 +1481,11 @@ _reseam_listing_patches() { # $1=combined JSON $2=package
 		| "Name: \(.name)", "Compatible versions:",
 		  ((if .compatibility.kind == "universal" then ["Any"]
 		    else ([(.compatibility.packages // [])[] | select(.package == $pkg) | .versions[]?] | unique)
-		    end) as $vs | if ($vs | length) == 0 then "  Any" else ($vs[] | "  \(.)") end)
+		    end) as $vs | if ($vs | length) == 0 then "  Any" else ($vs[] | "  \(.)") end),
+		  # _resolve_list_and_version gates on the package string appearing in
+		  # this listing; ReVanced/Morphe print a "Package name:" field there.
+		  (if .compatibility.kind == "universal" then empty
+		   else (.compatibility.packages[]? | "Package name: \(.package)") end)
 	' <<<"$json"
 }
 
