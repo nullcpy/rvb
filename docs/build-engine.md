@@ -609,7 +609,10 @@ passthrough uses `RVB_BUNDLE_PASSTHROUGH`/`_CACHE_BUNDLE_OK` for both morphe
 and reseam: Reseam gets the vendor bundle whole (no pre-trim — `--abi` is its
 own ABI decision) and its `.apks` output is folded back into the single APK the
 artifact pipeline publishes, so the filename grammar and manifest schema do not
-change.
+change. The bundle listing carries `Enabled:` fields and blank-line-separated
+patch blocks, so module-mode microG/GmsCore exclusion is discovered and the
+`-d` entries build_rv injects into the per-bundle selection reach the CLI as
+`--disable`.
 
 ## Signing and identity
 

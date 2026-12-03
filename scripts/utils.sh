@@ -1478,14 +1478,16 @@ _reseam_listing_patches() { # $1=combined JSON $2=package
 		| select(.hidden != true)
 		| select((.compatibility.kind == "universal") or
 		         ((.compatibility.packages // []) | any(.package == $pkg)))
-		| "Name: \(.name)", "Compatible versions:",
+		| "Name: \(.name)", "Enabled: \(.enabled_by_default)", "Compatible versions:",
 		  ((if .compatibility.kind == "universal" then ["Any"]
 		    else ([(.compatibility.packages // [])[] | select(.package == $pkg) | .versions[]?] | unique)
 		    end) as $vs | if ($vs | length) == 0 then "  Any" else ($vs[] | "  \(.)") end),
 		  # _resolve_list_and_version gates on the package string appearing in
 		  # this listing; ReVanced/Morphe print a "Package name:" field there.
 		  (if .compatibility.kind == "universal" then empty
-		   else (.compatibility.packages[]? | "Package name: \(.package)") end)
+		   else (.compatibility.packages[]? | "Package name: \(.package)") end),
+		  # The module-mode microG scan splits patch blocks on blank lines.
+		  ""
 	' <<<"$json"
 }
 
@@ -4777,8 +4779,42 @@ patch_apk() {
 		fi
 		reseam_json=$(_reseam_bundle_json "$cli_jar" "$patches_jar") || return 1
 		reseam_trust=$(_reseam_trust_args "$reseam_json") || return 1
-		[ -n "${args[included_patches]:-}" ] && inc_sel=$(join_args "${args[included_patches]//|/ }" --enable)
-		[ -n "${args[excluded_patches]:-}" ] && exc_sel=$(join_args "${args[excluded_patches]//|/ }" --disable)
+		# Use the engine's already-assembled per-bundle selection, not the raw
+		# config keys: module mode injects -d entries there to turn off microG /
+		# GmsCore patches, and rebuilding from the config would drop them.
+		# eval only re-reads words join_args quoted; --enable/--disable are
+		# emitted through join_args again, so quoting stays in one place.
+		local ed_flat="${per_bundle_ed//|/ }" ed_name inc_names="" exc_names=""
+		if [ -n "$ed_flat" ]; then
+			eval "set -- $ed_flat" || return 1
+			while [ $# -gt 0 ]; do
+				case "$1" in
+				-e | --enable)
+					shift
+					[ $# -gt 0 ] || { epr "Malformed patch selection for '$cli_source': -e has no name"; return 1; }
+					inc_names+="$1"$'\n'; shift ;;
+				-d | --disable)
+					shift
+					[ $# -gt 0 ] || { epr "Malformed patch selection for '$cli_source': -d has no name"; return 1; }
+					exc_names+="$1"$'\n'; shift ;;
+				--exclusive)
+					preset=" --preset none"; shift ;;
+				*) shift ;;
+				esac
+			done
+		fi
+		if [ -n "$inc_names" ]; then
+			local inc_group
+			inc_group=$(printf '%s' "$inc_names" | _group_patch_names)
+			inc_group="${inc_group%"${inc_group##*[![:space:]]}"}"
+			inc_sel=$(join_args "$inc_group" --enable)
+		fi
+		if [ -n "$exc_names" ]; then
+			local exc_group
+			exc_group=$(printf '%s' "$exc_names" | _group_patch_names)
+			exc_group="${exc_group%"${exc_group##*[![:space:]]}"}"
+			exc_sel=$(join_args "$exc_group" --disable)
+		fi
 		if [ "${args[inclusive_patches]:-false}" = true ]; then
 			preset=" --preset all"
 		elif [ "${args[exclusive_patches]:-false}" != false ]; then
