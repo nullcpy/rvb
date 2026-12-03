@@ -106,6 +106,7 @@ declare -gA __PATCH_VER_CACHE__
 declare -gA __PKG_VERS_CACHE__
 declare -gA __DL_RESP_CACHE__
 declare -gA __EFF_PATCH_VER_CACHE__
+declare -gA __RESEAM_JSON_CACHE__
 
 # Patcher tool registry: resolve_patcher() + PATCHER_* flags.
 # RVB_PATCHERS_SH lets the trace harness point at it when utils.sh is sourced
@@ -1386,6 +1387,94 @@ _cache_touch_apks() {
 	done
 }
 
+# -------------------- Reseam bundle metadata adapter --------------------
+# Reseam has no list-versions/list-patches subcommands: the signed catalog in a
+# .reseam bundle is read with `bundle list --json`. These helpers turn that JSON
+# into the same text shapes the existing resolvers already consume, so no
+# version/compatibility rule has to learn a second vocabulary. Nothing is
+# invented: a bundle's version codes carry no ABI mapping, so no versionCodes
+# annotation is emitted, and version-code=auto stays empty for this tool.
+
+_reseam_bundle_json() { # $1=native CLI $2=space-separated bundle paths
+	local cli=$1 bundles=$2 key="${1}|${2}" out b
+	if [ -n "${__RESEAM_JSON_CACHE__["$key"]:-}" ]; then
+		printf '%s\n' "${__RESEAM_JSON_CACHE__["$key"]}"
+		return 0
+	fi
+	local -a files=()
+	for b in $bundles; do
+		[ -n "$b" ] || continue
+		if ! out=$("$cli" bundle list --json "$b" 2>&1); then
+			epr "Could not list Reseam bundle '$b': '$out'"
+			return 1
+		fi
+		# The JSON may come from a CRLF-captured log; jq tolerates it, but the
+		# -r -extracted signer key must not carry a stray CR into --trust.
+		out=${out//$'\r'/}
+		if ! jq -e '.bundles != null and (.patches | type == "array")' <<<"$out" >/dev/null 2>&1; then
+			epr "Reseam listing for '$b' is not an InspectResponse"
+			return 1
+		fi
+		files+=("$out")
+	done
+	[ ${#files[@]} -gt 0 ] || { epr "No Reseam bundle was given for listing"; return 1; }
+	local combined
+	combined=$(printf '%s\n' "${files[@]}" | jq -s '{bundles: [.[].bundles[]?], patches: [.[].patches[]?]}') || return 1
+	__RESEAM_JSON_CACHE__["$key"]="$combined"
+	printf '%s\n' "$combined"
+}
+
+_reseam_listing_versions() { # $1=combined JSON $2=package
+	local json=$1 pkg=$2 rows
+	rows=$(jq -r --arg pkg "$pkg" '
+		[ .patches[] | select(.hidden != true)
+		  | (.compatibility.packages // [])[] | select(.package == $pkg)
+		  | .versions[]? ]
+		| group_by(.) | map({v: .[0], n: length}) | .[]
+		| "\(.v)\t\(.n)"
+	' <<<"$json") || return 1
+	echo "Most common compatible versions:"
+	if [ -z "$rows" ]; then
+		echo "Any"
+		return 0
+	fi
+	printf '%s\n' "$rows" | sort -t$'\t' -k2,2nr -k1,1V \
+		| awk -F'\t' '{printf "%s (%d patches)\n", $1, $2}'
+}
+
+_reseam_listing_patches() { # $1=combined JSON $2=package
+	local json=$1 pkg=$2
+	jq -r --arg pkg "$pkg" '
+		.patches[]
+		| select(.hidden != true)
+		| select((.compatibility.kind == "universal") or
+		         ((.compatibility.packages // []) | any(.package == $pkg)))
+		| "Name: \(.name)", "Compatible versions:",
+		  ((if .compatibility.kind == "universal" then ["Any"]
+		    else ([(.compatibility.packages // [])[] | select(.package == $pkg) | .versions[]?] | unique)
+		    end) as $vs | if ($vs | length) == 0 then "  Any" else ($vs[] | "  \(.)") end)
+	' <<<"$json"
+}
+
+_reseam_trust_args() { # $1=combined JSON -> "--trust '<hex>'" for every bundle
+	local json=$1 key bundle_count key_count
+	bundle_count=$(jq -r '.bundles | length' <<<"$json") || return 1
+	key_count=$(jq -r '[.bundles[]? | .public_key // empty | select(. != "")] | length' <<<"$json") || return 1
+	if [ "$bundle_count" -eq 0 ] || [ "$key_count" -ne "$bundle_count" ]; then
+		epr "Reseam bundle(s) publish no signer key ($key_count of $bundle_count); refusing to patch with --trust unset"
+		return 1
+	fi
+	while IFS= read -r key; do
+		key=${key%$'\r'}
+		[ -n "$key" ] || continue
+		if [[ ! "$key" =~ ^[0-9a-fA-F]+$ ]]; then
+			epr "Refusing to pass a non-hex Reseam signer key to --trust: '$key'"
+			return 1
+		fi
+		printf " --trust '%s'" "$key"
+	done < <(jq -r '.bundles[]? | .public_key // empty' <<<"$json")
+}
+
 patches_list_versions() {
 	local cache_key="${1}_${2}_${3}_${4}_${5:-}"
 	if [ -n "${__PATCH_VER_CACHE__["$cache_key"]:-}" ]; then
@@ -1401,6 +1490,12 @@ patches_list_versions() {
 _patches_list_versions() {
 	local cli_jar=$1 patches_jar=$2 pkg_name=$3 cli_source=$4 extra_args=${5:-} op
 	resolve_patcher "$cli_source"
+	if [ "$PATCHER_KIND" = reseam ]; then
+		local reseam_json
+		reseam_json=$(_reseam_bundle_json "$cli_jar" "$patches_jar") || return 1
+		_reseam_listing_versions "$reseam_json" "$pkg_name"
+		return 0
+	fi
 	if [ "$PATCHER_HAS_PATCH_LIST" = false ]; then
 		echo ""
 		return 0
@@ -1508,6 +1603,12 @@ _instafel_shadow_core() {
 _patches_list() {
 	local cli_jar=$1 patches_jar=$2 pkg_name=$3 cli_source=$4 no_exp=${5:-false} op
 	resolve_patcher "$cli_source"
+	if [ "$PATCHER_KIND" = reseam ]; then
+		local reseam_json
+		reseam_json=$(_reseam_bundle_json "$cli_jar" "$patches_jar") || return 1
+		_reseam_listing_patches "$reseam_json" "$pkg_name"
+		return 0
+	fi
 	if [ "$PATCHER_FLOW" = xposed-module ]; then
 		echo "Name: xposed-module-dummy"
 		return 0
@@ -4610,7 +4711,7 @@ get_direct_pkg_name() {
 
 patch_apk() {
 	local stock_input=$1 patched_apk=$2 patcher_args=$3 cli_jar=$4 patches_jar=$5 cli_source=$6
-	local per_bundle_ed="${7:-}"
+	local per_bundle_ed="${7:-}" arch_token="${8:-}"
 	local tmp_dir="${CWD}/${patched_apk}-temporary-files"
 	local IFS=$'\n'
 	local p_jars=($(echo "$patches_jar" | tr ' ' '\n' | grep -v '^$'))
@@ -4618,6 +4719,48 @@ patch_apk() {
 
 	local cli_source_l="${cli_source,,}"
 	resolve_patcher "$cli_source"
+	if [ "$PATCHER_FLOW" = reseam-cli ]; then
+		# Reseam is a native binary with its own command grammar: --bundle and
+		# --trust are repeatable, patch selection is --enable/--disable/--preset,
+		# and the signer is a PKCS#12 store whose password comes from the environment.
+		# Nothing here changes the argv of any other patcher.
+		local reseam_json reseam_trust inc_sel="" exc_sel="" preset="" abi_arg="" bundle_args="" j
+		reseam_json=$(_reseam_bundle_json "$cli_jar" "$patches_jar") || return 1
+		reseam_trust=$(_reseam_trust_args "$reseam_json") || return 1
+		[ -n "${args[included_patches]:-}" ] && inc_sel=$(join_args "${args[included_patches]//|/ }" --enable)
+		[ -n "${args[excluded_patches]:-}" ] && exc_sel=$(join_args "${args[excluded_patches]//|/ }" --disable)
+		if [ "${args[inclusive_patches]:-false}" = true ]; then
+			preset=" --preset all"
+		elif [ "${args[exclusive_patches]:-false}" != false ]; then
+			preset=" --preset none"
+		fi
+		case "$arch_token" in
+		arm64-v8a | arm64) abi_arg=" --abi arm64-v8a" ;;
+		arm-v7a | armeabi-v7a | arm) abi_arg=" --abi armeabi-v7a" ;;
+		all | auto | universal | "") : ;;
+		x86 | x86_64) abi_arg=" --abi $arch_token" ;;
+		*) wpr "Unknown arch '$arch_token' for Reseam; leaving the ABI filter to the CLI" ;;
+		esac
+		for j in "${p_jars[@]}"; do
+			bundle_args+=" --bundle '$j'"
+		done
+		if [ ! -f "$RVB_KEYSTORE_P12" ]; then
+			epr "No PKCS#12 keystore for Reseam (RVB_KEYSTORE_P12='$RVB_KEYSTORE_P12')"
+			return 1
+		fi
+		# Kept out of the printed command: Actions masks the secret, but a local
+		# build log need not contain it at all.
+		export RESEAM_KEYSTORE_PASSWORD="$RVB_KEYSTORE_PASS"
+		local cmd="'$cli_jar' patch '$stock_input'$bundle_args$reseam_trust$preset $inc_sel $exc_sel $patcher_args --output '$patched_apk'$abi_arg --keystore '$RVB_KEYSTORE_P12'"
+		pr "$cmd"
+		PATCH_OUTPUT=$(eval "$cmd" 2>&1)
+		local ret=$?
+		unset RESEAM_KEYSTORE_PASSWORD
+		echo "$PATCH_OUTPUT"
+		if [ $ret -eq 0 ] && [ -f "$patched_apk" ]; then return 0; fi
+		rm -f "$patched_apk" 2>/dev/null || :
+		return 1
+	fi
 	if [ "$PATCHER_FLOW" = xposed-module ]; then
 		local p_args_modules=""
 		for j in "${p_jars[@]}"; do
@@ -4897,6 +5040,7 @@ write_build_info() {
 	#   revanced: INFO: "Patch Name" succeeded
 	#   morphe:   INFO: Applied: Patch Name
 	#   instafel: I: Patch 'Patch Name' loaded
+	#   reseam:   INFO …: patch applied patch=<bundle>/<id>
 	local applied_json=""
 	if [ -n "${PATCH_RESULT_FILE:-}" ]; then
 		applied_json=$(_applied_from_result "$PATCH_RESULT_FILE")
@@ -4914,7 +5058,10 @@ write_build_info() {
 		fi
 	fi
 	if [ -z "$applied_json" ]; then
-		applied_json=$(printf '%s\n' "$PATCH_OUTPUT" | grep -oP '(?<=INFO: ")[^"\n]+(?=" succeeded)|(?<=INFO: Applied: ).*|(?<=I: Patch \x27)[^\x27]+(?=\x27 loaded)' | jq -R -s -c 'split("\n") | map(select(length > 0))' 2>/dev/null || true)
+		# reseam: INFO …: patch applied patch=<bundle>/<id> (tracing fields are
+		# plain key=value when stderr is captured, no ANSI). Skipped/failed lines
+		# say "patch skipped"/"patch failed" and are deliberately not matched.
+		applied_json=$(printf '%s\n' "$PATCH_OUTPUT" | grep -oP '(?<=INFO: ")[^"\n]+(?=" succeeded)|(?<=INFO: Applied: ).*|(?<=I: Patch \x27)[^\x27]+(?=\x27 loaded)|(?<=patch applied patch=)[^\s]+' | jq -R -s -c 'split("\n") | map(select(length > 0))' 2>/dev/null || true)
 	fi
 	[[ "$applied_json" != \[* ]] && applied_json='[]'
 
@@ -5849,7 +5996,9 @@ build_rv() {
 	fi
 
 	local p_patcher_args=()
-	if _patch_force_needed "$version_mode"; then
+	# Reseam has no -f (force-ignore-versions) flag; its own compatibility gate
+	# is the authority. Every other CLI keeps the existing behaviour.
+	if [ "${PATCHER_KIND:-}" != reseam ] && _patch_force_needed "$version_mode"; then
 		p_patcher_args+=("-f")
 	fi
 
@@ -6727,7 +6876,7 @@ build_rv() {
 
 		local apk_output="${BUILD_DIR}/${file_prefix}-v${version_f}-${arch_f}.apk"
 		if [ "${NORB:-}" != true ] || { [ ! -f "$patched_apk" ] && [ ! -f "$apk_output" ]; }; then
-			if ! patch_apk "$stock_apk_to_patch" "$patched_apk" "${patcher_args[*]}" "${args[cli]}" "${args[ptjar]}" "${args[cli_source]}" "$per_bundle_ed_joined"; then
+			if ! patch_apk "$stock_apk_to_patch" "$patched_apk" "${patcher_args[*]}" "${args[cli]}" "${args[ptjar]}" "${args[cli_source]}" "$per_bundle_ed_joined" "$arch_f"; then
 				epr "Building '${table}' failed!"
 				# rc 0 keeps the per-app fail-soft, but it also made this failure
 				# invisible to the report: the parent reads the clean return as

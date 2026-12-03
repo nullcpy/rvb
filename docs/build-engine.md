@@ -592,7 +592,19 @@ selects the Linux executable by its exact asset name rather than by a `.jar`/
 `.zip` filter, stores it under a versioned `cli-<tag>.bin` cache name, makes it
 executable, and `patch_apk` invokes it directly instead of through `java -jar`.
 The tool's `list-versions`/`list-patches` questions are answered by a
-`bundle list --json` adapter in `utils.sh`; see
+`bundle list --json` adapter in `utils.sh`: it synthesises the same
+"Most common compatible versions" table and `Name:` / `Compatible versions:`
+blocks the existing resolvers parse, so `auto`/`new`, `included-patches` and the
+compatibility gate keep one set of rules. `PatchSpec` is flattened in the JSON —
+`.bundles[].public_key` supplies `--trust`, `.patches[].compatibility` supplies
+names and versions. Version codes there carry no ABI mapping, so **no**
+`versionCodes` annotation is invented and `version-code = auto` resolves empty.
+Applied patches are scraped from `patch applied patch=<ref>`; skipped and failed
+lines are not. `patch_apk` invokes the binary as
+`reseam patch <stock> --bundle … --trust … --enable/--disable/--preset … --abi … --output … --keystore …`;
+`--mount` comes from the same `PATCHER_MOUNT_ARG` flag as other tools, and the
+PKCS#12 password is supplied through `RESEAM_KEYSTORE_PASSWORD` rather than the
+command line. The engine's `-f` flag is suppressed for this kind. See
 [docs/roadmap-reseam-forgejo.md](roadmap-reseam-forgejo.md) for the phased plan.
 
 ## Signing and identity
