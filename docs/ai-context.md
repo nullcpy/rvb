@@ -157,7 +157,7 @@ source and the arch goes unbuilt if none supplies it
 | Change the GitHub build log | `.github/scripts/build_notify_gh.sh`, `notify_gh.sh`, `build_gh_download_table.py`, `build.yml` | `bash .github/traces/test_build_log_gh.sh` (stubbed `gh`) |
 | Change what gets built when | `.github/scripts/ci_*.sh` and `.py` | read the previous run's flags; dispatch CI |
 | Change manifest/catalogue format | `build_make_manifest.py` (+ `naming.py`, shared by import) then site `rebuild_catalog.py` | site rebuild `dry_run: true` + diff |
-| Add/enable a patcher CLI (e.g. Reseam) | [roadmap-reseam-forgejo.md](roadmap-reseam-forgejo.md), `.github/scripts/patchers.sh` + `patchers.py`, `scripts/utils.sh` | `trace_runner.sh verify` + stubbed-CLI harness in `temp/` |
+| Add/enable a patcher CLI (e.g. Reseam) | `.github/scripts/patchers.sh` + `patchers.py`, `scripts/utils.sh` | `trace_runner.sh verify` + stubbed-CLI harness in `temp/` |
 | Change module update wiring | `scripts/utils.sh:update_json_path/module_prop`, `build_update_changelog.sh` | inspect `update` branch after a build |
 | Tune concurrency/timeouts | `.github/workflows/build.yml` env | Actions run timings |
 

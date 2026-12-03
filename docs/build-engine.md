@@ -609,7 +609,7 @@ passthrough uses `RVB_BUNDLE_PASSTHROUGH`/`_CACHE_BUNDLE_OK` for both morphe
 and reseam: Reseam gets the vendor bundle whole (no pre-trim — `--abi` is its
 own ABI decision) and its `.apks` output is folded back into the single APK the
 artifact pipeline publishes, so the filename grammar and manifest schema do not
-change. See [docs/roadmap-reseam-forgejo.md](roadmap-reseam-forgejo.md).
+change.
 
 ## Signing and identity
 
