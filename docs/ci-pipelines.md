@@ -194,9 +194,8 @@ Step order, with the reason each is where it is:
    runs as a job `service` on `:8000`.
 7. `scripts/build.sh <config>` — the engine ([build-engine.md](build-engine.md)).
    `UPLOAD_APKS_REPO` + `APKS_REPO_TOKEN` turn on the shared cache repo;
-   `RVB_BUNDLE_PASSTHROUGH` (the old `RVB_MORPHE_PASSTHROUGH` repo var is a
-   fallback), `RVB_DEDUP_MODE` and the `RELEASE_NOTES_*_LINK` vars are passed
-   here. On any per-app failure the engine writes a record to
+   `RVB_BUNDLE_PASSTHROUGH`, `RVB_DEDUP_MODE` and the `RELEASE_NOTES_*_LINK`
+   vars are passed here. On any per-app failure the engine writes a record to
    `temp/failures/` (kept across the run's end, wiped at start), which the next
    step consumes. An app whose freshly patched APK matches its published
    fingerprint (`state/build_content_hashes.json`, `RVB_DEDUP_MODE=enforce`) is
@@ -580,7 +579,7 @@ the runner's git config.
 | var | `TG_CHAT_ID`, `TG_CHAT_ID_BROADCAST`, `TG_THREAD_CI`, `TG_THREAD_STABLE`, `TG_THREAD_BETA`, `TG_THREAD_NOTIFY`, `TG_THREAD_ANNOUNCE` | notifications | the chat handle and every topic ID come from here only, and an unset one fails its notify step (see the target guard above) instead of falling back to a written-in chat; `TG_THREAD_NOTIFY` is the log topic and receives two separate kinds of message — the per-app build/download failure report, and the watcher's build-queue notice listing what the run resolved to build; `TG_THREAD_ANNOUNCE` is the announcement topic — config additions and config-change rebuild notices together (that step is `continue-on-error`, so an unset one only skips the notice). It replaced `TG_THREAD_NEWAPPS`, which pointed at the same topic under the narrower name |
 | var | `GH_BUILDLOG_CATEGORY` | build | the GitHub Discussions category for the per-build log; **unset skips the additive log entirely**, it is never defaulted to a written-in name ([decision 0018](decisions/0018-github-discussions-are-an-additive-build-log.md)) |
 | var | `RELEASE_NOTES_DISCORD_LINK`, `RELEASE_NOTES_DONATE_LINK`, `RELEASE_NOTES_WEBSITE_LINK` | build, watcher | the footer links of the generated release body; `RELEASE_NOTES_WEBSITE_LINK` doubles as the announcement's download link (`WEBSITE_LINK`). No URL is written into the workflows or the scripts, so an unset var drops its entry — the announcement loses the whole download line — instead of inventing a target |
-| var | `RVB_BUNDLE_PASSTHROUGH` | build | bundle handling escape hatch for morphe and reseam; `false` restores merge-at-download. The deprecated `RVB_MORPHE_PASSTHROUGH` remains a fallback repo var (new name wins) |
+| var | `RVB_BUNDLE_PASSTHROUGH` | build | bundle handling escape hatch for morphe and reseam; `false` restores merge-at-download |
 | var | `RVB_MORPHE_STRIPLIBS` | build | bisect switch for morphe's own `--striplibs`, which is then the **only** native-lib strip a plain-APK input gets — the engine stops rewriting that input, because deleting entries from it would delete its signing block ([build-engine.md](build-engine.md)); `false` restores the engine `zip -d` rewrite and drops the flag (bundle trims are unaffected) |
 
 ## Log conventions

@@ -617,7 +617,7 @@ change. See [docs/roadmap-reseam-forgejo.md](roadmap-reseam-forgejo.md).
 |---|---|---|
 | `RVB_KEYSTORE` / `RVB_KEYSTORE_P12` | none | the BKS store (ReVanced CLI, Morphe, NPatch) and the PKCS12 store (apksigner, LSPatch, Reseam); `install_keystore.sh` writes both from `KEYSTORE_B64` / `KEYSTORE_P12_B64` and exports the two paths |
 | `RVB_KEYSTORE_PASS` / `RVB_KEY_ALIAS` | none | one password, passed as both store and key password, and one alias present in both stores. Alphanumeric only: both are interpolated into `eval`'d CLI arguments, and `require_signing_identity` rejects anything else |
-| `RVB_BUNDLE_PASSTHROUGH` | `true` | keep bundles whole for morphe and reseam instead of merging at download time; deprecated alias `RVB_MORPHE_PASSTHROUGH` is honoured with a warning |
+| `RVB_BUNDLE_PASSTHROUGH` | `true` | keep bundles whole for morphe and reseam instead of merging at download time |
 | `RVB_INSTAFEL_FALLBACK_COMMIT`, `RVB_INSTAFEL_DEFAULT_PATCHES` | see source | used when the InstaFel CLI manifest has no commit hash or a config omits `included-patches` |
 
 Signature identity is not cosmetic: patched apps that lose the expected signer
