@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-03T15:54:35Z"
+    "publishedAt": "2026-12-03T18:40:41Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -1770,10 +1770,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.62.0.mpp"
+        "ajstrick81/patches-1.63.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.62.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.0"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -1781,8 +1781,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260654",
-      "publishedAt": "2026-12-01T03:29:52Z"
+      "originBuild": "260669",
+      "publishedAt": "2026-12-03T18:40:05Z"
     },
     "prime-video-ajstrick81-android-tv-clone-v6.23.23+v15.5.0.70-armv7a-arm-v7a.apk": {
       "name": "prime-video-ajstrick81-android-tv-clone",
@@ -22750,124 +22750,6 @@
       "originBuild": "260529",
       "publishedAt": "2026-11-14T06:29:13Z"
     },
-    "pinterest-browzomje-v14.44.0-arm-v7a.apk": {
-      "name": "pinterest-browzomje",
-      "version": "14.44.0",
-      "appKey": "pinterest",
-      "appName": "Pinterest",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "browzomje",
-      "brandName": "browzomje",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.pinterest",
-      "patchSources": [
-        "browzomje/patches-1.19.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.19.1"
-      ],
-      "appliedPatches": [
-        "Choose startup tab",
-        "Copy direct link",
-        "Disable AppsFlyer tracking",
-        "Disable Google Engage",
-        "Disable Google Engage worker",
-        "Disable ads",
-        "Disable email confirmation dialog",
-        "Disable third-party trackers",
-        "Download board",
-        "Download images in highest available quality",
-        "Download pin from long press",
-        "Download video",
-        "Filter pin menu actions",
-        "GmsCore support for Pinterest",
-        "Hide Create nav button",
-        "Hide Notifications nav button",
-        "Hide Search nav button",
-        "Hide ad views",
-        "Hide comments",
-        "Hide greeting header buttons",
-        "Hide save for later tooltip",
-        "Hide screenshot share menu",
-        "Hide search history",
-        "Keep Home feed",
-        "Morphe runtime names",
-        "Morphe settings entry",
-        "Morphe settings screen (label)",
-        "Morphe settings screen (manifest)",
-        "Neutralize advertising ID",
-        "Open links in the default browser",
-        "Repair Firebase registration",
-        "Sanitize copied links",
-        "Sanitize shared links",
-        "Set pin as wallpaper",
-        "Show pin image information",
-        "Use the system share sheet"
-      ],
-      "originBuild": "260581",
-      "publishedAt": "2026-11-20T17:31:19Z"
-    },
-    "pinterest-browzomje-v14.44.0-arm64-v8a.apk": {
-      "name": "pinterest-browzomje",
-      "version": "14.44.0",
-      "appKey": "pinterest",
-      "appName": "Pinterest",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "browzomje",
-      "brandName": "browzomje",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.pinterest",
-      "patchSources": [
-        "browzomje/patches-1.19.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.19.1"
-      ],
-      "appliedPatches": [
-        "Choose startup tab",
-        "Copy direct link",
-        "Disable AppsFlyer tracking",
-        "Disable Google Engage",
-        "Disable Google Engage worker",
-        "Disable ads",
-        "Disable email confirmation dialog",
-        "Disable third-party trackers",
-        "Download board",
-        "Download images in highest available quality",
-        "Download pin from long press",
-        "Download video",
-        "Filter pin menu actions",
-        "GmsCore support for Pinterest",
-        "Hide Create nav button",
-        "Hide Notifications nav button",
-        "Hide Search nav button",
-        "Hide ad views",
-        "Hide comments",
-        "Hide greeting header buttons",
-        "Hide save for later tooltip",
-        "Hide screenshot share menu",
-        "Hide search history",
-        "Keep Home feed",
-        "Morphe runtime names",
-        "Morphe settings entry",
-        "Morphe settings screen (label)",
-        "Morphe settings screen (manifest)",
-        "Neutralize advertising ID",
-        "Open links in the default browser",
-        "Repair Firebase registration",
-        "Sanitize copied links",
-        "Sanitize shared links",
-        "Set pin as wallpaper",
-        "Show pin image information",
-        "Use the system share sheet"
-      ],
-      "originBuild": "260581",
-      "publishedAt": "2026-11-20T17:31:19Z"
-    },
     "microsoft-edge-quantavil-v157.0.4341.53-arm64-v8a.apk": {
       "name": "microsoft-edge-quantavil",
       "version": "157.0.4341.53",
@@ -29765,10 +29647,10 @@
       "subVariant": null,
       "packageName": "com.instafel.android",
       "patchSources": [
-        "instafel/ifl-patcher-core-1fd6fff.jar"
+        "instafel/ifl-patcher-core-5c71688.jar"
       ],
       "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/1fd6fff-4.7.0"
+        "https://github.com/instafel/pc-rel/releases/tag/5c71688-4.7.0"
       ],
       "appliedPatches": [
         "Unlock Developer Options",
@@ -29783,8 +29665,8 @@
         "Clone General",
         "Replace Instagram Strings"
       ],
-      "originBuild": "260637",
-      "publishedAt": "2026-11-28T20:53:07Z"
+      "originBuild": "260669",
+      "publishedAt": "2026-12-03T18:40:05Z"
     },
     "instagram-instafel-v457.0.0.55.73-arm64-v8a.apk": {
       "name": "instagram-instafel",
@@ -29799,10 +29681,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "instafel/ifl-patcher-core-1fd6fff.jar"
+        "instafel/ifl-patcher-core-5c71688.jar"
       ],
       "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/1fd6fff-4.7.0"
+        "https://github.com/instafel/pc-rel/releases/tag/5c71688-4.7.0"
       ],
       "appliedPatches": [
         "Unlock Developer Options",
@@ -29815,8 +29697,8 @@
         "Change Home Long Click",
         "Add App Trigger"
       ],
-      "originBuild": "260637",
-      "publishedAt": "2026-11-28T20:53:07Z"
+      "originBuild": "260669",
+      "publishedAt": "2026-12-03T18:40:05Z"
     },
     "instagram-instafel-clone-v457.0.0.55.73-arm-v7a.apk": {
       "name": "instagram-instafel-clone",
@@ -29865,10 +29747,10 @@
       "subVariant": null,
       "packageName": "com.instagram.android",
       "patchSources": [
-        "instafel/ifl-patcher-core-1fd6fff.jar"
+        "instafel/ifl-patcher-core-5c71688.jar"
       ],
       "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/1fd6fff-4.7.0"
+        "https://github.com/instafel/pc-rel/releases/tag/5c71688-4.7.0"
       ],
       "appliedPatches": [
         "Unlock Developer Options",
@@ -29881,8 +29763,8 @@
         "Change Home Long Click",
         "Add App Trigger"
       ],
-      "originBuild": "260637",
-      "publishedAt": "2026-11-28T20:53:07Z"
+      "originBuild": "260669",
+      "publishedAt": "2026-12-03T18:40:05Z"
     },
     "nova-launcher-hyzor-v90100-arm-v7a.apk": {
       "name": "nova-launcher-hyzor",
@@ -34823,10 +34705,10 @@
       "subVariant": null,
       "packageName": "sbrowserx.com.sec.android.app.sbrowser",
       "patchSources": [
-        "vortexnode/patches-1.4.4.mpp"
+        "vortexnode/patches-1.4.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.4.4"
+        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.4.6"
       ],
       "appliedPatches": [
         "AMOLED Black & Bottom Bar Transparency",
@@ -34845,8 +34727,8 @@
         "Unlock Compact Layout",
         "Unlock Debug settings menu"
       ],
-      "originBuild": "260660",
-      "publishedAt": "2026-12-02T05:56:17Z"
+      "originBuild": "260669",
+      "publishedAt": "2026-12-03T18:40:05Z"
     },
     "chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk": {
       "name": "chess-com-prathxm",
@@ -35578,6 +35460,70 @@
       ],
       "originBuild": "260668",
       "publishedAt": "2026-12-03T15:53:50Z"
+    },
+    "whatsapp-mightymich-v2.26.47.82-arm-v7a.apk": {
+      "name": "whatsapp-mightymich",
+      "version": "2.26.47.82",
+      "appKey": "whatsapp",
+      "appName": "WhatsApp",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "mightymich",
+      "brandName": "MightyMich",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.whatsapp",
+      "patchSources": [
+        "mich111discord/patches-1.19.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mich111discord/MightyMichs-Patches/releases/tag/v1.19.0"
+      ],
+      "appliedPatches": [
+        "Bypass software expired / force update",
+        "Enable local backup (gates)",
+        "Enable local backup (manifest)",
+        "Keep deleted messages",
+        "MicroG compatibility",
+        "Read receipts",
+        "Remove Meta AI",
+        "Usage data",
+        "View once media"
+      ],
+      "originBuild": "260669",
+      "publishedAt": "2026-12-03T18:40:05Z"
+    },
+    "whatsapp-mightymich-v2.26.47.82-arm64-v8a.apk": {
+      "name": "whatsapp-mightymich",
+      "version": "2.26.47.82",
+      "appKey": "whatsapp",
+      "appName": "WhatsApp",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "mightymich",
+      "brandName": "MightyMich",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.whatsapp",
+      "patchSources": [
+        "mich111discord/patches-1.19.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mich111discord/MightyMichs-Patches/releases/tag/v1.19.0"
+      ],
+      "appliedPatches": [
+        "Bypass software expired / force update",
+        "Enable local backup (gates)",
+        "Enable local backup (manifest)",
+        "Keep deleted messages",
+        "MicroG compatibility",
+        "Read receipts",
+        "Remove Meta AI",
+        "Usage data",
+        "View once media"
+      ],
+      "originBuild": "260669",
+      "publishedAt": "2026-12-03T18:40:05Z"
     }
   }
 }
