@@ -75,6 +75,24 @@ https://codeberg.org/api/v1/repos/*/releases*)
 		cp "$f" "$OUT"
 	fi
 	;;
+http://*/api/v1/repos/*/releases/tags/*|https://*/api/v1/repos/*/releases/tags/*)
+	# Opt-in Forgejo/Gitea instance carried as a full URL in the host field.
+	rest="${URL#*://*/api/v1/repos/}"
+	repo="${rest%%/releases*}"
+	tag="${rest##*/tags/}"
+	f="$FIXTURE_DIR/releases/${repo//\//__}.json"
+	[ -f "$f" ] || fail "no forgejo fixture for repo '$repo'"
+	got=$(jq -c --arg t "$tag" '[.[] | select(.tag_name==$t)][0] // empty' "$f")
+	[ "$got" = "" ] || [ "$got" = "null" ] && fail "forgejo fixture for '$repo' has no tag '$tag'"
+	if [ -z "$OUT" ] || [ "$OUT" = "-" ]; then printf '%s\n' "$got"; else printf '%s\n' "$got" > "$OUT"; fi
+	;;
+http://*/api/v1/repos/*/releases*|https://*/api/v1/repos/*/releases*)
+	rest="${URL#*://*/api/v1/repos/}"
+	repo="${rest%%/releases*}"
+	f="$FIXTURE_DIR/releases/${repo//\//__}.json"
+	[ -f "$f" ] || fail "no forgejo fixture for repo '$repo'"
+	if [ -z "$OUT" ] || [ "$OUT" = "-" ]; then cat "$f"; else cp "$f" "$OUT"; fi
+	;;
 https://fake.asset/*)
 	name="${URL##*/}"
 	if [ -z "$OUT" ] || [ "$OUT" = "-" ]; then

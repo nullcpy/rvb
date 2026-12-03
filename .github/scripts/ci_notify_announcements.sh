@@ -82,6 +82,7 @@ host_base() {
 	case "${1:-github}" in
 	gitlab) printf 'https://gitlab.com/' ;;
 	codeberg) printf 'https://codeberg.org/' ;;
+	http://* | https://*) printf '%s/' "${1%/}" ;;
 	*) printf 'https://github.com/' ;;
 	esac
 }

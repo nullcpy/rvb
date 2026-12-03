@@ -40,7 +40,10 @@ MSG_BODY=$(jq -rn --argjson new "$TAGS_NEW" --argjson old "$TAGS_OLD" --argjson 
     # Release-page shape per forge, mirroring source_release_web_url in utils.sh:
     # GitLab puts the tag under /-/releases/, GitHub and Forgejo (Codeberg) under
     # /releases/tag/.
-    | (if $host == "gitlab" then "https://gitlab.com/" elif $host == "codeberg" then "https://codeberg.org/" else "https://github.com/" end) as $base
+    | (if $host == "gitlab" then "https://gitlab.com/"
+       elif $host == "codeberg" then "https://codeberg.org/"
+       elif ($host | startswith("http://") or startswith("https://")) then ($host | sub("/+$"; "") + "/")
+       else "https://github.com/" end) as $base
     | (if $host == "gitlab" then "-/releases/" else "releases/tag/" end) as $relpath
     | ($e.value.repo // $e.key) as $repo
     | "<b>📦 " + link($base + $repo; $repo) + "</b>" +

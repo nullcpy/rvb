@@ -110,5 +110,5 @@ but are separate changes so a regression can be attributed to one step.
 - [x] 2 — metadata adapter (stubbed-CLI harness in `temp/reseam-tests/phase2/`)
 - [x] 3 — patch invocation (stubbed-CLI harness in `temp/reseam-tests/phase3/`)
 - [x] 4 — CI/docs consistency
-- [ ] 5 — Forgejo host
+- [x] 5 — Forgejo host (opt-in URL host; stubbed harness in `temp/reseam-tests/phase5/`)
 - [ ] 6 — bundle passthrough

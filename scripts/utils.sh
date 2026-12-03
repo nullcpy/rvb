@@ -415,6 +415,15 @@ java() {
 	env -i "${java_env[@]}" java ${RVB_JVM_MEM_ARG} --enable-native-access=ALL-UNNAMED "$@";
 }
 
+# Accepted source-host values. A full http(s) URL opts into a Forgejo/Gitea
+# instance at that address; the three named forges keep their existing meaning.
+_valid_source_host() {
+	case "${1,,}" in
+	github | gitlab | codeberg | http://* | https://*) return 0 ;;
+	*) return 1 ;;
+	esac
+}
+
 # Per-forge release API endpoints. $2 is always "owner/repo" (gitlab URL-encodes
 # it because its API keys projects by numeric/encoded path).
 # codeberg.org runs Forgejo, whose REST API is the Gitea one: paths hang off
@@ -427,6 +436,9 @@ source_release_api_base() {
 	case "$host" in
 		github) echo "https://api.github.com/repos/${src}/releases" ;;
 		codeberg) echo "https://codeberg.org/api/v1/repos/${src}/releases" ;;
+		# A full http(s) URL is an opt-in Forgejo/Gitea instance: it is both the
+		# host value and its own base URL, so no new config key or hidden map.
+		http://* | https://*) echo "${host%/}/api/v1/repos/${src}/releases" ;;
 		gitlab)
 			encoded=$(jq -nr --arg v "$src" '$v | @uri')
 			echo "https://gitlab.com/api/v4/projects/${encoded}/releases"
@@ -443,7 +455,7 @@ source_release_list_url() {
 	local host=${1,,} src=$2 base
 	base=$(source_release_api_base "$host" "$src") || return 1
 	case "$host" in
-	codeberg) echo "${base}?limit=50" ;;
+	codeberg | http://* | https://*) echo "${base}?limit=50" ;;
 	*) echo "${base}?per_page=100" ;;
 	esac
 }
@@ -457,6 +469,7 @@ source_release_web_url() {
 		github) echo "https://github.com/${src}/releases/tag/${tag}" ;;
 		# Forgejo/Gitea keeps GitHub's /releases/tag/<tag> web layout
 		codeberg) echo "https://codeberg.org/${src}/releases/tag/${tag}" ;;
+		http://* | https://*) echo "${host%/}/${src}/releases/tag/${tag}" ;;
 		gitlab) echo "https://gitlab.com/${src}/-/releases/${tag}" ;;
 		*) return 1 ;;
 	esac
@@ -469,7 +482,7 @@ source_release_tag_api() {
 		# This is the path a resolved tag takes (a concrete pin, or a channel keyword
 		# answered from state/patch_sources.json), so every supported forge needs an
 		# arm here - Forgejo keeps GitHub's /releases/tags/<tag> layout.
-		github | codeberg) echo "${base}/tags/${tag}" ;;
+		github | codeberg | http://* | https://*) echo "${base}/tags/${tag}" ;;
 		gitlab) echo "${base}/${tag}" ;;
 		*) return 1 ;;
 	esac
@@ -481,7 +494,7 @@ source_release_assets_json() {
 		# Codeberg assets sit directly under .assets[] like GitHub's, and a release
 		# there commonly ships a metadata sidecar (output-metadata.json) next to the
 		# apk, so the same .json/.asc filter matters.
-		github | codeberg) jq -e '[.assets[]? | select(.name | (endswith("asc") or endswith("json")) | not)]' ;;
+		github | codeberg | http://* | https://*) jq -e '[.assets[]? | select(.name | (endswith("asc") or endswith("json")) | not)]' ;;
 		gitlab) jq -e '[.assets.links[]? | select(.name | (endswith("asc") or endswith("json")) | not)]' ;;
 		*) return 1 ;;
 	esac
@@ -493,7 +506,7 @@ source_release_asset_url() {
 		github) jq -r '.url' ;;
 		# .url is null on Forgejo/Gitea installations; browser_download_url is the
 		# only usable link (and needs no auth header for public repos).
-		codeberg) jq -r '.browser_download_url // .url' ;;
+		codeberg | http://* | https://*) jq -r '.browser_download_url // .url' ;;
 		gitlab) jq -r '.direct_asset_url // .url' ;;
 		*) return 1 ;;
 	esac
@@ -518,7 +531,7 @@ source_release_pick_from_list() {
 	# contain it (v1.2.3-dev.4) - that is matched by the gitlab pattern below.
 	local host=${1,,} mode=$2
 	case "$host" in
-		github | codeberg)
+		github | codeberg | http://* | https://*)
 			# .draft is always false for GitHub (its API omits drafts entirely) but
 			# Forgejo lists them, and an unpublished release is nobody's channel entry.
 			# Both forges carry a per-release pre-release flag, so the flag alone
@@ -578,10 +591,13 @@ get_prebuilts() {
 # hxreborn/morphe-patches vs hxreborn/hxreborn-tiktok-patches), or the same
 # owner/repo on GitHub vs GitLab, never share a folder and cross-match by version.
 # Lowercased; '/' becomes '__'; the legacy '-rv' (ReVanced) marker is kept.
-rv_release_dir() { # $1=host (github|gitlab) $2=owner/repo -> ${TEMP_DIR}/<host>__<owner>__<repo>-rv
-	local slug=${2,,}
+rv_release_dir() { # $1=host $2=owner/repo -> ${TEMP_DIR}/<host>__<owner>__<repo>-rv
+	local host=${1,,} slug=${2,,}
+	# A Forgejo URL host carries slashes and a scheme; keep it a single path
+	# component. Named forges (github/gitlab/codeberg) are unchanged by this.
+	host=${host//[^a-z0-9]/_}
 	slug=${slug//\//__}
-	printf '%s/%s__%s-rv' "$TEMP_DIR" "${1,,}" "$slug"
+	printf '%s/%s__%s-rv' "$TEMP_DIR" "$host" "$slug"
 }
 
 # The exact release asset a native (non-JAR) CLI is published as. Substring or
@@ -675,7 +691,7 @@ _get_prebuilts() {
 
 	local host=$cli_host src=$cli_src tag="CLI" ver=${cli_ver} fprefix="cli"
 	host=${host,,}
-	if ! isoneof "$host" github gitlab codeberg; then abort "source host '$host' is not supported"; fi
+	if ! _valid_source_host "$host"; then abort "source host '$host' is not supported"; fi
 
 	local grab_cl=false
 	local dir
@@ -810,7 +826,7 @@ _get_prebuilts() {
 		local ver="${p_vers[$i]:-${p_vers[0]}}"
 
 		host=${host,,}
-		if ! isoneof "$host" github gitlab codeberg; then abort "source host '$host' is not supported"; fi
+		if ! _valid_source_host "$host"; then abort "source host '$host' is not supported"; fi
 		local tag="Patches" fprefix="patches"
 		local grab_cl=true
 
@@ -1063,6 +1079,13 @@ source_release_req() {
 		codeberg)
 			if [ -n "${CODEBERG_TOKEN-}" ]; then
 				_req "$url" "$out" -H "Accept: application/json" -H "Authorization: token ${CODEBERG_TOKEN}"
+			else
+				_req "$url" "$out" -H "Accept: application/json"
+			fi
+			;;
+		http://* | https://*)
+			if [ -n "${FORGEJO_TOKEN-}" ]; then
+				_req "$url" "$out" -H "Accept: application/json" -H "Authorization: token ${FORGEJO_TOKEN}"
 			else
 				_req "$url" "$out" -H "Accept: application/json"
 			fi

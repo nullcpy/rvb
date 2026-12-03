@@ -281,7 +281,7 @@ for table_name in $(toml_get_table_names); do
 	cli_src=$(toml_get "$t" cli-source) || cli_src=$DEF_CLI_SRC
 	cli_src_host=$(toml_get "$t" cli-source-host) || cli_src_host=$DEF_CLI_SRC_HOST
 	cli_ver=$(toml_get "$t" cli-version) || cli_ver=$DEF_CLI_VER
-	if ! isoneof "$cli_src_host" github gitlab codeberg; then abort "ERROR: cli-source-host '$cli_src_host' is not a valid option for '$table_name': only 'github', 'gitlab' or 'codeberg' is allowed"; fi
+	if ! _valid_source_host "$cli_src_host"; then abort "ERROR: cli-source-host '$cli_src_host' is not a valid option for '$table_name': only 'github', 'gitlab', 'codeberg' or a Forgejo http(s) URL is allowed"; fi
 	resolve_patcher "$cli_src"
 
 	# Parse patch sources: may be a single string or multiline (quoted list)
@@ -291,7 +291,7 @@ for table_name in $(toml_get_table_names); do
 	p_vers=($(list_args "$patches_ver" | tr -d \"\')); [ ${#p_vers[@]} -eq 0 ] && p_vers=("$patches_ver")
 	unset IFS
 	for h in "${p_hosts[@]}"; do
-		if ! isoneof "$h" github gitlab codeberg; then abort "ERROR: patches-source-host '$h' is not a valid option for '$table_name': only 'github', 'gitlab' or 'codeberg' is allowed"; fi
+		if ! _valid_source_host "$h"; then abort "ERROR: patches-source-host '$h' is not a valid option for '$table_name': only 'github', 'gitlab', 'codeberg' or a Forgejo http(s) URL is allowed"; fi
 	done
 
 	# NOTE: called directly, not via $(...), so the __PREBUILTS_CACHE__ write in

@@ -234,14 +234,13 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
                 download_url, headers={'Accept': 'application/octet-stream'})
             with urllib.request.urlopen(dl_req) as dl_resp, open(file_name, 'wb') as out_file:
                 out_file.write(dl_resp.read())
-        elif host == 'codeberg':
-            # Forgejo/Gitea (codeberg.org): the tag endpoint is GitHub-shaped, but the
-            # asset link lives in browser_download_url (.url comes back null) and `gh`
-            # cannot address a non-GitHub forge at all. Not reachable for today's
-            # sources - a Codeberg bundle here is an Xposed module, which takes the
-            # "not a revanced/morphe patcher" path above - but the alternative is a
-            # GitHub API call for a repository that only exists on Codeberg.
-            api_url = f"https://codeberg.org/api/v1/repos/{repo}/releases/tags/{tag}"
+        elif host == 'codeberg' or host.startswith(('http://', 'https://')):
+            # Forgejo/Gitea (codeberg.org or an opt-in instance URL): the tag
+            # endpoint is GitHub-shaped, but the asset link lives in
+            # browser_download_url (.url comes back null) and `gh` cannot address
+            # a non-GitHub forge at all. An instance URL is the host value itself.
+            base = 'https://codeberg.org' if host == 'codeberg' else host.rstrip('/')
+            api_url = f"{base}/api/v1/repos/{repo}/releases/tags/{tag}"
             req = urllib.request.Request(
                 api_url, headers={'Accept': 'application/json', 'User-Agent': 'Mozilla/5.0 (rvb-patch-sync)'})
             with urllib.request.urlopen(req, timeout=45) as response:
@@ -259,7 +258,7 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
 
             if not download_url:
                 raise Exception(
-                    f"No .mpp, .rvp, or .jar asset found in Codeberg release for {repo}@{tag}")
+                    f"No .mpp, .rvp, or .jar asset found in Forgejo release for {repo}@{tag}")
 
             dl_req = urllib.request.Request(
                 download_url, headers={'User-Agent': 'Mozilla/5.0 (rvb-patch-sync)'})

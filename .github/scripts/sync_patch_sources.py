@@ -184,6 +184,27 @@ def fetch_codeberg_releases(repo, token=None):
     )
 
 
+def fetch_forgejo_releases(repo, base_url, token=None):
+    """Release list from an opt-in Forgejo/Gitea instance.
+
+    `base_url` is the host value itself (a full http(s) URL), so no config key
+    or private instance map is needed. The API shape matches Codeberg's; only
+    the origin changes.
+    """
+    url = f"{base_url.rstrip('/')}/api/v1/repos/{repo}/releases?limit=50"
+    headers = {
+        "User-Agent": "Mozilla/5.0 (rvb-patch-sync)",
+        "Accept": "application/json"
+    }
+    if token:
+        headers["Authorization"] = f"token {token}"
+
+    req = urllib.request.Request(url, headers=headers)
+    return _fetch_releases_with_retry(
+        req, repo, "Forgejo", blocked_codes=(403, 404, 451), timeout=45, max_retries=3
+    )
+
+
 def parse_releases(releases, host):
     if not isinstance(releases, list):
         return "", "", "", ""
@@ -211,7 +232,7 @@ def parse_releases(releases, host):
                 if not stable_tag or date > stable_date:
                     stable_tag = tag
                     stable_date = date
-    else:  # github and codeberg: same release shape, prerelease flag + published_at
+    else:  # github, codeberg and Forgejo: prerelease flag + published_at
         for rel in releases:
             tag = rel.get("tag_name") or ""
             date = rel.get("published_at") or rel.get("created_at") or ""
@@ -238,6 +259,7 @@ def parse_releases(releases, host):
 def main():
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     codeberg_token = os.environ.get("CODEBERG_TOKEN")
+    forgejo_token = os.environ.get("FORGEJO_TOKEN")
     active_sources = discover_active_sources()
     print(
         f"Discovered {len(active_sources)} active patch source(s) across TOML configs.")
@@ -265,6 +287,8 @@ def main():
             releases, blocked = fetch_gitlab_releases(repo)
         elif host == "codeberg":
             releases, blocked = fetch_codeberg_releases(repo, codeberg_token)
+        elif host.startswith(("http://", "https://")):
+            releases, blocked = fetch_forgejo_releases(repo, host, forgejo_token)
         else:
             releases, blocked = fetch_github_releases(repo, token)
 

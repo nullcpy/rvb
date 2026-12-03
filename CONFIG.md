@@ -21,9 +21,9 @@ remove-rv-integrations-checks = true # remove checks from the revanced integrati
 dpi = "320dpi nodpi"            # apkmirror 'Screen DPI' values to accept; 'auto' also takes whatever else the release has. default: "nodpi anydpi auto"
 
 patches-source = "revanced/revanced-patches" # where to fetch patches bundle from. default: "MorpheApp/morphe-patches"
-patches-source-host = "github"               # source host for patches: "github", "gitlab" or "codeberg". default: "github"
+patches-source-host = "github"               # source host for patches: "github", "gitlab", "codeberg" or a Forgejo http(s) URL. default: "github"
 cli-source = "ReVanced/revanced-cli"             # where to fetch cli from. default: "MorpheApp/morphe-desktop"
-cli-source-host = "github"                       # source host for cli: "github", "gitlab" or "codeberg". default: "github"
+cli-source-host = "github"                       # source host for cli: "github", "gitlab", "codeberg" or a Forgejo http(s) URL. default: "github"
 # options like cli-source can also set per app
 brand = "Morphe"                     # patch brand/engine identity (e.g. "ReVanced Advanced", "Piko", "Morphe", "Android TV"). default: patches-source owner.
 
@@ -293,6 +293,14 @@ patches-version = "'stable' 'v1.2.3'"             # per-source versions
 > bundle is downloaded from the release asset's `browser_download_url`, whatever the file
 > is called (`app-release.apk` is common for Xposed modules), and the changelog link is
 > built as `https://codeberg.org/<owner>/<repo>/releases/tag/<tag>`.
+>
+> **Other Forgejo instances** are opt-in: put the instance URL itself in the host
+> field, e.g. `patches-source-host = "https://git.reseam.app"`. It uses the same
+> Gitea API and channel rules as Codeberg, with the URL as the web root; a
+> `FORGEJO_TOKEN` secret raises its API rate limit. Named forges are unchanged.
+> Note that a Forgejo release may carry no assets (Reseam's do not — its files
+> live on the GitHub mirror), in which case the build fails loudly rather than
+> falling back to another forge.
 
 > [!TIP]
 > **Per-bundle patch selection**: When using multiple sources, separate patch lists 

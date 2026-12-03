@@ -40,6 +40,9 @@
         └─ (details: its own README)
 ```
 
+Patch sources are `github`, `gitlab`, `codeberg`, or an opt-in Forgejo instance
+written as a full `https://…` URL in the host field (the URL is its own base).
+
 Five moving parts: **this repo** builds and publishes, the **`apks` repo** is a
 shared download cache, the **`website` branch** is the build-metadata store,
 **`nullcpy.github.io`** folds that store into the `data.json` the site renders,
