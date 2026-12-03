@@ -40,37 +40,10 @@ patch-folder = "youtube"
 patches-version = "both"
 patches-source = "anddea/revanced-patches"
 cli-source = "Reseam/reseam"
-patcher-args = "-e 'Theme' -OdarkThemeBackgroundColor=@android:color/black"
 uptodown-dlurl = "https://youtube.en.uptodown.com/android"
 apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
 
-[YouTube-anddea-nord]
-enabled = true
-pkg-name = "com.google.android.youtube"
-app-name = "YouTube"
-patches-source = "anddea/revanced-patches"
-cli-source = "Reseam/reseam"
-brand = "anddea"
-build-mode = "both"
-patch-folder = "youtube"
-variant = "Nord Theme"
-included-patches = "'MaterialYou'"
-patcher-args = "-e 'Theme' -OdarkThemeBackgroundColor=#2E3440 -OlightThemeBackgroundColor=#E5E9F0"
-uptodown-dlurl = "https://youtube.en.uptodown.com/android"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
 
-[YouTube-anddea-mocha]
-enabled = true
-pkg-name = "com.google.android.youtube"
-app-name = "YouTube"
-patches-source = "anddea/revanced-patches"
-cli-source = "Reseam/reseam"
-brand = "anddea"
-build-mode = "both"
-patch-folder = "youtube"
-variant = "Mocha Theme"
-included-patches = "'MaterialYou'"
-patcher-args = "-e 'Theme' -OdarkThemeBackgroundColor=#FF181825 -OlightThemeBackgroundColor=#E6E9EF"
-uptodown-dlurl = "https://youtube.en.uptodown.com/android"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
+
+
 

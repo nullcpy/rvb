@@ -40,35 +40,10 @@ brand = "anddea"
 build-mode = "both"
 patch-folder = "music"
 patches-version = "both"
-patcher-args = "-e 'Dark theme' -OdarkThemeBackgroundColor=@android:color/black"
 uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
 apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
 
-[YouTubeMusic-anddea-nord]
-enabled = true
-pkg-name = "com.google.android.apps.youtube.music"
-app-name = "YouTube Music"
-patches-source = "anddea/revanced-patches"
-cli-source = "Reseam/reseam"
-brand = "anddea"
-build-mode = "both"
-patch-folder = "music"
-variant = "Nord Theme"
-patcher-args = "-e 'Dark theme' -OdarkThemeBackgroundColor=#2E3440 -OmaterialYou=#5E81AC"
-uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
 
-[YouTubeMusic-anddea-mocha]
-enabled = true
-pkg-name = "com.google.android.apps.youtube.music"
-app-name = "YouTube Music"
-patches-source = "anddea/revanced-patches"
-cli-source = "Reseam/reseam"
-brand = "anddea"
-build-mode = "both"
-patch-folder = "music"
-variant = "Mocha Theme"
-patcher-args = "-e 'Dark theme' -OdarkThemeBackgroundColor=#FF181825 -OmaterialYou=#89B4FA"
-uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
+
+
 
