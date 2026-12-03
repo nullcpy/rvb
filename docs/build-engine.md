@@ -260,8 +260,8 @@ for adding surface without a measured gain
    gate above decides — the annotation records what the patch author tested, not what
    the store ships. `arch=all`/`auto` never filters.
 4. **Stock acquisition** — see the source order below. Bundles
-   (`.xapk`/`.apkm`/`.apks`) are kept whole and handed to morphe untouched when
-   `RVB_MORPHE_PASSTHROUGH=true` (morphe merges natively, and some APKs misbehave
+   (`.xapk`/`.apkm`/`.apks`) are kept whole and handed to morphe or reseam untouched when
+   `RVB_BUNDLE_PASSTHROUGH=true` (both merge natively, and some APKs misbehave
    after `apkeditor`'s rewrite + re-sign); otherwise `merge_splits` flattens them.
    `verify_downloaded_apk` then checks the payload really is the requested
    package/version/arch before anything is patched. `_rekey_to_bytes` runs at that point
@@ -605,7 +605,7 @@ lines are not. `patch_apk` invokes the binary as
 `--mount` comes from the same `PATCHER_MOUNT_ARG` flag as other tools, and the
 PKCS#12 password is supplied through `RESEAM_KEYSTORE_PASSWORD` rather than the
 command line. The engine's `-f` flag is suppressed for this kind. Bundle
-passthrough reuses `RVB_MORPHE_PASSTHROUGH`/`_CACHE_BUNDLE_OK` for both morphe
+passthrough uses `RVB_BUNDLE_PASSTHROUGH`/`_CACHE_BUNDLE_OK` for both morphe
 and reseam: Reseam gets the vendor bundle whole (no pre-trim — `--abi` is its
 own ABI decision) and its `.apks` output is folded back into the single APK the
 artifact pipeline publishes, so the filename grammar and manifest schema do not
@@ -617,7 +617,7 @@ change. See [docs/roadmap-reseam-forgejo.md](roadmap-reseam-forgejo.md).
 |---|---|---|
 | `RVB_KEYSTORE` / `RVB_KEYSTORE_P12` | none | the BKS store (ReVanced CLI, Morphe, NPatch) and the PKCS12 store (apksigner, LSPatch, Reseam); `install_keystore.sh` writes both from `KEYSTORE_B64` / `KEYSTORE_P12_B64` and exports the two paths |
 | `RVB_KEYSTORE_PASS` / `RVB_KEY_ALIAS` | none | one password, passed as both store and key password, and one alias present in both stores. Alphanumeric only: both are interpolated into `eval`'d CLI arguments, and `require_signing_identity` rejects anything else |
-| `RVB_MORPHE_PASSTHROUGH` | `true` | keep bundles whole for morphe instead of merging at download time |
+| `RVB_BUNDLE_PASSTHROUGH` | `true` | keep bundles whole for morphe and reseam instead of merging at download time; deprecated alias `RVB_MORPHE_PASSTHROUGH` is honoured with a warning |
 | `RVB_INSTAFEL_FALLBACK_COMMIT`, `RVB_INSTAFEL_DEFAULT_PATCHES` | see source | used when the InstaFel CLI manifest has no commit hash or a config omits `included-patches` |
 
 Signature identity is not cosmetic: patched apps that lose the expected signer

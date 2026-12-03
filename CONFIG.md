@@ -400,11 +400,13 @@ so `version-code = auto` resolves empty — set a code explicitly if a download
 source needs one.
 
 Reseam can also take a vendor `.apkm`/`.xapk`/`.apks` stock directly: the
-existing `RVB_MORPHE_PASSTHROUGH` switch (on by default) keeps the bundle whole
-instead of apkeditor-merging it at download time; there is no separate Reseam
-switch. Reseam then selects the requested ABI itself, and the engine folds the
-resulting `.apks` back into the single APK the release and catalogue expect.
-Set `RVB_MORPHE_PASSTHROUGH=false` to return to merged-APK input for every tool.
+tool-neutral `RVB_BUNDLE_PASSTHROUGH` switch (on by default) keeps the bundle
+whole instead of apkeditor-merging it at download time; there is no separate
+Reseam switch. Reseam then selects the requested ABI itself, and the engine
+folds the resulting `.apks` back into the single APK the release and catalogue
+expect. Set `RVB_BUNDLE_PASSTHROUGH=false` to return to merged-APK input for
+every tool. (The old `RVB_MORPHE_PASSTHROUGH` name is still accepted as a
+fallback, with a deprecation warning.)
 
 ## Morphe Bundle Passthrough
 
@@ -447,9 +449,11 @@ bundle download, for nothing.)
   needs nothing. All three work with passthrough active.
 - **Cache repo (`nullcpy/apks`)**: the bundle is uploaded as-is (it is the file
   the build used); the downloader side already accepts bundle extensions.
-- **Kill switch**: set the repo variable `RVB_MORPHE_PASSTHROUGH=false`
+- **Kill switch**: set the repo variable `RVB_BUNDLE_PASSTHROUGH=false`
   (Settings → Secrets and variables → Actions → Variables) to revert to the old
-  merge-at-download behavior without a code change. Existing merged-`.apk`
+  merge-at-download behavior without a code change. The old
+  `RVB_MORPHE_PASSTHROUGH` variable is still read as a fallback; the new name
+  wins if both are set. Existing merged-`.apk`
   cache entries keep working for any non-morphe tool.
 
 ## Modular Configuration Directory & Dynamic Pool Routing

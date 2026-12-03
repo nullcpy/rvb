@@ -78,13 +78,30 @@ require_signing_identity() {
 RVB_INSTAFEL_FALLBACK_COMMIT="${RVB_INSTAFEL_FALLBACK_COMMIT:-8e4756f}"
 RVB_INSTAFEL_DEFAULT_PATCHES="${RVB_INSTAFEL_DEFAULT_PATCHES:-unlock_developer_options remove_snooze_warning remove_ads amoled_theme instafel}"
 
-# Morphe bundle passthrough: when the CLI tool is morphe-desktop, the freshly
-# downloaded stock is a bundle format (.xapk/.apkm/.apks), and this switch is
-# on, the bundle is kept as the cache artifact (instead of apkeditor-merging
-# it) and passed to morphe directly — morphe merges bundles natively, and some
-# APKs misbehave after apkeditor's rewrite+re-sign. Set
-# RVB_MORPHE_PASSTHROUGH=false to revert to the old merge-at-download flow.
-RVB_MORPHE_PASSTHROUGH="${RVB_MORPHE_PASSTHROUGH:-true}"
+# Bundle passthrough: when a tool that merges bundles natively (morphe, reseam)
+# gets a bundle stock (.xapk/.apkm/.apks) and this switch is on, the vendor file
+# is kept as the cache artifact and handed to the patcher directly instead of
+# apkeditor-merging it at download time. RVB_MORPHE_PASSTHROUGH is the old name
+# for the same switch and is still honoured (with a warning) so a repo setting
+# does not silently change; RVB_BUNDLE_PASSTHROUGH wins when both are present.
+# Set it to false to revert to the merge-at-download flow for every tool.
+if [ -n "${RVB_MORPHE_PASSTHROUGH:-}" ]; then
+	if [ -n "${RVB_BUNDLE_PASSTHROUGH:-}" ] && [ "$RVB_BUNDLE_PASSTHROUGH" != "$RVB_MORPHE_PASSTHROUGH" ]; then
+		printf 'ERROR: conflicting RVB_BUNDLE_PASSTHROUGH=%s and deprecated RVB_MORPHE_PASSTHROUGH=%s\n' \
+			"$RVB_BUNDLE_PASSTHROUGH" "$RVB_MORPHE_PASSTHROUGH" >&2
+		exit 1
+	fi
+	printf 'WARNING: RVB_MORPHE_PASSTHROUGH is deprecated; use RVB_BUNDLE_PASSTHROUGH\n' >&2
+	RVB_BUNDLE_PASSTHROUGH="${RVB_BUNDLE_PASSTHROUGH:-$RVB_MORPHE_PASSTHROUGH}"
+fi
+RVB_BUNDLE_PASSTHROUGH="${RVB_BUNDLE_PASSTHROUGH:-true}"
+case "$RVB_BUNDLE_PASSTHROUGH" in
+true | false) ;;
+*)
+	printf 'ERROR: RVB_BUNDLE_PASSTHROUGH must be true or false, got %s\n' "$RVB_BUNDLE_PASSTHROUGH" >&2
+	exit 1
+	;;
+esac
 
 # Morphe's own native-lib strip: --striplibs filters at output assembly, so it reaches the
 # two things a rewrite of the input cannot - the multi-ABI libs a bundle's base.apk
@@ -2064,7 +2081,7 @@ isoneof() {
 }
 
 # -------------------- morphe bundle passthrough helpers --------------------
-# When _CACHE_BUNDLE_OK=true (morphe + RVB_MORPHE_PASSTHROUGH) the cache may
+# When _CACHE_BUNDLE_OK=true (morphe/reseam + RVB_BUNDLE_PASSTHROUGH) the cache may
 # hold the vendor bundle (.xapk/.apkm/.apks) instead of a merged apk.
 
 _bundle_ext_of() { # $1=path -> echoes extension without dot if it is a bundle
@@ -2109,11 +2126,11 @@ _trim_bundle_for_arch() {
 }
 
 # Bundle passthrough is shared by the two tools that can consume a vendor bundle
-# natively: morphe and reseam. The existing RVB_MORPHE_PASSTHROUGH switch stays
-# the one kill switch for both; no second knob is introduced.
+# natively: morphe and reseam. RVB_BUNDLE_PASSTHROUGH is the one kill switch;
+# the deprecated RVB_MORPHE_PASSTHROUGH is normalised into it at source time.
 _bundle_passthrough_ok() {
 	case "${PATCHER_KIND:-}" in
-	morphe | reseam) [ "$RVB_MORPHE_PASSTHROUGH" = true ] ;;
+	morphe | reseam) [ "$RVB_BUNDLE_PASSTHROUGH" = true ] ;;
 	*) return 1 ;;
 	esac
 }
@@ -6072,7 +6089,7 @@ build_rv() {
 	# Bundle passthrough: keep vendor bundles (.xapk/.apkm/.apks) as the cache
 	# artifact and hand them to a tool that merges them natively (morphe, reseam)
 	# instead of apkeditor-merging at download time. Both tools share the existing
-	# RVB_MORPHE_PASSTHROUGH kill switch; other tools keep the old flow.
+	# RVB_BUNDLE_PASSTHROUGH kill switch; other tools keep the old flow.
 	local MORPHE_PASSTHROUGH_ACTIVE=false
 	local _CACHE_BUNDLE_OK=false
 	local morphe_bundle_path=""
