@@ -18,6 +18,7 @@ written for people changing the pipeline and for AI agents asked to do so.
 | make any change: setup, tests, commit and publish rules | [contributing.md](contributing.md) |
 | brief an AI agent with the shortest correct context | [ai-context.md](ai-context.md) |
 | know *why* a rule exists and what was rejected | [decisions/](decisions/) |
+| explore proposals that are not implemented yet | [ideas/](ideas/) |
 
 ## What is deliberately not repeated here
 
