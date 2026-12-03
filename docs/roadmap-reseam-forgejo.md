@@ -85,7 +85,7 @@ the Reseam releases carry no assets there.
 | 3 | Patch invocation (`--enable/--disable/--preset`, `--abi`, PKCS12 signing, `-f` filtering) | `scripts/utils.sh` (`build_rv`, `patch_apk`), `CONFIG.md`, `docs/build-engine.md` | trace verify + single-app manual build (needs the 4 `RVB_KEYSTORE*` vars) |
 | 4 | CI impact review + docs consistency | `.github/scripts/patchers.py` (`ci_bundle_diffable` decision), `docs/ci-pipelines.md`, `docs/ai-context.md` | trace verify; inspect watcher trigger flags |
 | 5 | Forgejo host (generic, opt-in) | `scripts/utils.sh` host helpers, `scripts/build.sh` validation, `.github/scripts/sync_patch_sources.py`, `ci_check_app_patches.py`, notify scripts, curl stubs, `CONFIG.md`, `docs/ci-pipelines.md`, `docs/architecture.md` | stubbed-forge harness with negative control; trace verify |
-| 6 | Reseam bundle passthrough (`.apkm`/`.xapk`/`.apks` → `.apks` output) | `scripts/utils.sh` artifact/naming path, `docs/website-contract.md` if the manifest changes | trace verify + site rebuild dry-run |
+| 6 | Reseam bundle passthrough: reuse `RVB_MORPHE_PASSTHROUGH`; Reseam writes `.apks`, engine folds it back to the existing single-APK artifact | `scripts/utils.sh` passthrough gate + staging + `patch_apk`, `CONFIG.md`, `docs/build-engine.md`; no naming/manifest change | trace verify + stubbed `.apks` harness |
 
 Phases 1–4 are the "Reseam supported CLI" deliverable. 5 and 6 are tracked here
 but are separate changes so a regression can be attributed to one step.
@@ -111,4 +111,4 @@ but are separate changes so a regression can be attributed to one step.
 - [x] 3 — patch invocation (stubbed-CLI harness in `temp/reseam-tests/phase3/`)
 - [x] 4 — CI/docs consistency
 - [x] 5 — Forgejo host (opt-in URL host; stubbed harness in `temp/reseam-tests/phase5/`)
-- [ ] 6 — bundle passthrough
+- [x] 6 — bundle passthrough (same `RVB_MORPHE_PASSTHROUGH` switch; stubbed `.apks` harness in `temp/reseam-tests/phase6/`)

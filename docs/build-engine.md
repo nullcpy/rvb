@@ -604,8 +604,12 @@ lines are not. `patch_apk` invokes the binary as
 `reseam patch <stock> --bundle … --trust … --enable/--disable/--preset … --abi … --output … --keystore …`;
 `--mount` comes from the same `PATCHER_MOUNT_ARG` flag as other tools, and the
 PKCS#12 password is supplied through `RESEAM_KEYSTORE_PASSWORD` rather than the
-command line. The engine's `-f` flag is suppressed for this kind. See
-[docs/roadmap-reseam-forgejo.md](roadmap-reseam-forgejo.md) for the phased plan.
+command line. The engine's `-f` flag is suppressed for this kind. Bundle
+passthrough reuses `RVB_MORPHE_PASSTHROUGH`/`_CACHE_BUNDLE_OK` for both morphe
+and reseam: Reseam gets the vendor bundle whole (no pre-trim — `--abi` is its
+own ABI decision) and its `.apks` output is folded back into the single APK the
+artifact pipeline publishes, so the filename grammar and manifest schema do not
+change. See [docs/roadmap-reseam-forgejo.md](roadmap-reseam-forgejo.md).
 
 ## Signing and identity
 

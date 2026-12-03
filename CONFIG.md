@@ -399,9 +399,12 @@ channel. Reseam bundles declare version names but no ABI-tagged version codes,
 so `version-code = auto` resolves empty — set a code explicitly if a download
 source needs one.
 
-Phase 1 patches plain `.apk` stocks. Passing `.apkm`/`.xapk`/`.apks` directly to
-Reseam and producing `.apks` output is tracked in
-[docs/roadmap-reseam-forgejo.md](docs/roadmap-reseam-forgejo.md).
+Reseam can also take a vendor `.apkm`/`.xapk`/`.apks` stock directly: the
+existing `RVB_MORPHE_PASSTHROUGH` switch (on by default) keeps the bundle whole
+instead of apkeditor-merging it at download time; there is no separate Reseam
+switch. Reseam then selects the requested ABI itself, and the engine folds the
+resulting `.apks` back into the single APK the release and catalogue expect.
+Set `RVB_MORPHE_PASSTHROUGH=false` to return to merged-APK input for every tool.
 
 ## Morphe Bundle Passthrough
 

@@ -2108,6 +2108,16 @@ _trim_bundle_for_arch() {
 	return 0
 }
 
+# Bundle passthrough is shared by the two tools that can consume a vendor bundle
+# natively: morphe and reseam. The existing RVB_MORPHE_PASSTHROUGH switch stays
+# the one kill switch for both; no second knob is introduced.
+_bundle_passthrough_ok() {
+	case "${PATCHER_KIND:-}" in
+	morphe | reseam) [ "$RVB_MORPHE_PASSTHROUGH" = true ] ;;
+	*) return 1 ;;
+	esac
+}
+
 # Who removes the foreign-ABI native libs of a plain-APK build: the patcher, from the flag
 # this engine passes it, or the engine, by rewriting the input.
 #
@@ -4748,6 +4758,14 @@ patch_apk() {
 		# and the signer is a PKCS#12 store whose password comes from the environment.
 		# Nothing here changes the argv of any other patcher.
 		local reseam_json reseam_trust inc_sel="" exc_sel="" preset="" abi_arg="" bundle_args="" j
+		local patch_output="$patched_apk" input_is_bundle=false
+		if _bundle_ext_of "$stock_input" >/dev/null 2>&1; then
+			# Reseam writes split input as one .apks archive. The rest of rvb
+			# publishes a single APK per arch, so merge it back afterwards;
+			# no new extension enters the release/catalogue grammar.
+			input_is_bundle=true
+			patch_output="${patched_apk%.apk}.apks"
+		fi
 		reseam_json=$(_reseam_bundle_json "$cli_jar" "$patches_jar") || return 1
 		reseam_trust=$(_reseam_trust_args "$reseam_json") || return 1
 		[ -n "${args[included_patches]:-}" ] && inc_sel=$(join_args "${args[included_patches]//|/ }" --enable)
@@ -4774,14 +4792,27 @@ patch_apk() {
 		# Kept out of the printed command: Actions masks the secret, but a local
 		# build log need not contain it at all.
 		export RESEAM_KEYSTORE_PASSWORD="$RVB_KEYSTORE_PASS"
-		local cmd="'$cli_jar' patch '$stock_input'$bundle_args$reseam_trust$preset $inc_sel $exc_sel $patcher_args --output '$patched_apk'$abi_arg --keystore '$RVB_KEYSTORE_P12'"
+		local cmd="'$cli_jar' patch '$stock_input'$bundle_args$reseam_trust$preset $inc_sel $exc_sel $patcher_args --output '$patch_output'$abi_arg --keystore '$RVB_KEYSTORE_P12'"
 		pr "$cmd"
 		PATCH_OUTPUT=$(eval "$cmd" 2>&1)
 		local ret=$?
 		unset RESEAM_KEYSTORE_PASSWORD
 		echo "$PATCH_OUTPUT"
-		if [ $ret -eq 0 ] && [ -f "$patched_apk" ]; then return 0; fi
-		rm -f "$patched_apk" 2>/dev/null || :
+		if [ $ret -eq 0 ] && [ -f "$patch_output" ]; then
+			if [ "$input_is_bundle" = true ]; then
+				# A single-component .apks is just extracted (signature kept);
+				# multi-split output is merged and re-signed with the same
+				# PKCS#12 identity reseam used.
+				if ! merge_splits "$patch_output" "$patched_apk"; then
+					epr "Could not flatten Reseam's '$patch_output' into '$patched_apk'"
+					rm -f "$patch_output" "$patched_apk" 2>/dev/null || :
+					return 1
+				fi
+				rm -f "$patch_output" "${patch_output%.apks}.idsig" 2>/dev/null || :
+			fi
+			[ -f "$patched_apk" ] && return 0
+		fi
+		rm -f "$patch_output" "$patched_apk" 2>/dev/null || :
 		return 1
 	fi
 	if [ "$PATCHER_FLOW" = xposed-module ]; then
@@ -6038,14 +6069,14 @@ build_rv() {
 	cli_source_l="${cli_source_l,,}"
 	resolve_patcher "${args[cli_source]:-}"
 	local cli_lv_extra="$PATCHER_LIST_X"
-	# Morphe bundle passthrough: keep vendor bundles (.xapk/.apkm/.apks) as the
-	# cache artifact and hand them to morphe directly (it merges bundles natively)
-	# — only when the tool is morphe-desktop and RVB_MORPHE_PASSTHROUGH is on.
-	# Other tools keep the apkeditor-merge-at-download flow unchanged.
+	# Bundle passthrough: keep vendor bundles (.xapk/.apkm/.apks) as the cache
+	# artifact and hand them to a tool that merges them natively (morphe, reseam)
+	# instead of apkeditor-merging at download time. Both tools share the existing
+	# RVB_MORPHE_PASSTHROUGH kill switch; other tools keep the old flow.
 	local MORPHE_PASSTHROUGH_ACTIVE=false
 	local _CACHE_BUNDLE_OK=false
 	local morphe_bundle_path=""
-	if [ "$PATCHER_KIND" = morphe ] && [ "$RVB_MORPHE_PASSTHROUGH" = true ]; then
+	if _bundle_passthrough_ok; then
 		MORPHE_PASSTHROUGH_ACTIVE=true
 		_CACHE_BUNDLE_OK=true
 	fi
@@ -6846,15 +6877,22 @@ build_rv() {
 		fi
 
 		local stock_apk_to_patch
-		local _pt_bext=""
+		local _pt_bext="" _pt_src="${morphe_bundle_path:-$stock_apk}"
 		if [ -n "$morphe_bundle_path" ] || _pt_bext=$(_bundle_ext_of "$stock_apk"); then
-			# morphe passthrough input: trim the bundle's config members to the
-			# target arch (no apkeditor, no re-sign); "all" ships the raw bundle.
+			# Passthrough input: the vendor bundle reaches the patcher whole, with
+			# no apkeditor merge and no re-sign of the stock. Morphe trims other
+			# ABIs' config members here; Reseam does its own ABI selection at
+			# output assembly from --abi, so pre-trimming would duplicate (and
+			# could disagree with) that decision. "all" ships the raw bundle.
+			_pt_bext=$(_bundle_ext_of "$_pt_src") || _pt_bext=""
 			[ -z "$_pt_bext" ] && _pt_bext=xapk
 			stock_apk_to_patch="${TEMP_DIR}/${file_prefix}-${version_f}-${arch_f}.stripped.${_pt_bext}"
 			if [ ! -f "$stock_apk_to_patch" ]; then
-				if [ "$arch_f" = "all" ] || [ "$arch_f" = "universal" ]; then
-					cp -f "$stock_apk" "$stock_apk_to_patch"
+				if [ "$PATCHER_KIND" = reseam ] || [ "$arch_f" = "all" ] || [ "$arch_f" = "universal" ]; then
+					cp -f "$stock_apk" "$stock_apk_to_patch" || {
+						epr "Failed to stage bundle for $arch_f"
+						return 0
+					}
 				else
 					_trim_bundle_for_arch "$stock_apk" "$stock_apk_to_patch" "$arch_f" || {
 						epr "Failed to trim bundle for $arch_f"
