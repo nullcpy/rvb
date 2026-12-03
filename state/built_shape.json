@@ -4450,7 +4450,6 @@
         "brand": "anddea",
         "app-name": "YouTube Music",
         "pkg-name": "com.google.android.apps.youtube.music",
-        "patcher-args": "-e 'Dark theme' -OdarkThemeBackgroundColor=@android:color/black",
         "arch": "both",
         "build-mode": "both"
       }
@@ -4466,7 +4465,6 @@
         "brand": "anddea",
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
-        "patcher-args": "-e 'Theme' -OdarkThemeBackgroundColor=@android:color/black",
         "arch": "both",
         "build-mode": "both"
       }
