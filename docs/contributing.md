@@ -91,13 +91,18 @@ supply the same four variables itself:
 export RVB_KEYSTORE=~/keys/ks.keystore           # BKS:    Morphe / ReVanced CLI, NPatch
 export RVB_KEYSTORE_P12=~/keys/ks-p12.keystore   # PKCS12: apksigner, LSPatch
 export RVB_KEYSTORE_PASS=<alnum-only>            # one password: store AND key
-export RVB_KEY_ALIAS=<alias>                      # one alias, present in both stores
+export RVB_KEY_ALIAS=<alias>                      # one alias, present in every store
+# Needed only for apps whose cli-source is Reseam: that CLI signs with an
+# ECDSA P-256 key, so the RSA pair above cannot sign its output.
+export RVB_KEYSTORE_RESEAM_P12=~/keys/reseam-p12.keystore
 bash scripts/build.sh configs/config.manual.toml
 ```
 
 `build.sh` checks all of this before the first download and names whatever is
 missing. The password has to be alphanumeric because it is interpolated into
-`eval`'d CLI arguments.
+`eval`'d CLI arguments. The Reseam store is optional until a Reseam app is in the
+config, but it must hold a different (EC) key pair; the signing identity of a
+Reseam build is that key, not the RSA one.
 
 To get a throwaway pair for engine experiments (never the release key), one key
 stored in both formats:
@@ -110,6 +115,14 @@ keytool -importkeystore -providerpath bcprov-jdk18on-<ver>.jar \
   -providerclass org.bouncycastle.jce.provider.BouncyCastleProvider -providername BC \
   -srckeystore ks-p12.keystore -srcstoretype PKCS12 -srcstorepass "$PASS" -srcalias test \
   -destkeystore ks.keystore -deststoretype BKS -deststorepass "$PASS" -destalias test
+```
+
+and, for a config that uses Reseam, a second pair that is EC P-256:
+
+```bash
+keytool -genkeypair -alias test -keyalg EC -groupname secp256r1 -validity 10950 \
+  -storetype PKCS12 -keystore reseam-p12.keystore -storepass "$PASS" -keypass "$PASS" \
+  -dname "CN=test"
 ```
 
 The second command needs a BouncyCastle provider jar because a stock JDK has no BKS

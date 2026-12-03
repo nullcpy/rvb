@@ -121,6 +121,9 @@ jobs:
         env:
           KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
           KEYSTORE_P12_B64: ${{ secrets.KEYSTORE_P12_B64 }}
+          KEYSTORE_RESEAM_P12_B64: ${{ secrets.KEYSTORE_RESEAM_P12_B64 }}
+          KEYSTORE_RESEAM_PASSWORD: ${{ secrets.KEYSTORE_RESEAM_PASSWORD }}
+          KEYSTORE_RESEAM_ALIAS: ${{ secrets.KEYSTORE_RESEAM_ALIAS }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: bash .github/scripts/install_keystore.sh

@@ -37,8 +37,20 @@ DEFAULT_UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 # BC provider and need nothing installed.
 # One alias, and the engine has a single RVB_KEYSTORE_PASS it passes as both store
 # and key password, so the two files must be built that way.
+#
+# A third store, RVB_KEYSTORE_RESEAM_P12, exists because the Reseam CLI signs only
+# with an ECDSA P-256 key (its PKCS#8 decoder rejects every other algorithm), so it
+# cannot use the RSA pair above. It is its own identity with its own password and
+# alias, held in a different key pair under the same RVB_KEYSTORE_RESEAM_PASS /
+# RVB_KEYSTORE_RESEAM_ALIAS variables. Only the reseam-cli flow and the merge_splits
+# call it makes read it. It is optional: configs that do not name Reseam never open
+# it, so it is not in require_signing_identity's required list - patch_apk names it
+# when it is missing. See docs/decisions/0020-reseam-signs-with-its-own-ec-key.md.
 RVB_KEYSTORE="${RVB_KEYSTORE-}"
 RVB_KEYSTORE_P12="${RVB_KEYSTORE_P12-}"
+RVB_KEYSTORE_RESEAM_P12="${RVB_KEYSTORE_RESEAM_P12-}"
+RVB_KEYSTORE_RESEAM_PASS="${RVB_KEYSTORE_RESEAM_PASS-}"
+RVB_KEYSTORE_RESEAM_ALIAS="${RVB_KEYSTORE_RESEAM_ALIAS-}"
 RVB_KEYSTORE_PASS="${RVB_KEYSTORE_PASS-}"
 RVB_KEY_ALIAS="${RVB_KEY_ALIAS-}"
 
@@ -55,6 +67,24 @@ require_signing_identity() {
 	done
 	if [ -n "${RVB_KEYSTORE-}" ] && [ ! -f "$RVB_KEYSTORE" ]; then epr "keystore not found: $RVB_KEYSTORE"; bad=1; fi
 	if [ -n "${RVB_KEYSTORE_P12-}" ] && [ ! -f "$RVB_KEYSTORE_P12" ]; then epr "keystore not found: $RVB_KEYSTORE_P12"; bad=1; fi
+	# The Reseam store is optional (only Reseam configs open it), but a path that
+	# is set must point at a store: otherwise the reseam branch blames the secret
+	# after the download instead of here.
+	if [ -n "${RVB_KEYSTORE_RESEAM_P12-}" ] && [ ! -f "$RVB_KEYSTORE_RESEAM_P12" ]; then
+		epr "Reseam keystore not found: $RVB_KEYSTORE_RESEAM_P12"
+		bad=1
+	fi
+	# The password is interpolated into an eval'd command line (and into single
+	# quotes for the -k arguments), so anything outside [0-9A-Za-z] would either
+	# split the argument or terminate it early.
+	if [ -n "${RVB_KEYSTORE_RESEAM_PASS-}" ] && [[ "$RVB_KEYSTORE_RESEAM_PASS" =~ [^0-9A-Za-z] ]]; then
+		epr "RVB_KEYSTORE_RESEAM_PASS must be alphanumeric: it is embedded in eval'd CLI arguments"
+		bad=1
+	fi
+	if [ -n "${RVB_KEYSTORE_RESEAM_ALIAS-}" ] && [[ "$RVB_KEYSTORE_RESEAM_ALIAS" =~ [^0-9A-Za-z_.-] ]]; then
+		epr "RVB_KEYSTORE_RESEAM_ALIAS must not contain characters that break eval'd CLI arguments"
+		bad=1
+	fi
 	# The password is interpolated into an eval'd command line (and into single
 	# quotes for the -k arguments), so anything outside [0-9A-Za-z] would either
 	# split the argument or terminate it early.
@@ -67,7 +97,7 @@ require_signing_identity() {
 		bad=1
 	fi
 	if [ "$bad" -ne 0 ]; then
-		epr "no usable signing identity - in CI set KEYSTORE_B64, KEYSTORE_P12_B64, KEYSTORE_PASSWORD and KEY_ALIAS; locally export RVB_KEYSTORE, RVB_KEYSTORE_P12, RVB_KEYSTORE_PASS and RVB_KEY_ALIAS"
+		epr "no usable signing identity - in CI set KEYSTORE_B64, KEYSTORE_P12_B64, KEYSTORE_PASSWORD and KEY_ALIAS; locally export RVB_KEYSTORE, RVB_KEYSTORE_P12, RVB_KEYSTORE_PASS and RVB_KEY_ALIAS (plus RVB_KEYSTORE_RESEAM_P12 for configs whose cli-source is Reseam)"
 		return 1
 	fi
 	return 0
@@ -2260,7 +2290,12 @@ _meta_field_of() {
 }
 
 merge_splits() {
-	local bundle=$1 output=$2
+	# $3 = PKCS#12 store to re-sign with. Defaults to the RSA identity; the
+	# reseam-cli flow passes RVB_KEYSTORE_RESEAM_P12 so a merged Reseam build keeps
+	# the signer the CLI used. $4/$5 = password/alias for that store; default to
+	# the shared RSA identity.
+	local bundle=$1 output=$2 pkcs12="${3:-$RVB_KEYSTORE_P12}"
+	local pass="${4:-$RVB_KEYSTORE_PASS}" alias="${5:-$RVB_KEY_ALIAS}"
 	# Serialize merges (and the apkeditor/apksigner writes they do) targeting
 	# the same output: build.sh may run several tables over one shared stock
 	# cache path concurrently when parallel-jobs > 1. Lock name is flattened
@@ -2270,13 +2305,14 @@ merge_splits() {
 		exec 201>"$_ms_lock"
 		flock -x 201
 	fi
-	_merge_splits_locked "$bundle" "$output"
+	_merge_splits_locked "$bundle" "$output" "$pkcs12" "$pass" "$alias"
 	local _ms_ret=$?
 	exec 201>&-
 	return $_ms_ret
 }
 _merge_splits_locked() {
-	local bundle=$1 output=$2
+	local bundle=$1 output=$2 pkcs12="${3:-$RVB_KEYSTORE_P12}"
+	local pass="${4:-$RVB_KEYSTORE_PASS}" alias="${5:-$RVB_KEY_ALIAS}"
 	if unzip -l "$bundle" 2>/dev/null | grep -q '^[[:space:]]*[0-9].*AndroidManifest\.xml$'; then
 		pr "Downloaded bundle is actually a standard APK. Bypassing merge."
 		mv -f "$bundle" "$output"
@@ -2300,7 +2336,7 @@ _merge_splits_locked() {
 		return 1
 	fi
 	# sign the merged stock apk
-	if ! OP=$(java -jar "$APKSIGNER" sign --ks "$RVB_KEYSTORE_P12" --ks-pass pass:$RVB_KEYSTORE_PASS --key-pass pass:$RVB_KEYSTORE_PASS --ks-key-alias "$RVB_KEY_ALIAS" \
+	if ! OP=$(java -jar "$APKSIGNER" sign --ks "$pkcs12" --ks-pass pass:$pass --key-pass pass:$pass --ks-key-alias "$alias" \
 		--out "${output}-merge-tmp" "${output}-merge-tmp.unsigned"); then
 		epr "apksigner error: $OP"
 		rm -f "${output}-merge-tmp.unsigned" "${output}-merge-tmp"
@@ -4830,14 +4866,27 @@ patch_apk() {
 		for j in "${p_jars[@]}"; do
 			bundle_args+=" --bundle '$j'"
 		done
-		if [ ! -f "$RVB_KEYSTORE_P12" ]; then
-			epr "No PKCS#12 keystore for Reseam (RVB_KEYSTORE_P12='$RVB_KEYSTORE_P12')"
+		local reseam_keystore="${RVB_KEYSTORE_RESEAM_P12:-}"
+		if [ -z "$reseam_keystore" ]; then
+			epr "No Reseam PKCS#12 signing key. Set KEYSTORE_RESEAM_P12_B64 in Actions (or RVB_KEYSTORE_RESEAM_P12 locally) to an ECDSA P-256 keystore. Reseam cannot use the RSA key in RVB_KEYSTORE_P12."
+			return 1
+		fi
+		if [ ! -f "$reseam_keystore" ]; then
+			epr "Reseam PKCS#12 keystore not found: RVB_KEYSTORE_RESEAM_P12='$reseam_keystore'"
 			return 1
 		fi
 		# Kept out of the printed command: Actions masks the secret, but a local
 		# build log need not contain it at all.
-		export RESEAM_KEYSTORE_PASSWORD="$RVB_KEYSTORE_PASS"
-		local cmd="'$cli_jar' patch '$stock_input'$bundle_args$reseam_trust$preset $inc_sel $exc_sel $patcher_args --output '$patch_output'$abi_arg --keystore '$RVB_KEYSTORE_P12'"
+		if [ "${RVB_KEYSTORE_RESEAM_PASS-}" = "$RVB_KEYSTORE_PASS" ] \
+			&& [ "${RVB_KEYSTORE_RESEAM_ALIAS-}" = "$RVB_KEY_ALIAS" ]; then
+			# The Reseam store shares its password/alias with the RSA identity,
+			# so we can use the same variables.
+			export RESEAM_KEYSTORE_PASSWORD="$RVB_KEYSTORE_PASS"
+		else
+			# The Reseam store has its own password and alias.
+			export RESEAM_KEYSTORE_PASSWORD="$RVB_KEYSTORE_RESEAM_PASS"
+		fi
+		local cmd="'$cli_jar' patch '$stock_input'$bundle_args$reseam_trust$preset $inc_sel $exc_sel $patcher_args --output '$patch_output'$abi_arg --keystore '$reseam_keystore'"
 		pr "$cmd"
 		PATCH_OUTPUT=$(eval "$cmd" 2>&1)
 		local ret=$?
@@ -4848,7 +4897,7 @@ patch_apk() {
 				# A single-component .apks is just extracted (signature kept);
 				# multi-split output is merged and re-signed with the same
 				# PKCS#12 identity reseam used.
-				if ! merge_splits "$patch_output" "$patched_apk"; then
+				if ! merge_splits "$patch_output" "$patched_apk" "$reseam_keystore" "$RVB_KEYSTORE_RESEAM_PASS" "$RVB_KEYSTORE_RESEAM_ALIAS"; then
 					epr "Could not flatten Reseam's '$patch_output' into '$patched_apk'"
 					rm -f "$patch_output" "$patched_apk" 2>/dev/null || :
 					return 1

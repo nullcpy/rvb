@@ -604,7 +604,13 @@ lines are not. `patch_apk` invokes the binary as
 `reseam patch <stock> --bundle … --trust … --enable/--disable/--preset … --abi … --output … --keystore …`;
 `--mount` comes from the same `PATCHER_MOUNT_ARG` flag as other tools, and the
 PKCS#12 password is supplied through `RESEAM_KEYSTORE_PASSWORD` rather than the
-command line. The engine's `-f` flag is suppressed for this kind. Bundle
+command line. That store is `RVB_KEYSTORE_RESEAM_P12`, not `RVB_KEYSTORE_P12`:
+Reseam decodes the PKCS#8 key and signs only with an ECDSA P-256 key, so the RSA
+identity every other tool uses is refused with `the signing key is not an ECDSA
+P-256 key`. `install_keystore.sh` checks the algorithm of the store it writes and
+`patch_apk` names the missing variable instead of letting the CLI do it, so a
+wrong secret stops the run at setup ([decisions/0020](decisions/0020-reseam-signs-with-its-own-ec-key.md)).
+The engine's `-f` flag is suppressed for this kind. Bundle
 passthrough uses `RVB_BUNDLE_PASSTHROUGH`/`_CACHE_BUNDLE_OK` for both morphe
 and reseam: Reseam gets the vendor bundle whole (no pre-trim — `--abi` is its
 own ABI decision) and its `.apks` output is folded back into the single APK the
@@ -618,8 +624,9 @@ patch blocks, so module-mode microG/GmsCore exclusion is discovered and the
 
 | Env var | Default | Purpose |
 |---|---|---|
-| `RVB_KEYSTORE` / `RVB_KEYSTORE_P12` | none | the BKS store (ReVanced CLI, Morphe, NPatch) and the PKCS12 store (apksigner, LSPatch, Reseam); `install_keystore.sh` writes both from `KEYSTORE_B64` / `KEYSTORE_P12_B64` and exports the two paths |
-| `RVB_KEYSTORE_PASS` / `RVB_KEY_ALIAS` | none | one password, passed as both store and key password, and one alias present in both stores. Alphanumeric only: both are interpolated into `eval`'d CLI arguments, and `require_signing_identity` rejects anything else |
+| `RVB_KEYSTORE` / `RVB_KEYSTORE_P12` | none | the BKS store (ReVanced CLI, Morphe, NPatch) and the PKCS12 store (apksigner, LSPatch); `install_keystore.sh` writes both from `KEYSTORE_B64` / `KEYSTORE_P12_B64` and exports the two paths |
+| `RVB_KEYSTORE_RESEAM_P12` | none | the **ECDSA P-256** PKCS12 store the Reseam CLI signs with, from `KEYSTORE_RESEAM_P12_B64`. Same alias and password as the RSA identity, a different key pair, because Reseam rejects any other algorithm. Optional outside Reseam: only the `reseam-cli` flow (and the `merge_splits` call inside it) opens it, and that flow refuses to build when it is unset |
+| `RVB_KEYSTORE_PASS` / `RVB_KEY_ALIAS` | none | one password, passed as both store and key password, and one alias present in all stores. Alphanumeric only: both are interpolated into `eval`'d CLI arguments, and `require_signing_identity` rejects anything else |
 | `RVB_BUNDLE_PASSTHROUGH` | `true` | keep bundles whole for morphe and reseam instead of merging at download time |
 | `RVB_INSTAFEL_FALLBACK_COMMIT`, `RVB_INSTAFEL_DEFAULT_PATCHES` | see source | used when the InstaFel CLI manifest has no commit hash or a config omits `included-patches` |
 
@@ -629,13 +636,18 @@ default in `utils.sh` and no keystore ships in this repository — the two files
 inherited from the template this was forked from came with a public private key, so
 a missing secret meant every build here was signable by anyone holding the same
 template. `build.sh` calls `require_signing_identity` before the first download,
-and `install_keystore.sh` fails the run when any of the four secrets is absent
-instead of falling back; it also checks the BKS magic and that the alias really is
-readable in the PKCS12 store, so a wrong secret stops the job in seconds rather
-than at the first patch of every app. A local build must export all four itself,
-pointing at one key pair held in both BKS and PKCS12 form (same alias, same
-password). The price of adopting a fresh identity is paid once: every previously
-installed patched app has to be uninstalled, because its signer changed.
+and `install_keystore.sh` fails the run when any of the four required secrets is
+absent instead of falling back; it also checks the BKS magic, that the alias really
+is readable in the PKCS12 store, and (when the Reseam secret is set) that its
+certificate is ECDSA P-256, so a wrong secret stops the job in seconds rather than at
+the first patch of every app. A local build must export the identity itself,
+pointing at one RSA key pair held in both BKS and PKCS12 form (same alias, same
+password); a config whose `cli-source` is Reseam needs the extra EC pair as well.
+The price of adopting a fresh identity is paid once: every previously installed
+patched app has to be uninstalled, because its signer changed. The Reseam key is a
+second identity, so that cost is paid per toolchain: a Reseam build installs over
+another Reseam build, but not over the RSA-signed build of the same app from the
+other toolchains.
 
 ### Why the BKS copy cannot be dropped
 

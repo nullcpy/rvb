@@ -571,6 +571,7 @@ the runner's git config.
 |---|---|---|---|
 | secret | `GITHUB_TOKEN` (auto) | all | `contents: write` on the jobs that push branches |
 | secret | `KEYSTORE_B64`, `KEYSTORE_P12_B64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` | build | signing identity; **all four required** — `install_keystore.sh` fails the run when any is missing and no keystore ships in the repo ([decisions/0008](decisions/0008-signing-identity-is-secret-only.md)) |
+| secret | `KEYSTORE_RESEAM_P12_B64` | build | the **ECDSA P-256** key the Reseam CLI signs with, same alias/password as the identity above; only the `reseam-cli` flow opens it, so an app on that toolchain fails without it. Unset elsewhere skips it with a warning ([decisions/0020](decisions/0020-reseam-signs-with-its-own-ec-key.md)) |
 | secret | `APKS_REPO_TOKEN` | build, cleanup | cross-repo write to `nullcpy/apks`, doubles as dispatch token |
 | secret | `ARCHIVE_REPO_TOKEN` | build | cross-repo write to `nullcpy/archive` (per-build mirror + manifest push) and the `workflow_dispatch` that rebuilds its pages, which needs Actions write; with `ARCHIVE_REPO` unset the whole feature is off |
 | secret | `CODEBERG_TOKEN` | watcher | raises Codeberg rate limits |
