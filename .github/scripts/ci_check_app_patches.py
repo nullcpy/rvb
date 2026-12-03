@@ -3,15 +3,27 @@ import json
 import zipfile
 import hashlib
 import re
+import fnmatch
 import subprocess
 import glob
 import urllib.request
 import sys as _sys
+try:
+    import tomllib
+except ModuleNotFoundError:  # pragma: no cover - CI runs Python >= 3.11
+    tomllib = None
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # Sibling modules, importable only because of the insert above - keep them after
 # it. isort:skip stops the formatter lifting them back over the path setup.
 import jsonfmt  # isort:skip  # noqa: E402
-from patchers import ci_bundle_diffable  # isort:skip  # noqa: E402
+from patchers import (  # isort:skip  # noqa: E402
+    bundle_globs_for_cli_sources,
+    ci_bundle_diffable,
+)
+
+# Every bundle extension rvb knows how to download. Cleanup uses the union so a
+# stale asset from a different patcher kind cannot survive into the next repo.
+_BUNDLE_ASSET_GLOBS = ('*.mpp', '*.rvp', '*.jar', '*.reseam')
 
 
 def load_channel_config(channel):
@@ -179,7 +191,166 @@ def process_zip(path, pkg_info):
     return {k: v.hexdigest() for k, v in buckets.items()}
 
 
-def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, active_list, apps_stable, apps_beta, is_revanced_or_morphe):
+def process_reseam_zip(path, pkg_info):
+    """Hash a Reseam bundle by each configured app's patch fingerprint set.
+
+    `.reseam` is a ZIP with a TOML manifest. Reseam records a fingerprint for
+    each patch based on its module and dependency modules. For an app, start
+    from patches compatible with its package plus universal patches, follow
+    their local dependencies, and hash those records. Universal patches are
+    included in every app conservatively because config may opt one in; patch
+    modules for packages absent from this config are ignored. This mirrors the
+    bundle's per-app update model and avoids hashing the complete YouTube/Music
+    jars into every app's bucket. Unrecognized manifest shapes raise so the
+    caller safely queues every app rather than silently missing a patch update.
+    """
+    if tomllib is None:
+        raise RuntimeError("Python 3.11+ is required to parse Reseam bundle manifests")
+
+    with zipfile.ZipFile(path) as archive:
+        manifest = tomllib.loads(archive.read('manifest.toml').decode('utf-8'))
+
+    bundle_name = (manifest.get('bundle') or {}).get('name')
+    patches = manifest.get('patches')
+    fingerprints = manifest.get('fingerprints')
+    if not bundle_name or not isinstance(patches, list) or not isinstance(fingerprints, dict):
+        raise ValueError("Reseam manifest is missing bundle name, patches, or fingerprints")
+
+    by_id = {}
+    for patch in patches:
+        if not isinstance(patch, dict):
+            raise ValueError("Reseam manifest contains a malformed patch record")
+        patch_id = patch.get('id')
+        if not isinstance(patch_id, str) or not patch_id:
+            raise ValueError("Reseam manifest contains a patch without an id")
+        if patch_id in by_id:
+            raise ValueError(f"Reseam manifest contains duplicate patch id: {patch_id}")
+        fingerprint = fingerprints.get(patch_id)
+        if not isinstance(fingerprint, str) or not re.fullmatch(r'[0-9a-fA-F]{64}', fingerprint):
+            raise ValueError(f"Reseam manifest has no valid fingerprint for patch: {patch_id}")
+        by_id[patch_id] = patch
+
+    def local_dependency_id(reference):
+        if not isinstance(reference, str) or not reference:
+            raise ValueError("Reseam patch has a malformed dependency")
+        if '/' in reference:
+            dep_bundle, dep_id = reference.split('/', 1)
+            if dep_bundle != bundle_name:
+                raise ValueError(
+                    f"Patch depends on external bundle {dep_bundle}; cannot safely diff it independently")
+            return dep_id
+        return reference
+
+    def patch_record(patch_id):
+        patch = by_id[patch_id]
+        # Keep the display name because CLI selection can use names as well as
+        # IDs; a rename can invalidate an existing config. Exclude descriptions
+        # and translations, which do not change patch execution or selection.
+        fields = {
+            'bundle': patch.get('bundle'),
+            'id': patch_id,
+            'name': patch.get('name'),
+            'fingerprint': fingerprints[patch_id],
+            'compatibility': patch.get('compatibility'),
+            'dependencies': patch.get('dependencies'),
+            'options': patch.get('options'),
+            'presets': patch.get('presets'),
+            'enabled_by_default': patch.get('enabled_by_default'),
+            'hidden': patch.get('hidden'),
+            'rewrites_output': patch.get('rewrites_output'),
+            'incompatibility': patch.get('incompatibility'),
+        }
+        return json.dumps(
+            fields, sort_keys=True, separators=(',', ':'), ensure_ascii=False,
+        ).encode('utf-8')
+
+    package_by_scope = {
+        'youtube': 'com.google.android.youtube',
+        'music': 'com.google.android.apps.youtube.music',
+    }
+
+    def universal_applies(patch_id, package):
+        # Compatibility is universal, but the patch's declaration module still
+        # says which app it changes. Preserve cross-app/shared and all-app
+        # modules; unknown layouts are included conservatively for every app.
+        parts = patch_id.split('.')
+        if len(parts) >= 5 and parts[:3] == ['app', 'morphe', 'patches']:
+            scope = parts[3]
+            owner = package_by_scope.get(scope)
+            if owner:
+                return owner == package
+        return True
+
+    app_records = {}
+    for package in pkg_info:
+        roots = set()
+        for patch_id, patch in by_id.items():
+            compatibility = patch.get('compatibility') or {}
+            kind = compatibility.get('kind')
+            if kind == 'universal':
+                # Universal patches in app-specific modules only affect that
+                # app; shared/all and unknown module layouts stay conservative.
+                if universal_applies(patch_id, package):
+                    roots.add(patch_id)
+            elif kind == 'packages':
+                packages = compatibility.get('packages')
+                if not isinstance(packages, list):
+                    raise ValueError(f"Malformed package compatibility for patch: {patch_id}")
+                if any(item.get('package') == package for item in packages
+                       if isinstance(item, dict)):
+                    roots.add(patch_id)
+            else:
+                raise ValueError(f"Unknown Reseam compatibility kind for patch {patch_id}: {kind}")
+
+        included = set()
+        pending = list(roots)
+        while pending:
+            patch_id = pending.pop()
+            if patch_id in included:
+                continue
+            patch = by_id.get(patch_id)
+            if patch is None:
+                raise ValueError(f"Reseam dependency references unknown local patch: {patch_id}")
+            included.add(patch_id)
+            dependencies = patch.get('dependencies') or []
+            if not isinstance(dependencies, list):
+                raise ValueError(f"Malformed dependencies for Reseam patch: {patch_id}")
+            for reference in dependencies:
+                dependency = local_dependency_id(reference)
+                if dependency is not None:
+                    pending.append(dependency)
+
+        app_records[package] = included
+
+    # The manifest doesn't expose module IDs separately from patch fingerprints.
+    # Hash the applicable patch records per app and keep a constant shared marker;
+    # if the schema is ever too ambiguous to classify, fail above and use the
+    # conservative trigger-all path.
+    bundle = manifest.get('bundle') or {}
+    shared = hashlib.md5()
+    shared.update(b'reseam-shared-v1\n')
+    shared.update(f"name={bundle_name}\n".encode('utf-8'))
+    shared.update(f"format={bundle.get('format_version')}\n".encode('utf-8'))
+    shared.update(f"engine={bundle.get('engine')}\n".encode('utf-8'))
+
+    result = {'shared': shared.hexdigest()}
+    for package, included in app_records.items():
+        digest = hashlib.md5()
+        for patch_id in sorted(included):
+            digest.update(patch_record(patch_id))
+            digest.update(b'\n')
+        result[package] = digest.hexdigest()
+
+    return result
+
+
+def cleanup_bundle_assets():
+    for pattern in _BUNDLE_ASSET_GLOBS:
+        for path in glob.glob(pattern):
+            os.remove(path)
+
+
+def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, active_list, apps_stable, apps_beta, is_diffable, cli_sources):
     repo_apps = apps_stable.get(
         repo_lower, {}) if channel == 'stable' else apps_beta.get(repo_lower, {})
     print(f"::group::{repo} [{channel}] @ {tag}")
@@ -194,18 +365,17 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
         if pkg not in pkg_info:
             pkg_info[pkg] = meta
 
-    if not is_revanced_or_morphe:
+    if not is_diffable:
         print(
-            f"  Not a revanced/morphe patcher — triggering all {len(repo_apps)} app(s).")
+            f"  No supported per-app bundle hasher for {', '.join(sorted(cli_sources)) or 'unknown CLI'} — triggering all {len(repo_apps)} app(s).")
         print(
-            f"::notice title=Patch Update [{channel}]::{repo} — non-morphe/revanced patcher, triggering all {len(repo_apps)} app(s)")
+            f"::notice title=Patch Update [{channel}]::{repo} — no supported per-app bundle hasher, triggering all {len(repo_apps)} app(s)")
         active_list.extend(repo_apps.keys())
         print("::endgroup::")
         return
 
-    # Cleanup stale files before download
-    for old_f in glob.glob('*.mpp') + glob.glob('*.rvp') + glob.glob('*.jar'):
-        os.remove(old_f)
+    asset_globs = bundle_globs_for_cli_sources(cli_sources)
+    cleanup_bundle_assets()
 
     try:
         host = new_info.get('host', 'github')
@@ -220,7 +390,8 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
             file_name = None
             for link in release_data.get('assets', {}).get('links', []):
                 name = link.get('name', '')
-                if name.endswith('.mpp') or name.endswith('.rvp') or name.endswith('.jar'):
+                if any(fnmatch.fnmatch(name.lower(), pattern.lower())
+                       for pattern in asset_globs):
                     download_url = link.get(
                         'direct_asset_url') or link.get('url')
                     file_name = name
@@ -228,7 +399,7 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
 
             if not download_url:
                 raise Exception(
-                    f"No .mpp, .rvp, or .jar asset found in GitLab release for {repo}@{tag}")
+                    f"No bundle asset ({', '.join(asset_globs)}) found in GitLab release for {repo}@{tag}")
 
             dl_req = urllib.request.Request(
                 download_url, headers={'Accept': 'application/octet-stream'})
@@ -250,7 +421,8 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
             file_name = None
             for asset in (release_data.get('assets') or []):
                 name = asset.get('name', '')
-                if name.endswith('.mpp') or name.endswith('.rvp') or name.endswith('.jar'):
+                if any(fnmatch.fnmatch(name.lower(), pattern.lower())
+                       for pattern in asset_globs):
                     download_url = asset.get(
                         'browser_download_url') or asset.get('url')
                     file_name = name
@@ -258,7 +430,7 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
 
             if not download_url:
                 raise Exception(
-                    f"No .mpp, .rvp, or .jar asset found in Forgejo release for {repo}@{tag}")
+                    f"No bundle asset ({', '.join(asset_globs)}) found in Forgejo release for {repo}@{tag}")
 
             dl_req = urllib.request.Request(
                 download_url, headers={'User-Agent': 'Mozilla/5.0 (rvb-patch-sync)'})
@@ -266,13 +438,21 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
                 out_file.write(dl_resp.read())
         else:
             # Download asset using gh cli
-            subprocess.run(['gh', 'release', 'download', tag, '-R', repo, '-p', '*.mpp',
-                           '-p', '*.rvp', '-p', '*.jar', '--clobber'], check=True, capture_output=True)
+            command = ['gh', 'release', 'download', tag, '-R', repo]
+            for pattern in asset_globs:
+                command.extend(['-p', pattern])
+            command.append('--clobber')
+            subprocess.run(command, check=True, capture_output=True)
 
         # Find downloaded files
-        files = glob.glob('*.mpp') + glob.glob('*.rvp') + glob.glob('*.jar')
-        # Exclude cli jar if any
-        files = [f for f in files if 'cli' not in f.lower()]
+        files = []
+        for pattern in asset_globs:
+            files.extend(glob.glob(pattern))
+        files = sorted(set(files))
+        # Exclude CLI jars; do not apply that filename heuristic to native
+        # bundle assets such as `.reseam`.
+        files = [f for f in files
+                 if not (f.lower().endswith('.jar') and 'cli' in f.lower())]
 
         if len(files) > 1:
             no_dev_files = [f for f in files if '-dev' not in f.lower()]
@@ -297,11 +477,13 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
             print("::endgroup::")
             return
 
-        new_hashes = process_zip(files[0], pkg_info)
+        if files[0].lower().endswith('.reseam'):
+            new_hashes = process_reseam_zip(files[0], pkg_info)
+        else:
+            new_hashes = process_zip(files[0], pkg_info)
 
         # Cleanup downloaded files
-        for f in glob.glob('*.mpp') + glob.glob('*.rvp') + glob.glob('*.jar'):
-            os.remove(f)
+        cleanup_bundle_assets()
 
         old_hashes = hashes[repo_lower].get(channel, {})
 
@@ -339,11 +521,10 @@ def evaluate_repo_channel(repo_lower, repo, tag, channel, new_info, hashes, acti
             f"  ::warning::Failed to process patches @ {tag}: {e}. Defaulting to trigger all.")
         active_list.extend(repo_apps.keys())
         # Also clean up on failure
-        for f in glob.glob('*.mpp') + glob.glob('*.rvp') + glob.glob('*.jar'):
-            try:
-                os.remove(f)
-            except:
-                pass
+        try:
+            cleanup_bundle_assets()
+        except OSError:
+            pass
         print("::endgroup::")
 
 
@@ -388,7 +569,7 @@ def run():
 
         repo_clis = cli_sources.get(repo_lower, set())
 
-        is_revanced_or_morphe = ci_bundle_diffable(repo_clis)
+        is_diffable = ci_bundle_diffable(repo_clis)
 
         if repo_lower not in hashes:
             hashes[repo_lower] = {}
@@ -397,11 +578,11 @@ def run():
 
         if 'stable' in channels:
             evaluate_repo_channel(repo_lower, repo, channels['stable'], 'stable', new_info,
-                                  hashes, active_stable, apps_stable, apps_beta, is_revanced_or_morphe)
+                                  hashes, active_stable, apps_stable, apps_beta, is_diffable, repo_clis)
 
         if 'beta' in channels:
             evaluate_repo_channel(repo_lower, repo, channels['beta'], 'beta', new_info,
-                                  hashes, active_beta, apps_stable, apps_beta, is_revanced_or_morphe)
+                                  hashes, active_beta, apps_stable, apps_beta, is_diffable, repo_clis)
 
     jsonfmt.write(hash_file, hashes, sort_keys=True)
 

@@ -59,18 +59,46 @@ def needs_bks(cli_source: str) -> bool:
 
 
 def ci_bundle_diffable(cli_sources) -> bool:
-    """Preserves ci_check_app_patches.py's existing rule verbatim: a repo with
-    no known cli is treated diffable; otherwise any cli-source containing
-    'revanced' or 'morphe'. Note this is DELIBERATELY broader than classify():
-    CI 'diffable' gates bundle-hash checking, the engine flag gates runtime
-    behavior; do not "unify" them without deciding the semantics.
+    """Whether ci_check_app_patches.py can attribute bundle changes to apps.
 
-    Reseam is deliberately NOT diffable: process_zip() keys on ReVanced/Morphe
-    bundle layout, so a .reseam bundle would hash as "shared" for every app.
-    The conservative path triggers all apps of that source instead."""
+    A repo with no known cli is treated diffable; otherwise any cli-source
+    containing 'revanced', 'morphe', or 'reseam'. Note this is DELIBERATELY
+    broader than classify(): CI 'diffable' gates bundle-hash checking, the
+    engine flag gates runtime behavior; do not "unify" them without deciding
+    the semantics.
+
+    Reseam is diffable through its signed manifest: patches carry fingerprints
+    per build module, and process_reseam_zip() maps those to apps by walking
+    each app's compatible patches and their dependencies. That is the same
+    per-app diff the bundle itself uses for updates, not the ReVanced/Morphe
+    directory layout the old process_zip() expects."""
     if not cli_sources:
         return True
+    kinds = {classify(c) for c in cli_sources}
+    # A mixed Reseam/non-Reseam source has no single asset format or hasher.
+    # Fall back to triggering all rather than selecting whichever archive sorts
+    # first and silently comparing the wrong tool's bundle.
+    if "reseam" in kinds:
+        return kinds == {"reseam"}
+    # Keep the old broad substring rule intact for ReVanced/Morphe sources.
     return any("revanced" in c or "morphe" in c for c in cli_sources)
+
+
+def bundle_globs_for_cli_sources(cli_sources):
+    """Asset globs to download for a source, derived from the same registry.
+
+    A Reseam source ships a single .reseam bundle. Mixed Reseam/non-Reseam
+    sources are not diffable, but retain the Reseam glob so the fallback path
+    cannot accidentally download and parse a plain jar if called directly.
+    Unknown sources keep the historical *.mpp/*.rvp/*.jar set.
+    """
+    kinds = {classify(c) for c in (cli_sources or [])}
+    if "reseam" in kinds:
+        return list(BUNDLE_GLOBS["reseam"])
+    globs = []
+    for kind in sorted(kinds):
+        globs.extend(BUNDLE_GLOBS.get(kind, BUNDLE_GLOBS["generic"]))
+    return sorted(set(globs)) or list(BUNDLE_GLOBS["generic"])
 
 
 def config_needs_bks(config_path: str) -> bool:

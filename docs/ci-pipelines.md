@@ -52,13 +52,17 @@ step's output is the next step's input:
 
 Some design rules worth preserving:
 
-- **Reseam sources are deliberately not bundle-diffable.**
-  `patchers.py:ci_bundle_diffable` only certifies `revanced`/`morphe`, and
-  `ci_check_app_patches.py:process_zip` keys on that bundle layout. A Reseam
-  `.reseam` bundle would hash as "shared" for every app and silently suppress
-  real rebuilds, so a patch release takes the conservative path and triggers
-  **all** apps of that source. Reseam itself uses the GitHub mirror; a Forgejo
-  URL host is supported separately.
+- **Reseam sources are bundle-diffable through their bundle manifest.**
+  `patchers.py:ci_bundle_diffable` certifies `revanced`, `morphe`, and `reseam`;
+  `ci_check_app_patches.py` sends a `.reseam` asset to `process_reseam_zip`
+  while other bundles keep the ReVanced/Morphe directory walk. The Reseam
+  manifest records a fingerprint per patch/module; for each configured app the
+  hasher walks that app's compatible patches and their local dependencies and
+  hashes the resulting records. Universal patches are conservatively included
+  for every app because config can opt them in; package-specific patches for
+  packages absent from the config are ignored. This is the same per-app update
+  model the bundle advertises, not a guess at its jar layout. Reseam itself
+  uses the GitHub mirror; a Forgejo URL host is supported separately.
 - **`changed_sources.json` is written once**, by the sync step
   (`derive_source_changes.py`). Config generation, the patch-relevance scan and
   the trigger flags all project from that one record, so three steps can never
