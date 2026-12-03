@@ -1,45 +1,4 @@
 {
-  "stable": {
-    "YouTubeMusic-anddea": {
-      "reason": "config",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "e940fcc348789a42782c4a211db0b2ed30ee3b94"
-    },
-    "YouTubeMusic-Reseam": {
-      "reason": "new",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "e13e386aade798dad5bfb30edc23cdcdf12d917b"
-    },
-    "YouTube-anddea": {
-      "reason": "config",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "2bf5f31243569df5e073a4c7eaee6b807ad575db"
-    },
-    "YouTube-Reseam": {
-      "reason": "new",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "f88144a4c02abfa4bdc7f9e0c7707d84ce928c2f"
-    }
-  },
+  "stable": {},
   "beta": {}
 }

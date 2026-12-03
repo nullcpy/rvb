@@ -3084,7 +3084,6 @@
         "brand": "anddea",
         "app-name": "YouTube Music",
         "pkg-name": "com.google.android.apps.youtube.music",
-        "patcher-args": "-e 'Dark theme' -OdarkThemeBackgroundColor=@android:color/black",
         "arch": "both",
         "build-mode": "both"
       }
@@ -3134,7 +3133,6 @@
         "brand": "anddea",
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
-        "patcher-args": "-e 'Theme' -OdarkThemeBackgroundColor=@android:color/black",
         "arch": "both",
         "build-mode": "both"
       }
@@ -4060,6 +4058,36 @@
         "pkg-name": "com.Relmtech.Remote",
         "arch": "all",
         "build-mode": "apk"
+      }
+    },
+    "YouTubeMusic-Reseam": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Reseam/patches",
+        "cli-source": "Reseam/reseam",
+        "brand": "Reseam",
+        "app-name": "YouTube Music",
+        "pkg-name": "com.google.android.apps.youtube.music",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "YouTube-Reseam": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Reseam/patches",
+        "cli-source": "Reseam/reseam",
+        "brand": "Reseam",
+        "app-name": "YouTube",
+        "pkg-name": "com.google.android.youtube",
+        "arch": "both",
+        "build-mode": "both"
       }
     }
   },
