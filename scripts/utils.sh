@@ -53,6 +53,9 @@ RVB_KEYSTORE_RESEAM_PASS="${RVB_KEYSTORE_RESEAM_PASS-}"
 RVB_KEYSTORE_RESEAM_ALIAS="${RVB_KEYSTORE_RESEAM_ALIAS-}"
 RVB_KEYSTORE_PASS="${RVB_KEYSTORE_PASS-}"
 RVB_KEY_ALIAS="${RVB_KEY_ALIAS-}"
+# Reseam patch id → display name map, populated by patch_apk's reseam-cli branch
+# so write_build_info can publish human-readable names instead of bundle ids.
+__RESEAM_PATCH_NAMES_JSON=""
 
 # Refuse before the first download instead of after patching: every build path
 # signs (the CLI --keystore flags, apksigner on merged bundles, -k for the xposed
@@ -4814,6 +4817,9 @@ patch_apk() {
 			patch_output="${patched_apk%.apk}.apks"
 		fi
 		reseam_json=$(_reseam_bundle_json "$cli_jar" "$patches_jar") || return 1
+		# id → display name map for the applied-patches catalog; consumed by
+		# write_build_info so the website shows names instead of bundle ids.
+		__RESEAM_PATCH_NAMES_JSON=$(jq -r '.patches[] | select(.id != null) | "\(.id)\t\(.name // .id)"' <<<"$reseam_json" | jq -R -s 'split("\n") | map(select(length>0) | split("\t")) | map({(.[0]): .[1]}) | add // {}' 2>/dev/null) || __RESEAM_PATCH_NAMES_JSON=""
 		reseam_trust=$(_reseam_trust_args "$reseam_json") || return 1
 		# Use the engine's already-assembled per-bundle selection, not the raw
 		# config keys: module mode injects -d entries there to turn off microG /
@@ -5212,6 +5218,12 @@ write_build_info() {
 		applied_json=$(printf '%s\n' "$PATCH_OUTPUT" | grep -oP '(?<=INFO: ")[^"\n]+(?=" succeeded)|(?<=INFO: Applied: ).*|(?<=I: Patch \x27)[^\x27]+(?=\x27 loaded)|(?<=patch applied patch=)[^\s]+' | jq -R -s -c 'split("\n") | map(select(length > 0))' 2>/dev/null || true)
 	fi
 	[[ "$applied_json" != \[* ]] && applied_json='[]'
+
+	# Reseam reports patches by bundle id; translate to human-readable names
+	# from the bundle JSON so the website catalog displays them properly.
+	if [ "${PATCHER_KIND:-}" = reseam ] && [ -n "${__RESEAM_PATCH_NAMES_JSON:-}" ] && [ "$__RESEAM_PATCH_NAMES_JSON" != "null" ] && [ "$applied_json" != "[]" ]; then
+		applied_json=$(printf '%s\n' "$applied_json" | jq --argjson m "$__RESEAM_PATCH_NAMES_JSON" '[.[] | . as $id | ($m[$id] // $m[(split("/")[-1])] // .)]')
+	fi
 
 	# A name the config explicitly asked for that the run did not report applying means
 	# the catalog would advertise a patch that is not in the APK: usually the author

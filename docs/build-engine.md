@@ -600,7 +600,11 @@ compatibility gate keep one set of rules. `PatchSpec` is flattened in the JSON �
 names and versions. Version codes there carry no ABI mapping, so **no**
 `versionCodes` annotation is invented and `version-code = auto` resolves empty.
 Applied patches are scraped from `patch applied patch=<ref>`; skipped and failed
-lines are not. `patch_apk` invokes the binary as
+lines are not. The `<ref>` is the bundle id (e.g. `app.reseam.patches.…`); for
+Reseam these are translated to the patch's human-readable display name from the
+bundle listing (the `.name` field in `bundle list --json`) before being written
+to the manifest, so the website shows meaningful names like "Allow screenshots"
+instead of opaque ids. `patch_apk` invokes the binary as
 `reseam patch <stock> --bundle … --trust … --enable/--disable/--preset … --abi … --output … --keystore …`;
 `--mount` comes from the same `PATCHER_MOUNT_ARG` flag as other tools, and the
 PKCS#12 password is supplied through `RESEAM_KEYSTORE_PASSWORD` rather than the
