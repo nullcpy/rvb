@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-02T21:34:34Z"
+    "publishedAt": "2026-12-03T04:27:08Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -23469,10 +23469,10 @@
       "subVariant": null,
       "packageName": "com.rubenmayayo.reddit",
       "patchSources": [
-        "wchill/patches-2.6.0.mpp"
+        "wchill/patches-2.6.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/wchill/patcheddit/releases/tag/v2.6.0"
+        "https://github.com/wchill/patcheddit/releases/tag/v2.6.1"
       ],
       "appliedPatches": [
         "Add Boost Search bottom navigation",
@@ -23520,8 +23520,8 @@
         "Use Reddit for image uploads",
         "Fix broken markdown links"
       ],
-      "originBuild": "260662",
-      "publishedAt": "2026-12-02T12:00:37Z"
+      "originBuild": "260665",
+      "publishedAt": "2026-12-03T04:26:55Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
