@@ -6,7 +6,7 @@ scripts and the build.yml BKS check can't drift from the engine's registry.
 The tables must stay in sync with patchers.sh (same case rules); the engine
 reads that file, CI reads this one. Divergence here = the bug class P1 removes.
 
-Kinds: revanced | morphe | xposed | instafel | generic  (see patchers.sh).
+Kinds: revanced | morphe | reseam | xposed | instafel | generic  (see patchers.sh).
 
 CLI:
     patchers.py kind <cli-source>            # print kind
@@ -22,6 +22,7 @@ _SUBSTR_KINDS = [
     # (lowercase substring patterns -> kind); first match wins, same order as shell case
     (("npatch", "lspatch"), "xposed"),
     (("instafel",), "instafel"),
+    (("reseam",), "reseam"),
     (("morphe-desktop",), "morphe"),
     (("revanced-cli",), "revanced"),
 ]
@@ -31,6 +32,7 @@ BUNDLE_GLOBS = {
     "instafel": ["*.mpp", "*.rvp", "*.jar"],   # instafel core ships as *.jar
     "morphe": ["*.mpp", "*.rvp", "*.jar"],
     "revanced": ["*.mpp", "*.rvp", "*.jar"],
+    "reseam": ["*.reseam"],
     "generic": ["*.mpp", "*.rvp", "*.jar"],
 }
 
@@ -61,7 +63,11 @@ def ci_bundle_diffable(cli_sources) -> bool:
     no known cli is treated diffable; otherwise any cli-source containing
     'revanced' or 'morphe'. Note this is DELIBERATELY broader than classify():
     CI 'diffable' gates bundle-hash checking, the engine flag gates runtime
-    behavior; do not "unify" them without deciding the semantics."""
+    behavior; do not "unify" them without deciding the semantics.
+
+    Reseam is deliberately NOT diffable: process_zip() keys on ReVanced/Morphe
+    bundle layout, so a .reseam bundle would hash as "shared" for every app.
+    The conservative path triggers all apps of that source instead."""
     if not cli_sources:
         return True
     return any("revanced" in c or "morphe" in c for c in cli_sources)

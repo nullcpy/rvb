@@ -587,11 +587,19 @@ output, so the identity reaches them as `-k <store> <pass> <alias> <pass>` (same
 argument order in both) and the flag names which of the two stores that tool can
 read. Adding a tool means editing the registry, not `build_rv`.
 
+`PATCHER_BINARY=true` marks a native CLI (currently Reseam only): `get_prebuilts`
+selects the Linux executable by its exact asset name rather than by a `.jar`/
+`.zip` filter, stores it under a versioned `cli-<tag>.bin` cache name, makes it
+executable, and `patch_apk` invokes it directly instead of through `java -jar`.
+The tool's `list-versions`/`list-patches` questions are answered by a
+`bundle list --json` adapter in `utils.sh`; see
+[docs/roadmap-reseam-forgejo.md](roadmap-reseam-forgejo.md) for the phased plan.
+
 ## Signing and identity
 
 | Env var | Default | Purpose |
 |---|---|---|
-| `RVB_KEYSTORE` / `RVB_KEYSTORE_P12` | none | the BKS store (ReVanced CLI, Morphe, NPatch) and the PKCS12 store (apksigner, LSPatch); `install_keystore.sh` writes both from `KEYSTORE_B64` / `KEYSTORE_P12_B64` and exports the two paths |
+| `RVB_KEYSTORE` / `RVB_KEYSTORE_P12` | none | the BKS store (ReVanced CLI, Morphe, NPatch) and the PKCS12 store (apksigner, LSPatch, Reseam); `install_keystore.sh` writes both from `KEYSTORE_B64` / `KEYSTORE_P12_B64` and exports the two paths |
 | `RVB_KEYSTORE_PASS` / `RVB_KEY_ALIAS` | none | one password, passed as both store and key password, and one alias present in both stores. Alphanumeric only: both are interpolated into `eval`'d CLI arguments, and `require_signing_identity` rejects anything else |
 | `RVB_MORPHE_PASSTHROUGH` | `true` | keep bundles whole for morphe instead of merging at download time |
 | `RVB_INSTAFEL_FALLBACK_COMMIT`, `RVB_INSTAFEL_DEFAULT_PATCHES` | see source | used when the InstaFel CLI manifest has no commit hash or a config omits `included-patches` |

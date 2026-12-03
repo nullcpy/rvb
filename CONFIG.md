@@ -363,6 +363,38 @@ patches-version = "stable"
 included-patches = "'unlock_developer_options' 'remove_snooze_warning' 'remove_ads' 'instafel'"
 ```
 
+## Reseam CLI
+
+`cli-source = "Reseam/reseam"` selects the Reseam patcher. It is a native binary
+(not a JAR), and `patches-source = "Reseam/patches"` supplies signed `.reseam`
+bundles. Use the GitHub mirror for both sources; the Forgejo releases carry no
+downloadable assets.
+
+```toml
+[YouTube-reseam]
+cli-source = "Reseam/reseam"
+cli-version = "stable"
+patches-source = "Reseam/patches"
+patches-version = "stable"
+version = "auto"
+arch = "both"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube/"
+```
+
+The bundle signer key is read from the bundle's own signed metadata; do **not**
+put a `--trust` key or a password into `patcher-args`. Existing patch-selection
+keys keep their meaning: `included-patches`/`exclusive-patches` become
+`--enable`, `excluded-patches` becomes `--disable`, and `patcher-args` is passed
+verbatim (so Reseam flags such as `--option` and `--ignore-versions` can be set
+there). `version = "exp"` is rejected: Reseam has no per-version experimental
+channel. Reseam bundles declare version names but no ABI-tagged version codes,
+so `version-code = auto` resolves empty — set a code explicitly if a download
+source needs one.
+
+Phase 1 patches plain `.apk` stocks. Passing `.apkm`/`.xapk`/`.apks` directly to
+Reseam and producing `.apks` output is tracked in
+[docs/roadmap-reseam-forgejo.md](docs/roadmap-reseam-forgejo.md).
+
 ## Morphe Bundle Passthrough
 
 When the tool is **morphe-desktop** (`cli-source = "MorpheApp/morphe-desktop"`,
@@ -416,7 +448,7 @@ Configurations are organized in `configs/patches/*.toml` (e.g. `morphe.toml`, `a
 You do **not** need separate files for stable and beta:
 - **Single-File Co-existence**: All variants and builds for a brand or patch source can reside in the same `.toml` file.
 - **Top-Level Inheritance**: Keys defined at the top of the file before the first `[...]` header (such as `patches-source`, `brand`, `variant`, and `patches-version`) act as file-level defaults. Apps automatically inherit them, keeping app blocks concise and DRY.
-- **Default CLI Engine**: `cli-source` defaults to `"MorpheApp/morphe-desktop"` globally and can be completely omitted unless using alternative tools like `7723mod/NPatch` or `instafel/p-rel`.
+- **Default CLI Engine**: `cli-source` defaults to `"MorpheApp/morphe-desktop"` globally and can be completely omitted unless using alternative tools like `7723mod/NPatch`, `instafel/p-rel` or `Reseam/reseam`.
 - **Dynamic Pool Routing**:
   - **Stable Only (Default)**: If neither the file-level header nor the app specifies `patches-version`, the app is automatically compiled into the **stable** build pool only.
   - **Both Pools**: Setting `patches-version = "both"` (at the top of the file or in an app block) compiles the app into **both** stable and beta pools.

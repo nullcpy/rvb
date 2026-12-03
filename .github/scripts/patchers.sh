@@ -8,8 +8,12 @@
 # flags instead. Adding a new patcher tool = add a case here + set its flags.
 #
 # Flags exported:
-#   PATCHER_KIND          revanced | morphe | xposed | instafel | generic
-#   PATCHER_FLOW          cli-patch | xposed-module | instafel-workflow
+#   PATCHER_KIND          revanced | morphe | reseam | xposed | instafel | generic
+#   PATCHER_FLOW          cli-patch | reseam-cli | xposed-module | instafel-workflow
+#   PATCHER_BINARY        true => the CLI is a native executable, not a JAR: do
+#                         not invoke it with `java -jar`, and pick the Linux
+#                         binary from a release whose assets have no version in
+#                         their filenames (get_prebuilts)
 #   PATCHER_BUNDLE_RE     jq regex matching the tool's patch-bundle assets
 #   PATCHER_LIST_BUNDLE_ARG  flag for list-versions/list-patches bundle args
 #                            ("--patches" morphe, "-p" revanced/generic, "" else)
@@ -50,7 +54,7 @@
 
 resolve_patcher() {
 	local src="${1,,}"
-	local kind flow bundle_re list_arg list_x list_b lv_sub lp_sub has_list any_ver needs_bks signing per_bundle_ed exp_unsup mount keystore_fmt dedup
+	local kind flow bundle_re list_arg list_x list_b lv_sub lp_sub has_list any_ver needs_bks signing per_bundle_ed exp_unsup mount keystore_fmt dedup binary=false
 
 	case "$src" in
 		*"npatch"*|*"lspatch"*)
@@ -79,6 +83,21 @@ resolve_patcher() {
 			has_list=false; any_ver=true; needs_bks=false; signing=false
 			keystore_fmt=""
 			per_bundle_ed=false; exp_unsup=false; mount=""; dedup=false ;;
+		*reseam*)
+			# Reseam ships a native Linux binary (no version in the asset name) and
+			# signed .reseam bundles. Its listing is `bundle list --json`, handled
+			# by the adapter in utils.sh; no list-versions/list-patches subcommands
+			# exist, so the registry exposes "has list" but no subcommand names.
+			# Codes in the bundle catalog carry no ABI mapping: do not synthesise
+			# versionCodes annotations the tool never declared.
+			kind=reseam; flow=reseam-cli; bundle_re="\\.reseam$"
+			list_arg=""; list_x=""; list_b=""; lv_sub=""; lp_sub=""
+			has_list=true; any_ver=false; needs_bks=false; signing=true
+			keystore_fmt=pkcs12
+			per_bundle_ed=false
+			# Reseam has no experimental-version channel; prereleases are bundle
+			# releases, not per-app versions. version=exp must fail loudly.
+			exp_unsup=true; mount="--mount"; dedup=false; binary=true ;;
 		*"morphe-desktop"*)
 			kind=morphe; flow=cli-patch; bundle_re="\\.(rvp|mpp|jar)$"
 			list_arg="--patches"; list_x="-x"; list_b=""; lv_sub="list-versions"; lp_sub="list-patches"
@@ -120,4 +139,5 @@ resolve_patcher() {
 	export PATCHER_EXP_VERSION_UNSUPPORTED="$exp_unsup"
 	export PATCHER_MOUNT_ARG="$mount"
 	export PATCHER_HASH_DEDUP_ELIGIBLE="$dedup"
+	export PATCHER_BINARY="$binary"
 }

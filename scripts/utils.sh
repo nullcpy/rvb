@@ -583,6 +583,17 @@ rv_release_dir() { # $1=host (github|gitlab) $2=owner/repo -> ${TEMP_DIR}/<host>
 	printf '%s/%s__%s-rv' "$TEMP_DIR" "${1,,}" "$slug"
 }
 
+# The exact release asset a native (non-JAR) CLI is published as. Substring or
+# "first asset" matching is unsafe here: Reseam ships a Windows binary beside
+# the Linux one, and neither name carries the release tag. Fail loudly in
+# get_prebuilts when this rule has no answer or the asset is absent.
+_native_cli_asset() {
+	case "${1:-}" in
+	reseam) echo "reseam-linux-x64" ;;
+	*) return 1 ;;
+	esac
+}
+
 # Canonical release channel of a version value, or empty when it is not a channel
 # keyword. "stable" and "beta" are the entire vocabulary - CONFIG.md documents
 # nothing else, and compile_patch_configs.py routes pools on the same two words.
@@ -698,44 +709,68 @@ _get_prebuilts() {
 	file=$(find "$dir" -name "*${fprefix}-${name_ver#v}.*" -type f 2>/dev/null | head -1)
 	if [ -z "$file" ]; then
 		matches=$(source_release_assets_json "$host" <<<"$release") || return 1
-		if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
-			local matches_new
-			matches_new=$(jq -e -r 'map(select(.name | test("\\.(jar|zip)$"; "i")))' <<<"$matches" 2>/dev/null) || true
-			if [ -n "$matches_new" ] && [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
-				matches=$matches_new
+		if [ "${PATCHER_BINARY:-false}" = true ]; then
+			# A native CLI release may carry a Windows binary beside the Linux
+			# one, and its asset names carry no version: pick by exact name and
+			# fail loudly. "Falling back to the first asset" could hand a Linux
+			# runner a .exe.
+			local wanted native_matches
+			wanted=$(_native_cli_asset "$PATCHER_KIND") || {
+				epr "No native CLI asset rule for patcher '$PATCHER_KIND'"
+				return 1
+			}
+			native_matches=$(jq -e -r --arg want "$wanted" 'map(select(.name == $want))' <<<"$matches") || native_matches='[]'
+			if [ "$(jq 'length' <<<"$native_matches")" -ne 1 ]; then
+				epr "Expected exactly one '$wanted' asset in '$src@$tag_name' (found $(jq 'length' <<<"$native_matches"))"
+				return 1
 			fi
-		fi
-		if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
-			local matches_new
-			matches_new=$(jq -e -r 'map(select(.name | contains("-dev") | not))' <<<"$matches")
-			if [ "$(jq 'length' <<<"$matches_new")" -eq 1 ]; then
-				matches=$matches_new
+			matches=$native_matches
+		else
+			if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
+				local matches_new
+				matches_new=$(jq -e -r 'map(select(.name | test("\\.(jar|zip)$"; "i")))' <<<"$matches" 2>/dev/null) || true
+				if [ -n "$matches_new" ] && [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
+					matches=$matches_new
+				fi
 			fi
-		fi
-		if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
-			local matches_new
-			matches_new=$(jq -e -r 'map(select(.name | contains("debug") | not))' <<<"$matches")
-			if [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
-				matches=$matches_new
+			if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
+				local matches_new
+				matches_new=$(jq -e -r 'map(select(.name | contains("-dev") | not))' <<<"$matches")
+				if [ "$(jq 'length' <<<"$matches_new")" -eq 1 ]; then
+					matches=$matches_new
+				fi
 			fi
-		fi
-		if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
-			local matches_new
-			matches_new=$(jq --arg ver "${name_ver#v}" -e -r 'map(select(.name | contains($ver)))' <<<"$matches")
-			if [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
-				matches=$matches_new
+			if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
+				local matches_new
+				matches_new=$(jq -e -r 'map(select(.name | contains("debug") | not))' <<<"$matches")
+				if [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
+					matches=$matches_new
+				fi
 			fi
-		fi
-		if [ "$(jq 'length' <<<"$matches")" -eq 0 ]; then
-			epr "No asset was found"
-			return 1
-		elif [ "$(jq 'length' <<<"$matches")" -ne 1 ]; then
-			wpr "More than 1 asset was found for this release. Falling back to the first one found..."
+			if [ "$(jq 'length' <<<"$matches")" -gt 1 ]; then
+				local matches_new
+				matches_new=$(jq --arg ver "${name_ver#v}" -e -r 'map(select(.name | contains($ver)))' <<<"$matches")
+				if [ "$(jq 'length' <<<"$matches_new")" -ge 1 ]; then
+					matches=$matches_new
+				fi
+			fi
+			if [ "$(jq 'length' <<<"$matches")" -eq 0 ]; then
+				epr "No asset was found"
+				return 1
+			elif [ "$(jq 'length' <<<"$matches")" -ne 1 ]; then
+				wpr "More than 1 asset was found for this release. Falling back to the first one found..."
+			fi
 		fi
 		asset=$(jq -r ".[0]" <<<"$matches")
 		url=$(source_release_asset_url "$host" <<<"$asset")
 		name=$(jq -r .name <<<"$asset")
-		file="${dir}/${name}"
+		if [ "${PATCHER_BINARY:-false}" = true ]; then
+			# Upstream names have no tag, so the cache needs a canonical name
+			# that still matches the "*cli-<version>.*" lookup above.
+			file="${dir}/cli-${name_ver#v}.bin"
+		else
+			file="${dir}/${name}"
+		fi
 		if [ "$prebuilts_header_printed" != true ]; then pr "Getting prebuilts (${first_patch_src%/*})" >&2; prebuilts_header_printed=true; fi
 		if [ "$host" = github ]; then
 			gh_dl "$file" "$url" >&2 || return 1
@@ -747,8 +782,18 @@ _get_prebuilts() {
 	else
 		grab_cl=false
 		name=$(basename "$file")
-		tag_name=$(cut -d'-' -f3- <<<"$name")
-		tag_name=v${tag_name%.*}
+		if [ "${PATCHER_BINARY:-false}" = true ]; then
+			# Canonical native name is cli-<tag>.bin. The asset's own name has
+			# no tag, so the version here is the one from the cache filename.
+			tag_name="v$(sed -nE 's/^cli-([^.]+)\..*/\1/p' <<<"$name")"
+			[ -n "${tag_name#v}" ] || { epr "Cached native CLI '$name' has no version; remove it and retry"; return 1; }
+		else
+			tag_name=$(cut -d'-' -f3- <<<"$name")
+			tag_name=v${tag_name%.*}
+		fi
+	fi
+	if [ "${PATCHER_BINARY:-false}" = true ]; then
+		chmod +x "$file" || { epr "Could not make native CLI '$file' executable"; return 1; }
 	fi
 
 	echo -n "$file "

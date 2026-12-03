@@ -106,7 +106,7 @@ but are separate changes so a regression can be attributed to one step.
 ## Completion checklist
 
 - [x] 0 — roadmap written
-- [ ] 1 — registry + prebuilt acquisition
+- [x] 1 — registry + prebuilt acquisition (stubbed negative control in `temp/reseam-tests/phase1/`)
 - [ ] 2 — metadata adapter
 - [ ] 3 — patch invocation
 - [ ] 4 — CI/docs consistency
