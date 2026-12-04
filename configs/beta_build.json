@@ -205,7 +205,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Truecaller-heval99": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
     "brand": "heval99",
@@ -282,20 +282,6 @@
     "apkpure-dlurl": "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music",
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
-  "YouTubeMusic-anddea": {
-    "enabled": false,
-    "pkg-name": "com.google.android.apps.youtube.music",
-    "app-name": "YouTube Music",
-    "patches-source": "anddea/revanced-patches",
-    "cli-source": "Reseam/reseam",
-    "brand": "anddea",
-    "build-mode": "both",
-    "patch-folder": "music",
-    "uptodown-dlurl": "https://youtube-music.en.uptodown.com/android",
-    "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube-music",
-    "apkpure-dlurl": "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music",
-    "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
-  },
   "YouTube-Morphe": {
     "enabled": false,
     "pkg-name": "com.google.android.youtube",
@@ -323,20 +309,6 @@
     "version": "exp",
     "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube",
     "uptodown-dlurl": "https://youtube.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/youtube-app/com.google.android.youtube",
-    "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
-  },
-  "YouTube-anddea": {
-    "enabled": false,
-    "pkg-name": "com.google.android.youtube",
-    "app-name": "YouTube",
-    "brand": "anddea",
-    "build-mode": "both",
-    "patch-folder": "youtube",
-    "patches-source": "anddea/revanced-patches",
-    "cli-source": "Reseam/reseam",
-    "uptodown-dlurl": "https://youtube.en.uptodown.com/android",
-    "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube",
     "apkpure-dlurl": "https://apkpure.com/youtube-app/com.google.android.youtube",
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   }
