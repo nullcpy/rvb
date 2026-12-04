@@ -1,4 +1,25 @@
 {
-  "stable": {},
+  "stable": {
+    "YouTubeMusic-lavinhoque33": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "0cbcf838d9e4d8172f0a19ddd3c36d53de83b150"
+    },
+    "YouTube-lavinhoque33": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "39088d53185d64a6414547475e1b100884d7d01c"
+    }
+  },
   "beta": {}
 }
