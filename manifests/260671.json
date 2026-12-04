@@ -2766,50 +2766,6 @@
       ],
       "originBuild": "260671",
       "publishedAt": "2026-12-04T08:40:00Z"
-    },
-    "youtube-music-anddea-v9.40.51-arm-v7a.apk": {
-      "name": "youtube-music-anddea",
-      "version": "9.40.51",
-      "appKey": "youtubemusic",
-      "appName": "YouTube Music",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "anddea",
-      "brandName": "anddea",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "anddea.youtube.music",
-      "patchSources": [
-        "anddea/rvx-patches.reseam"
-      ],
-      "changelogs": [
-        "https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.1"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260671",
-      "publishedAt": "2026-12-04T08:40:00Z"
-    },
-    "youtube-music-anddea-v9.40.51-arm64-v8a.apk": {
-      "name": "youtube-music-anddea",
-      "version": "9.40.51",
-      "appKey": "youtubemusic",
-      "appName": "YouTube Music",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "anddea",
-      "brandName": "anddea",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "anddea.youtube.music",
-      "patchSources": [
-        "anddea/rvx-patches.reseam"
-      ],
-      "changelogs": [
-        "https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.1"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260671",
-      "publishedAt": "2026-12-04T08:40:00Z"
     }
   }
 }
