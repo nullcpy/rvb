@@ -230,15 +230,16 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.truecaller": "39e3868e9e461d2e445f3bc3e3f1593b",
+      "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
       "shared": "e2ce18c964409cf0dc4f91bc4ef85543"
     },
     "stable": {
-      "com.myfitnesspal.android": "4432945134170ff51e36812c2ec5876b",
-      "com.sofascore.results": "efd6d18427dc1a01c26c321b5ef2d17c",
-      "com.truecaller": "bda011eeac7fdb93360ab8bf9c464422",
-      "eu.faircode.email": "fad09d986eda19de915a8413c2444f4a",
-      "shared": "7b517c65f3c59ee8f1ace3f39a90c2ba"
+      "com.brave.browser": "b1bae0f1079c7f05081ab23d0e09fa49",
+      "com.myfitnesspal.android": "24682bbbeffc42c80a4442fad19a919a",
+      "com.sofascore.results": "22df482ad73b4f72bc94729739b7e5ee",
+      "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
+      "eu.faircode.email": "ae7c696f465a811291f5784c8cf6a3db",
+      "shared": "e2ce18c964409cf0dc4f91bc4ef85543"
     }
   },
   "heyymichii/michii-patches": {
@@ -415,10 +416,10 @@
   "jordanwoodson/lurk-morphe-patches": {
     "beta": {},
     "stable": {
-      "com.kick.mobile": "a47dc08edac713dd79131d98cb3da9d5",
-      "com.rumble.battles": "9682effc62ee474aa2dba354bdd5b9fb",
-      "shared": "bd268568addccfd6c18be9be0f34edab",
-      "tv.twitch.android.app": "4cb0feb8335bdaeb874c8cf2e426fcef"
+      "com.kick.mobile": "c65f2e114e38012b25b035e6e3394e91",
+      "com.rumble.battles": "d1e2d41f460e80e3c8a378d6fcd8c36c",
+      "shared": "607beab51fd69f0bda3d395ac13217e2",
+      "tv.twitch.android.app": "22a9a4b9ad93c760561af4fdec9c51a1"
     }
   },
   "kinoosaki/kinos-patches": {
@@ -463,6 +464,14 @@
       "shared": "aa4b2362020db8b0ef072932d948552e"
     }
   },
+  "lavinhoque33/revanced-patches": {
+    "beta": {},
+    "stable": {
+      "com.google.android.apps.youtube.music": "e60ca5c5ab207e11dfa058da80a52726",
+      "com.google.android.youtube": "a1de73fae629873a55827440e6563d99",
+      "shared": "d4fa9631b26d8abdd66f7b652adc475d"
+    }
+  },
   "liongalahad/nuviotv-morphe-patches": {
     "beta": {
       "com.nuvio.tv": "cf66265ab9e6a5258719de67781fb427",
@@ -492,10 +501,10 @@
       "shared": "62c3208c5c00e15c74714d1564e62458"
     },
     "stable": {
-      "com.google.android.apps.youtube.music": "c4de07e4543ea677ccf7c3ea889c9b61",
-      "com.google.android.youtube": "186f73957110d9ee6d7717524ab890f6",
-      "com.reddit.frontpage": "37481eb47f3cdf26e3e41d00aa0605f1",
-      "shared": "68538fa20773c87b6443d10f3b68cbdb"
+      "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
+      "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
+      "com.reddit.frontpage": "ce8e35e28c03a10217c793cb74bf91a3",
+      "shared": "62c3208c5c00e15c74714d1564e62458"
     }
   },
   "murilosimao/swiftkey-patch": {
