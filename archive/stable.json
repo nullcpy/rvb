@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-03T18:40:41Z"
+    "publishedAt": "2026-12-04T12:51:59Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -10001,16 +10001,16 @@
       "subVariant": null,
       "packageName": "dev.vodik7.atvtools",
       "patchSources": [
-        "hxreborn/patches-1.93.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.93.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "Unlock premium"
       ],
-      "originBuild": "260650",
-      "publishedAt": "2026-11-30T16:54:11Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "atvtools-hxreborn-v1.3.2-arm64-v8a.apk": {
       "name": "atvtools-hxreborn",
@@ -10025,16 +10025,16 @@
       "subVariant": null,
       "packageName": "dev.vodik7.atvtools",
       "patchSources": [
-        "hxreborn/patches-1.93.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.93.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "Unlock premium"
       ],
-      "originBuild": "260650",
-      "publishedAt": "2026-11-30T16:54:11Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "tiktok-hushfeed-v47.1.3-all.apk": {
       "name": "tiktok-hushfeed",
@@ -12083,18 +12083,18 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "showly-hxreborn-v3.72.0-arm-v7a.apk": {
       "name": "showly-hxreborn",
@@ -12109,18 +12109,18 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "reddit-morphe-v2026.24.0-arm-v7a.apk": {
       "name": "reddit-morphe",
@@ -20380,10 +20380,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "Disable analytics",
@@ -20396,8 +20396,8 @@
         "Skip splash promotions",
         "Spoof signature"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "aliexpress-hxreborn-v8.180.1-arm-v7a.apk": {
       "name": "aliexpress-hxreborn",
@@ -20412,10 +20412,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "Disable analytics",
@@ -20428,8 +20428,8 @@
         "Skip splash promotions",
         "Spoof signature"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "proton-mail-satanmerde-v7.11.12-arm-v7a.apk": {
       "name": "proton-mail-satanmerde",
@@ -27285,10 +27285,10 @@
       "subVariant": null,
       "packageName": "me.proton.android.lumo",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "Fix input spacing",
@@ -27297,8 +27297,8 @@
         "Store encryption key in TEE",
         "Unlock premium"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "proton-mail-hxreborn-v7.12.1-arm-v7a.apk": {
       "name": "proton-mail-hxreborn",
@@ -27501,72 +27501,6 @@
       ],
       "originBuild": "260581",
       "publishedAt": "2026-11-20T17:31:19Z"
-    },
-    "whatsapp-mightymich-v2.26.45.93-arm-v7a.apk": {
-      "name": "whatsapp-mightymich",
-      "version": "2.26.45.93",
-      "appKey": "whatsapp",
-      "appName": "WhatsApp",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "mightymich",
-      "brandName": "MightyMich",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.whatsapp",
-      "patchSources": [
-        "mich111discord/patches-1.17.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/mich111discord/MightyMichs-Patches/releases/tag/v1.17.0"
-      ],
-      "appliedPatches": [
-        "Enable local backup (gates)",
-        "Enable local backup (manifest)",
-        "Keep deleted messages",
-        "MicroG compatibility",
-        "Mods settings entry",
-        "Mods settings resources",
-        "Read receipts",
-        "Remove Meta AI",
-        "Usage data",
-        "View once media"
-      ],
-      "originBuild": "260575",
-      "publishedAt": "2026-11-19T17:23:47Z"
-    },
-    "whatsapp-mightymich-v2.26.45.93-arm64-v8a.apk": {
-      "name": "whatsapp-mightymich",
-      "version": "2.26.45.93",
-      "appKey": "whatsapp",
-      "appName": "WhatsApp",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "mightymich",
-      "brandName": "MightyMich",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.whatsapp",
-      "patchSources": [
-        "mich111discord/patches-1.17.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/mich111discord/MightyMichs-Patches/releases/tag/v1.17.0"
-      ],
-      "appliedPatches": [
-        "Enable local backup (gates)",
-        "Enable local backup (manifest)",
-        "Keep deleted messages",
-        "MicroG compatibility",
-        "Mods settings entry",
-        "Mods settings resources",
-        "Read receipts",
-        "Remove Meta AI",
-        "Usage data",
-        "View once media"
-      ],
-      "originBuild": "260575",
-      "publishedAt": "2026-11-19T17:23:47Z"
     },
     "zalo-zeldrisho-clone-v26.11.01-all.apk": {
       "name": "zalo-zeldrisho-clone",
@@ -32381,10 +32315,10 @@
       "subVariant": null,
       "packageName": "org.readera",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "Accent color",
@@ -32415,8 +32349,8 @@
         "Speech pitch slider",
         "Speech rate slider"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "tasker-kinoosaki-v6.7.8-all.apk": {
       "name": "tasker-kinoosaki",
@@ -33002,10 +32936,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -33021,8 +32955,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "proton-mail-hxreborn-v7.12.11-arm64-v8a.apk": {
       "name": "proton-mail-hxreborn",
@@ -33037,10 +32971,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -33056,8 +32990,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
       "name": "proton-pass-hxreborn",
@@ -33072,10 +33006,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -33089,8 +33023,8 @@
         "Remove free accounts limit",
         "Floating navigation bar"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
       "name": "proton-pass-hxreborn",
@@ -33105,10 +33039,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -33122,8 +33056,8 @@
         "Remove free accounts limit",
         "Floating navigation bar"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "ilovepdf-hxreborn-v4.3.0-all.apk": {
       "name": "ilovepdf-hxreborn",
@@ -33163,10 +33097,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -33184,8 +33118,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -33200,10 +33134,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -33221,8 +33155,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "tiktok-hushfeed-v48.0.4-arm64-v8a.apk": {
       "name": "tiktok-hushfeed",
@@ -34914,10 +34848,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.96.0.mpp"
+        "hxreborn/patches-1.97.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -34934,8 +34868,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260666",
-      "publishedAt": "2026-12-03T10:26:53Z"
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     },
     "trakt-tv-hyzor-v3.31.0-arm-v7a.apk": {
       "name": "trakt-tv-hyzor",
@@ -35524,6 +35458,914 @@
       ],
       "originBuild": "260669",
       "publishedAt": "2026-12-03T18:40:05Z"
+    },
+    "terabox-hxreborn-v4.30.0-arm64-v8a.apk": {
+      "name": "terabox-hxreborn",
+      "version": "4.30.0",
+      "appKey": "terabox",
+      "appName": "TeraBox",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.dubox.drive",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "Download generated files",
+        "Fix transfers over VPN",
+        "Hide ads",
+        "Hide consent form",
+        "Hide home shortcuts",
+        "Hide promotions",
+        "Hide video recommendations",
+        "Remove recent panel",
+        "Show backup count",
+        "Sort by original date",
+        "Start page",
+        "Unlock Premium Plus",
+        "GmsCore support"
+      ],
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
+    },
+    "youtube-lavinhoque33-module-v21.39.525-arm64-v8a.zip": {
+      "name": "youtube-lavinhoque33",
+      "version": "21.39.525",
+      "appKey": "youtube",
+      "appName": "YouTube",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube",
+      "patchSources": [
+        "lavinhoque33/patches-1.59.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.59.0"
+      ],
+      "appliedPatches": [
+        "Ambient mode control",
+        "App refresh rate",
+        "Bypass URL redirects",
+        "Bypass image region restrictions",
+        "Captions",
+        "Change form factor",
+        "Change player flyout menu toggles",
+        "Change share sheet",
+        "Change start page",
+        "Channel search",
+        "Copy text",
+        "Custom DPI",
+        "Custom double tap length",
+        "DeArrow",
+        "Description components",
+        "Disable QUIC protocol",
+        "Disable auto feed refresh",
+        "Disable continue watching prompt",
+        "Disable forced auto captions",
+        "Disable haptic feedback",
+        "Disable layout updates",
+        "Disable playlist autoplay",
+        "Disable resuming Miniplayer on startup",
+        "Disable resuming Shorts on startup",
+        "Disable scrolling speed limit",
+        "Disable sign in to TV popup",
+        "Download post images",
+        "Enable gradient loading screen",
+        "Feed card layout",
+        "Feed video actions",
+        "Feed view count",
+        "Force animations",
+        "Force original audio",
+        "Force system font",
+        "Fullscreen components",
+        "Fullscreen video scale",
+        "Gemini",
+        "Ghost mode",
+        "Glass menus",
+        "Hide Shorts dimming",
+        "Hide action buttons",
+        "Hide ads",
+        "Hide comments components",
+        "Hide feed components",
+        "Hide feed flyout menu",
+        "Hide layout components",
+        "Hide player buttons",
+        "Hide player flyout menu",
+        "Hide status bar",
+        "Home feed channel names",
+        "Hook download actions",
+        "Media notification controls",
+        "Miniplayer",
+        "Navigation bar components",
+        "Open channel of live avatar",
+        "Open links externally",
+        "Override YouTube Music buttons",
+        "Patches update notice",
+        "Pause on audio interruptions",
+        "Picture-in-picture button",
+        "Playback buffer",
+        "Playback in feeds",
+        "Player components",
+        "Playlist improvements",
+        "PoToken provider",
+        "Preferred caption language",
+        "Remember livestream playback position",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore Cast Play/Queue",
+        "Restore original titles",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Save to Watch later",
+        "Search comments",
+        "Seekbar components",
+        "Set transcript cookies",
+        "Settings menu filter",
+        "Shorts components",
+        "Skip live Shorts",
+        "Skip silence",
+        "Snack bar components",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof video streams",
+        "Spoof watch history",
+        "Swipe controls",
+        "Theme",
+        "Toolbar components",
+        "Translate live chat",
+        "Ungroup notifications",
+        "Unlock queue",
+        "Video delay",
+        "Video playback",
+        "Voice Over Translation",
+        "Wide search bar",
+        "Visual preferences icons for YouTube",
+        "Translations for YouTube",
+        "Shorts icon style",
+        "Reload video",
+        "Player icon style",
+        "Overlay buttons",
+        "Enable debug logging",
+        "Custom branding for YouTube",
+        "Add to queue",
+        "Settings for YouTube"
+      ],
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
+    },
+    "youtube-lavinhoque33-v21.39.525-arm64-v8a.apk": {
+      "name": "youtube-lavinhoque33",
+      "version": "21.39.525",
+      "appKey": "youtube",
+      "appName": "YouTube",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube",
+      "patchSources": [
+        "lavinhoque33/patches-1.59.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.59.0"
+      ],
+      "appliedPatches": [
+        "Ambient mode control",
+        "App refresh rate",
+        "Bypass URL redirects",
+        "Bypass image region restrictions",
+        "Captions",
+        "Change form factor",
+        "Change player flyout menu toggles",
+        "Change share sheet",
+        "Change start page",
+        "Channel search",
+        "Copy text",
+        "Custom DPI",
+        "Custom double tap length",
+        "DeArrow",
+        "Description components",
+        "Disable QUIC protocol",
+        "Disable auto feed refresh",
+        "Disable continue watching prompt",
+        "Disable forced auto captions",
+        "Disable haptic feedback",
+        "Disable layout updates",
+        "Disable playlist autoplay",
+        "Disable resuming Miniplayer on startup",
+        "Disable resuming Shorts on startup",
+        "Disable scrolling speed limit",
+        "Disable sign in to TV popup",
+        "Download post images",
+        "Enable gradient loading screen",
+        "Feed card layout",
+        "Feed video actions",
+        "Feed view count",
+        "Force animations",
+        "Force original audio",
+        "Force system font",
+        "Fullscreen components",
+        "Fullscreen video scale",
+        "Gemini",
+        "Ghost mode",
+        "Glass menus",
+        "GmsCore support",
+        "Hide Shorts dimming",
+        "Hide action buttons",
+        "Hide ads",
+        "Hide comments components",
+        "Hide feed components",
+        "Hide feed flyout menu",
+        "Hide layout components",
+        "Hide player buttons",
+        "Hide player flyout menu",
+        "Hide status bar",
+        "Home feed channel names",
+        "Hook download actions",
+        "Media notification controls",
+        "Miniplayer",
+        "Navigation bar components",
+        "Open channel of live avatar",
+        "Open links externally",
+        "Override YouTube Music buttons",
+        "Patches update notice",
+        "Pause on audio interruptions",
+        "Picture-in-picture button",
+        "Playback buffer",
+        "Playback in feeds",
+        "Player components",
+        "Playlist improvements",
+        "PoToken provider",
+        "Preferred caption language",
+        "Remember livestream playback position",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore Cast Play/Queue",
+        "Restore original titles",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Save to Watch later",
+        "Search comments",
+        "Seekbar components",
+        "Set transcript cookies",
+        "Settings menu filter",
+        "Shorts components",
+        "Skip live Shorts",
+        "Skip silence",
+        "Snack bar components",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof video streams",
+        "Spoof watch history",
+        "Swipe controls",
+        "Theme",
+        "Toolbar components",
+        "Translate live chat",
+        "Ungroup notifications",
+        "Unlock queue",
+        "Video delay",
+        "Video playback",
+        "Voice Over Translation",
+        "Wide search bar",
+        "Visual preferences icons for YouTube",
+        "Translations for YouTube",
+        "Shorts icon style",
+        "Reload video",
+        "Player icon style",
+        "Overlay buttons",
+        "Enable debug logging",
+        "Custom branding for YouTube",
+        "Add to queue",
+        "Settings for YouTube"
+      ],
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
+    },
+    "youtube-lavinhoque33-v21.39.525-arm-v7a.apk": {
+      "name": "youtube-lavinhoque33",
+      "version": "21.39.525",
+      "appKey": "youtube",
+      "appName": "YouTube",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube",
+      "patchSources": [
+        "lavinhoque33/patches-1.59.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.59.0"
+      ],
+      "appliedPatches": [
+        "Ambient mode control",
+        "App refresh rate",
+        "Bypass URL redirects",
+        "Bypass image region restrictions",
+        "Captions",
+        "Change form factor",
+        "Change player flyout menu toggles",
+        "Change share sheet",
+        "Change start page",
+        "Channel search",
+        "Copy text",
+        "Custom DPI",
+        "Custom double tap length",
+        "DeArrow",
+        "Description components",
+        "Disable QUIC protocol",
+        "Disable auto feed refresh",
+        "Disable continue watching prompt",
+        "Disable forced auto captions",
+        "Disable haptic feedback",
+        "Disable layout updates",
+        "Disable playlist autoplay",
+        "Disable resuming Miniplayer on startup",
+        "Disable resuming Shorts on startup",
+        "Disable scrolling speed limit",
+        "Disable sign in to TV popup",
+        "Download post images",
+        "Enable gradient loading screen",
+        "Feed card layout",
+        "Feed video actions",
+        "Feed view count",
+        "Force animations",
+        "Force original audio",
+        "Force system font",
+        "Fullscreen components",
+        "Fullscreen video scale",
+        "Gemini",
+        "Ghost mode",
+        "Glass menus",
+        "GmsCore support",
+        "Hide Shorts dimming",
+        "Hide action buttons",
+        "Hide ads",
+        "Hide comments components",
+        "Hide feed components",
+        "Hide feed flyout menu",
+        "Hide layout components",
+        "Hide player buttons",
+        "Hide player flyout menu",
+        "Hide status bar",
+        "Home feed channel names",
+        "Hook download actions",
+        "Media notification controls",
+        "Miniplayer",
+        "Navigation bar components",
+        "Open channel of live avatar",
+        "Open links externally",
+        "Override YouTube Music buttons",
+        "Patches update notice",
+        "Pause on audio interruptions",
+        "Picture-in-picture button",
+        "Playback buffer",
+        "Playback in feeds",
+        "Player components",
+        "Playlist improvements",
+        "PoToken provider",
+        "Preferred caption language",
+        "Remember livestream playback position",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore Cast Play/Queue",
+        "Restore original titles",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Save to Watch later",
+        "Search comments",
+        "Seekbar components",
+        "Set transcript cookies",
+        "Settings menu filter",
+        "Shorts components",
+        "Skip live Shorts",
+        "Skip silence",
+        "Snack bar components",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof video streams",
+        "Spoof watch history",
+        "Swipe controls",
+        "Theme",
+        "Toolbar components",
+        "Translate live chat",
+        "Ungroup notifications",
+        "Unlock queue",
+        "Video delay",
+        "Video playback",
+        "Voice Over Translation",
+        "Wide search bar",
+        "Visual preferences icons for YouTube",
+        "Translations for YouTube",
+        "Shorts icon style",
+        "Reload video",
+        "Player icon style",
+        "Overlay buttons",
+        "Enable debug logging",
+        "Custom branding for YouTube",
+        "Add to queue",
+        "Settings for YouTube"
+      ],
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
+    },
+    "youtube-lavinhoque33-module-v21.39.525-arm-v7a.zip": {
+      "name": "youtube-lavinhoque33",
+      "version": "21.39.525",
+      "appKey": "youtube",
+      "appName": "YouTube",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube",
+      "patchSources": [
+        "lavinhoque33/patches-1.59.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.59.0"
+      ],
+      "appliedPatches": [
+        "Ambient mode control",
+        "App refresh rate",
+        "Bypass URL redirects",
+        "Bypass image region restrictions",
+        "Captions",
+        "Change form factor",
+        "Change player flyout menu toggles",
+        "Change share sheet",
+        "Change start page",
+        "Channel search",
+        "Copy text",
+        "Custom DPI",
+        "Custom double tap length",
+        "DeArrow",
+        "Description components",
+        "Disable QUIC protocol",
+        "Disable auto feed refresh",
+        "Disable continue watching prompt",
+        "Disable forced auto captions",
+        "Disable haptic feedback",
+        "Disable layout updates",
+        "Disable playlist autoplay",
+        "Disable resuming Miniplayer on startup",
+        "Disable resuming Shorts on startup",
+        "Disable scrolling speed limit",
+        "Disable sign in to TV popup",
+        "Download post images",
+        "Enable gradient loading screen",
+        "Feed card layout",
+        "Feed video actions",
+        "Feed view count",
+        "Force animations",
+        "Force original audio",
+        "Force system font",
+        "Fullscreen components",
+        "Fullscreen video scale",
+        "Gemini",
+        "Ghost mode",
+        "Glass menus",
+        "Hide Shorts dimming",
+        "Hide action buttons",
+        "Hide ads",
+        "Hide comments components",
+        "Hide feed components",
+        "Hide feed flyout menu",
+        "Hide layout components",
+        "Hide player buttons",
+        "Hide player flyout menu",
+        "Hide status bar",
+        "Home feed channel names",
+        "Hook download actions",
+        "Media notification controls",
+        "Miniplayer",
+        "Navigation bar components",
+        "Open channel of live avatar",
+        "Open links externally",
+        "Override YouTube Music buttons",
+        "Patches update notice",
+        "Pause on audio interruptions",
+        "Picture-in-picture button",
+        "Playback buffer",
+        "Playback in feeds",
+        "Player components",
+        "Playlist improvements",
+        "PoToken provider",
+        "Preferred caption language",
+        "Remember livestream playback position",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore Cast Play/Queue",
+        "Restore original titles",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Save to Watch later",
+        "Search comments",
+        "Seekbar components",
+        "Set transcript cookies",
+        "Settings menu filter",
+        "Shorts components",
+        "Skip live Shorts",
+        "Skip silence",
+        "Snack bar components",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof video streams",
+        "Spoof watch history",
+        "Swipe controls",
+        "Theme",
+        "Toolbar components",
+        "Translate live chat",
+        "Ungroup notifications",
+        "Unlock queue",
+        "Video delay",
+        "Video playback",
+        "Voice Over Translation",
+        "Wide search bar",
+        "Visual preferences icons for YouTube",
+        "Translations for YouTube",
+        "Shorts icon style",
+        "Reload video",
+        "Player icon style",
+        "Overlay buttons",
+        "Enable debug logging",
+        "Custom branding for YouTube",
+        "Add to queue",
+        "Settings for YouTube"
+      ],
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
+    },
+    "youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip": {
+      "name": "youtube-music-lavinhoque33",
+      "version": "9.40.51",
+      "appKey": "youtubemusic",
+      "appName": "YouTube Music",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube.music",
+      "patchSources": [
+        "lavinhoque33/patches-1.59.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.59.0"
+      ],
+      "appliedPatches": [
+        "Add to queue in tap order",
+        "Android Auto",
+        "App refresh rate",
+        "A–B repeat",
+        "Bitrate default value",
+        "Bypass image region restrictions",
+        "Certificate spoof",
+        "Change share sheet",
+        "Change start page",
+        "Disable Cairo splash animation",
+        "Disable QUIC protocol",
+        "Disable audio ducking",
+        "Disable dislike redirection",
+        "Disable forced auto captions",
+        "Discord Rich Presence",
+        "Enable audio/video switch",
+        "Enable debug logging",
+        "Enable exclusive audio playback",
+        "Enable landscape mode",
+        "Fade in and fade out",
+        "Flyout menu components",
+        "Force original audio",
+        "Force portrait orientation",
+        "Glass menus",
+        "Glass player and navigation bar",
+        "Hide account components",
+        "Hide action bar components",
+        "Hide ads",
+        "Hide layout components",
+        "Hide overlay filter",
+        "Hide player overlay filter",
+        "Jam queue sharing",
+        "Media notification controls",
+        "Navigation bar components",
+        "Patches update notice",
+        "Play albums songs",
+        "Player components",
+        "Playlist track tap action",
+        "PoToken provider",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore old style library shelf",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Scrobbling",
+        "Settings menu filter",
+        "Settings shortcut",
+        "Skip silence",
+        "Smart Shuffle",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof app version for lyrics",
+        "Spoof video streams",
+        "Third-party lyrics",
+        "Track crossfade",
+        "Video playback",
+        "Visual preferences icons for YouTube Music",
+        "Watch history",
+        "Translations for YouTube Music",
+        "Theme",
+        "Downloads",
+        "Custom branding for YouTube Music",
+        "Settings for YouTube Music"
+      ],
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
+    },
+    "youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip": {
+      "name": "youtube-music-lavinhoque33",
+      "version": "9.40.51",
+      "appKey": "youtubemusic",
+      "appName": "YouTube Music",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube.music",
+      "patchSources": [
+        "lavinhoque33/patches-1.59.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.59.0"
+      ],
+      "appliedPatches": [
+        "Add to queue in tap order",
+        "Android Auto",
+        "App refresh rate",
+        "A–B repeat",
+        "Bitrate default value",
+        "Bypass image region restrictions",
+        "Certificate spoof",
+        "Change share sheet",
+        "Change start page",
+        "Disable Cairo splash animation",
+        "Disable QUIC protocol",
+        "Disable audio ducking",
+        "Disable dislike redirection",
+        "Disable forced auto captions",
+        "Discord Rich Presence",
+        "Enable audio/video switch",
+        "Enable debug logging",
+        "Enable exclusive audio playback",
+        "Enable landscape mode",
+        "Fade in and fade out",
+        "Flyout menu components",
+        "Force original audio",
+        "Force portrait orientation",
+        "Glass menus",
+        "Glass player and navigation bar",
+        "Hide account components",
+        "Hide action bar components",
+        "Hide ads",
+        "Hide layout components",
+        "Hide overlay filter",
+        "Hide player overlay filter",
+        "Jam queue sharing",
+        "Media notification controls",
+        "Navigation bar components",
+        "Patches update notice",
+        "Play albums songs",
+        "Player components",
+        "Playlist track tap action",
+        "PoToken provider",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore old style library shelf",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Scrobbling",
+        "Settings menu filter",
+        "Settings shortcut",
+        "Skip silence",
+        "Smart Shuffle",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof app version for lyrics",
+        "Spoof video streams",
+        "Third-party lyrics",
+        "Track crossfade",
+        "Video playback",
+        "Visual preferences icons for YouTube Music",
+        "Watch history",
+        "Translations for YouTube Music",
+        "Theme",
+        "Downloads",
+        "Custom branding for YouTube Music",
+        "Settings for YouTube Music"
+      ],
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
+    },
+    "youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk": {
+      "name": "youtube-music-lavinhoque33",
+      "version": "9.40.51",
+      "appKey": "youtubemusic",
+      "appName": "YouTube Music",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube.music",
+      "patchSources": [
+        "lavinhoque33/patches-1.59.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.59.0"
+      ],
+      "appliedPatches": [
+        "Add to queue in tap order",
+        "Android Auto",
+        "App refresh rate",
+        "A–B repeat",
+        "Bitrate default value",
+        "Bypass image region restrictions",
+        "Certificate spoof",
+        "Change share sheet",
+        "Change start page",
+        "Disable Cairo splash animation",
+        "Disable QUIC protocol",
+        "Disable audio ducking",
+        "Disable dislike redirection",
+        "Disable forced auto captions",
+        "Discord Rich Presence",
+        "Enable audio/video switch",
+        "Enable debug logging",
+        "Enable exclusive audio playback",
+        "Enable landscape mode",
+        "Fade in and fade out",
+        "Flyout menu components",
+        "Force original audio",
+        "Force portrait orientation",
+        "Glass menus",
+        "Glass player and navigation bar",
+        "GmsCore support",
+        "Hide account components",
+        "Hide action bar components",
+        "Hide ads",
+        "Hide layout components",
+        "Hide overlay filter",
+        "Hide player overlay filter",
+        "Jam queue sharing",
+        "Media notification controls",
+        "Navigation bar components",
+        "Patches update notice",
+        "Play albums songs",
+        "Player components",
+        "Playlist track tap action",
+        "PoToken provider",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore old style library shelf",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Scrobbling",
+        "Settings menu filter",
+        "Settings shortcut",
+        "Skip silence",
+        "Smart Shuffle",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof app version for lyrics",
+        "Spoof video streams",
+        "Third-party lyrics",
+        "Track crossfade",
+        "Video playback",
+        "Visual preferences icons for YouTube Music",
+        "Watch history",
+        "Translations for YouTube Music",
+        "Theme",
+        "Downloads",
+        "Custom branding for YouTube Music",
+        "Settings for YouTube Music"
+      ],
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
+    },
+    "youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk": {
+      "name": "youtube-music-lavinhoque33",
+      "version": "9.40.51",
+      "appKey": "youtubemusic",
+      "appName": "YouTube Music",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube.music",
+      "patchSources": [
+        "lavinhoque33/patches-1.59.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.59.0"
+      ],
+      "appliedPatches": [
+        "Add to queue in tap order",
+        "Android Auto",
+        "App refresh rate",
+        "A–B repeat",
+        "Bitrate default value",
+        "Bypass image region restrictions",
+        "Certificate spoof",
+        "Change share sheet",
+        "Change start page",
+        "Disable Cairo splash animation",
+        "Disable QUIC protocol",
+        "Disable audio ducking",
+        "Disable dislike redirection",
+        "Disable forced auto captions",
+        "Discord Rich Presence",
+        "Enable audio/video switch",
+        "Enable debug logging",
+        "Enable exclusive audio playback",
+        "Enable landscape mode",
+        "Fade in and fade out",
+        "Flyout menu components",
+        "Force original audio",
+        "Force portrait orientation",
+        "Glass menus",
+        "Glass player and navigation bar",
+        "GmsCore support",
+        "Hide account components",
+        "Hide action bar components",
+        "Hide ads",
+        "Hide layout components",
+        "Hide overlay filter",
+        "Hide player overlay filter",
+        "Jam queue sharing",
+        "Media notification controls",
+        "Navigation bar components",
+        "Patches update notice",
+        "Play albums songs",
+        "Player components",
+        "Playlist track tap action",
+        "PoToken provider",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore old style library shelf",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Scrobbling",
+        "Settings menu filter",
+        "Settings shortcut",
+        "Skip silence",
+        "Smart Shuffle",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof app version for lyrics",
+        "Spoof video streams",
+        "Third-party lyrics",
+        "Track crossfade",
+        "Video playback",
+        "Visual preferences icons for YouTube Music",
+        "Watch history",
+        "Translations for YouTube Music",
+        "Theme",
+        "Downloads",
+        "Custom branding for YouTube Music",
+        "Settings for YouTube Music"
+      ],
+      "originBuild": "260672",
+      "publishedAt": "2026-12-04T12:51:15Z"
     }
   }
 }
