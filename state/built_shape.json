@@ -4089,6 +4089,34 @@
         "arch": "both",
         "build-mode": "both"
       }
+    },
+    "YouTubeMusic-lavinhoque33": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "lavinhoque33/revanced-patches",
+        "brand": "lavinhoque33",
+        "app-name": "YouTube Music",
+        "pkg-name": "com.google.android.apps.youtube.music",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "YouTube-lavinhoque33": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "lavinhoque33/revanced-patches",
+        "brand": "lavinhoque33",
+        "app-name": "YouTube",
+        "pkg-name": "com.google.android.youtube",
+        "arch": "both",
+        "build-mode": "both"
+      }
     }
   },
   "beta": {
