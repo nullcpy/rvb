@@ -5213,9 +5213,12 @@ write_build_info() {
 	fi
 	if [ -z "$applied_json" ]; then
 		# reseam: INFO …: patch applied patch=<bundle>/<id> (tracing fields are
-		# plain key=value when stderr is captured, no ANSI). Skipped/failed lines
-		# say "patch skipped"/"patch failed" and are deliberately not matched.
-		applied_json=$(printf '%s\n' "$PATCH_OUTPUT" | grep -oP '(?<=INFO: ")[^"\n]+(?=" succeeded)|(?<=INFO: Applied: ).*|(?<=I: Patch \x27)[^\x27]+(?=\x27 loaded)|(?<=patch applied patch=)[^\s]+' | jq -R -s -c 'split("\n") | map(select(length > 0))' 2>/dev/null || true)
+		# plain key=value when stderr is captured). Reseam emits ANSI colors,
+		# so strip them before matching. Skipped/failed lines say
+		# "patch skipped"/"patch failed" and are deliberately not matched.
+		local stripped_output
+		stripped_output=$(printf '%s\n' "$PATCH_OUTPUT" | sed 's/\x1b\[[0-9;]*m//g')
+		applied_json=$(printf '%s\n' "$stripped_output" | grep -oP '(?<=INFO: ")[^"\n]+(?=" succeeded)|(?<=INFO: Applied: ).*|(?<=I: Patch \x27)[^\x27]+(?=\x27 loaded)|(?<=patch ?applied patch=)[^\s]+' | jq -R -s -c 'split("\n") | map(select(length > 0))' 2>/dev/null || true)
 	fi
 	[[ "$applied_json" != \[* ]] && applied_json='[]'
 
