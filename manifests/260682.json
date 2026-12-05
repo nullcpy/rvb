@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260682",
+    "channel": "stable",
+    "publishedAt": "2026-12-05T22:50:27Z"
+  },
+  "files": {
+    "chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk": {
+      "name": "chess-com-prathxm",
+      "version": "4.10.29-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "prathxm",
+      "brandName": "Prathxm",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "PrathxmOp/patches-1.22.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/PrathxmOp/Prathxm-Patches/releases/tag/v1.22.0"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "All-square coordinates",
+        "Arcade animations",
+        "Arrows in games",
+        "Blindfold mode",
+        "Board colors",
+        "Custom titles",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Global crash handler",
+        "Hide Premium-only content",
+        "Keep screen on",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Prathxm Patches Settings",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots"
+      ],
+      "originBuild": "260682",
+      "publishedAt": "2026-12-05T22:50:27Z"
+    },
+    "chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk": {
+      "name": "chess-com-prathxm",
+      "version": "4.10.29-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "prathxm",
+      "brandName": "Prathxm",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "PrathxmOp/patches-1.22.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/PrathxmOp/Prathxm-Patches/releases/tag/v1.22.0"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "All-square coordinates",
+        "Arcade animations",
+        "Arrows in games",
+        "Blindfold mode",
+        "Board colors",
+        "Custom titles",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Global crash handler",
+        "Hide Premium-only content",
+        "Keep screen on",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Prathxm Patches Settings",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots"
+      ],
+      "originBuild": "260682",
+      "publishedAt": "2026-12-05T22:50:27Z"
+    }
+  }
+}
