@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-05T02:29:23Z"
+    "publishedAt": "2026-12-05T14:29:21Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -2804,10 +2804,10 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "andrewliang25/patches-4.2.0.mpp"
+        "andrewliang25/patches-4.3.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/andrewliang25/morphe-patches/releases/tag/v4.2.0"
+        "https://github.com/andrewliang25/morphe-patches/releases/tag/v4.3.0"
       ],
       "appliedPatches": [
         "[Ad] Block ad telemetry",
@@ -2831,8 +2831,8 @@
         "[Stories] Hide sponsored stories",
         "[Stories] View stories anonymously"
       ],
-      "originBuild": "260635",
-      "publishedAt": "2026-11-28T14:04:14Z"
+      "originBuild": "260679",
+      "publishedAt": "2026-12-05T14:28:50Z"
     },
     "pixiv-fripe070-v6.196.0-arm-v7a.apk": {
       "name": "pixiv-fripe070",
@@ -8053,16 +8053,16 @@
       "subVariant": null,
       "packageName": "tv.trakt.trakt",
       "patchSources": [
-        "IMXEren/patches-1.8.0.mpp"
+        "IMXEren/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://gitlab.com/IMXEren/mix-patches/-/releases/v1.8.0"
+        "https://gitlab.com/IMXEren/mix-patches/-/releases/v2.0.0"
       ],
       "appliedPatches": [
         "Unlock pro"
       ],
-      "originBuild": "260202",
-      "publishedAt": "2026-10-07T05:58:24Z"
+      "originBuild": "260679",
+      "publishedAt": "2026-12-05T14:28:50Z"
     },
     "trakt-tv-imxeren-v3.19.0-arm64-v8a.apk": {
       "name": "trakt-tv-imxeren",
@@ -8077,16 +8077,16 @@
       "subVariant": null,
       "packageName": "tv.trakt.trakt",
       "patchSources": [
-        "IMXEren/patches-1.8.0.mpp"
+        "IMXEren/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://gitlab.com/IMXEren/mix-patches/-/releases/v1.8.0"
+        "https://gitlab.com/IMXEren/mix-patches/-/releases/v2.0.0"
       ],
       "appliedPatches": [
         "Unlock pro"
       ],
-      "originBuild": "260202",
-      "publishedAt": "2026-10-07T05:58:24Z"
+      "originBuild": "260679",
+      "publishedAt": "2026-12-05T14:28:50Z"
     },
     "truecaller-bufferk-module-v26.10.6-arm-v7a.zip": {
       "name": "truecaller-bufferk",
@@ -35283,8 +35283,10 @@
         "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
       ],
       "appliedPatches": [
+        "Disable Who viewed me",
         "Disable ads",
         "Disable auto-launch",
+        "Disable call button haptics",
         "Disable contact upload",
         "Disable nags",
         "Disable telemetry",
@@ -35293,21 +35295,33 @@
         "Fix T9 contact search",
         "Hide Assistant tab",
         "Hide Blocking tab",
+        "Hide Messages tab",
         "Hide Premium tab",
         "Hide Scam feed",
         "Hide Wear OS settings",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
         "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide poor network warning",
+        "Hide profile menu items",
         "Hide promotions",
+        "Hide subscription offers",
         "Hide surveys",
         "Privacy defaults",
         "Show caller number in call log",
         "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
         "Turn off Ad Campaign Analytics",
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
+      "originBuild": "260679",
+      "publishedAt": "2026-12-05T14:28:50Z"
     },
     "truecaller-heval99-module-v26.46.7-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -35328,8 +35342,10 @@
         "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
       ],
       "appliedPatches": [
+        "Disable Who viewed me",
         "Disable ads",
         "Disable auto-launch",
+        "Disable call button haptics",
         "Disable contact upload",
         "Disable nags",
         "Disable telemetry",
@@ -35338,21 +35354,33 @@
         "Fix T9 contact search",
         "Hide Assistant tab",
         "Hide Blocking tab",
+        "Hide Messages tab",
         "Hide Premium tab",
         "Hide Scam feed",
         "Hide Wear OS settings",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
         "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide poor network warning",
+        "Hide profile menu items",
         "Hide promotions",
+        "Hide subscription offers",
         "Hide surveys",
         "Privacy defaults",
         "Show caller number in call log",
         "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
         "Turn off Ad Campaign Analytics",
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
+      "originBuild": "260679",
+      "publishedAt": "2026-12-05T14:28:50Z"
     },
     "truecaller-heval99-v26.46.7-arm-v7a.apk": {
       "name": "truecaller-heval99",
@@ -35373,8 +35401,10 @@
         "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
       ],
       "appliedPatches": [
+        "Disable Who viewed me",
         "Disable ads",
         "Disable auto-launch",
+        "Disable call button haptics",
         "Disable contact upload",
         "Disable nags",
         "Disable telemetry",
@@ -35384,21 +35414,33 @@
         "GmsCore support",
         "Hide Assistant tab",
         "Hide Blocking tab",
+        "Hide Messages tab",
         "Hide Premium tab",
         "Hide Scam feed",
         "Hide Wear OS settings",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
         "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide poor network warning",
+        "Hide profile menu items",
         "Hide promotions",
+        "Hide subscription offers",
         "Hide surveys",
         "Privacy defaults",
         "Show caller number in call log",
         "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
         "Turn off Ad Campaign Analytics",
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
+      "originBuild": "260679",
+      "publishedAt": "2026-12-05T14:28:50Z"
     },
     "truecaller-heval99-v26.46.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -35419,8 +35461,10 @@
         "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0"
       ],
       "appliedPatches": [
+        "Disable Who viewed me",
         "Disable ads",
         "Disable auto-launch",
+        "Disable call button haptics",
         "Disable contact upload",
         "Disable nags",
         "Disable telemetry",
@@ -35430,21 +35474,33 @@
         "GmsCore support",
         "Hide Assistant tab",
         "Hide Blocking tab",
+        "Hide Messages tab",
         "Hide Premium tab",
         "Hide Scam feed",
         "Hide Wear OS settings",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
         "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide poor network warning",
+        "Hide profile menu items",
         "Hide promotions",
+        "Hide subscription offers",
         "Hide surveys",
         "Privacy defaults",
         "Show caller number in call log",
         "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
         "Turn off Ad Campaign Analytics",
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
+      "originBuild": "260679",
+      "publishedAt": "2026-12-05T14:28:50Z"
     },
     "twitch-lurk-v32.3.0-arm-v7a.apk": {
       "name": "twitch-lurk",
