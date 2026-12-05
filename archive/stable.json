@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-04T21:28:59Z"
+    "publishedAt": "2026-12-05T02:29:23Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -32763,10 +32763,10 @@
       "subVariant": null,
       "packageName": "sbrowserx.com.sec.android.app.sbrowser",
       "patchSources": [
-        "vortexnode/patches-1.4.8.mpp"
+        "vortexnode/patches-1.5.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.4.8"
+        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.5.0"
       ],
       "appliedPatches": [
         "AMOLED Black & Bottom Bar Transparency",
@@ -32776,6 +32776,7 @@
         "Change package and app name",
         "Disable Update Prompts & Badges",
         "External downloader support",
+        "Install Web Apps (WebAPK)",
         "Remove 99-Tab Limit",
         "Remove telemetry, promotions & updates",
         "SBrowserX Settings, Extensions & Privacy Core",
@@ -32785,8 +32786,8 @@
         "Unlock Compact Layout",
         "Unlock Debug settings menu"
       ],
-      "originBuild": "260675",
-      "publishedAt": "2026-12-04T21:28:19Z"
+      "originBuild": "260676",
+      "publishedAt": "2026-12-05T02:28:51Z"
     },
     "chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk": {
       "name": "chess-com-prathxm",
