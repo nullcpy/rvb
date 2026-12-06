@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-06T07:46:55Z"
+    "publishedAt": "2026-12-06T14:43:32Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -12083,18 +12083,18 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "showly-hxreborn-v3.72.0-arm-v7a.apk": {
       "name": "showly-hxreborn",
@@ -12109,18 +12109,18 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "reddit-morphe-v2026.24.0-arm-v7a.apk": {
       "name": "reddit-morphe",
@@ -19600,10 +19600,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "Disable analytics",
@@ -19616,8 +19616,8 @@
         "Skip splash promotions",
         "Spoof signature"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "aliexpress-hxreborn-v8.180.1-arm-v7a.apk": {
       "name": "aliexpress-hxreborn",
@@ -19632,10 +19632,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "Disable analytics",
@@ -19648,8 +19648,8 @@
         "Skip splash promotions",
         "Spoof signature"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "proton-mail-satanmerde-v7.11.12-arm-v7a.apk": {
       "name": "proton-mail-satanmerde",
@@ -26604,360 +26604,6 @@
       "originBuild": "260595",
       "publishedAt": "2026-11-22T22:02:35Z"
     },
-    "tiktok-hushfeed-v47.9.3-arm64-v8a.apk": {
-      "name": "tiktok-hushfeed",
-      "version": "47.9.3",
-      "appKey": "tiktok",
-      "appName": "TikTok",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hushfeed",
-      "brandName": "hushfeed",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.zhiliaoapp.musically",
-      "patchSources": [
-        "SysAdminDoc/patches-0.85.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/SysAdminDoc/hushfeed/releases/tag/v0.85.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Accent color",
-        "Account cleanup",
-        "Advanced downloads",
-        "Allow Duet and Stitch",
-        "Allow screenshots and Circle to Search",
-        "Always show publish date",
-        "Always upload in HD",
-        "App lock",
-        "Automatic video advance",
-        "Block P2P video relay",
-        "Block author button",
-        "Block contact list access",
-        "Block installed app scanning",
-        "Block popups",
-        "Block suggested video notifications",
-        "Camera and microphone indicator",
-        "Comment publish diagnostics",
-        "Comment send fix",
-        "Comment sort controls",
-        "Comment tools",
-        "Confirm feed interactions",
-        "Copy bio and IDs",
-        "Copy comments without username",
-        "Create stickers",
-        "Custom launcher icon",
-        "Custom offline videos limit",
-        "Device privacy guard",
-        "Diagnostic tools",
-        "Disable login requirement",
-        "Disable screen capture detection",
-        "Disable telemetry",
-        "Disable the long press quick share",
-        "Disable the long press repost",
-        "Double-tap controls",
-        "Downloads",
-        "Drop the animated image cache",
-        "Enable voice comments",
-        "Expand activity list",
-        "Feature Gate Lab",
-        "Feature Gate Recorder",
-        "Feed filter",
-        "Feed tab navigation",
-        "Feed text sizes",
-        "Fit the video to the screen",
-        "Fix Google login",
-        "Fix Spotify login",
-        "Fix notifications on OPPO, OnePlus and realme",
-        "Foldable split comment view",
-        "Follow diagnostics",
-        "Freeze TikTok's experiments",
-        "Ghost mode",
-        "Group likes per comment",
-        "Hide CAPTCHA popups",
-        "Hide Play Store update offer",
-        "Hide already seen videos",
-        "Hide comment popup ads",
-        "Hide comment typing suggestions",
-        "Hide feed LIVE button",
-        "Hide feed follow button",
-        "Hide feed save button",
-        "Hide feed search button",
-        "Hide floating promotions",
-        "Hide inbox items",
-        "Hide inbox stories",
-        "Hide profile shortcuts",
-        "Hide read receipts",
-        "Hide search suggestions",
-        "Hide suggested accounts",
-        "Hide the launcher shortcuts",
-        "Hide the risk control CAPTCHA",
-        "Hide video overlays",
-        "Hold-and-slide 2x lock",
-        "In-app browser privacy guard",
-        "Keep a streak going",
-        "Keep playing in the background",
-        "Keep pulled sounds",
-        "Keep recent stickers",
-        "Keep the Favorites tab",
-        "Keep the app language",
-        "Keep the next videos in full screen",
-        "Keep the screen's brightness in the camera",
-        "Keep the screen's refresh rate",
-        "Keep unsent messages",
-        "LIVE controls",
-        "Lift text length limits",
-        "Limit background traffic",
-        "Load all saved stickers",
-        "Location access governor",
-        "Long-press controls",
-        "Look like the store app",
-        "Mute feed videos",
-        "Network proxy",
-        "Network request report",
-        "Not interested button",
-        "Notification controls",
-        "Open external links directly",
-        "Open the comments at full height",
-        "Picture-in-picture",
-        "Play SDR instead of HDR",
-        "Play original audio",
-        "Playback quality",
-        "Playback speed",
-        "Prefer H.264 playback",
-        "Profile background",
-        "Region spoof",
-        "Remember clear display",
-        "Remove LIVE extras",
-        "Remove avatar rings",
-        "Remove content credential and card scanner assets",
-        "Remove creation tools",
-        "Remove voice tools",
-        "Report a newer phone to effects",
-        "Report a newer phone to game LIVE",
-        "Repost diagnostics",
-        "Resource and battery governor",
-        "Resume videos after scrolling",
-        "Run beside the store app",
-        "SIM spoof",
-        "Sanitize sharing links",
-        "Settings",
-        "Share sheet tools",
-        "Show LIVE search",
-        "Show author region",
-        "Show commenter handle and region",
-        "Show engagement rate",
-        "Show exact counts",
-        "Show follow status",
-        "Show the progress bar",
-        "Show the progress bar thumbnail",
-        "Skip content warnings",
-        "Skip first-launch setup",
-        "Skip passkey sign-in",
-        "Skip the splash ad",
-        "Skip update checks",
-        "Smaller text sizes",
-        "Split activity list",
-        "Stay on the video in full screen",
-        "Stop on-device AI profiling",
-        "Stop recording watch history",
-        "Stop saving search history",
-        "Stop search autoplay",
-        "Stop video looping",
-        "Story controls",
-        "Subtitle tools",
-        "Swipe-left controls",
-        "Translate comments",
-        "Trust user certificates",
-        "Turn off haptics",
-        "Turn off screen transitions",
-        "Turn profiles and comment pictures on tablets",
-        "UI scale",
-        "Use non-personalized search",
-        "Use system font"
-      ],
-      "originBuild": "260611",
-      "publishedAt": "2026-11-25T08:25:08Z"
-    },
-    "tiktok-hushfeed-v47.9.3-arm-v7a.apk": {
-      "name": "tiktok-hushfeed",
-      "version": "47.9.3",
-      "appKey": "tiktok",
-      "appName": "TikTok",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hushfeed",
-      "brandName": "hushfeed",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.zhiliaoapp.musically",
-      "patchSources": [
-        "SysAdminDoc/patches-0.85.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/SysAdminDoc/hushfeed/releases/tag/v0.85.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Accent color",
-        "Account cleanup",
-        "Advanced downloads",
-        "Allow Duet and Stitch",
-        "Allow screenshots and Circle to Search",
-        "Always show publish date",
-        "Always upload in HD",
-        "App lock",
-        "Automatic video advance",
-        "Block P2P video relay",
-        "Block author button",
-        "Block contact list access",
-        "Block installed app scanning",
-        "Block popups",
-        "Block suggested video notifications",
-        "Camera and microphone indicator",
-        "Comment publish diagnostics",
-        "Comment send fix",
-        "Comment sort controls",
-        "Comment tools",
-        "Confirm feed interactions",
-        "Copy bio and IDs",
-        "Copy comments without username",
-        "Create stickers",
-        "Custom launcher icon",
-        "Custom offline videos limit",
-        "Device privacy guard",
-        "Diagnostic tools",
-        "Disable login requirement",
-        "Disable screen capture detection",
-        "Disable telemetry",
-        "Disable the long press quick share",
-        "Disable the long press repost",
-        "Double-tap controls",
-        "Downloads",
-        "Drop the animated image cache",
-        "Enable voice comments",
-        "Expand activity list",
-        "Feature Gate Lab",
-        "Feature Gate Recorder",
-        "Feed filter",
-        "Feed tab navigation",
-        "Feed text sizes",
-        "Fit the video to the screen",
-        "Fix Google login",
-        "Fix Spotify login",
-        "Fix notifications on OPPO, OnePlus and realme",
-        "Foldable split comment view",
-        "Follow diagnostics",
-        "Freeze TikTok's experiments",
-        "Ghost mode",
-        "Group likes per comment",
-        "Hide CAPTCHA popups",
-        "Hide Play Store update offer",
-        "Hide already seen videos",
-        "Hide comment popup ads",
-        "Hide comment typing suggestions",
-        "Hide feed LIVE button",
-        "Hide feed follow button",
-        "Hide feed save button",
-        "Hide feed search button",
-        "Hide floating promotions",
-        "Hide inbox items",
-        "Hide inbox stories",
-        "Hide profile shortcuts",
-        "Hide read receipts",
-        "Hide search suggestions",
-        "Hide suggested accounts",
-        "Hide the launcher shortcuts",
-        "Hide the risk control CAPTCHA",
-        "Hide video overlays",
-        "Hold-and-slide 2x lock",
-        "In-app browser privacy guard",
-        "Keep a streak going",
-        "Keep playing in the background",
-        "Keep pulled sounds",
-        "Keep recent stickers",
-        "Keep the Favorites tab",
-        "Keep the app language",
-        "Keep the next videos in full screen",
-        "Keep the screen's brightness in the camera",
-        "Keep the screen's refresh rate",
-        "Keep unsent messages",
-        "LIVE controls",
-        "Lift text length limits",
-        "Limit background traffic",
-        "Load all saved stickers",
-        "Location access governor",
-        "Long-press controls",
-        "Look like the store app",
-        "Mute feed videos",
-        "Network proxy",
-        "Network request report",
-        "Not interested button",
-        "Notification controls",
-        "Open external links directly",
-        "Open the comments at full height",
-        "Picture-in-picture",
-        "Play SDR instead of HDR",
-        "Play original audio",
-        "Playback quality",
-        "Playback speed",
-        "Prefer H.264 playback",
-        "Profile background",
-        "Region spoof",
-        "Remember clear display",
-        "Remove LIVE extras",
-        "Remove avatar rings",
-        "Remove content credential and card scanner assets",
-        "Remove creation tools",
-        "Remove voice tools",
-        "Report a newer phone to effects",
-        "Report a newer phone to game LIVE",
-        "Repost diagnostics",
-        "Resource and battery governor",
-        "Resume videos after scrolling",
-        "Run beside the store app",
-        "SIM spoof",
-        "Sanitize sharing links",
-        "Settings",
-        "Share sheet tools",
-        "Show LIVE search",
-        "Show author region",
-        "Show commenter handle and region",
-        "Show engagement rate",
-        "Show exact counts",
-        "Show follow status",
-        "Show the progress bar",
-        "Show the progress bar thumbnail",
-        "Skip content warnings",
-        "Skip first-launch setup",
-        "Skip passkey sign-in",
-        "Skip the splash ad",
-        "Skip update checks",
-        "Smaller text sizes",
-        "Split activity list",
-        "Stay on the video in full screen",
-        "Stop on-device AI profiling",
-        "Stop recording watch history",
-        "Stop saving search history",
-        "Stop search autoplay",
-        "Stop video looping",
-        "Story controls",
-        "Subtitle tools",
-        "Swipe-left controls",
-        "Translate comments",
-        "Trust user certificates",
-        "Turn off haptics",
-        "Turn off screen transitions",
-        "Turn profiles and comment pictures on tablets",
-        "UI scale",
-        "Use non-personalized search",
-        "Use system font"
-      ],
-      "originBuild": "260611",
-      "publishedAt": "2026-11-25T08:25:08Z"
-    },
     "facebook-hushfacebook-material-you-v588.0.0.42.55-arm-v7a.apk": {
       "name": "facebook-hushfacebook-material-you",
       "version": "588.0.0.42.55",
@@ -30159,18 +29805,18 @@
       "subVariant": null,
       "packageName": "com.hyperdotstudios.swampattack2",
       "patchSources": [
-        "byehi98/patches-1.53.0.mpp"
+        "byehi98/patches-1.54.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.53.0"
+        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.54.0"
       ],
       "appliedPatches": [
         "Swamp Attack 2: Instant Rewarded Ads",
         "Swamp Attack 2: Remove Ads",
         "Swamp Attack 2: Unlimited Currency"
       ],
-      "originBuild": "260626",
-      "publishedAt": "2026-11-27T08:25:45Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "quranify-hxreborn-v2.4.0-arm64-v8a.apk": {
       "name": "quranify-hxreborn",
@@ -30437,10 +30083,10 @@
       "subVariant": null,
       "packageName": "org.readera",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "Accent color",
@@ -30471,8 +30117,8 @@
         "Speech pitch slider",
         "Speech rate slider"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "tasker-kinoosaki-v6.7.8-all.apk": {
       "name": "tasker-kinoosaki",
@@ -31060,10 +30706,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -31079,8 +30725,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "proton-mail-hxreborn-v7.12.11-arm64-v8a.apk": {
       "name": "proton-mail-hxreborn",
@@ -31095,10 +30741,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -31114,8 +30760,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
       "name": "proton-pass-hxreborn",
@@ -31130,10 +30776,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -31145,10 +30791,11 @@
         "M3E loading indicator",
         "Material 3 switches",
         "Remove free accounts limit",
+        "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
       "name": "proton-pass-hxreborn",
@@ -31163,10 +30810,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -31178,10 +30825,11 @@
         "M3E loading indicator",
         "Material 3 switches",
         "Remove free accounts limit",
+        "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "ilovepdf-hxreborn-v4.3.0-all.apk": {
       "name": "ilovepdf-hxreborn",
@@ -31196,17 +30844,17 @@
       "subVariant": null,
       "packageName": "com.ilovepdf.www",
       "patchSources": [
-        "hxreborn/patches-1.93.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.93.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "GmsCore support",
         "Unlock premium"
       ],
-      "originBuild": "260650",
-      "publishedAt": "2026-11-30T16:54:11Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -31221,10 +30869,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -31242,8 +30890,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -31258,10 +30906,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -31279,8 +30927,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "tiktok-hushfeed-v48.0.4-arm64-v8a.apk": {
       "name": "tiktok-hushfeed",
@@ -32763,10 +32411,10 @@
       "subVariant": null,
       "packageName": "sbrowserx.com.sec.android.app.sbrowser",
       "patchSources": [
-        "vortexnode/patches-1.5.0.mpp"
+        "vortexnode/patches-1.5.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.5.0"
+        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.5.1"
       ],
       "appliedPatches": [
         "AMOLED Black & Bottom Bar Transparency",
@@ -32786,8 +32434,8 @@
         "Unlock Compact Layout",
         "Unlock Debug settings menu"
       ],
-      "originBuild": "260676",
-      "publishedAt": "2026-12-05T02:28:51Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "chess-com-prathxm-v4.10.29-googleplay-arm-v7a.apk": {
       "name": "chess-com-prathxm",
@@ -32896,10 +32544,10 @@
       "subVariant": null,
       "packageName": "com.thesortdapp.sortd",
       "patchSources": [
-        "hxreborn/patches-1.95.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.95.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "Enable guest sign-in",
@@ -32907,8 +32555,8 @@
         "Remove bulk import limit",
         "Unlock premium"
       ],
-      "originBuild": "260662",
-      "publishedAt": "2026-12-02T12:00:37Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "foldersync-hyzor-v4.17.0-arm64-v8a.apk": {
       "name": "foldersync-hyzor",
@@ -32973,10 +32621,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -32993,8 +32641,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "trakt-tv-hyzor-v3.31.0-arm-v7a.apk": {
       "name": "trakt-tv-hyzor",
@@ -33061,16 +32709,16 @@
       "subVariant": null,
       "packageName": "com.lonelycatgames.Xplore",
       "patchSources": [
-        "hxreborn/patches-1.95.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.95.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "Unlock premium"
       ],
-      "originBuild": "260662",
-      "publishedAt": "2026-12-02T12:00:37Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a.apk": {
       "name": "google-photos-akashsriram",
@@ -33597,10 +33245,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.97.0.mpp"
+        "hxreborn/patches-1.98.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -33617,8 +33265,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260672",
-      "publishedAt": "2026-12-04T12:51:15Z"
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     },
     "youtube-lavinhoque33-module-v21.39.525-arm64-v8a.zip": {
       "name": "youtube-lavinhoque33",
@@ -37341,6 +36989,575 @@
       ],
       "originBuild": "260685",
       "publishedAt": "2026-12-06T07:46:05Z"
+    },
+    "linkedin-lokesh-v4.1.1280-arm-v7a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1280",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.8.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.8.1"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
+    },
+    "linkedin-lokesh-v4.1.1280-arm64-v8a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1280",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.8.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.8.1"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
+    },
+    "swamp-attack-byehi98-v4.9.1.0-all.apk": {
+      "name": "swamp-attack-byehi98",
+      "version": "4.9.1.0",
+      "appKey": "swampattack",
+      "appName": "Swamp Attack",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "byehi98",
+      "brandName": "byehi98",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.outfit7.movingeye.swampattack",
+      "patchSources": [
+        "byehi98/patches-1.54.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.54.0"
+      ],
+      "appliedPatches": [
+        "Free Store",
+        "Instant Rewards",
+        "Remove Ads"
+      ],
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
+    },
+    "telegram-hushtelegram-foss-v13.4.4-arm-v7a.apk": {
+      "name": "telegram-hushtelegram-foss",
+      "version": "13.4.4",
+      "appKey": "telegram",
+      "appName": "Telegram",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hushtelegram",
+      "brandName": "HushTelegram",
+      "variant": "FOSS",
+      "subVariant": null,
+      "packageName": "org.telegram.messenger.web",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.28.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushTelegram/releases/tag/v0.0.28"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Add Repeat to the message menu",
+        "Allow chat blur on slower phones",
+        "Ask before sending a sticker",
+        "Auto-forwarding rules",
+        "Bot token sign-in",
+        "Bypass channel restrictions",
+        "Bypass integrity check",
+        "Change sticker size",
+        "Chat preview buttons",
+        "Disable analytics",
+        "Disable call debug upload",
+        "Disable chat swipe actions",
+        "Disable double-tap reactions",
+        "Disable draft link previews",
+        "Disable pull to archive",
+        "Disable pull to next channel",
+        "Disable update checks",
+        "Exact numbers",
+        "Faster downloads",
+        "Folders by chat type",
+        "Free proxies",
+        "Gallery camera on tap",
+        "Hide Contacts tab",
+        "Hide Premium, gifts and Stars",
+        "Hide Send as button",
+        "Hide Stories",
+        "Hide Telegram Features and Invite Friends",
+        "Hide ads",
+        "Hide blocked users in groups",
+        "Hide channel bar buttons",
+        "Hide contacts on Telegram",
+        "Hide folder tab counters",
+        "Hide gallery camera tile",
+        "Hide greeting stickers",
+        "Hide keyboard on scroll",
+        "Hide messages by keyword",
+        "Hide phone number",
+        "Hide popular apps",
+        "Hide promotional banners",
+        "Hide recommendations",
+        "Hide sender names when forwarding",
+        "Hide sponsored proxy channel",
+        "Hide time on stickers",
+        "Hide translate bar",
+        "Holiday look all year",
+        "HushTelegram settings",
+        "Ignore mentions in muted chats",
+        "Keep captions with their photos",
+        "Keep deleted messages",
+        "Keep videos muted on volume keys",
+        "Lyrics and song dates",
+        "Message times with seconds",
+        "My messages",
+        "Never send an uncropped photo",
+        "Open links externally",
+        "Play voice messages one at a time",
+        "Proxy in the chat list menu",
+        "Quiet contacts nag",
+        "Repair Firebase push registration",
+        "Reveal spoilers",
+        "Save downloaded files",
+        "Show user and chat IDs",
+        "Silence people outside your contacts",
+        "Start the camera on the rear lens",
+        "Suppress screenshot notification",
+        "Swipe back on profiles",
+        "Test server sign-in",
+        "Text direction",
+        "Translate with an outside service",
+        "Turn off haptic feedback",
+        "Turn off reaction effects",
+        "UnifiedPush notifications",
+        "Use normal paste",
+        "Voice messages in the music player",
+        "Use system font",
+        "Strip link tracking"
+      ],
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
+    },
+    "telegram-hushtelegram-foss-v13.4.4-arm64-v8a.apk": {
+      "name": "telegram-hushtelegram-foss",
+      "version": "13.4.4",
+      "appKey": "telegram",
+      "appName": "Telegram",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hushtelegram",
+      "brandName": "HushTelegram",
+      "variant": "FOSS",
+      "subVariant": null,
+      "packageName": "org.telegram.messenger.web",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.28.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushTelegram/releases/tag/v0.0.28"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Add Repeat to the message menu",
+        "Allow chat blur on slower phones",
+        "Ask before sending a sticker",
+        "Auto-forwarding rules",
+        "Bot token sign-in",
+        "Bypass channel restrictions",
+        "Bypass integrity check",
+        "Change sticker size",
+        "Chat preview buttons",
+        "Disable analytics",
+        "Disable call debug upload",
+        "Disable chat swipe actions",
+        "Disable double-tap reactions",
+        "Disable draft link previews",
+        "Disable pull to archive",
+        "Disable pull to next channel",
+        "Disable update checks",
+        "Exact numbers",
+        "Faster downloads",
+        "Folders by chat type",
+        "Free proxies",
+        "Gallery camera on tap",
+        "Hide Contacts tab",
+        "Hide Premium, gifts and Stars",
+        "Hide Send as button",
+        "Hide Stories",
+        "Hide Telegram Features and Invite Friends",
+        "Hide ads",
+        "Hide blocked users in groups",
+        "Hide channel bar buttons",
+        "Hide contacts on Telegram",
+        "Hide folder tab counters",
+        "Hide gallery camera tile",
+        "Hide greeting stickers",
+        "Hide keyboard on scroll",
+        "Hide messages by keyword",
+        "Hide phone number",
+        "Hide popular apps",
+        "Hide promotional banners",
+        "Hide recommendations",
+        "Hide sender names when forwarding",
+        "Hide sponsored proxy channel",
+        "Hide time on stickers",
+        "Hide translate bar",
+        "Holiday look all year",
+        "HushTelegram settings",
+        "Ignore mentions in muted chats",
+        "Keep captions with their photos",
+        "Keep deleted messages",
+        "Keep videos muted on volume keys",
+        "Lyrics and song dates",
+        "Message times with seconds",
+        "My messages",
+        "Never send an uncropped photo",
+        "Open links externally",
+        "Play voice messages one at a time",
+        "Proxy in the chat list menu",
+        "Quiet contacts nag",
+        "Repair Firebase push registration",
+        "Reveal spoilers",
+        "Save downloaded files",
+        "Show user and chat IDs",
+        "Silence people outside your contacts",
+        "Start the camera on the rear lens",
+        "Suppress screenshot notification",
+        "Swipe back on profiles",
+        "Test server sign-in",
+        "Text direction",
+        "Translate with an outside service",
+        "Turn off haptic feedback",
+        "Turn off reaction effects",
+        "UnifiedPush notifications",
+        "Use normal paste",
+        "Voice messages in the music player",
+        "Use system font",
+        "Strip link tracking"
+      ],
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
+    },
+    "telegram-hushtelegram-google-play-v13.4.4-arm-v7a.apk": {
+      "name": "telegram-hushtelegram-google-play",
+      "version": "13.4.4",
+      "appKey": "telegram",
+      "appName": "Telegram",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hushtelegram",
+      "brandName": "HushTelegram",
+      "variant": "Google Play",
+      "subVariant": null,
+      "packageName": "org.telegram.messenger",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.28.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushTelegram/releases/tag/v0.0.28"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Add Repeat to the message menu",
+        "Allow chat blur on slower phones",
+        "Ask before sending a sticker",
+        "Auto-forwarding rules",
+        "Bot token sign-in",
+        "Bypass channel restrictions",
+        "Bypass integrity check",
+        "Change sticker size",
+        "Chat preview buttons",
+        "Disable analytics",
+        "Disable call debug upload",
+        "Disable chat swipe actions",
+        "Disable double-tap reactions",
+        "Disable draft link previews",
+        "Disable pull to archive",
+        "Disable pull to next channel",
+        "Disable update checks",
+        "Exact numbers",
+        "Faster downloads",
+        "Folders by chat type",
+        "Free proxies",
+        "Gallery camera on tap",
+        "Hide Contacts tab",
+        "Hide Premium, gifts and Stars",
+        "Hide Send as button",
+        "Hide Stories",
+        "Hide Telegram Features and Invite Friends",
+        "Hide ads",
+        "Hide blocked users in groups",
+        "Hide channel bar buttons",
+        "Hide contacts on Telegram",
+        "Hide folder tab counters",
+        "Hide gallery camera tile",
+        "Hide greeting stickers",
+        "Hide keyboard on scroll",
+        "Hide messages by keyword",
+        "Hide phone number",
+        "Hide popular apps",
+        "Hide promotional banners",
+        "Hide recommendations",
+        "Hide sender names when forwarding",
+        "Hide sponsored proxy channel",
+        "Hide time on stickers",
+        "Hide translate bar",
+        "Holiday look all year",
+        "HushTelegram settings",
+        "Ignore mentions in muted chats",
+        "Keep captions with their photos",
+        "Keep deleted messages",
+        "Keep videos muted on volume keys",
+        "Lyrics and song dates",
+        "Message times with seconds",
+        "My messages",
+        "Never send an uncropped photo",
+        "Open links externally",
+        "Play voice messages one at a time",
+        "Proxy in the chat list menu",
+        "Quiet contacts nag",
+        "Repair Firebase push registration",
+        "Reveal spoilers",
+        "Save downloaded files",
+        "Show user and chat IDs",
+        "Silence people outside your contacts",
+        "Start the camera on the rear lens",
+        "Suppress screenshot notification",
+        "Swipe back on profiles",
+        "Test server sign-in",
+        "Text direction",
+        "Translate with an outside service",
+        "Turn off haptic feedback",
+        "Turn off reaction effects",
+        "UnifiedPush notifications",
+        "Use normal paste",
+        "Voice messages in the music player",
+        "Use system font",
+        "Strip link tracking"
+      ],
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
+    },
+    "telegram-hushtelegram-google-play-v13.4.4-arm64-v8a.apk": {
+      "name": "telegram-hushtelegram-google-play",
+      "version": "13.4.4",
+      "appKey": "telegram",
+      "appName": "Telegram",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hushtelegram",
+      "brandName": "HushTelegram",
+      "variant": "Google Play",
+      "subVariant": null,
+      "packageName": "org.telegram.messenger",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.28.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushTelegram/releases/tag/v0.0.28"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Add Repeat to the message menu",
+        "Allow chat blur on slower phones",
+        "Ask before sending a sticker",
+        "Auto-forwarding rules",
+        "Bot token sign-in",
+        "Bypass channel restrictions",
+        "Bypass integrity check",
+        "Change sticker size",
+        "Chat preview buttons",
+        "Disable analytics",
+        "Disable call debug upload",
+        "Disable chat swipe actions",
+        "Disable double-tap reactions",
+        "Disable draft link previews",
+        "Disable pull to archive",
+        "Disable pull to next channel",
+        "Disable update checks",
+        "Exact numbers",
+        "Faster downloads",
+        "Folders by chat type",
+        "Free proxies",
+        "Gallery camera on tap",
+        "Hide Contacts tab",
+        "Hide Premium, gifts and Stars",
+        "Hide Send as button",
+        "Hide Stories",
+        "Hide Telegram Features and Invite Friends",
+        "Hide ads",
+        "Hide blocked users in groups",
+        "Hide channel bar buttons",
+        "Hide contacts on Telegram",
+        "Hide folder tab counters",
+        "Hide gallery camera tile",
+        "Hide greeting stickers",
+        "Hide keyboard on scroll",
+        "Hide messages by keyword",
+        "Hide phone number",
+        "Hide popular apps",
+        "Hide promotional banners",
+        "Hide recommendations",
+        "Hide sender names when forwarding",
+        "Hide sponsored proxy channel",
+        "Hide time on stickers",
+        "Hide translate bar",
+        "Holiday look all year",
+        "HushTelegram settings",
+        "Ignore mentions in muted chats",
+        "Keep captions with their photos",
+        "Keep deleted messages",
+        "Keep videos muted on volume keys",
+        "Lyrics and song dates",
+        "Message times with seconds",
+        "My messages",
+        "Never send an uncropped photo",
+        "Open links externally",
+        "Play voice messages one at a time",
+        "Proxy in the chat list menu",
+        "Quiet contacts nag",
+        "Repair Firebase push registration",
+        "Reveal spoilers",
+        "Save downloaded files",
+        "Show user and chat IDs",
+        "Silence people outside your contacts",
+        "Start the camera on the rear lens",
+        "Suppress screenshot notification",
+        "Swipe back on profiles",
+        "Test server sign-in",
+        "Text direction",
+        "Translate with an outside service",
+        "Turn off haptic feedback",
+        "Turn off reaction effects",
+        "UnifiedPush notifications",
+        "Use normal paste",
+        "Voice messages in the music player",
+        "Use system font",
+        "Strip link tracking"
+      ],
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
+    },
+    "threads-hushthreads-v457.0.0.57.74-arm64-v8a.apk": {
+      "name": "threads-hushthreads",
+      "version": "457.0.0.57.74",
+      "appKey": "threads",
+      "appName": "Threads",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hushthreads",
+      "brandName": "HushThreads",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.instagram.barcelona.hushthreads",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.19.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushThreads/releases/tag/v0.0.19"
+      ],
+      "appliedPatches": [
+        "Block background-return feed refresh",
+        "Change app name",
+        "Change package name",
+        "Change version code",
+        "Custom font",
+        "Custom launcher icon",
+        "Disable analytics",
+        "Disable screenshot detection",
+        "Disable swipe to Search",
+        "Disable video autoplay",
+        "Filter comments",
+        "Floating tab bar",
+        "Full size profile pictures",
+        "Hide ads",
+        "Hide ghost post bubbles",
+        "Hide interest prompts",
+        "Hide post buttons",
+        "Hide suggested users",
+        "Hide the Activity badge",
+        "Hide the Create group button",
+        "Hide the Instagram button",
+        "HushThreads header logo",
+        "HushThreads settings",
+        "Max image quality",
+        "Open links in browser",
+        "Pure black dark mode",
+        "Remove share targets",
+        "Remove the advertising ID",
+        "Restore screens on re-signed builds",
+        "Sanitize sharing links",
+        "Save photos and videos",
+        "Show exact post times",
+        "Spoof SIM region",
+        "Trust user-added certificates"
+      ],
+      "originBuild": "260687",
+      "publishedAt": "2026-12-06T14:42:41Z"
     }
   }
 }
