@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260690",
+    "channel": "stable",
+    "publishedAt": "2026-12-06T21:06:47Z"
+  },
+  "files": {
+    "chess-com-hyzor-v4.10.33-googleplay-arm64-v8a.apk": {
+      "name": "chess-com-hyzor",
+      "version": "4.10.33-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "hyzor/patches-1.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.17.0"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots",
+        "hyzor's Patches settings"
+      ],
+      "originBuild": "260690",
+      "publishedAt": "2026-12-06T21:06:47Z"
+    },
+    "nova-launcher-hyzor-v90500-arm-v7a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90500",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.17.0"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime"
+      ],
+      "originBuild": "260690",
+      "publishedAt": "2026-12-06T21:06:47Z"
+    },
+    "nova-launcher-hyzor-module-v90500-arm64-v8a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90500",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.17.0"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime"
+      ],
+      "originBuild": "260690",
+      "publishedAt": "2026-12-06T21:06:47Z"
+    },
+    "nova-launcher-hyzor-v90500-arm64-v8a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90500",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.17.0"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime"
+      ],
+      "originBuild": "260690",
+      "publishedAt": "2026-12-06T21:06:47Z"
+    },
+    "nova-launcher-hyzor-module-v90500-arm-v7a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90500",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.17.0"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime"
+      ],
+      "originBuild": "260690",
+      "publishedAt": "2026-12-06T21:06:47Z"
+    },
+    "pinterest-hushpinterest-v14.46.0-arm64-v8a.apk": {
+      "name": "pinterest-hushpinterest",
+      "version": "14.46.0",
+      "appKey": "pinterest",
+      "appName": "Pinterest",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hushpinterest",
+      "brandName": "HushPinterest",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.pinterest",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.16.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushPinterest/releases/tag/v0.0.16"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Best video quality",
+        "Board order when saving",
+        "Custom font",
+        "Custom save sound",
+        "Custom splash logo",
+        "Customize board tabs",
+        "Disable analytics",
+        "Disable update nag",
+        "Download board",
+        "Download pins",
+        "Expand board list",
+        "Filter feed",
+        "Filter pin menu",
+        "Fix push notifications",
+        "Fold related pins",
+        "Full-size profile photos",
+        "GmsCore support",
+        "Hide AI-labeled pins",
+        "Hide Assistant",
+        "Hide Inbox updates",
+        "Hide ads",
+        "Hide advertising ID",
+        "Hide blue highlight ring",
+        "Hide closeup buttons",
+        "Hide comments",
+        "Hide creator name on pins",
+        "Hide header buttons",
+        "Hide navigation buttons",
+        "Hide pin author",
+        "Hide pin title and description",
+        "Hide pop-up banners",
+        "Hide related pins",
+        "Hide save toasts",
+        "Hide search history",
+        "Hide shopping and product pins",
+        "Hide suggested boards",
+        "Hide survey prompts",
+        "Hide topic suggestions",
+        "Hide visual search thumbnails",
+        "HushPinterest settings",
+        "Keep Home feed",
+        "Let the screen sleep",
+        "Like and comment history",
+        "Long-press download",
+        "No screenshot share menu",
+        "Open links in your browser",
+        "Original-quality images",
+        "Pin video playback",
+        "Pinch to zoom only",
+        "Quiet email reminders",
+        "Remove ad tracking permissions",
+        "Show image size",
+        "Show posted date",
+        "Spoof signature for Google sign-in",
+        "Strip link tracking",
+        "Swipe down to close pins",
+        "System share sheet"
+      ],
+      "originBuild": "260690",
+      "publishedAt": "2026-12-06T21:06:47Z"
+    }
+  }
+}
