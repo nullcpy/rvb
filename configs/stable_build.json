@@ -93,7 +93,7 @@
     "apkpure-dlurl": "https://apkpure.com/acalendar-your-calendar/org.withouthat.acalendar"
   },
   "aCalendar-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.withouthat.acalendar",
     "app-name": "aCalendar",
     "patches-source": "hxreborn/morphe-patches",
@@ -259,7 +259,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/netflix-tv/com.netflix.ninja"
   },
   "AlboSaveAndOrganize-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.thesortdapp.sortd",
     "app-name": "Albo: Save & Organize",
     "brand": "hxreborn",
@@ -281,7 +281,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/aliexpress-shopping-app/com.alibaba.aliexpresshd"
   },
   "AliExpress-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.alibaba.aliexpresshd",
     "app-name": "AliExpress",
     "brand": "hxreborn",
@@ -292,7 +292,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/aliexpress-shopping-app/com.alibaba.aliexpresshd"
   },
   "Athan-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.athan",
     "app-name": "Athan",
     "brand": "hxreborn",
@@ -420,7 +420,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/medium/com.medium.reader"
   },
   "SwiftBackup-byehi98": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.swiftapps.swiftbackup",
     "app-name": "Swift Backup",
     "patches-source": "byehi98/okish-morphe-patches",
@@ -1154,7 +1154,7 @@
   "Showly-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.michaldrabik.showly2",
     "app-name": "Showly",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/trakt/showly",
@@ -1165,7 +1165,7 @@
   "AtvTools-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "dev.vodik7.atvtools",
     "app-name": "atvTools",
     "apkpure-dlurl": "https://apkpure.com/atvtools/dev.vodik7.atvtools",
@@ -1174,7 +1174,7 @@
   "PocketWhip-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.greenstone.pocketwhip",
     "app-name": "Pocket Whip",
     "uptodown-dlurl": "https://com-greenstone-pocketwhip.en.uptodown.com/android",
@@ -1184,7 +1184,7 @@
   "Terabox-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.dubox.drive",
     "app-name": "TeraBox",
     "patch-folder": "terabox",
@@ -1195,7 +1195,7 @@
   "ProtonPass-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "proton.android.pass",
     "app-name": "Proton Pass",
     "patch-folder": "protonpass",
@@ -1204,7 +1204,7 @@
     "apkpure-dlurl": "https://apkpure.com/password-manager-proton-pass/proton.android.pass"
   },
   "iLovePDF-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.ilovepdf.www",
     "app-name": "iLovePDF",
     "brand": "hxreborn",
@@ -1318,7 +1318,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "InternetSpeedMeterLite-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.internet.speed.meter.lite",
     "app-name": "Internet Speed Meter Lite",
     "brand": "hxreborn",
@@ -1505,7 +1505,7 @@
     "apkpure-dlurl": "https://apkpure.com/linkedin-network-job-finder/com.linkedin.android"
   },
   "LinkedIn-lokesh": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.linkedin.android",
     "app-name": "LinkedIn",
     "brand": "lokesh",
@@ -1525,7 +1525,7 @@
     "apkpure-dlurl": "https://apkpure.com/moon-reader/com.flyersoft.moonreader"
   },
   "MoonPlusReader-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.flyersoft.moonreader",
     "app-name": "Moon+ Reader",
     "brand": "hxreborn",
@@ -1558,7 +1558,7 @@
     "apkpure-dlurl": "https://apkpure.com/microsoft-word-edit-documents/com.microsoft.office.word"
   },
   "Musicolet-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "in.krosbits.musicolet",
     "app-name": "Musicolet",
     "brand": "hxreborn",
@@ -1569,7 +1569,7 @@
     "apkpure-dlurl": "https://apkpure.com/musicolet-music-player-app/in.krosbits.musicolet"
   },
   "MusicoletCastPlugin-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "in.krosbits.castplugin",
     "app-name": "Musicolet Cast Plugin",
     "brand": "hxreborn",
@@ -1840,7 +1840,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/projectivy-launcher/com.spocky.projengmenu/"
   },
   "ProtonLumo-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "me.proton.android.lumo",
     "app-name": "Proton Lumo",
     "brand": "hxreborn",
@@ -1850,7 +1850,7 @@
     "github-regex": "lumo-v{version}-release\\.apk"
   },
   "ProtonMail-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "ch.protonmail.android",
     "app-name": "Proton Mail",
     "brand": "hxreborn",
@@ -1908,7 +1908,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/proton-vpn/ch.protonvpn.android"
   },
   "ProtonVPN-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "ch.protonvpn.android",
     "app-name": "Proton VPN",
     "patches-source": "hxreborn/morphe-patches",
@@ -1938,7 +1938,7 @@
     "uptodown-dlurl": "https://microsoft-edge.en.uptodown.com/android"
   },
   "Quranify-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.mchutov.Quranify",
     "app-name": "Quranify",
     "brand": "hxreborn",
@@ -1948,7 +1948,7 @@
     "apkpure-dlurl": "https://apkpure.com/quranify-quran-audio-player/com.mchutov.Quranify"
   },
   "ReadEra-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.readera",
     "app-name": "ReadEra",
     "brand": "hxreborn",
@@ -2007,7 +2007,7 @@
     "apkpure-dlurl": "https://apkpure.com/remote-for-android-tv/tech.simha.androidtvremote"
   },
   "RidmikKeyboard-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "ridmik.keyboard",
     "app-name": "Ridmik Keyboard",
     "brand": "hxreborn",
@@ -2220,7 +2220,7 @@
     "apkpure-dlurl": "https://apkpure.com/termius-modern-ssh-client/com.server.auditor.ssh.client"
   },
   "SamsungBrowser-SBrowserX": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.sec.android.app.sbrowser",
     "app-name": "Samsung Browser",
     "brand": "SBrowserX",
@@ -2353,7 +2353,7 @@
     "apkpure-dlurl": "https://apkpure.com/spotify-app/com.spotify.music"
   },
   "SwampAttack-byehi98": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.outfit7.movingeye.swampattack",
     "app-name": "Swamp Attack",
     "brand": "byehi98",
@@ -2364,7 +2364,7 @@
     "apkpure-dlurl": "https://apkpure.com/swamp-attack/com.outfit7.movingeye.swampattack"
   },
   "SwampAttack2-byehi98": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.hyperdotstudios.swampattack2",
     "app-name": "Swamp Attack 2",
     "brand": "byehi98",
@@ -2506,7 +2506,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/plus-messenger/org.telegram.plus"
   },
   "Telegram-HushTelegram-FOSS": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.telegram.messenger.web",
     "app-name": "Telegram",
     "variant": "FOSS",
@@ -2517,7 +2517,7 @@
     "direct-dlurl": "https://telegram.org/dl/android/apk"
   },
   "Telegram-HushTelegram-GooglePlay": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.telegram.messenger",
     "app-name": "Telegram",
     "variant": "Google Play",
@@ -2553,7 +2553,7 @@
     "apkpure-dlurl": "https://apkpure.com/threads-app/com.instagram.barcelona"
   },
   "Threads-HushThreads": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.barcelona",
     "app-name": "Threads",
     "patch-folder": "threads",
@@ -2566,7 +2566,7 @@
     "apkpure-dlurl": "https://apkpure.com/threads-app/com.instagram.barcelona"
   },
   "TikTok-hushfeed": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "SysAdminDoc/hushfeed",
@@ -2826,7 +2826,7 @@
     "apkpure-dlurl": "https://apkpure.com/whatsapp-android/com.whatsapp"
   },
   "XPloreFileManager-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.lonelycatgames.Xplore",
     "app-name": "X-plore File Manager",
     "brand": "hxreborn",
@@ -2890,7 +2890,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -2933,7 +2933,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -2946,7 +2946,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "Yuka-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "io.yuka.android",
     "app-name": "Yuka - Food & Cosmetic Scanner",
     "brand": "hxreborn",
