@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-06T22:56:53Z"
+    "publishedAt": "2026-12-07T01:56:07Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -37200,10 +37200,10 @@
       "subVariant": null,
       "packageName": "com.chess",
       "patchSources": [
-        "hyzor/patches-1.19.0.mpp"
+        "hyzor/patches-1.19.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.19.0"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.19.1"
       ],
       "appliedPatches": [
         "AMOLED black",
@@ -37226,8 +37226,8 @@
         "Unlock all bots",
         "hyzor's Patches settings"
       ],
-      "originBuild": "260691",
-      "publishedAt": "2026-12-06T22:56:16Z"
+      "originBuild": "260692",
+      "publishedAt": "2026-12-07T01:55:37Z"
     },
     "nova-launcher-hyzor-v90500-arm-v7a.apk": {
       "name": "nova-launcher-hyzor",
@@ -37423,10 +37423,10 @@
       "subVariant": null,
       "packageName": "com.chess",
       "patchSources": [
-        "hyzor/patches-1.19.0.mpp"
+        "hyzor/patches-1.19.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.19.0"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.19.1"
       ],
       "appliedPatches": [
         "AMOLED black",
@@ -37449,8 +37449,8 @@
         "Unlock all bots",
         "hyzor's Patches settings"
       ],
-      "originBuild": "260691",
-      "publishedAt": "2026-12-06T22:56:16Z"
+      "originBuild": "260692",
+      "publishedAt": "2026-12-07T01:55:37Z"
     }
   }
 }
