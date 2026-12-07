@@ -34,29 +34,11 @@
       "arches": [
         "arm-v7a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 47865240341,
-      "ts": "2026-12-07T16:42:01Z",
+      "run": 47926067394,
+      "ts": "2026-12-07T21:50:09Z",
       "cfg": "eef02ba8ff5abee16ac2a493944373c3f40a88a9"
-    },
-    "YouTube-Morphe": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "763dc48ed04d5a8886713f957bed118d667fa9aa"
-    },
-    "YouTube-Morphe-Experimental": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "e2264bcea536207fec3e77ec45124e8298c839ca"
     }
   }
 }
