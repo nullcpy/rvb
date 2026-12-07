@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-07T08:11:32Z"
+    "publishedAt": "2026-12-07T16:59:07Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -12099,18 +12099,18 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "showly-hxreborn-v3.72.0-arm-v7a.apk": {
       "name": "showly-hxreborn",
@@ -12125,18 +12125,18 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "reddit-morphe-v2026.24.0-arm-v7a.apk": {
       "name": "reddit-morphe",
@@ -19345,12 +19345,13 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
+        "Collect daily coins",
         "Disable analytics",
         "Disable update prompts",
         "Enable image saving",
@@ -19359,10 +19360,11 @@
         "Remove promotional popups",
         "Remove sponsored items",
         "Skip splash promotions",
-        "Spoof signature"
+        "Spoof signature",
+        "Use daily spin"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "aliexpress-hxreborn-v8.180.1-arm-v7a.apk": {
       "name": "aliexpress-hxreborn",
@@ -19377,12 +19379,13 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
+        "Collect daily coins",
         "Disable analytics",
         "Disable update prompts",
         "Enable image saving",
@@ -19391,10 +19394,11 @@
         "Remove promotional popups",
         "Remove sponsored items",
         "Skip splash promotions",
-        "Spoof signature"
+        "Spoof signature",
+        "Use daily spin"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "proton-mail-satanmerde-v7.11.12-arm-v7a.apk": {
       "name": "proton-mail-satanmerde",
@@ -28238,10 +28242,10 @@
       "subVariant": null,
       "packageName": "com.spotify.music",
       "patchSources": [
-        "spicetify/patches-1.3.0.mpp"
+        "spicetify/patches-1.4.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/spicetify/morphe-patches/releases/tag/v1.3.0"
+        "https://github.com/spicetify/morphe-patches/releases/tag/v1.4.0"
       ],
       "appliedPatches": [
         "Clean sharing links",
@@ -28252,8 +28256,8 @@
         "Spicetify extensions",
         "Theme colors"
       ],
-      "originBuild": "260624",
-      "publishedAt": "2026-11-26T22:19:36Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "spotify-spicetify-v9.2.4.2644-arm-v7a.apk": {
       "name": "spotify-spicetify",
@@ -28268,10 +28272,10 @@
       "subVariant": null,
       "packageName": "com.spotify.music",
       "patchSources": [
-        "spicetify/patches-1.3.0.mpp"
+        "spicetify/patches-1.4.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/spicetify/morphe-patches/releases/tag/v1.3.0"
+        "https://github.com/spicetify/morphe-patches/releases/tag/v1.4.0"
       ],
       "appliedPatches": [
         "Clean sharing links",
@@ -28282,8 +28286,8 @@
         "Spicetify extensions",
         "Theme colors"
       ],
-      "originBuild": "260624",
-      "publishedAt": "2026-11-26T22:19:36Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "whatsapp-mightymich-v2.26.46.82-arm64-v8a.apk": {
       "name": "whatsapp-mightymich",
@@ -28664,10 +28668,10 @@
       "subVariant": null,
       "packageName": "org.readera",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "Accent color",
@@ -28698,8 +28702,8 @@
         "Speech pitch slider",
         "Speech rate slider"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "tasker-kinoosaki-v6.7.8-all.apk": {
       "name": "tasker-kinoosaki",
@@ -29287,10 +29291,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -29306,8 +29310,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "proton-mail-hxreborn-v7.12.11-arm64-v8a.apk": {
       "name": "proton-mail-hxreborn",
@@ -29322,10 +29326,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -29341,8 +29345,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
       "name": "proton-pass-hxreborn",
@@ -29357,10 +29361,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -29375,8 +29379,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
       "name": "proton-pass-hxreborn",
@@ -29391,10 +29395,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -29409,8 +29413,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "ilovepdf-hxreborn-v4.3.0-all.apk": {
       "name": "ilovepdf-hxreborn",
@@ -29450,10 +29454,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -29471,8 +29475,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -29487,10 +29491,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -29508,8 +29512,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "tiktok-hushfeed-v48.0.4-arm64-v8a.apk": {
       "name": "tiktok-hushfeed",
@@ -31218,10 +31222,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -31238,8 +31242,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "trakt-tv-hyzor-v3.31.0-arm-v7a.apk": {
       "name": "trakt-tv-hyzor",
@@ -31842,10 +31846,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.98.0.mpp"
+        "hxreborn/patches-1.99.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.98.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -31862,8 +31866,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260687",
-      "publishedAt": "2026-12-06T14:42:41Z"
+      "originBuild": "260696",
+      "publishedAt": "2026-12-07T16:58:28Z"
     },
     "youtube-lavinhoque33-module-v21.39.525-arm64-v8a.zip": {
       "name": "youtube-lavinhoque33",
