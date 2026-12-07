@@ -1,25 +1,15 @@
-[YouTubeMusic-anddea]
-enabled = true
-pkg-name = "com.google.android.apps.youtube.music"
-app-name = "YouTube Music"
-brand = "anddea"
-patches-version = "beta"
-patches-source = "anddea/revanced-patches"
-cli-source = "Reseam/reseam"
-uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
-apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music"
-apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
-
-[YouTube-anddea]
+[YouTube-Morphe]
 enabled = true
 pkg-name = "com.google.android.youtube"
 app-name = "YouTube"
-brand = "anddea"
+patches-source = "MorpheApp/morphe-patches"
+patcher-args = "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\""
+brand = "Morphe"
+arch = "all"
 patches-version = "beta"
-patches-source = "anddea/revanced-patches"
-cli-source = "Reseam/reseam"
-uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+build-mode = "both"
+patch-folder = "youtube"
 apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
 apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
