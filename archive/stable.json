@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-07T01:56:07Z"
+    "publishedAt": "2026-12-07T08:11:32Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -23887,10 +23887,10 @@
       "subVariant": null,
       "packageName": "com.picsart.studio",
       "patchSources": [
-        "WaggBR/patches-1.6.0.mpp"
+        "WaggBR/patches-1.0.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.6.0"
+        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.0.1"
       ],
       "appliedPatches": [
         "Bypass signature check",
@@ -23898,8 +23898,8 @@
         "Remove Ads",
         "Unlock Premium"
       ],
-      "originBuild": "260566",
-      "publishedAt": "2026-11-18T13:58:09Z"
+      "originBuild": "260694",
+      "publishedAt": "2026-12-07T08:10:54Z"
     },
     "rumble-lurk-v3.22.0-arm64-v8a.apk": {
       "name": "rumble-lurk",
@@ -31878,10 +31878,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.61.0.mpp"
+        "lavinhoque33/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.61.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -31911,6 +31911,7 @@
         "Disable scrolling speed limit",
         "Disable sign in to TV popup",
         "Download post images",
+        "Enable Shorts scrolling in incognito",
         "Enable gradient loading screen",
         "Feed card layout",
         "Feed video actions",
@@ -31994,8 +31995,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260685",
-      "publishedAt": "2026-12-06T07:46:05Z"
+      "originBuild": "260694",
+      "publishedAt": "2026-12-07T08:10:54Z"
     },
     "youtube-lavinhoque33-v21.39.525-arm64-v8a.apk": {
       "name": "youtube-lavinhoque33",
@@ -32010,10 +32011,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.61.0.mpp"
+        "lavinhoque33/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.61.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -32043,6 +32044,7 @@
         "Disable scrolling speed limit",
         "Disable sign in to TV popup",
         "Download post images",
+        "Enable Shorts scrolling in incognito",
         "Enable gradient loading screen",
         "Feed card layout",
         "Feed video actions",
@@ -32127,8 +32129,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260685",
-      "publishedAt": "2026-12-06T07:46:05Z"
+      "originBuild": "260694",
+      "publishedAt": "2026-12-07T08:10:54Z"
     },
     "youtube-lavinhoque33-v21.39.525-arm-v7a.apk": {
       "name": "youtube-lavinhoque33",
@@ -32143,10 +32145,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.61.0.mpp"
+        "lavinhoque33/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.61.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -32176,6 +32178,7 @@
         "Disable scrolling speed limit",
         "Disable sign in to TV popup",
         "Download post images",
+        "Enable Shorts scrolling in incognito",
         "Enable gradient loading screen",
         "Feed card layout",
         "Feed video actions",
@@ -32260,8 +32263,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260685",
-      "publishedAt": "2026-12-06T07:46:05Z"
+      "originBuild": "260694",
+      "publishedAt": "2026-12-07T08:10:54Z"
     },
     "youtube-lavinhoque33-module-v21.39.525-arm-v7a.zip": {
       "name": "youtube-lavinhoque33",
@@ -32276,10 +32279,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.61.0.mpp"
+        "lavinhoque33/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.61.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -32309,6 +32312,7 @@
         "Disable scrolling speed limit",
         "Disable sign in to TV popup",
         "Download post images",
+        "Enable Shorts scrolling in incognito",
         "Enable gradient loading screen",
         "Feed card layout",
         "Feed video actions",
@@ -32392,8 +32396,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260685",
-      "publishedAt": "2026-12-06T07:46:05Z"
+      "originBuild": "260694",
+      "publishedAt": "2026-12-07T08:10:54Z"
     },
     "youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -32408,10 +32412,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.61.0.mpp"
+        "lavinhoque33/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.61.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -32481,8 +32485,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260685",
-      "publishedAt": "2026-12-06T07:46:05Z"
+      "originBuild": "260694",
+      "publishedAt": "2026-12-07T08:10:54Z"
     },
     "youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -32497,10 +32501,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.61.0.mpp"
+        "lavinhoque33/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.61.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -32570,8 +32574,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260685",
-      "publishedAt": "2026-12-06T07:46:05Z"
+      "originBuild": "260694",
+      "publishedAt": "2026-12-07T08:10:54Z"
     },
     "youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -32586,10 +32590,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.61.0.mpp"
+        "lavinhoque33/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.61.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -32660,8 +32664,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260685",
-      "publishedAt": "2026-12-06T07:46:05Z"
+      "originBuild": "260694",
+      "publishedAt": "2026-12-07T08:10:54Z"
     },
     "youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -32676,10 +32680,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.61.0.mpp"
+        "lavinhoque33/patches-1.62.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.61.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.62.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -32750,8 +32754,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260685",
-      "publishedAt": "2026-12-06T07:46:05Z"
+      "originBuild": "260694",
+      "publishedAt": "2026-12-07T08:10:54Z"
     },
     "brave-browser-heval99-v1.100.59-arm-v7a.apk": {
       "name": "brave-browser-heval99",
