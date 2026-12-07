@@ -2753,6 +2753,7 @@
     },
     "YouTube-Morphe": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2762,7 +2763,7 @@
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
         "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both"
       }
     },
@@ -2800,6 +2801,7 @@
     },
     "YouTube-Morphe-Experimental": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2810,7 +2812,7 @@
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
         "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both",
         "version": "exp"
       }
@@ -4106,6 +4108,7 @@
     },
     "YouTube-lavinhoque33": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -4114,7 +4117,7 @@
         "brand": "lavinhoque33",
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both"
       }
     }
