@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260702",
+    "channel": "stable",
+    "publishedAt": "2026-12-08T02:55:23Z"
+  },
+  "files": {
+    "duolingo-hyzor-v6.104.5-arm64-v8a.apk": {
+      "name": "duolingo-hyzor",
+      "version": "6.104.5",
+      "appKey": "duolingo",
+      "appName": "Duolingo",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.duolingo",
+      "patchSources": [
+        "hyzor/patches-1.21.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.21.0"
+      ],
+      "appliedPatches": [
+        "Enable Premium"
+      ],
+      "originBuild": "260702",
+      "publishedAt": "2026-12-08T02:55:23Z"
+    },
+    "duolingo-hyzor-v6.104.5-arm-v7a.apk": {
+      "name": "duolingo-hyzor",
+      "version": "6.104.5",
+      "appKey": "duolingo",
+      "appName": "Duolingo",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.duolingo",
+      "patchSources": [
+        "hyzor/patches-1.21.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.21.0"
+      ],
+      "appliedPatches": [
+        "Enable Premium"
+      ],
+      "originBuild": "260702",
+      "publishedAt": "2026-12-08T02:55:23Z"
+    },
+    "projectivy-launcher-hyzor-android-tv-v4.74-all.apk": {
+      "name": "projectivy-launcher-hyzor-android-tv",
+      "version": "4.74",
+      "appKey": "projectivylauncher",
+      "appName": "Projectivy Launcher",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.spocky.projengmenu",
+      "patchSources": [
+        "hyzor/patches-1.21.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.21.0"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Unlock Premium"
+      ],
+      "originBuild": "260702",
+      "publishedAt": "2026-12-08T02:55:23Z"
+    }
+  }
+}

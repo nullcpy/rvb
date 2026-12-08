@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-07T22:03:04Z"
+    "publishedAt": "2026-12-08T02:55:45Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -22843,16 +22843,16 @@
       "subVariant": null,
       "packageName": "com.duolingo",
       "patchSources": [
-        "hyzor/patches-1.12.0.mpp"
+        "hyzor/patches-1.21.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.12.0"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.21.0"
       ],
       "appliedPatches": [
         "Enable Premium"
       ],
-      "originBuild": "260643",
-      "publishedAt": "2026-11-29T21:14:32Z"
+      "originBuild": "260702",
+      "publishedAt": "2026-12-08T02:55:23Z"
     },
     "duolingo-hyzor-v6.104.5-arm64-v8a.apk": {
       "name": "duolingo-hyzor",
@@ -22867,16 +22867,16 @@
       "subVariant": null,
       "packageName": "com.duolingo",
       "patchSources": [
-        "hyzor/patches-1.12.0.mpp"
+        "hyzor/patches-1.21.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.12.0"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.21.0"
       ],
       "appliedPatches": [
         "Enable Premium"
       ],
-      "originBuild": "260643",
-      "publishedAt": "2026-11-29T21:14:32Z"
+      "originBuild": "260702",
+      "publishedAt": "2026-12-08T02:55:23Z"
     },
     "foldersync-hyzor-v4.14.0-arm-v7a.apk": {
       "name": "foldersync-hyzor",
@@ -25916,94 +25916,6 @@
       ],
       "originBuild": "260664",
       "publishedAt": "2026-12-02T21:33:54Z"
-    },
-    "discord-rain-v355.10-Stable-arm-v7a.apk": {
-      "name": "discord-rain",
-      "version": "355.10-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "rain",
-      "brandName": "rain",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "raincord/app-release.apk"
-      ],
-      "changelogs": [
-        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260602",
-      "publishedAt": "2026-11-24T00:32:22Z"
-    },
-    "discord-rain-v355.10-Stable-arm64-v8a.apk": {
-      "name": "discord-rain",
-      "version": "355.10-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "rain",
-      "brandName": "rain",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "raincord/app-release.apk"
-      ],
-      "changelogs": [
-        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260602",
-      "publishedAt": "2026-11-24T00:32:22Z"
-    },
-    "discord-revenge-v355.10-Stable-arm-v7a.apk": {
-      "name": "discord-revenge",
-      "version": "355.10-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "revenge",
-      "brandName": "revenge",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "revenge-mod/app-release.apk"
-      ],
-      "changelogs": [
-        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260602",
-      "publishedAt": "2026-11-24T00:32:22Z"
-    },
-    "discord-revenge-v355.10-Stable-arm64-v8a.apk": {
-      "name": "discord-revenge",
-      "version": "355.10-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "revenge",
-      "brandName": "revenge",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "revenge-mod/app-release.apk"
-      ],
-      "changelogs": [
-        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260602",
-      "publishedAt": "2026-11-24T00:32:22Z"
     },
     "instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk": {
       "name": "instagram-instafel-clone",
@@ -29266,17 +29178,17 @@
       "subVariant": null,
       "packageName": "com.spocky.projengmenu",
       "patchSources": [
-        "hyzor/patches-1.12.0.mpp"
+        "hyzor/patches-1.21.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.12.0"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.21.0"
       ],
       "appliedPatches": [
         "Disable tracking",
         "Unlock Premium"
       ],
-      "originBuild": "260643",
-      "publishedAt": "2026-11-29T21:14:32Z"
+      "originBuild": "260702",
+      "publishedAt": "2026-12-08T02:55:23Z"
     },
     "proton-mail-hxreborn-v7.12.11-arm-v7a.apk": {
       "name": "proton-mail-hxreborn",
