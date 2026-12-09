@@ -1,0 +1,814 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260715",
+    "channel": "stable",
+    "publishedAt": "2026-12-09T19:05:54Z"
+  },
+  "files": {
+    "aliexpress-hxreborn-v8.180.1-arm-v7a.apk": {
+      "name": "aliexpress-hxreborn",
+      "version": "8.180.1",
+      "appKey": "aliexpress",
+      "appName": "AliExpress",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.alibaba.aliexpresshd",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "Collect daily coins",
+        "Disable analytics",
+        "Disable update prompts",
+        "Enable image saving",
+        "Fix dark mode",
+        "GmsCore support",
+        "Hide navigation buttons",
+        "Remove bundle deals",
+        "Remove promotional popups",
+        "Remove sponsored items",
+        "Skip splash promotions",
+        "Spoof signature",
+        "Use daily spin"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "aliexpress-hxreborn-v8.180.1-arm64-v8a.apk": {
+      "name": "aliexpress-hxreborn",
+      "version": "8.180.1",
+      "appKey": "aliexpress",
+      "appName": "AliExpress",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.alibaba.aliexpresshd",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "Collect daily coins",
+        "Disable analytics",
+        "Disable update prompts",
+        "Enable image saving",
+        "Fix dark mode",
+        "GmsCore support",
+        "Hide navigation buttons",
+        "Remove bundle deals",
+        "Remove promotional popups",
+        "Remove sponsored items",
+        "Skip splash promotions",
+        "Spoof signature",
+        "Use daily spin"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "hbo-max-ajstrick81-android-tv-v7.9.0.61-all.apk": {
+      "name": "hbo-max-ajstrick81-android-tv",
+      "version": "7.9.0.61",
+      "appKey": "hbomax",
+      "appName": "HBO Max",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.wbd.hbomax",
+      "patchSources": [
+        "ajstrick81/patches-1.63.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.2"
+      ],
+      "appliedPatches": [
+        "HBO Max - Disable Ads",
+        "HBO Max - Prefer Ad-Free Stream"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "peacock-ajstrick81-android-tv-v7.10.102-all.apk": {
+      "name": "peacock-ajstrick81-android-tv",
+      "version": "7.10.102",
+      "appKey": "peacock",
+      "appName": "Peacock",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.peacocktv.peacockandroid",
+      "patchSources": [
+        "ajstrick81/patches-1.63.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.2"
+      ],
+      "appliedPatches": [
+        "Disable auto-updates",
+        "Skip ads"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "pinterest-browzomje-v14.47.0-arm-v7a.apk": {
+      "name": "pinterest-browzomje",
+      "version": "14.47.0",
+      "appKey": "pinterest",
+      "appName": "Pinterest",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "browzomje",
+      "brandName": "browzomje",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.pinterest",
+      "patchSources": [
+        "browzomje/patches-1.23.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.23.0"
+      ],
+      "appliedPatches": [
+        "Choose startup tab",
+        "Copy direct link",
+        "Disable AppsFlyer tracking",
+        "Disable Google Engage",
+        "Disable Google Engage worker",
+        "Disable ads",
+        "Disable email confirmation dialog",
+        "Disable third-party trackers",
+        "Download board",
+        "Download images in highest available quality",
+        "Download pin from long press",
+        "Download video",
+        "Filter pin menu actions",
+        "GmsCore support for Pinterest",
+        "Hide Create nav button",
+        "Hide Notifications nav button",
+        "Hide Search nav button",
+        "Hide ad views",
+        "Hide comments",
+        "Hide greeting header buttons",
+        "Hide repeat Save in saved pin menus",
+        "Hide save for later tooltip",
+        "Hide screenshot share menu",
+        "Hide search history",
+        "Keep Home feed",
+        "Morphe runtime names",
+        "Morphe settings entry",
+        "Morphe settings screen (label)",
+        "Morphe settings screen (manifest)",
+        "Neutralize advertising ID",
+        "Open links in the default browser",
+        "Repair Firebase registration",
+        "Sanitize copied links",
+        "Sanitize shared links",
+        "Set pin as wallpaper",
+        "Show image download button",
+        "Show pin image information",
+        "Use the system share sheet"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "pinterest-browzomje-v14.47.0-arm64-v8a.apk": {
+      "name": "pinterest-browzomje",
+      "version": "14.47.0",
+      "appKey": "pinterest",
+      "appName": "Pinterest",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "browzomje",
+      "brandName": "browzomje",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.pinterest",
+      "patchSources": [
+        "browzomje/patches-1.23.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.23.0"
+      ],
+      "appliedPatches": [
+        "Choose startup tab",
+        "Copy direct link",
+        "Disable AppsFlyer tracking",
+        "Disable Google Engage",
+        "Disable Google Engage worker",
+        "Disable ads",
+        "Disable email confirmation dialog",
+        "Disable third-party trackers",
+        "Download board",
+        "Download images in highest available quality",
+        "Download pin from long press",
+        "Download video",
+        "Filter pin menu actions",
+        "GmsCore support for Pinterest",
+        "Hide Create nav button",
+        "Hide Notifications nav button",
+        "Hide Search nav button",
+        "Hide ad views",
+        "Hide comments",
+        "Hide greeting header buttons",
+        "Hide repeat Save in saved pin menus",
+        "Hide save for later tooltip",
+        "Hide screenshot share menu",
+        "Hide search history",
+        "Keep Home feed",
+        "Morphe runtime names",
+        "Morphe settings entry",
+        "Morphe settings screen (label)",
+        "Morphe settings screen (manifest)",
+        "Neutralize advertising ID",
+        "Open links in the default browser",
+        "Repair Firebase registration",
+        "Sanitize copied links",
+        "Sanitize shared links",
+        "Set pin as wallpaper",
+        "Show image download button",
+        "Show pin image information",
+        "Use the system share sheet"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "plutotv-ajstrick81-android-tv-v5.66.0-leanback-all.apk": {
+      "name": "plutotv-ajstrick81-android-tv",
+      "version": "5.66.0-leanback",
+      "appKey": "plutotv",
+      "appName": "PlutoTV",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "tv.pluto.android",
+      "patchSources": [
+        "ajstrick81/patches-1.63.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.2"
+      ],
+      "appliedPatches": [
+        "Disable auto-updates",
+        "Mask live ad breaks (black screen + mute)",
+        "Skip ads"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "prime-video-ajstrick81-android-tv-clone-v6.24.13+v16.0.1.93-allAbis-arm-v7a.apk": {
+      "name": "prime-video-ajstrick81-android-tv-clone",
+      "version": "6.24.13+v16.0.1.93-allAbis",
+      "appKey": "primevideo",
+      "appName": "Prime Video",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": "Clone",
+      "packageName": "com.amazon.amazonvideo.livingroom.mod",
+      "patchSources": [
+        "ajstrick81/patches-1.63.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.2"
+      ],
+      "appliedPatches": [
+        "Bundle native ad-strip hook",
+        "Disable auto-updates",
+        "Load native ad-strip hook",
+        "Prime Video extension",
+        "Skip ads",
+        "Clone Prime Video"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a.apk": {
+      "name": "prime-video-ajstrick81-android-tv",
+      "version": "6.24.7+v16.0.0.332-allAbis",
+      "appKey": "primevideo",
+      "appName": "Prime Video",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.amazon.amazonvideo.livingroom",
+      "patchSources": [
+        "ajstrick81/patches-1.63.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.2"
+      ],
+      "appliedPatches": [
+        "Bundle native ad-strip hook",
+        "Disable auto-updates",
+        "Load native ad-strip hook",
+        "Prime Video extension",
+        "Skip ads"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "proton-mail-hxreborn-v7.12.13-arm64-v8a.apk": {
+      "name": "proton-mail-hxreborn",
+      "version": "7.12.13",
+      "appKey": "protonmail",
+      "appName": "Proton Mail",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonmail.android",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Per-account notifications",
+        "Remove 'Sent from' signature",
+        "Remove free accounts limit",
+        "Scheduled Trash and Spam deletion",
+        "Swipe to switch accounts",
+        "Unlock custom time picker"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "proton-mail-hxreborn-v7.12.13-arm-v7a.apk": {
+      "name": "proton-mail-hxreborn",
+      "version": "7.12.13",
+      "appKey": "protonmail",
+      "appName": "Proton Mail",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonmail.android",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Per-account notifications",
+        "Remove 'Sent from' signature",
+        "Remove free accounts limit",
+        "Scheduled Trash and Spam deletion",
+        "Swipe to switch accounts",
+        "Unlock custom time picker"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
+      "name": "proton-pass-hxreborn",
+      "version": "1.43.0",
+      "appKey": "protonpass",
+      "appName": "Proton Pass",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "proton.android.pass",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide navigation bar on scroll",
+        "Hide promotional messages",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Remove free accounts limit",
+        "Skip autofill confirmation",
+        "Floating navigation bar"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
+      "name": "proton-pass-hxreborn",
+      "version": "1.43.0",
+      "appKey": "protonpass",
+      "appName": "Proton Pass",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "proton.android.pass",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide navigation bar on scroll",
+        "Hide promotional messages",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Remove free accounts limit",
+        "Skip autofill confirmation",
+        "Floating navigation bar"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk": {
+      "name": "proton-vpn-hxreborn",
+      "version": "5.22.3.0",
+      "appKey": "protonvpn",
+      "appName": "Proton VPN",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonvpn.android",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Disable telemetry",
+        "Hide upgrade promotions",
+        "Material 3 switches",
+        "Pause VPN",
+        "Remove server change delay",
+        "Show free server locations",
+        "Split tunneling rules",
+        "Unlock LAN connections",
+        "Unlock NetShield",
+        "Unlock connection preferences",
+        "Unlock custom DNS",
+        "Unlock profiles",
+        "Unlock split tunneling"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
+      "name": "proton-vpn-hxreborn",
+      "version": "5.22.3.0",
+      "appKey": "protonvpn",
+      "appName": "Proton VPN",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonvpn.android",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Disable telemetry",
+        "Hide upgrade promotions",
+        "Material 3 switches",
+        "Pause VPN",
+        "Remove server change delay",
+        "Show free server locations",
+        "Split tunneling rules",
+        "Unlock LAN connections",
+        "Unlock NetShield",
+        "Unlock connection preferences",
+        "Unlock custom DNS",
+        "Unlock profiles",
+        "Unlock split tunneling"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "readera-hxreborn-v26.11.06+2360-all.apk": {
+      "name": "readera-hxreborn",
+      "version": "26.11.06+2360",
+      "appKey": "readera",
+      "appName": "ReadEra",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "org.readera",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "Accent color",
+        "App theme",
+        "Background listening",
+        "Colored quotes",
+        "Copy with source",
+        "Custom fonts",
+        "Dictionary section",
+        "Dictionary word colors",
+        "Full book descriptions",
+        "Library full screen",
+        "Library view modes",
+        "Lock screen on Read chapter aloud",
+        "Material 3 controls",
+        "More sleep timer choices",
+        "Omit words and symbols",
+        "Page counter in long chapters",
+        "Page thumbnails",
+        "Quotes and notes section",
+        "Read aloud from selection",
+        "Read aloud notification controls",
+        "Read chapter aloud",
+        "Read footnotes aloud",
+        "Remove nags",
+        "Search selection in book",
+        "Skip headers and footers",
+        "Speech pitch slider",
+        "Speech rate slider"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "samsung-browser-sbrowserx-v31.0.2.41-arm64-v8a.apk": {
+      "name": "samsung-browser-sbrowserx",
+      "version": "31.0.2.41",
+      "appKey": "samsungbrowser",
+      "appName": "Samsung Browser",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "sbrowserx",
+      "brandName": "SBrowserX",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "sbrowserx.com.sec.android.app.sbrowser",
+      "patchSources": [
+        "vortexnode/patches-1.6.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.6.0"
+      ],
+      "appliedPatches": [
+        "AMOLED Black & Bottom Bar Transparency",
+        "Auto-close unused tabs: After 1 day",
+        "Block third-party cookies by default",
+        "Built-in Google Translate engine",
+        "Change package and app name",
+        "Disable Update Prompts & Badges",
+        "External downloader support",
+        "Install Web Apps (WebAPK)",
+        "Remove 99-Tab Limit",
+        "Remove telemetry, promotions & updates",
+        "SBrowserX Settings, Extensions & Privacy Core",
+        "Third-Party Autofill Support",
+        "Unified Dark Mode & True AMOLED Websites",
+        "Unlock Chrome Web Store & Extensions",
+        "Unlock Compact Layout",
+        "Unlock Debug settings menu"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "showly-hxreborn-v3.72.0-arm64-v8a.apk": {
+      "name": "showly-hxreborn",
+      "version": "3.72.0",
+      "appKey": "showly",
+      "appName": "Showly",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.michaldrabik.showly2",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Floating navigation bar",
+        "Unlock premium"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "showly-hxreborn-v3.72.0-arm-v7a.apk": {
+      "name": "showly-hxreborn",
+      "version": "3.72.0",
+      "appKey": "showly",
+      "appName": "Showly",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.michaldrabik.showly2",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Floating navigation bar",
+        "Unlock premium"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "terabox-hxreborn-v4.30.0-arm-v7a.apk": {
+      "name": "terabox-hxreborn",
+      "version": "4.30.0",
+      "appKey": "terabox",
+      "appName": "TeraBox",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.dubox.drive",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "Download generated files",
+        "Fix transfers over VPN",
+        "Hide ads",
+        "Hide consent form",
+        "Hide home shortcuts",
+        "Hide promotions",
+        "Hide video recommendations",
+        "Remove recent panel",
+        "Show backup count",
+        "Sort by original date",
+        "Start page",
+        "Unlock Premium Plus",
+        "GmsCore support"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "terabox-hxreborn-v4.30.0-arm64-v8a.apk": {
+      "name": "terabox-hxreborn",
+      "version": "4.30.0",
+      "appKey": "terabox",
+      "appName": "TeraBox",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.dubox.drive",
+      "patchSources": [
+        "hxreborn/patches-1.101.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+      ],
+      "appliedPatches": [
+        "Download generated files",
+        "Fix transfers over VPN",
+        "Hide ads",
+        "Hide consent form",
+        "Hide home shortcuts",
+        "Hide promotions",
+        "Hide video recommendations",
+        "Remove recent panel",
+        "Show backup count",
+        "Sort by original date",
+        "Start page",
+        "Unlock Premium Plus",
+        "GmsCore support"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "twitch-ajstrick81-android-tv-v13.0.0.2-all.apk": {
+      "name": "twitch-ajstrick81-android-tv",
+      "version": "13.0.0.2",
+      "appKey": "twitch",
+      "appName": "Twitch",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "tv.twitch.android.app",
+      "patchSources": [
+        "ajstrick81/patches-1.63.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.2"
+      ],
+      "appliedPatches": [
+        "Block TV ads"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
+      "name": "vix-ajstrick81-android-tv",
+      "version": "4.52.0_tv",
+      "appKey": "vix",
+      "appName": "ViX",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.univision.prendetv",
+      "patchSources": [
+        "ajstrick81/patches-1.63.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.2"
+      ],
+      "appliedPatches": [
+        "Override certificate pinning",
+        "Skip ads"
+      ],
+      "originBuild": "260715",
+      "publishedAt": "2026-12-09T19:05:54Z"
+    }
+  }
+}
