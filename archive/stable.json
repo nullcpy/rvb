@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-10T08:55:48Z"
+    "publishedAt": "2026-12-10T14:46:02Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -23696,19 +23696,19 @@
       "subVariant": null,
       "packageName": "com.picsart.studio",
       "patchSources": [
-        "WaggBR/patches-1.0.1.mpp"
+        "WaggBR/patches-1.1.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.0.1"
+        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.1.0"
       ],
       "appliedPatches": [
-        "Bypass signature check",
+        "Enable dark mode",
         "Hide Try PRO button",
         "Remove Ads",
         "Unlock Premium"
       ],
-      "originBuild": "260694",
-      "publishedAt": "2026-12-07T08:10:54Z"
+      "originBuild": "260719",
+      "publishedAt": "2026-12-10T14:45:32Z"
     },
     "rumble-lurk-v3.22.0-arm64-v8a.apk": {
       "name": "rumble-lurk",
@@ -24103,32 +24103,6 @@
       ],
       "originBuild": "260579",
       "publishedAt": "2026-11-20T13:53:38Z"
-    },
-    "swamp-attack-2-byehi98-v1.5.1-all.apk": {
-      "name": "swamp-attack-2-byehi98",
-      "version": "1.5.1",
-      "appKey": "swampattack2",
-      "appName": "Swamp Attack 2",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "byehi98",
-      "brandName": "byehi98",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.hyperdotstudios.swampattack2",
-      "patchSources": [
-        "byehi98/patches-1.52.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.52.0"
-      ],
-      "appliedPatches": [
-        "Swamp Attack 2: Instant Rewarded Ads",
-        "Swamp Attack 2: Remove Ads",
-        "Swamp Attack 2: Unlimited Currency"
-      ],
-      "originBuild": "260581",
-      "publishedAt": "2026-11-20T17:31:19Z"
     },
     "automate-bholeykabhakt-v1.54.0-play-arm64-v8a.apk": {
       "name": "automate-bholeykabhakt",
@@ -27779,32 +27753,6 @@
       ],
       "originBuild": "260630",
       "publishedAt": "2026-11-27T21:46:40Z"
-    },
-    "swamp-attack-byehi98-v4.9.0.0-all.apk": {
-      "name": "swamp-attack-byehi98",
-      "version": "4.9.0.0",
-      "appKey": "swampattack",
-      "appName": "Swamp Attack",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "byehi98",
-      "brandName": "byehi98",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.outfit7.movingeye.swampattack",
-      "patchSources": [
-        "byehi98/patches-1.53.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.53.0"
-      ],
-      "appliedPatches": [
-        "Free Store",
-        "Instant Rewards",
-        "Remove Ads"
-      ],
-      "originBuild": "260626",
-      "publishedAt": "2026-11-27T08:25:45Z"
     },
     "swamp-attack-2-byehi98-v1.5.2-all.apk": {
       "name": "swamp-attack-2-byehi98",

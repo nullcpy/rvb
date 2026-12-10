@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260719",
+    "channel": "stable",
+    "publishedAt": "2026-12-10T14:45:32Z"
+  },
+  "files": {
+    "picsart-waggbr-v30.9.5-all.apk": {
+      "name": "picsart-waggbr",
+      "version": "30.9.5",
+      "appKey": "picsart",
+      "appName": "PicsArt",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "waggbr",
+      "brandName": "WaggBR",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.picsart.studio",
+      "patchSources": [
+        "WaggBR/patches-1.1.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.1.0"
+      ],
+      "appliedPatches": [
+        "Enable dark mode",
+        "Hide Try PRO button",
+        "Remove Ads",
+        "Unlock Premium"
+      ],
+      "originBuild": "260719",
+      "publishedAt": "2026-12-10T14:45:32Z"
+    }
+  }
+}
