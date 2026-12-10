@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260717",
+    "channel": "stable",
+    "publishedAt": "2026-12-10T08:55:08Z"
+  },
+  "files": {
+    "swamp-attack-byehi98-v4.9.2.0-all.apk": {
+      "name": "swamp-attack-byehi98",
+      "version": "4.9.2.0",
+      "appKey": "swampattack",
+      "appName": "Swamp Attack",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "byehi98",
+      "brandName": "byehi98",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.outfit7.movingeye.swampattack",
+      "patchSources": [
+        "byehi98/patches-1.55.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.55.0"
+      ],
+      "appliedPatches": [
+        "Free Store",
+        "Instant Rewards",
+        "Remove Ads"
+      ],
+      "originBuild": "260717",
+      "publishedAt": "2026-12-10T08:55:08Z"
+    },
+    "swamp-attack-2-byehi98-v1.5.3-all.apk": {
+      "name": "swamp-attack-2-byehi98",
+      "version": "1.5.3",
+      "appKey": "swampattack2",
+      "appName": "Swamp Attack 2",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "byehi98",
+      "brandName": "byehi98",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.hyperdotstudios.swampattack2",
+      "patchSources": [
+        "byehi98/patches-1.55.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.55.0"
+      ],
+      "appliedPatches": [
+        "Swamp Attack 2: Instant Rewarded Ads",
+        "Swamp Attack 2: Remove Ads",
+        "Swamp Attack 2: Unlimited Currency"
+      ],
+      "originBuild": "260717",
+      "publishedAt": "2026-12-10T08:55:08Z"
+    }
+  }
+}

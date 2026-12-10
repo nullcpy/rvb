@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-09T19:06:44Z"
+    "publishedAt": "2026-12-10T08:55:48Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -23866,74 +23866,6 @@
       "originBuild": "260672",
       "publishedAt": "2026-12-04T12:51:15Z"
     },
-    "proton-mail-hxreborn-v7.12.1-arm-v7a.apk": {
-      "name": "proton-mail-hxreborn",
-      "version": "7.12.1",
-      "appKey": "protonmail",
-      "appName": "Proton Mail",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonmail.android",
-      "patchSources": [
-        "hxreborn/patches-1.90.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.90.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide upgrade promotions",
-        "M3E loading indicator",
-        "Material 3 switches",
-        "Remove 'Sent from' signature",
-        "Remove free accounts limit",
-        "Scheduled Trash and Spam deletion",
-        "Swipe to switch accounts",
-        "Unlock custom time picker"
-      ],
-      "originBuild": "260638",
-      "publishedAt": "2026-11-29T01:21:58Z"
-    },
-    "proton-mail-hxreborn-v7.12.1-arm64-v8a.apk": {
-      "name": "proton-mail-hxreborn",
-      "version": "7.12.1",
-      "appKey": "protonmail",
-      "appName": "Proton Mail",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonmail.android",
-      "patchSources": [
-        "hxreborn/patches-1.90.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.90.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide upgrade promotions",
-        "M3E loading indicator",
-        "Material 3 switches",
-        "Remove 'Sent from' signature",
-        "Remove free accounts limit",
-        "Scheduled Trash and Spam deletion",
-        "Swipe to switch accounts",
-        "Unlock custom time picker"
-      ],
-      "originBuild": "260638",
-      "publishedAt": "2026-11-29T01:21:58Z"
-    },
     "proton-vpn-hxreborn-v5.21.57.0-arm64-v8a.apk": {
       "name": "proton-vpn-hxreborn",
       "version": "5.21.57.0",
@@ -25755,128 +25687,6 @@
       ],
       "originBuild": "260689",
       "publishedAt": "2026-12-06T17:30:47Z"
-    },
-    "pinterest-browzomje-v14.45.0-arm64-v8a.apk": {
-      "name": "pinterest-browzomje",
-      "version": "14.45.0",
-      "appKey": "pinterest",
-      "appName": "Pinterest",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "browzomje",
-      "brandName": "browzomje",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.pinterest",
-      "patchSources": [
-        "browzomje/patches-1.21.5.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.5"
-      ],
-      "appliedPatches": [
-        "Choose startup tab",
-        "Copy direct link",
-        "Disable AppsFlyer tracking",
-        "Disable Google Engage",
-        "Disable Google Engage worker",
-        "Disable ads",
-        "Disable email confirmation dialog",
-        "Disable third-party trackers",
-        "Download board",
-        "Download images in highest available quality",
-        "Download pin from long press",
-        "Download video",
-        "Filter pin menu actions",
-        "GmsCore support for Pinterest",
-        "Hide Create nav button",
-        "Hide Notifications nav button",
-        "Hide Search nav button",
-        "Hide ad views",
-        "Hide comments",
-        "Hide greeting header buttons",
-        "Hide repeat Save in saved pin menus",
-        "Hide save for later tooltip",
-        "Hide screenshot share menu",
-        "Hide search history",
-        "Keep Home feed",
-        "Morphe runtime names",
-        "Morphe settings entry",
-        "Morphe settings screen (label)",
-        "Morphe settings screen (manifest)",
-        "Neutralize advertising ID",
-        "Open links in the default browser",
-        "Repair Firebase registration",
-        "Sanitize copied links",
-        "Sanitize shared links",
-        "Set pin as wallpaper",
-        "Show image download button",
-        "Show pin image information",
-        "Use the system share sheet"
-      ],
-      "originBuild": "260660",
-      "publishedAt": "2026-12-02T05:56:17Z"
-    },
-    "pinterest-browzomje-v14.45.0-arm-v7a.apk": {
-      "name": "pinterest-browzomje",
-      "version": "14.45.0",
-      "appKey": "pinterest",
-      "appName": "Pinterest",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "browzomje",
-      "brandName": "browzomje",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.pinterest",
-      "patchSources": [
-        "browzomje/patches-1.21.5.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/browzomje/browzomje-patches/releases/tag/v1.21.5"
-      ],
-      "appliedPatches": [
-        "Choose startup tab",
-        "Copy direct link",
-        "Disable AppsFlyer tracking",
-        "Disable Google Engage",
-        "Disable Google Engage worker",
-        "Disable ads",
-        "Disable email confirmation dialog",
-        "Disable third-party trackers",
-        "Download board",
-        "Download images in highest available quality",
-        "Download pin from long press",
-        "Download video",
-        "Filter pin menu actions",
-        "GmsCore support for Pinterest",
-        "Hide Create nav button",
-        "Hide Notifications nav button",
-        "Hide Search nav button",
-        "Hide ad views",
-        "Hide comments",
-        "Hide greeting header buttons",
-        "Hide repeat Save in saved pin menus",
-        "Hide save for later tooltip",
-        "Hide screenshot share menu",
-        "Hide search history",
-        "Keep Home feed",
-        "Morphe runtime names",
-        "Morphe settings entry",
-        "Morphe settings screen (label)",
-        "Morphe settings screen (manifest)",
-        "Neutralize advertising ID",
-        "Open links in the default browser",
-        "Repair Firebase registration",
-        "Sanitize copied links",
-        "Sanitize shared links",
-        "Set pin as wallpaper",
-        "Show image download button",
-        "Show pin image information",
-        "Use the system share sheet"
-      ],
-      "originBuild": "260660",
-      "publishedAt": "2026-12-02T05:56:17Z"
     },
     "telegram-hushtelegram-foss-v13.3.1-arm-v7a.apk": {
       "name": "telegram-hushtelegram-foss",
@@ -38642,6 +38452,58 @@
       ],
       "originBuild": "260715",
       "publishedAt": "2026-12-09T19:05:54Z"
+    },
+    "swamp-attack-byehi98-v4.9.2.0-all.apk": {
+      "name": "swamp-attack-byehi98",
+      "version": "4.9.2.0",
+      "appKey": "swampattack",
+      "appName": "Swamp Attack",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "byehi98",
+      "brandName": "byehi98",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.outfit7.movingeye.swampattack",
+      "patchSources": [
+        "byehi98/patches-1.55.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.55.0"
+      ],
+      "appliedPatches": [
+        "Free Store",
+        "Instant Rewards",
+        "Remove Ads"
+      ],
+      "originBuild": "260717",
+      "publishedAt": "2026-12-10T08:55:08Z"
+    },
+    "swamp-attack-2-byehi98-v1.5.3-all.apk": {
+      "name": "swamp-attack-2-byehi98",
+      "version": "1.5.3",
+      "appKey": "swampattack2",
+      "appName": "Swamp Attack 2",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "byehi98",
+      "brandName": "byehi98",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.hyperdotstudios.swampattack2",
+      "patchSources": [
+        "byehi98/patches-1.55.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.55.0"
+      ],
+      "appliedPatches": [
+        "Swamp Attack 2: Instant Rewarded Ads",
+        "Swamp Attack 2: Remove Ads",
+        "Swamp Attack 2: Unlimited Currency"
+      ],
+      "originBuild": "260717",
+      "publishedAt": "2026-12-10T08:55:08Z"
     }
   }
 }
