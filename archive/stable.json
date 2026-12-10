@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-10T14:46:02Z"
+    "publishedAt": "2026-12-10T20:38:45Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -1786,10 +1786,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.63.0.mpp"
+        "ajstrick81/patches-1.63.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.3"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -1797,8 +1797,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260669",
-      "publishedAt": "2026-12-03T18:40:05Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "prime-video-ajstrick81-android-tv-clone-v6.23.23+v15.5.0.70-armv7a-arm-v7a.apk": {
       "name": "prime-video-ajstrick81-android-tv-clone",
@@ -19146,10 +19146,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "Collect daily coins",
@@ -19166,8 +19166,8 @@
         "Spoof signature",
         "Use daily spin"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "aliexpress-hxreborn-v8.180.1-arm-v7a.apk": {
       "name": "aliexpress-hxreborn",
@@ -19182,10 +19182,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "Collect daily coins",
@@ -19202,8 +19202,8 @@
         "Spoof signature",
         "Use daily spin"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "proton-mail-satanmerde-v7.11.12-arm-v7a.apk": {
       "name": "proton-mail-satanmerde",
@@ -28045,10 +28045,10 @@
       "subVariant": null,
       "packageName": "org.readera",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "Accent color",
@@ -28079,8 +28079,8 @@
         "Speech pitch slider",
         "Speech rate slider"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "tasker-kinoosaki-v6.7.8-all.apk": {
       "name": "tasker-kinoosaki",
@@ -28738,10 +28738,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -28756,8 +28756,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
       "name": "proton-pass-hxreborn",
@@ -28772,10 +28772,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -28790,8 +28790,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "ilovepdf-hxreborn-v4.3.0-all.apk": {
       "name": "ilovepdf-hxreborn",
@@ -28831,10 +28831,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -28853,8 +28853,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -28869,10 +28869,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -28891,8 +28891,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "tiktok-hushfeed-v48.0.4-arm64-v8a.apk": {
       "name": "tiktok-hushfeed",
@@ -30601,10 +30601,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -30621,8 +30621,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "trakt-tv-hyzor-v3.31.0-arm-v7a.apk": {
       "name": "trakt-tv-hyzor",
@@ -31225,10 +31225,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -31245,8 +31245,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "youtube-lavinhoque33-module-v21.39.525-arm64-v8a.zip": {
       "name": "youtube-lavinhoque33",
@@ -38344,10 +38344,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -38363,8 +38363,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "proton-mail-hxreborn-v7.12.13-arm-v7a.apk": {
       "name": "proton-mail-hxreborn",
@@ -38379,10 +38379,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.101.0.mpp"
+        "hxreborn/patches-1.102.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.101.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -38398,8 +38398,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260715",
-      "publishedAt": "2026-12-09T19:05:54Z"
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     },
     "swamp-attack-byehi98-v4.9.2.0-all.apk": {
       "name": "swamp-attack-byehi98",
@@ -38452,6 +38452,111 @@
       ],
       "originBuild": "260717",
       "publishedAt": "2026-12-10T08:55:08Z"
+    },
+    "athan-hxreborn-v11.0.9-all.apk": {
+      "name": "athan-hxreborn",
+      "version": "11.0.9",
+      "appKey": "athan",
+      "appName": "Athan",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.athan",
+      "patchSources": [
+        "hxreborn/patches-1.102.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+      ],
+      "appliedPatches": [
+        "Dark theme",
+        "Disable tracking",
+        "Remove ads",
+        "Remove promotions",
+        "Save images to gallery",
+        "Unlock premium"
+      ],
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
+    },
+    "ridmik-keyboard-hxreborn-v21.1.0-all.apk": {
+      "name": "ridmik-keyboard-hxreborn",
+      "version": "21.1.0",
+      "appKey": "ridmikkeyboard",
+      "appName": "Ridmik Keyboard",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ridmik.keyboard",
+      "patchSources": [
+        "hxreborn/patches-1.102.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+      ],
+      "appliedPatches": [
+        "Remove ads"
+      ],
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
+    },
+    "showly-hxreborn-v3.73.0-arm-v7a.apk": {
+      "name": "showly-hxreborn",
+      "version": "3.73.0",
+      "appKey": "showly",
+      "appName": "Showly",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.michaldrabik.showly2",
+      "patchSources": [
+        "hxreborn/patches-1.102.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Floating navigation bar",
+        "Unlock premium"
+      ],
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
+    },
+    "showly-hxreborn-v3.73.0-arm64-v8a.apk": {
+      "name": "showly-hxreborn",
+      "version": "3.73.0",
+      "appKey": "showly",
+      "appName": "Showly",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.michaldrabik.showly2",
+      "patchSources": [
+        "hxreborn/patches-1.102.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Floating navigation bar",
+        "Unlock premium"
+      ],
+      "originBuild": "260721",
+      "publishedAt": "2026-12-10T20:38:10Z"
     }
   }
 }
