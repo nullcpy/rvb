@@ -794,7 +794,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-phone/com.google.android.dialer"
   },
   "GooglePhone-balu100": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.dialer",
     "app-name": "Google Phone",
     "build-mode": "both",
@@ -1783,7 +1783,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/pixiv/jp.pxv.android"
   },
   "pixiv-Piracola": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "jp.pxv.android",
     "app-name": "pixiv",
     "brand": "Piracola",
