@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260724",
+    "channel": "stable",
+    "publishedAt": "2026-12-11T10:12:50Z"
+  },
+  "files": {
+    "pixiv-piracola-v6.207.0-arm64-v8a.apk": {
+      "name": "pixiv-piracola",
+      "version": "6.207.0",
+      "appKey": "pixiv",
+      "appName": "pixiv",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "piracola",
+      "brandName": "Piracola",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "jp.pxv.android",
+      "patchSources": [
+        "Piracola/patches-1.9.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Piracola/Pixiv-Patched/releases/tag/v1.9.0"
+      ],
+      "appliedPatches": [
+        "Pixiv AI Work Flagger",
+        "Pixiv Adblocker",
+        "Pixiv Bookmark Threshold",
+        "Pixiv Browsing History",
+        "Pixiv Downloader",
+        "Pixiv Enhanced Viewer & Instant Zoom",
+        "Pixiv Novel Text Copy",
+        "Pixiv OLED Dark Theme",
+        "Pixiv Popular Search Trial",
+        "Pixiv Premium Features",
+        "Pixiv Search Ranking",
+        "Pixiv-Patched Drawer Entry"
+      ],
+      "originBuild": "260724",
+      "publishedAt": "2026-12-11T10:12:50Z"
+    },
+    "pixiv-piracola-v6.207.0-arm-v7a.apk": {
+      "name": "pixiv-piracola",
+      "version": "6.207.0",
+      "appKey": "pixiv",
+      "appName": "pixiv",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "piracola",
+      "brandName": "Piracola",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "jp.pxv.android",
+      "patchSources": [
+        "Piracola/patches-1.9.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Piracola/Pixiv-Patched/releases/tag/v1.9.0"
+      ],
+      "appliedPatches": [
+        "Pixiv AI Work Flagger",
+        "Pixiv Adblocker",
+        "Pixiv Bookmark Threshold",
+        "Pixiv Browsing History",
+        "Pixiv Downloader",
+        "Pixiv Enhanced Viewer & Instant Zoom",
+        "Pixiv Novel Text Copy",
+        "Pixiv OLED Dark Theme",
+        "Pixiv Popular Search Trial",
+        "Pixiv Premium Features",
+        "Pixiv Search Ranking",
+        "Pixiv-Patched Drawer Entry"
+      ],
+      "originBuild": "260724",
+      "publishedAt": "2026-12-11T10:12:50Z"
+    }
+  }
+}
