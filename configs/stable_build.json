@@ -462,7 +462,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/chess/com.chess"
   },
   "ChessDotCom-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.chess",
     "app-name": "Chess.com",
     "brand": "hyzor",
@@ -1614,7 +1614,7 @@
     "apkpure-dlurl": "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
   },
   "NovaLauncher-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.teslacoilsw.launcher",
     "app-name": "Nova Launcher",
     "patch-folder": "nova",
@@ -1783,7 +1783,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/pixiv/jp.pxv.android"
   },
   "pixiv-Piracola": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "jp.pxv.android",
     "app-name": "pixiv",
     "brand": "Piracola",
@@ -2396,7 +2396,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/microsoft-swiftkey-ai-keyboard/com.touchtype.swiftkey"
   },
   "SyncForReddit-RashKash103": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.laurencedawson.reddit_sync",
     "app-name": "Sync For Reddit",
     "brand": "RashKash103",
@@ -2506,7 +2506,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/plus-messenger/org.telegram.plus"
   },
   "Telegram-HushTelegram-FOSS": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.telegram.messenger.web",
     "app-name": "Telegram",
     "variant": "FOSS",
@@ -2517,7 +2517,7 @@
     "direct-dlurl": "https://telegram.org/dl/android/apk"
   },
   "Telegram-HushTelegram-GooglePlay": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.telegram.messenger",
     "app-name": "Telegram",
     "variant": "Google Play",
@@ -2667,7 +2667,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/trakt-tv-series-et-films/tv.trakt.trakt"
   },
   "TraktTV-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "tv.trakt.trakt",
     "app-name": "trakt.TV",
     "brand": "hyzor",
@@ -2890,7 +2890,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -2937,7 +2937,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",
