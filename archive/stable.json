@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-11T21:40:37Z"
+    "publishedAt": "2026-12-12T01:38:07Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -1697,35 +1697,6 @@
       ],
       "originBuild": "260721",
       "publishedAt": "2026-12-10T20:38:10Z"
-    },
-    "prime-video-ajstrick81-android-tv-clone-v6.23.23+v15.5.0.70-armv7a-arm-v7a.apk": {
-      "name": "prime-video-ajstrick81-android-tv-clone",
-      "version": "6.23.23+v15.5.0.70-armv7a",
-      "appKey": "primevideo",
-      "appName": "Prime Video",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "ajstrick81",
-      "brandName": "ajstrick81",
-      "variant": "Android TV",
-      "subVariant": "Clone",
-      "packageName": "com.amazon.amazonvideo.livingroom.mod",
-      "patchSources": [
-        "ajstrick81/patches-1.50.3.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.50.3"
-      ],
-      "appliedPatches": [
-        "Bundle native ad-strip hook",
-        "Disable auto-updates",
-        "Load native ad-strip hook",
-        "Prime Video extension",
-        "Skip ads",
-        "Clone Prime Video"
-      ],
-      "originBuild": "260485",
-      "publishedAt": "2026-11-07T23:41:41Z"
     },
     "prime-video-ajstrick81-android-tv-v6.23.23+v15.5.0.70-armv7a-arm-v7a.apk": {
       "name": "prime-video-ajstrick81-android-tv",
@@ -38055,10 +38026,10 @@
       "subVariant": null,
       "packageName": "com.kick.mobile",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Background audio",
@@ -38074,6 +38045,7 @@
         "Disable low latency",
         "Don't save searches",
         "Fill screen",
+        "Fix Back on Home",
         "Fix chat replay",
         "Guest chat",
         "Hide Clips",
@@ -38101,8 +38073,8 @@
         "Third-party badges",
         "Third-party emotes"
       ],
-      "originBuild": "260722",
-      "publishedAt": "2026-12-11T01:37:11Z"
+      "originBuild": "260728",
+      "publishedAt": "2026-12-12T01:37:40Z"
     },
     "kick-lurk-v40.35.9-arm64-v8a.apk": {
       "name": "kick-lurk",
@@ -38117,10 +38089,10 @@
       "subVariant": null,
       "packageName": "com.kick.mobile",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Background audio",
@@ -38136,6 +38108,7 @@
         "Disable low latency",
         "Don't save searches",
         "Fill screen",
+        "Fix Back on Home",
         "Fix chat replay",
         "Guest chat",
         "Hide Clips",
@@ -38163,8 +38136,8 @@
         "Third-party badges",
         "Third-party emotes"
       ],
-      "originBuild": "260722",
-      "publishedAt": "2026-12-11T01:37:11Z"
+      "originBuild": "260728",
+      "publishedAt": "2026-12-12T01:37:40Z"
     },
     "rumble-lurk-v3.25.0-arm-v7a.apk": {
       "name": "rumble-lurk",
@@ -38179,10 +38152,10 @@
       "subVariant": null,
       "packageName": "com.rumble.battles",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Audio interruptions",
@@ -38229,8 +38202,8 @@
         "Tabletop mode",
         "Video info while paused"
       ],
-      "originBuild": "260722",
-      "publishedAt": "2026-12-11T01:37:11Z"
+      "originBuild": "260728",
+      "publishedAt": "2026-12-12T01:37:40Z"
     },
     "rumble-lurk-v3.25.0-arm64-v8a.apk": {
       "name": "rumble-lurk",
@@ -38245,10 +38218,10 @@
       "subVariant": null,
       "packageName": "com.rumble.battles",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Audio interruptions",
@@ -38295,8 +38268,8 @@
         "Tabletop mode",
         "Video info while paused"
       ],
-      "originBuild": "260722",
-      "publishedAt": "2026-12-11T01:37:11Z"
+      "originBuild": "260728",
+      "publishedAt": "2026-12-12T01:37:40Z"
     },
     "soundcloud-kondratjev-v2026.12.04-release-arm64-v8a.apk": {
       "name": "soundcloud-kondratjev",
@@ -38365,10 +38338,10 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Audio button in picture-in-picture",
@@ -38427,8 +38400,8 @@
         "VOD chapters",
         "Watch without signing in"
       ],
-      "originBuild": "260722",
-      "publishedAt": "2026-12-11T01:37:11Z"
+      "originBuild": "260728",
+      "publishedAt": "2026-12-12T01:37:40Z"
     },
     "twitch-lurk-v32.4.0-arm64-v8a.apk": {
       "name": "twitch-lurk",
@@ -38443,10 +38416,10 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "jordanwoodson/patches-1.25.0.mpp"
+        "jordanwoodson/patches-1.25.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.0"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.1"
       ],
       "appliedPatches": [
         "Audio button in picture-in-picture",
@@ -38505,8 +38478,8 @@
         "VOD chapters",
         "Watch without signing in"
       ],
-      "originBuild": "260722",
-      "publishedAt": "2026-12-11T01:37:11Z"
+      "originBuild": "260728",
+      "publishedAt": "2026-12-12T01:37:40Z"
     },
     "pixiv-piracola-v6.207.0-arm64-v8a.apk": {
       "name": "pixiv-piracola",
