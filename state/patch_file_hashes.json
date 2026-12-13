@@ -9,7 +9,7 @@
       "com.tubitv": "4b847b918a76f03cf1bd13c0c87cfedb",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
       "com.wbd.hbomax": "a867c12ba2eefc76604c74d03a4f4fd4",
-      "shared": "ebaa18227cc146233122cd93df87171c",
+      "shared": "b315ed847aea39cef1f9ffac8eb02d3e",
       "tv.pluto.android": "87d66945da8e7220be9b7d0f0061ef24",
       "tv.twitch.android.app": "d818f8f3c47c9fc2fc2fdba57fe648f6"
     }
@@ -230,8 +230,8 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.truecaller": "56e8219674a20022aab9031746527013",
-      "shared": "7a416f0f7145260aaf7a1dcd953894bc"
+      "com.truecaller": "3a0bf5dc53889a8cd2cfb39cc187eee7",
+      "shared": "ea538685fe3f653a7ee097afd1ad57dd"
     },
     "stable": {
       "com.brave.browser": "b1bae0f1079c7f05081ab23d0e09fa49",
@@ -313,29 +313,29 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "ch.protonmail.android": "afea60ed90a087a5b50c53ab59cb0795",
-      "ch.protonvpn.android": "f10b76b7f3d7dec24d2bcbab041bdb3e",
-      "com.alibaba.aliexpresshd": "22f91059569d122290960816459b143d",
-      "com.athan": "29f72fbb5ba99f270323820c9481ae78",
-      "com.dubox.drive": "a3d6e0ebed3875c111674cffac624eb8",
-      "com.flyersoft.moonreader": "5fcac1a43ff316d2de9a847df6cfbc49",
-      "com.greenstone.pocketwhip": "63e3e34d0810e67af78714cc422d3325",
-      "com.ilovepdf.www": "ef25456be56987ff6d97a45d1d30a8d3",
-      "com.internet.speed.meter.lite": "f70b15175c23cd4bd191233673f041af",
-      "com.lonelycatgames.Xplore": "a52bdf1bb9e0b6a69bf5273bbd1fa0f1",
-      "com.mchutov.Quranify": "779120d14a7382d5e71e5805125ba0cd",
-      "com.michaldrabik.showly2": "816789db1b8c32ec1eaebb09d61b19c0",
-      "com.thesortdapp.sortd": "f70b15175c23cd4bd191233673f041af",
-      "dev.vodik7.atvtools": "a0b8b1c2f599045ff47589533d6b0b24",
-      "in.krosbits.castplugin": "8ac509561439c57b755b9f3f7e1ec382",
-      "in.krosbits.musicolet": "f89f3fcc03a3a7bf56a298592538ec65",
-      "io.yuka.android": "09710ad5bc31f8e93ed4fef73ceb8649",
-      "me.proton.android.lumo": "1dd6109482b33880fbb336bb1195d044",
-      "org.readera": "529d357c44e3b255f91209a953168de9",
-      "org.withouthat.acalendar": "20bf60e99039d7b51d48f51fd8b00538",
-      "proton.android.pass": "e3037c77dff7ef6108ab0dc1c222f767",
-      "ridmik.keyboard": "ebea5c7e78fe3c487d1faabb4bfbacd1",
-      "shared": "d3cdd41e8e932799d9bd7c477f301816"
+      "ch.protonmail.android": "0b633ecead3a6075a7b67d36ad4da145",
+      "ch.protonvpn.android": "55b5c81706d6ac98865792935daa0fd2",
+      "com.alibaba.aliexpresshd": "9c6ad3f706ac2f65c4976bbc4b9cfdd6",
+      "com.athan": "7c775f74b55e37ac8adfc12004b8cfe5",
+      "com.dubox.drive": "1a402edaba43c5cd7c14c24526653256",
+      "com.flyersoft.moonreader": "ab9c644fa99eacd4db57e771479b0c32",
+      "com.greenstone.pocketwhip": "580a7928f6999a33afecfee64bcfc572",
+      "com.ilovepdf.www": "e9889db73392ffb86513f280b4d7d565",
+      "com.internet.speed.meter.lite": "f03ddb1cb8b69ac1fd23ea377195d848",
+      "com.lonelycatgames.Xplore": "30e5536f772e054b087dd10ad691ac35",
+      "com.mchutov.Quranify": "49952ac856d2352e313a090c1de64aed",
+      "com.michaldrabik.showly2": "a0409b7c2319bd63be13f4329ee4977a",
+      "com.thesortdapp.sortd": "f03ddb1cb8b69ac1fd23ea377195d848",
+      "dev.vodik7.atvtools": "4b785fb0a5454aea7b29117f68216f2e",
+      "in.krosbits.castplugin": "a1157db4c30a8bd5db5a123c70dae975",
+      "in.krosbits.musicolet": "74dd43eabe94b1eeef1a362ca02d7082",
+      "io.yuka.android": "1adef34217c348cefd7de9b979a9ab3f",
+      "me.proton.android.lumo": "23152ef901150055a4bb31f8374ab16a",
+      "org.readera": "4c54e2715c3c9bee96571b0ed4de566e",
+      "org.withouthat.acalendar": "bf175fa357c234091c4a6c92b93e2aa5",
+      "proton.android.pass": "6822488932774b1fb846e2434510869b",
+      "ridmik.keyboard": "cb22b1a131ded7b0d1007ce5687100c1",
+      "shared": "31b5d4eb7d607e04a48eb37e086524de"
     }
   },
   "hyzor/hyzor-morphe-patches": {
@@ -467,9 +467,9 @@
   "lavinhoque33/revanced-patches": {
     "beta": {},
     "stable": {
-      "com.google.android.apps.youtube.music": "9e0e2eb37540d2f918309b3d386ca88b",
-      "com.google.android.youtube": "11866f7a2a0ab4f5a8bbd40166202998",
-      "shared": "42aa3db7e24c82614f8ddffe176f766a"
+      "com.google.android.apps.youtube.music": "93da005d248bcce9be74a9f91ed57783",
+      "com.google.android.youtube": "04a8f592f278d3f3e380c60def1a8174",
+      "shared": "e14ca96df41015b68d0f010a9365c108"
     }
   },
   "liongalahad/nuviotv-morphe-patches": {
@@ -776,8 +776,8 @@
   "vortexnode/sbrowserx": {
     "beta": {},
     "stable": {
-      "com.sec.android.app.sbrowser": "5efa27d101403c768b406522a0bd42d0",
-      "shared": "e4df997210623f848d72082c10123c21"
+      "com.sec.android.app.sbrowser": "6e5ddaaa479ae740f7c2aeebdf3ae875",
+      "shared": "a9a09a0b8498d3f00f7a5ed5109d1f4a"
     }
   },
   "waggbr/wagg13patch_morphe": {
