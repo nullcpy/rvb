@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-12T08:59:44Z"
+    "publishedAt": "2026-12-13T00:06:51Z"
   },
   "files": {
     "google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
@@ -8160,10 +8160,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.0-dev.1.mpp"
+        "jasonwu1994/patches-5.1.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.3"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -8213,8 +8213,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260729",
-      "publishedAt": "2026-12-12T06:26:00Z"
+      "originBuild": "260735",
+      "publishedAt": "2026-12-13T00:06:22Z"
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -8229,10 +8229,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.0-dev.1.mpp"
+        "jasonwu1994/patches-5.1.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.3"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -8281,8 +8281,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260729",
-      "publishedAt": "2026-12-12T06:26:00Z"
+      "originBuild": "260735",
+      "publishedAt": "2026-12-13T00:06:22Z"
     },
     "google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -8297,10 +8297,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.0-dev.1.mpp"
+        "jasonwu1994/patches-5.1.0-dev.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0-dev.3"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -8349,8 +8349,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260729",
-      "publishedAt": "2026-12-12T06:26:00Z"
+      "originBuild": "260735",
+      "publishedAt": "2026-12-13T00:06:22Z"
     },
     "youtube-morphe-experimental-module-v21.49.124-arm-v7a.zip": {
       "name": "youtube-morphe-experimental",
@@ -11362,10 +11362,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.6.mpp"
+        "heval99/patches-3.4.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11405,8 +11405,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260727",
-      "publishedAt": "2026-12-12T01:31:23Z"
+      "originBuild": "260735",
+      "publishedAt": "2026-12-13T00:06:22Z"
     },
     "truecaller-heval99-v26.48.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -11421,10 +11421,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.6.mpp"
+        "heval99/patches-3.4.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11465,8 +11465,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260727",
-      "publishedAt": "2026-12-12T01:31:23Z"
+      "originBuild": "260735",
+      "publishedAt": "2026-12-13T00:06:22Z"
     },
     "truecaller-heval99-v26.48.7-arm-v7a.apk": {
       "name": "truecaller-heval99",
@@ -11481,10 +11481,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.6.mpp"
+        "heval99/patches-3.4.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11525,8 +11525,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260727",
-      "publishedAt": "2026-12-12T01:31:23Z"
+      "originBuild": "260735",
+      "publishedAt": "2026-12-13T00:06:22Z"
     },
     "truecaller-heval99-module-v26.48.7-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -11541,10 +11541,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.6.mpp"
+        "heval99/patches-3.4.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11584,8 +11584,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260727",
-      "publishedAt": "2026-12-12T01:31:23Z"
+      "originBuild": "260735",
+      "publishedAt": "2026-12-13T00:06:22Z"
     },
     "twitter-piko-newx-v12.50.0-prod.01-arm-v7a.apk": {
       "name": "twitter-piko-newx",
