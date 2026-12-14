@@ -4120,6 +4120,124 @@
         "arch": "all",
         "build-mode": "both"
       }
+    },
+    "ActionNotch-rimixyz": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "rimixyz/morphe-patches",
+        "brand": "rimixyz",
+        "app-name": "Action Notch",
+        "pkg-name": "com.androxus.touchthenotch",
+        "arch": "auto",
+        "build-mode": "apk"
+      }
+    },
+    "AnExplorer-rushiforai": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "rushiforai/morphe-patches",
+        "brand": "rushiforai",
+        "app-name": "AnExplorer",
+        "pkg-name": "dev.dworks.apps.anexplorer",
+        "arch": "auto",
+        "build-mode": "apk"
+      }
+    },
+    "FacerWatchFaces-amfakh": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "amfakh/fakh-patches",
+        "brand": "amfakh",
+        "app-name": "Facer Watch Faces",
+        "pkg-name": "com.jeremysteckling.facerrel",
+        "arch": "auto",
+        "build-mode": "apk"
+      }
+    },
+    "GooglePhotos-k4z3x0r": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "k4z3x0r/kazexor-patches",
+        "brand": "k4z3x0r",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "arch": "auto",
+        "build-mode": "apk"
+      }
+    },
+    "ImageVideoDateFixer-WaggBR": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "WaggBR/Wagg13Patch_Morphe",
+        "brand": "WaggBR",
+        "app-name": "Image & Video Date Fixer",
+        "pkg-name": "eu.duong.imagedatefixer",
+        "arch": "auto",
+        "build-mode": "apk"
+      }
+    },
+    "KWGT-hxreborn": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "KWGT",
+        "pkg-name": "org.kustom.widget",
+        "arch": "auto",
+        "build-mode": "apk"
+      }
+    },
+    "SamsungGallery-bearinmindcat": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "bearinmindcat/morphe-patches",
+        "brand": "bearinmindcat",
+        "app-name": "Samsung Gallery",
+        "pkg-name": "com.sec.android.gallery3d",
+        "excluded-patches": "'Remove Google services'",
+        "arch": "auto",
+        "build-mode": "apk"
+      }
+    },
+    "MicrosoftSwiftKey-M1zir": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "M1zir/swiftkey-clipboard-patches",
+        "brand": "M1zir",
+        "app-name": "Microsoft Swiftkey",
+        "pkg-name": "com.touchtype.swiftkey",
+        "arch": "auto",
+        "build-mode": "apk"
+      }
+    },
+    "TradingView-hxreborn": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "TradingView",
+        "pkg-name": "com.tradingview.tradingviewapp",
+        "arch": "auto",
+        "build-mode": "apk"
+      }
     }
   },
   "beta": {

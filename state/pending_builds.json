@@ -1,85 +1,14 @@
 {
   "stable": {
-    "ActionNotch-rimixyz": {
-      "reason": "new",
+    "YouTubeMusic-Morphe-Experimental": {
+      "reason": "retry",
       "arches": [
-        "all"
+        "arm-v7a"
       ],
-      "attempts": 0,
+      "attempts": 1,
       "parked": false,
-      "cfg": "e666bea74a6c69541c50a57e9d5e1bccc7f9d5fb"
-    },
-    "AnExplorer-rushiforai": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "22c67846b59067da37db529306ff34575cf8af59"
-    },
-    "FacerWatchFaces-amfakh": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "04dd34ad34df5a8025ed315614969ebe80b8c4b3"
-    },
-    "GooglePhotos-k4z3x0r": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "306e2fd4a42ac3d52cb035f3a4349ffa182f6723"
-    },
-    "ImageVideoDateFixer-WaggBR": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "531c1d1067bb1544ce0f0f7582f6e5ede9eccbc6"
-    },
-    "KWGT-hxreborn": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "ab59767e0e068126c0c458830495d95bbd4b8167"
-    },
-    "SamsungGallery-bearinmindcat": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "71615bc31530bb06b7e2fc885d6a8405b0d80d2d"
-    },
-    "MicrosoftSwiftKey-M1zir": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "e6138f5af6637c09ee8d17a866d5418df4733516"
-    },
-    "TradingView-hxreborn": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "e78a4cbfb069d57fdef7e0b650fcb3084d84133d"
+      "run": 49311963283,
+      "ts": "2026-12-14T15:14:49Z"
     }
   },
   "beta": {
