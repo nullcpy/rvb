@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-14T14:57:10Z"
+    "publishedAt": "2026-12-14T21:48:05Z"
   },
   "files": {
     "google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
@@ -11787,10 +11787,10 @@
       "subVariant": null,
       "packageName": "com.rubenmayayo.reddit",
       "patchSources": [
-        "wchill/patches-2.7.0-dev.2.mpp"
+        "wchill/patches-2.7.0-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/wchill/patcheddit/releases/tag/v2.7.0-dev.2"
+        "https://github.com/wchill/patcheddit/releases/tag/v2.7.0-dev.1"
       ],
       "appliedPatches": [
         "Add Boost Search bottom navigation",
@@ -11812,7 +11812,6 @@
         "Fix escaped URLs",
         "Fix image search",
         "Fix random subreddit",
-        "Flag users",
         "Full Boost backup",
         "Import and export OAuth tokens",
         "Load all inline media",
@@ -11839,8 +11838,8 @@
         "Use Reddit for image uploads",
         "Fix broken markdown links"
       ],
-      "originBuild": "260749",
-      "publishedAt": "2026-12-14T14:56:11Z"
+      "originBuild": "260751",
+      "publishedAt": "2026-12-14T21:47:53Z"
     }
   }
 }
