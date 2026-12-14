@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-13T23:57:04Z"
+    "publishedAt": "2026-12-14T04:08:10Z"
   },
   "files": {
     "google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
@@ -2700,277 +2700,6 @@
       ],
       "originBuild": "260201",
       "publishedAt": "2026-10-07T05:54:24Z"
-    },
-    "instagram-piko-clone-v452.1.0.53.64-arm64-v8a.apk": {
-      "name": "instagram-piko-clone",
-      "version": "452.1.0.53.64",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": null,
-      "subVariant": "Clone",
-      "packageName": "com.instagram.android.piko",
-      "patchSources": [
-        "crimera/patches-3.12.0-dev.4.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.4"
-      ],
-      "appliedPatches": [
-        "Add settings",
-        "Change like animation",
-        "Copy comment",
-        "Custom font",
-        "Custom sharing domain",
-        "Customise story ring size",
-        "Customise story timestamp",
-        "Customize navigation bar",
-        "Disable Reels scrolling",
-        "Disable ads",
-        "Disable comments",
-        "Disable disappearing messages swipe",
-        "Disable discover people",
-        "Disable double tap like",
-        "Disable explore",
-        "Disable highlights",
-        "Disable onboarding permission prompts",
-        "Disable screenshot detection",
-        "Disable stories",
-        "Disable story flipping",
-        "Disable swipe to create",
-        "Disable typing status",
-        "Disable video autoplay",
-        "Download media",
-        "Download voice message",
-        "External downloader",
-        "Filter stories",
-        "Focus Lock",
-        "Friendship status indicator",
-        "Hidden chats",
-        "Hide Reels follow button",
-        "Hide feed posts",
-        "Hide group creation button on sharesheet",
-        "Hide hidden requests",
-        "Hide like buttons",
-        "Hide notes tray",
-        "Hide reshare button",
-        "Hide save buttons",
-        "Hide share button",
-        "Hide stories tray",
-        "Hide story follow button",
-        "Hide suggested content",
-        "Improve image viewing",
-        "Inbox lock",
-        "Limit feed to following profiles",
-        "Loop story",
-        "Make ephemeral media permanent",
-        "Mark as read after reply",
-        "Mark chat as read manually",
-        "More options on post",
-        "More options on profile",
-        "Open links externally",
-        "Recommended flags",
-        "Remove empty bottom space",
-        "Resume Reels after scrolling",
-        "Sanitize share links",
-        "Save Instants",
-        "Save deleted messages",
-        "Save media comment",
-        "Send keyboard GIFs",
-        "Theme",
-        "Unlock developer options",
-        "View DMs anonymously",
-        "View live anonymously",
-        "View stories anonymously",
-        "View story mentions",
-        "Disable Play Store updates",
-        "Clone"
-      ],
-      "originBuild": "260576",
-      "publishedAt": "2026-11-19T21:12:56Z"
-    },
-    "instagram-piko-v452.1.0.53.64-arm64-v8a.apk": {
-      "name": "instagram-piko",
-      "version": "452.1.0.53.64",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.instagram.android",
-      "patchSources": [
-        "crimera/patches-3.12.0-dev.4.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.4"
-      ],
-      "appliedPatches": [
-        "Add settings",
-        "Change like animation",
-        "Copy comment",
-        "Custom font",
-        "Custom sharing domain",
-        "Customise story ring size",
-        "Customise story timestamp",
-        "Customize navigation bar",
-        "Disable Reels scrolling",
-        "Disable ads",
-        "Disable comments",
-        "Disable disappearing messages swipe",
-        "Disable discover people",
-        "Disable double tap like",
-        "Disable explore",
-        "Disable highlights",
-        "Disable onboarding permission prompts",
-        "Disable screenshot detection",
-        "Disable stories",
-        "Disable story flipping",
-        "Disable swipe to create",
-        "Disable typing status",
-        "Disable video autoplay",
-        "Download media",
-        "Download voice message",
-        "External downloader",
-        "Filter stories",
-        "Focus Lock",
-        "Friendship status indicator",
-        "Hidden chats",
-        "Hide Reels follow button",
-        "Hide feed posts",
-        "Hide group creation button on sharesheet",
-        "Hide hidden requests",
-        "Hide like buttons",
-        "Hide notes tray",
-        "Hide reshare button",
-        "Hide save buttons",
-        "Hide share button",
-        "Hide stories tray",
-        "Hide story follow button",
-        "Hide suggested content",
-        "Improve image viewing",
-        "Inbox lock",
-        "Limit feed to following profiles",
-        "Loop story",
-        "Make ephemeral media permanent",
-        "Mark as read after reply",
-        "Mark chat as read manually",
-        "More options on post",
-        "More options on profile",
-        "Open links externally",
-        "Recommended flags",
-        "Remove empty bottom space",
-        "Resume Reels after scrolling",
-        "Sanitize share links",
-        "Save Instants",
-        "Save deleted messages",
-        "Save media comment",
-        "Send keyboard GIFs",
-        "Theme",
-        "Unlock developer options",
-        "View DMs anonymously",
-        "View live anonymously",
-        "View stories anonymously",
-        "View story mentions",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260576",
-      "publishedAt": "2026-11-19T21:12:56Z"
-    },
-    "instagram-piko-module-v452.1.0.53.64-arm64-v8a.zip": {
-      "name": "instagram-piko",
-      "version": "452.1.0.53.64",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "piko",
-      "brandName": "Piko",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.instagram.android",
-      "patchSources": [
-        "crimera/patches-3.12.0-dev.4.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/crimera/piko/releases/tag/v3.12.0-dev.4"
-      ],
-      "appliedPatches": [
-        "Add settings",
-        "Change like animation",
-        "Copy comment",
-        "Custom font",
-        "Custom sharing domain",
-        "Customise story ring size",
-        "Customise story timestamp",
-        "Customize navigation bar",
-        "Disable Reels scrolling",
-        "Disable ads",
-        "Disable comments",
-        "Disable disappearing messages swipe",
-        "Disable discover people",
-        "Disable double tap like",
-        "Disable explore",
-        "Disable highlights",
-        "Disable onboarding permission prompts",
-        "Disable screenshot detection",
-        "Disable stories",
-        "Disable story flipping",
-        "Disable swipe to create",
-        "Disable typing status",
-        "Disable video autoplay",
-        "Download media",
-        "Download voice message",
-        "External downloader",
-        "Filter stories",
-        "Focus Lock",
-        "Friendship status indicator",
-        "Hidden chats",
-        "Hide Reels follow button",
-        "Hide feed posts",
-        "Hide group creation button on sharesheet",
-        "Hide hidden requests",
-        "Hide like buttons",
-        "Hide notes tray",
-        "Hide reshare button",
-        "Hide save buttons",
-        "Hide share button",
-        "Hide stories tray",
-        "Hide story follow button",
-        "Hide suggested content",
-        "Improve image viewing",
-        "Inbox lock",
-        "Limit feed to following profiles",
-        "Loop story",
-        "Make ephemeral media permanent",
-        "Mark as read after reply",
-        "Mark chat as read manually",
-        "More options on post",
-        "More options on profile",
-        "Open links externally",
-        "Recommended flags",
-        "Remove empty bottom space",
-        "Resume Reels after scrolling",
-        "Sanitize share links",
-        "Save Instants",
-        "Save deleted messages",
-        "Save media comment",
-        "Send keyboard GIFs",
-        "Theme",
-        "Unlock developer options",
-        "View DMs anonymously",
-        "View live anonymously",
-        "View stories anonymously",
-        "View story mentions",
-        "Disable Play Store updates"
-      ],
-      "originBuild": "260576",
-      "publishedAt": "2026-11-19T21:12:56Z"
     },
     "tiktok-icysymmetra-v47.4.3-arm64-v8a.apk": {
       "name": "tiktok-icysymmetra",
@@ -10882,10 +10611,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.10.mpp"
+        "heval99/patches-3.4.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.10"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.11"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -10925,8 +10654,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260744",
-      "publishedAt": "2026-12-13T23:56:03Z"
+      "originBuild": "260746",
+      "publishedAt": "2026-12-14T04:07:37Z"
     },
     "truecaller-heval99-v26.48.7-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -10941,10 +10670,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.10.mpp"
+        "heval99/patches-3.4.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.10"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.11"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -10985,8 +10714,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260744",
-      "publishedAt": "2026-12-13T23:56:03Z"
+      "originBuild": "260746",
+      "publishedAt": "2026-12-14T04:07:37Z"
     },
     "truecaller-heval99-v26.48.7-arm-v7a.apk": {
       "name": "truecaller-heval99",
@@ -11001,10 +10730,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.10.mpp"
+        "heval99/patches-3.4.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.10"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.11"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11045,8 +10774,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260744",
-      "publishedAt": "2026-12-13T23:56:03Z"
+      "originBuild": "260746",
+      "publishedAt": "2026-12-14T04:07:37Z"
     },
     "truecaller-heval99-module-v26.48.7-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -11061,10 +10790,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.4.0-dev.10.mpp"
+        "heval99/patches-3.4.0-dev.11.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.10"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0-dev.11"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11104,8 +10833,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260744",
-      "publishedAt": "2026-12-13T23:56:03Z"
+      "originBuild": "260746",
+      "publishedAt": "2026-12-14T04:07:37Z"
     },
     "twitter-piko-newx-v12.50.0-prod.01-arm-v7a.apk": {
       "name": "twitter-piko-newx",
