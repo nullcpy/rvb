@@ -1,0 +1,10 @@
+[TradingView-hxreborn]
+enabled = true
+pkg-name = "com.tradingview.tradingviewapp"
+app-name = "TradingView"
+brand = "hxreborn"
+arch = "auto"
+patches-source = "hxreborn/morphe-patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/tradingview-inc/tradingview-track-all-markets"
+uptodown-dlurl = "https://tradingview.en.uptodown.com/android"
+
