@@ -19,6 +19,16 @@ included-patches = "'AMOLED dark theme' 'Change package name' 'Enable DCIM folde
 apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/photos"
 uptodown-dlurl = "https://google-photos.en.uptodown.com/android"
 
+[GooglePhotos-k4z3x0r]
+enabled = true
+pkg-name = "com.google.android.apps.photos"
+app-name = "Google Photos"
+brand = "k4z3x0r"
+arch = "auto"
+patches-source = "k4z3x0r/kazexor-patches"
+apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/photos"
+uptodown-dlurl = "https://google-photos.en.uptodown.com/android"
+
 [GooglePhotos-AkashSriram]
 enabled = true
 pkg-name = "com.google.android.apps.photos"
