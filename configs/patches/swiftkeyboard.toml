@@ -20,5 +20,17 @@ uptodown-dlurl = "https://swiftkey-keyboard.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/microsoft-swiftkey-keyboard/com.touchtype.swiftkey"
 apkcombo-dlurl = "https://apkcombo.com/microsoft-swiftkey-ai-keyboard/com.touchtype.swiftkey"
 
+[MicrosoftSwiftKey-M1zir]
+enabled = true
+pkg-name = "com.touchtype.swiftkey"
+app-name = "Microsoft Swiftkey"
+brand = "M1zir"
+arch = "auto"
+patches-source = "M1zir/swiftkey-clipboard-patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/swiftkey/swiftkey-keyboard"
+uptodown-dlurl = "https://swiftkey-keyboard.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/microsoft-swiftkey-keyboard/com.touchtype.swiftkey"
+apkcombo-dlurl = "https://apkcombo.com/microsoft-swiftkey-ai-keyboard/com.touchtype.swiftkey"
+
 
 
