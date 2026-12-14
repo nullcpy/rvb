@@ -5,39 +5,11 @@
       "arches": [
         "arm-v7a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 49311963283,
-      "ts": "2026-12-14T15:14:49Z",
+      "run": 49399838755,
+      "ts": "2026-12-14T22:13:21Z",
       "cfg": "eef02ba8ff5abee16ac2a493944373c3f40a88a9"
-    },
-    "ActionNotch-rimixyz": {
-      "reason": "config",
-      "arches": [
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "8a212c767c8209d991515e1f30ae287251ea19ce"
-    },
-    "GooglePhotos-k4z3x0r": {
-      "reason": "config",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "6603765f83037ebb9c9ecc4feceef26d34160004"
-    },
-    "SamsungGallery-bearinmindcat": {
-      "reason": "config",
-      "arches": [
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "e700c85dbfc596c867608863ce75dfd20be16123"
     }
   },
   "beta": {

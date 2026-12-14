@@ -4123,14 +4123,15 @@
     },
     "ActionNotch-rimixyz": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "rimixyz/morphe-patches",
         "brand": "rimixyz",
         "app-name": "Action Notch",
         "pkg-name": "com.androxus.touchthenotch",
-        "arch": "auto",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -4143,7 +4144,7 @@
         "brand": "rushiforai",
         "app-name": "AnExplorer",
         "pkg-name": "dev.dworks.apps.anexplorer",
-        "arch": "auto",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
@@ -4162,14 +4163,16 @@
     },
     "GooglePhotos-k4z3x0r": {
       "arches": [
-        "all"
+        "all",
+        "arm-v7a",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "k4z3x0r/kazexor-patches",
         "brand": "k4z3x0r",
         "app-name": "Google Photos",
         "pkg-name": "com.google.android.apps.photos",
-        "arch": "auto",
+        "arch": "both",
         "build-mode": "apk"
       }
     },
@@ -4201,7 +4204,8 @@
     },
     "SamsungGallery-bearinmindcat": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "bearinmindcat/morphe-patches",
@@ -4209,7 +4213,7 @@
         "app-name": "Samsung Gallery",
         "pkg-name": "com.sec.android.gallery3d",
         "excluded-patches": "'Remove Google services'",
-        "arch": "auto",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
