@@ -106,7 +106,7 @@
     "pkg-name": "com.androxus.touchthenotch",
     "app-name": "Action Notch",
     "brand": "rimixyz",
-    "arch": "auto",
+    "arch": "arm64-v8a",
     "patches-source": "rimixyz/morphe-patches",
     "uptodown-dlurl": "https://action-notch.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/action-notch-touch-the-notch/com.androxus.touchthenotch"
@@ -302,11 +302,11 @@
     "apkcombo-dlurl": "https://apkcombo.com/aliexpress-shopping-app/com.alibaba.aliexpresshd"
   },
   "AnExplorer-rushiforai": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "dev.dworks.apps.anexplorer",
     "app-name": "AnExplorer",
     "brand": "rushiforai",
-    "arch": "auto",
+    "arch": "all",
     "patches-source": "rushiforai/morphe-patches",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/dworks/anexplorer-share-file-manager",
     "uptodown-dlurl": "https://anexplorer.en.uptodown.com/android"
@@ -698,7 +698,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
   },
   "FacerWatchFaces-amfakh": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.jeremysteckling.facerrel",
     "app-name": "Facer Watch Faces",
     "brand": "amfakh",
@@ -861,7 +861,7 @@
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "k4z3x0r",
-    "arch": "auto",
+    "arch": "both",
     "patches-source": "k4z3x0r/kazexor-patches",
     "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/photos",
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
@@ -1256,7 +1256,7 @@
     "apkpure-dlurl": "https://apkpure.com/ilovepdf-pdf-editor-scanner/com.ilovepdf.www"
   },
   "ImageVideoDateFixer-WaggBR": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "eu.duong.imagedatefixer",
     "app-name": "Image & Video Date Fixer",
     "brand": "WaggBR",
@@ -1298,7 +1298,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-InstaFel": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "instafel/pc-rel",
@@ -1309,7 +1309,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram"
   },
   "Instagram-InstaFel-Clone": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "instafel/pc-rel",
@@ -1345,7 +1345,7 @@
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
   "Instagram-HushGram": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "SysAdminDoc/HushGram",
@@ -1357,7 +1357,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-HushGram-Clone": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "SysAdminDoc/HushGram",
@@ -1440,7 +1440,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/fatsecret/com.fatsecret.android"
   },
   "KWGT-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.kustom.widget",
     "app-name": "KWGT",
     "brand": "hxreborn",
@@ -2020,7 +2020,7 @@
     "apkpure-dlurl": "https://apkpure.com/readera-%E2%80%93-book-reader-pdf-epub/org.readera"
   },
   "Reddit-Morphe": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -2033,7 +2033,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.reddit.frontpage"
   },
   "Reddit-Morphe-Experimental": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -2298,7 +2298,7 @@
     "pkg-name": "com.sec.android.gallery3d",
     "app-name": "Samsung Gallery",
     "brand": "bearinmindcat",
-    "arch": "auto",
+    "arch": "arm64-v8a",
     "patches-source": "bearinmindcat/morphe-patches",
     "excluded-patches": "'Remove Google services'",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/samsung-electronics-co-ltd/samsung-gallery",
@@ -2470,7 +2470,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/microsoft-swiftkey-ai-keyboard/com.touchtype.swiftkey"
   },
   "MicrosoftSwiftKey-M1zir": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.touchtype.swiftkey",
     "app-name": "Microsoft Swiftkey",
     "brand": "M1zir",
@@ -2730,7 +2730,7 @@
     "apkpure-dlurl": "https://apkpure.com/touch-the-notch-action-button/com.notch.touch"
   },
   "TradingView-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.tradingview.tradingviewapp",
     "app-name": "TradingView",
     "brand": "hxreborn",
@@ -2956,7 +2956,7 @@
     "apkpure-dlurl": "https://apkpure.com/xiaomi-screen-recorder-miui/com.miui.screenrecorder"
   },
   "YouTubeMusic-Morphe": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -2986,7 +2986,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -2999,7 +2999,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTube-Morphe": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",
@@ -3015,7 +3015,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-Morphe-Experimental": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",
@@ -3033,7 +3033,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",
