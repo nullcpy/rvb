@@ -1,0 +1,11 @@
+[SamsungGallery-bearinmindcat]
+enabled = true
+pkg-name = "com.sec.android.gallery3d"
+app-name = "Samsung Gallery"
+brand = "bearinmindcat"
+arch = "auto"
+patches-source = "bearinmindcat/morphe-patches"
+exclude-patches = "'Remove Google services'"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/samsung-electronics-co-ltd/samsung-gallery"
+uptodown-dlurl = "https://samsung-electronics-co-ltd-gallery.en.uptodown.com/android"
+apkcombo-dlurl = "https://apkcombo.com/samsung-gallery/com.sec.android.gallery3d"
