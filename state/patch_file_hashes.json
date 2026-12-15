@@ -237,16 +237,16 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.truecaller": "9884d91af7b190f72bc894641ca6eb2e",
-      "shared": "8e2820171d16753edf65e51aec0f61f6"
+      "com.truecaller": "ee58c77d0aa94b9644800f9df6f2a5a5",
+      "shared": "a8e28f15e9689032c345e47e4428b973"
     },
     "stable": {
-      "com.brave.browser": "b1bae0f1079c7f05081ab23d0e09fa49",
-      "com.myfitnesspal.android": "24682bbbeffc42c80a4442fad19a919a",
-      "com.sofascore.results": "22df482ad73b4f72bc94729739b7e5ee",
-      "com.truecaller": "54bc942dbc8367faa5af37c2722c9e26",
-      "eu.faircode.email": "ae7c696f465a811291f5784c8cf6a3db",
-      "shared": "e2ce18c964409cf0dc4f91bc4ef85543"
+      "com.brave.browser": "b7f9d12299c1cdf5eb4d10cad3ec063a",
+      "com.myfitnesspal.android": "8dd04f585f0afac940882c9c45aa991e",
+      "com.sofascore.results": "87eb3e59258d8c836ae3730b75c53865",
+      "com.truecaller": "ee58c77d0aa94b9644800f9df6f2a5a5",
+      "eu.faircode.email": "d8ecc4657e08f8361451f14b2d36fb3c",
+      "shared": "a8e28f15e9689032c345e47e4428b973"
     }
   },
   "heyymichii/michii-patches": {
@@ -320,29 +320,31 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "ch.protonmail.android": "0b633ecead3a6075a7b67d36ad4da145",
-      "ch.protonvpn.android": "55b5c81706d6ac98865792935daa0fd2",
-      "com.alibaba.aliexpresshd": "9c6ad3f706ac2f65c4976bbc4b9cfdd6",
-      "com.athan": "7c775f74b55e37ac8adfc12004b8cfe5",
-      "com.dubox.drive": "1a402edaba43c5cd7c14c24526653256",
-      "com.flyersoft.moonreader": "ab9c644fa99eacd4db57e771479b0c32",
-      "com.greenstone.pocketwhip": "580a7928f6999a33afecfee64bcfc572",
-      "com.ilovepdf.www": "e9889db73392ffb86513f280b4d7d565",
-      "com.internet.speed.meter.lite": "f03ddb1cb8b69ac1fd23ea377195d848",
-      "com.lonelycatgames.Xplore": "30e5536f772e054b087dd10ad691ac35",
-      "com.mchutov.Quranify": "49952ac856d2352e313a090c1de64aed",
-      "com.michaldrabik.showly2": "a0409b7c2319bd63be13f4329ee4977a",
-      "com.thesortdapp.sortd": "f03ddb1cb8b69ac1fd23ea377195d848",
-      "dev.vodik7.atvtools": "4b785fb0a5454aea7b29117f68216f2e",
-      "in.krosbits.castplugin": "a1157db4c30a8bd5db5a123c70dae975",
-      "in.krosbits.musicolet": "74dd43eabe94b1eeef1a362ca02d7082",
-      "io.yuka.android": "1adef34217c348cefd7de9b979a9ab3f",
-      "me.proton.android.lumo": "23152ef901150055a4bb31f8374ab16a",
-      "org.readera": "4c54e2715c3c9bee96571b0ed4de566e",
-      "org.withouthat.acalendar": "bf175fa357c234091c4a6c92b93e2aa5",
-      "proton.android.pass": "6822488932774b1fb846e2434510869b",
-      "ridmik.keyboard": "cb22b1a131ded7b0d1007ce5687100c1",
-      "shared": "31b5d4eb7d607e04a48eb37e086524de"
+      "ch.protonmail.android": "a0b5fa86319ada5d487dc1a857af6712",
+      "ch.protonvpn.android": "ee601579c95991431db920616457ec08",
+      "com.alibaba.aliexpresshd": "1a0cbf1e97eccc68602fd4ac520f8d6d",
+      "com.athan": "88cc2b1766fbb9cb6d8248936bc7150b",
+      "com.dubox.drive": "5886cc74ddfe7be8ee2d8b33052eedfb",
+      "com.flyersoft.moonreader": "e834eaf84ac914011585c11e98b4ded0",
+      "com.greenstone.pocketwhip": "b657b8cd1104e9c0c0afdd16c2f6ae9a",
+      "com.ilovepdf.www": "e099bf1df036ce2325d2e678d886a0a1",
+      "com.internet.speed.meter.lite": "aae545b95b5cb4bf70430f3a00d2fa07",
+      "com.lonelycatgames.Xplore": "d9ed14c60bd00072a2c591931ef1af6e",
+      "com.mchutov.Quranify": "7ceb9629801c3e6b382e85895dd2b32e",
+      "com.michaldrabik.showly2": "b27b9410c4ef53de5bd1d9fbe24c2c86",
+      "com.thesortdapp.sortd": "aae545b95b5cb4bf70430f3a00d2fa07",
+      "com.tradingview.tradingviewapp": "08de0a78a76c097f8afee6b4e0e0fa8a",
+      "dev.vodik7.atvtools": "d55313ef03c98bd97a29a1acdf069476",
+      "in.krosbits.castplugin": "14bf3541fc80302513d29a297331feac",
+      "in.krosbits.musicolet": "6bc6fd3be19ab0b5b7106eb2aad06d2e",
+      "io.yuka.android": "bdceb74f0dc4bedb990ff0df7a7f3c06",
+      "me.proton.android.lumo": "c4225842880b099258d5ecc5cbb7fd7c",
+      "org.kustom.widget": "663ea61dfb685c4d942b66a884bdd1de",
+      "org.readera": "1b71d05a8727d3fd9b55c9eaccb93fad",
+      "org.withouthat.acalendar": "12f98e320bebced21dd17ef4f2e0aec7",
+      "proton.android.pass": "607dda90e5e81e341a6102bbf7a80d5e",
+      "ridmik.keyboard": "2bffe71e628e65502c8821bfd66b5204",
+      "shared": "6d50891ce6300d9d56680fe94ad88eff"
     }
   },
   "hyzor/hyzor-morphe-patches": {
@@ -432,7 +434,7 @@
   "k4z3x0r/kazexor-patches": {
     "beta": {},
     "stable": {
-      "com.google.android.apps.photos": "0c9f35de4971870bea03780b240c9bfa",
+      "com.google.android.apps.photos": "871e261ce3fb3f059427ca102281e59c",
       "shared": "1e5bc47ce6f20abdddb90ae404fdf855"
     }
   },
@@ -539,10 +541,11 @@
   "mwbra130/retro-bowl-college": {
     "beta": {},
     "stable": {
+      "com.Relmtech.Remote": "90d19e910136364b88ee854476407b95",
       "com.chimbori.hermitcrab": "fafe0e66c123bfe74086c0164a0eba37",
-      "com.instantbits.cast.webvideo": "d41d8cd98f00b204e9800998ecf8427e",
-      "com.maxmpz.audioplayer": "a9a91ae973c920c02296b415387d656c",
-      "shared": "ed64f9493e2d263bbf379cf0a42c6805"
+      "com.instantbits.cast.webvideo": "0f98c8fa543fabf97bd031a53a638879",
+      "com.maxmpz.audioplayer": "4704c2c441fb14763848fc279c3ea260",
+      "shared": "cffff3394d9a2364bf00de1306c5e222"
     }
   },
   "newuser7171/telegram-morphe-patches-": {
