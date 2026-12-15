@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-14T22:15:42Z"
+    "publishedAt": "2026-12-15T05:21:38Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -20830,16 +20830,16 @@
       "subVariant": null,
       "packageName": "com.chimbori.hermitcrab",
       "patchSources": [
-        "mwbra130/patches-1.75.0.mpp"
+        "mwbra130/patches-0.0.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v1.75.0"
+        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v0.0.3"
       ],
       "appliedPatches": [
         "Enable Premium"
       ],
-      "originBuild": "260544",
-      "publishedAt": "2026-11-15T19:20:49Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "hermit-mwbra130-v31.8.0-arm64-v8a.apk": {
       "name": "hermit-mwbra130",
@@ -20854,16 +20854,16 @@
       "subVariant": null,
       "packageName": "com.chimbori.hermitcrab",
       "patchSources": [
-        "mwbra130/patches-1.75.0.mpp"
+        "mwbra130/patches-0.0.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v1.75.0"
+        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v0.0.3"
       ],
       "appliedPatches": [
         "Enable Premium"
       ],
-      "originBuild": "260544",
-      "publishedAt": "2026-11-15T19:20:49Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "sony-music-bearinmindcat-v9.4.16.A.1.17-all.apk": {
       "name": "sony-music-bearinmindcat",
@@ -22269,451 +22269,12 @@
       "originBuild": "260597",
       "publishedAt": "2026-11-23T01:01:21Z"
     },
-    "instagram-hushgram-clone-v456.0.0.53.78-arm64-v8a.apk": {
-      "name": "instagram-hushgram-clone",
-      "version": "456.0.0.53.78",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hushgram",
-      "brandName": "HushGram",
-      "variant": null,
-      "subVariant": "Clone",
-      "packageName": "com.instagram.android.hush",
-      "patchSources": [
-        "SysAdminDoc/patches-0.0.22.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/SysAdminDoc/HushGram/releases/tag/v0.0.22"
-      ],
-      "appliedPatches": [
-        "Accent color",
-        "Allow screenshots",
-        "Ambient light",
-        "App-only proxy",
-        "Ask before a call",
-        "Ask before a follow",
-        "Ask before a like",
-        "Ask before a refresh",
-        "Ask for VP9 instead of AV1",
-        "Auto scroll in Home",
-        "Back leaves Home",
-        "Blur the bars around Reels",
-        "Call blocker",
-        "Carousel arrows",
-        "Center names in chats",
-        "Change the like animation",
-        "Change version code",
-        "Chat bubbles",
-        "Chat history tools",
-        "Chat plus menu",
-        "Clean up Reels",
-        "Clear the media cache",
-        "Control taps and volume on Reels",
-        "Control the reel above comments",
-        "Copy comment",
-        "Data saver",
-        "Default playback quality",
-        "Don't report Blend visits",
-        "Don't report screenshots",
-        "Don't save recent searches",
-        "Don't send feed view history",
-        "Don't send reel watch history",
-        "Double tap to skip on Reels",
-        "Download any reel",
-        "Download any story",
-        "Download any video",
-        "Download voice messages",
-        "Emoji style",
-        "Expand captions",
-        "Explore without personalization",
-        "Find the reel you came from",
-        "Font",
-        "Full resolution photos",
-        "Full screen Reels and Home",
-        "Glass in chats",
-        "Glass tab bar",
-        "Group Instagram's notifications",
-        "Hide AI-labeled reels",
-        "Hide Follow on feed posts",
-        "Hide Follow on stories",
-        "Hide Followers and Following on profiles",
-        "Hide GIFs in comments",
-        "Hide Instagram Plus prompts",
-        "Hide Instants",
-        "Hide Made with Edits",
-        "Hide Meta AI",
-        "Hide New message button and suggestions",
-        "Hide Notes on profile pictures",
-        "Hide Reels in the feed",
-        "Hide activity bubbles",
-        "Hide ads",
-        "Hide captions",
-        "Hide comments",
-        "Hide group buttons on the share sheet",
-        "Hide highlights",
-        "Hide lives in Reels",
-        "Hide paid partnership Reels",
-        "Hide profile banners",
-        "Hide profile tabs",
-        "Hide reels by caption words",
-        "Hide reels with few views",
-        "Hide rows in Instagram's settings",
-        "Hide suggested accounts in DMs",
-        "Hide suggested accounts in Reels",
-        "Hide suggested people on profiles",
-        "Hide suggested posts",
-        "Hide suggested stories",
-        "Hide that you're typing",
-        "Hide the 2x popup on Reels",
-        "Hide the Community Standards reminder",
-        "Hide the Explore grid",
-        "Hide the Reels tab",
-        "Hide the Repost button",
-        "Hide the Share button",
-        "Hide the Threads button",
-        "Hide the audio icon on posts",
-        "Hide the comment emoji row",
-        "Hide the home feed",
-        "Hide the line under names",
-        "Hide the notes row",
-        "Hide the reply box on stories",
-        "Hide the search bar in Messages",
-        "Hide your active status",
-        "Hold for 2x on feed videos",
-        "Home header text",
-        "HushGram launch screen",
-        "HushGram settings",
-        "Jump a profile's posts to a date",
-        "Keep Home's top bar",
-        "Keep Reels auto scroll on",
-        "Keep a seek bar on Reels",
-        "Keep in chat",
-        "Keep online history",
-        "Keep photo locations from Instagram",
-        "Keep playing in the background",
-        "Keep stories playing while zooming",
-        "Keep story buttons below the story",
-        "Keep story viewers",
-        "Keep the Reels top bar",
-        "Keep the reel speed",
-        "Keep the tab bar on a reel's profile",
-        "Keep the tab bar on reel links",
-        "Keep your place in Home",
-        "Let the screen sleep when a reel stops",
-        "Lock your messages",
-        "Long press to zoom",
-        "Loop a story",
-        "Mark one-time photos and videos",
-        "Message box buttons",
-        "Open comments without the keyboard",
-        "Open links in external browser",
-        "Open reel links on that reel",
-        "Phone layout on big screens",
-        "Pick the app icon",
-        "Pinch to zoom on Reels",
-        "Preview chats",
-        "Profile posts as a list",
-        "Pure black dark mode",
-        "Read messages without the seen receipt",
-        "Record calls",
-        "Reels on Home below the name",
-        "Remove build expired popup",
-        "Remove the advertising ID",
-        "Remove the empty space at the bottom",
-        "Restore trust on re-signed builds",
-        "Resume long videos",
-        "Rounded post corners",
-        "Run without Play services",
-        "Sanitize sharing links",
-        "Save comment photo",
-        "Save in the post menu",
-        "Save profile picture",
-        "Saved on your profile",
-        "Search blocked accounts",
-        "Search comments",
-        "See who a story mentions",
-        "Seek bar on feed videos",
-        "Seek bar on stories",
-        "Sent follow requests",
-        "Shorter Active now",
-        "Show a post's exact time",
-        "Show a reel's exact time",
-        "Show a story's exact time",
-        "Show all recent searches",
-        "Show hidden like counts",
-        "Show if a profile follows you",
-        "Show when someone was last active",
-        "Skip the ad data reminder",
-        "Skip the collections tray",
-        "Skip the contacts and location popups",
-        "Smooth story opening",
-        "Sort reels on profiles",
-        "Speed button on stories",
-        "Split the notes row",
-        "Spoof location",
-        "Start Home on Following",
-        "Start feed videos with sound",
-        "Start on x86 devices",
-        "Start reels with sound",
-        "Start stories with sound",
-        "Stop Reels scrolling",
-        "Stop Story auto-advance",
-        "Stop background wake-ups",
-        "Stop swipe to create",
-        "Stop swipe up to reply",
-        "Stop swiping between tabs",
-        "Stop videos looping",
-        "Stories priority",
-        "Story ring size",
-        "Story text fonts",
-        "Swipe left to open the profile",
-        "Swipe through a chat's photos and posts",
-        "Swipe through a chat's reels",
-        "Tab bar layout",
-        "Tap a feed video to pause it",
-        "Tap to play",
-        "Thicker story progress bar",
-        "Three-dot menu items",
-        "Turn off HDR brightness boosts",
-        "Turn off double tap to like",
-        "Upload stories at full quality",
-        "Use the highest refresh rate",
-        "View DM photos and videos anonymously",
-        "View live anonymously",
-        "View stories anonymously",
-        "Watch again in the feed",
-        "Install next to Instagram"
-      ],
-      "originBuild": "260597",
-      "publishedAt": "2026-11-23T01:01:21Z"
-    },
     "instagram-hushgram-v456.0.0.53.78-arm-v7a.apk": {
       "name": "instagram-hushgram",
       "version": "456.0.0.53.78",
       "appKey": "instagram",
       "appName": "Instagram",
       "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hushgram",
-      "brandName": "HushGram",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.instagram.android",
-      "patchSources": [
-        "SysAdminDoc/patches-0.0.22.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/SysAdminDoc/HushGram/releases/tag/v0.0.22"
-      ],
-      "appliedPatches": [
-        "Accent color",
-        "Allow screenshots",
-        "Ambient light",
-        "App-only proxy",
-        "Ask before a call",
-        "Ask before a follow",
-        "Ask before a like",
-        "Ask before a refresh",
-        "Ask for VP9 instead of AV1",
-        "Auto scroll in Home",
-        "Back leaves Home",
-        "Blur the bars around Reels",
-        "Call blocker",
-        "Carousel arrows",
-        "Center names in chats",
-        "Change the like animation",
-        "Change version code",
-        "Chat bubbles",
-        "Chat history tools",
-        "Chat plus menu",
-        "Clean up Reels",
-        "Clear the media cache",
-        "Control taps and volume on Reels",
-        "Control the reel above comments",
-        "Copy comment",
-        "Data saver",
-        "Default playback quality",
-        "Don't report Blend visits",
-        "Don't report screenshots",
-        "Don't save recent searches",
-        "Don't send feed view history",
-        "Don't send reel watch history",
-        "Double tap to skip on Reels",
-        "Download any reel",
-        "Download any story",
-        "Download any video",
-        "Download voice messages",
-        "Emoji style",
-        "Expand captions",
-        "Explore without personalization",
-        "Find the reel you came from",
-        "Font",
-        "Full resolution photos",
-        "Full screen Reels and Home",
-        "Glass in chats",
-        "Glass tab bar",
-        "Group Instagram's notifications",
-        "Hide AI-labeled reels",
-        "Hide Follow on feed posts",
-        "Hide Follow on stories",
-        "Hide Followers and Following on profiles",
-        "Hide GIFs in comments",
-        "Hide Instagram Plus prompts",
-        "Hide Instants",
-        "Hide Made with Edits",
-        "Hide Meta AI",
-        "Hide New message button and suggestions",
-        "Hide Notes on profile pictures",
-        "Hide Reels in the feed",
-        "Hide activity bubbles",
-        "Hide ads",
-        "Hide captions",
-        "Hide comments",
-        "Hide group buttons on the share sheet",
-        "Hide highlights",
-        "Hide lives in Reels",
-        "Hide paid partnership Reels",
-        "Hide profile banners",
-        "Hide profile tabs",
-        "Hide reels by caption words",
-        "Hide reels with few views",
-        "Hide rows in Instagram's settings",
-        "Hide suggested accounts in DMs",
-        "Hide suggested accounts in Reels",
-        "Hide suggested people on profiles",
-        "Hide suggested posts",
-        "Hide suggested stories",
-        "Hide that you're typing",
-        "Hide the 2x popup on Reels",
-        "Hide the Community Standards reminder",
-        "Hide the Explore grid",
-        "Hide the Reels tab",
-        "Hide the Repost button",
-        "Hide the Share button",
-        "Hide the Threads button",
-        "Hide the audio icon on posts",
-        "Hide the comment emoji row",
-        "Hide the home feed",
-        "Hide the line under names",
-        "Hide the notes row",
-        "Hide the reply box on stories",
-        "Hide the search bar in Messages",
-        "Hide your active status",
-        "Hold for 2x on feed videos",
-        "Home header text",
-        "HushGram launch screen",
-        "HushGram settings",
-        "Jump a profile's posts to a date",
-        "Keep Home's top bar",
-        "Keep Reels auto scroll on",
-        "Keep a seek bar on Reels",
-        "Keep in chat",
-        "Keep online history",
-        "Keep photo locations from Instagram",
-        "Keep playing in the background",
-        "Keep stories playing while zooming",
-        "Keep story buttons below the story",
-        "Keep story viewers",
-        "Keep the Reels top bar",
-        "Keep the reel speed",
-        "Keep the tab bar on a reel's profile",
-        "Keep the tab bar on reel links",
-        "Keep your place in Home",
-        "Let the screen sleep when a reel stops",
-        "Lock your messages",
-        "Long press to zoom",
-        "Loop a story",
-        "Mark one-time photos and videos",
-        "Message box buttons",
-        "Open comments without the keyboard",
-        "Open links in external browser",
-        "Open reel links on that reel",
-        "Phone layout on big screens",
-        "Pick the app icon",
-        "Pinch to zoom on Reels",
-        "Preview chats",
-        "Profile posts as a list",
-        "Pure black dark mode",
-        "Read messages without the seen receipt",
-        "Record calls",
-        "Reels on Home below the name",
-        "Remove build expired popup",
-        "Remove the advertising ID",
-        "Remove the empty space at the bottom",
-        "Restore trust on re-signed builds",
-        "Resume long videos",
-        "Rounded post corners",
-        "Run without Play services",
-        "Sanitize sharing links",
-        "Save comment photo",
-        "Save in the post menu",
-        "Save profile picture",
-        "Saved on your profile",
-        "Search blocked accounts",
-        "Search comments",
-        "See who a story mentions",
-        "Seek bar on feed videos",
-        "Seek bar on stories",
-        "Sent follow requests",
-        "Shorter Active now",
-        "Show a post's exact time",
-        "Show a reel's exact time",
-        "Show a story's exact time",
-        "Show all recent searches",
-        "Show hidden like counts",
-        "Show if a profile follows you",
-        "Show when someone was last active",
-        "Skip the ad data reminder",
-        "Skip the collections tray",
-        "Skip the contacts and location popups",
-        "Smooth story opening",
-        "Sort reels on profiles",
-        "Speed button on stories",
-        "Split the notes row",
-        "Spoof location",
-        "Start Home on Following",
-        "Start feed videos with sound",
-        "Start on x86 devices",
-        "Start reels with sound",
-        "Start stories with sound",
-        "Stop Reels scrolling",
-        "Stop Story auto-advance",
-        "Stop background wake-ups",
-        "Stop swipe to create",
-        "Stop swipe up to reply",
-        "Stop swiping between tabs",
-        "Stop videos looping",
-        "Stories priority",
-        "Story ring size",
-        "Story text fonts",
-        "Swipe left to open the profile",
-        "Swipe through a chat's photos and posts",
-        "Swipe through a chat's reels",
-        "Tab bar layout",
-        "Tap a feed video to pause it",
-        "Tap to play",
-        "Thicker story progress bar",
-        "Three-dot menu items",
-        "Turn off HDR brightness boosts",
-        "Turn off double tap to like",
-        "Upload stories at full quality",
-        "Use the highest refresh rate",
-        "View DM photos and videos anonymously",
-        "View live anonymously",
-        "View stories anonymously",
-        "Watch again in the feed"
-      ],
-      "originBuild": "260597",
-      "publishedAt": "2026-11-23T01:01:21Z"
-    },
-    "instagram-hushgram-v456.0.0.53.78-arm64-v8a.apk": {
-      "name": "instagram-hushgram",
-      "version": "456.0.0.53.78",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
       "fileType": "APK",
       "brandKey": "hushgram",
       "brandName": "HushGram",
@@ -24646,72 +24207,6 @@
       "originBuild": "260747",
       "publishedAt": "2026-12-14T04:18:34Z"
     },
-    "instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk": {
-      "name": "instagram-instafel-clone",
-      "version": "457.0.0.55.73",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "instafel",
-      "brandName": "Instafel",
-      "variant": "Clone",
-      "subVariant": null,
-      "packageName": "com.instafel.android",
-      "patchSources": [
-        "instafel/ifl-patcher-core-f443c43.jar"
-      ],
-      "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/f443c43-4.7.0"
-      ],
-      "appliedPatches": [
-        "Unlock Developer Options",
-        "Remove Snooze Warning",
-        "Remove Ads",
-        "AMOLED Theme",
-        "Get Generation Info",
-        "Copy Instafel Sources",
-        "Add Initialize Instafel",
-        "Change Home Long Click",
-        "Add App Trigger",
-        "Clone General",
-        "Replace Instagram Strings"
-      ],
-      "originBuild": "260689",
-      "publishedAt": "2026-12-06T17:30:47Z"
-    },
-    "instagram-instafel-v457.0.0.55.73-arm64-v8a.apk": {
-      "name": "instagram-instafel",
-      "version": "457.0.0.55.73",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "instafel",
-      "brandName": "Instafel",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.instagram.android",
-      "patchSources": [
-        "instafel/ifl-patcher-core-f443c43.jar"
-      ],
-      "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/f443c43-4.7.0"
-      ],
-      "appliedPatches": [
-        "Unlock Developer Options",
-        "Remove Snooze Warning",
-        "Remove Ads",
-        "AMOLED Theme",
-        "Get Generation Info",
-        "Copy Instafel Sources",
-        "Add Initialize Instafel",
-        "Change Home Long Click",
-        "Add App Trigger"
-      ],
-      "originBuild": "260689",
-      "publishedAt": "2026-12-06T17:30:47Z"
-    },
     "instagram-instafel-clone-v457.0.0.55.73-arm-v7a.apk": {
       "name": "instagram-instafel-clone",
       "version": "457.0.0.55.73",
@@ -24745,38 +24240,6 @@
       ],
       "originBuild": "260624",
       "publishedAt": "2026-11-26T22:19:36Z"
-    },
-    "instagram-instafel-v457.0.0.55.73-arm-v7a.apk": {
-      "name": "instagram-instafel",
-      "version": "457.0.0.55.73",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "instafel",
-      "brandName": "Instafel",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.instagram.android",
-      "patchSources": [
-        "instafel/ifl-patcher-core-f443c43.jar"
-      ],
-      "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/f443c43-4.7.0"
-      ],
-      "appliedPatches": [
-        "Unlock Developer Options",
-        "Remove Snooze Warning",
-        "Remove Ads",
-        "AMOLED Theme",
-        "Get Generation Info",
-        "Copy Instafel Sources",
-        "Add Initialize Instafel",
-        "Change Home Long Click",
-        "Add App Trigger"
-      ],
-      "originBuild": "260689",
-      "publishedAt": "2026-12-06T17:30:47Z"
     },
     "nova-launcher-springfurst-v89700-arm-v7a.apk": {
       "name": "nova-launcher-springfurst",
@@ -26065,10 +25528,10 @@
       "subVariant": null,
       "packageName": "org.readera",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "Accent color",
@@ -26099,8 +25562,8 @@
         "Speech pitch slider",
         "Speech rate slider"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "tasker-kinoosaki-v6.7.8-all.apk": {
       "name": "tasker-kinoosaki",
@@ -26392,10 +25855,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -26410,8 +25873,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
       "name": "proton-pass-hxreborn",
@@ -26426,10 +25889,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -26444,8 +25907,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "ilovepdf-hxreborn-v4.3.0-all.apk": {
       "name": "ilovepdf-hxreborn",
@@ -26485,10 +25948,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -26507,8 +25970,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -26523,10 +25986,10 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -26545,8 +26008,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "instagram-hushgram-clone-v457.0.0.55.73-arm-v7a.apk": {
       "name": "instagram-hushgram-clone",
@@ -27897,10 +27360,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -27917,8 +27380,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "trakt-tv-hyzor-v3.31.0-arm-v7a.apk": {
       "name": "trakt-tv-hyzor",
@@ -28433,10 +27896,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -28453,8 +27916,8 @@
         "Unlock Premium Plus",
         "GmsCore support"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "youtube-lavinhoque33-module-v21.39.525-arm64-v8a.zip": {
       "name": "youtube-lavinhoque33",
@@ -35767,10 +35230,10 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -35778,8 +35241,8 @@
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "showly-hxreborn-v3.73.0-arm64-v8a.apk": {
       "name": "showly-hxreborn",
@@ -35794,10 +35257,10 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -35805,8 +35268,8 @@
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "calorie-counter-kondratjev-v11.11.0.1-arm64-v8a.apk": {
       "name": "calorie-counter-kondratjev",
@@ -36528,10 +35991,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "Claim GoGo Match check-in",
@@ -36549,8 +36012,8 @@
         "Spoof signature",
         "Use daily spin"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "aliexpress-hxreborn-v8.180.6-arm64-v8a.apk": {
       "name": "aliexpress-hxreborn",
@@ -36565,10 +36028,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "Claim GoGo Match check-in",
@@ -36586,8 +36049,8 @@
         "Spoof signature",
         "Use daily spin"
       ],
-      "originBuild": "260743",
-      "publishedAt": "2026-12-13T19:56:20Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "google-photos-akashsriram-unclone-v8.3.0.1032258758-arm64-v8a.apk": {
       "name": "google-photos-akashsriram-unclone",
@@ -39656,10 +39119,10 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.104.0.mpp"
+        "hxreborn/patches-1.105.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
       ],
       "appliedPatches": [
         "Disable analytics",
@@ -39670,10 +39133,11 @@
         "Hide upgrade promotions",
         "Skip chart tour",
         "Skip sign-up screen",
+        "Spoof signature",
         "Unlock chart features"
       ],
-      "originBuild": "260750",
-      "publishedAt": "2026-12-14T15:16:21Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "youtube-morphe-experimental-v21.49.128-all.apk": {
       "name": "youtube-morphe-experimental",
@@ -40217,10 +39681,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.147.1.mpp"
+        "k4z3x0r/patches-1.149.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.147.1"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.149.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -40256,8 +39720,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260752",
-      "publishedAt": "2026-12-14T22:15:05Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "google-photos-k4z3x0r-v8.3.0.1035852144-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -40272,10 +39736,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.147.1.mpp"
+        "k4z3x0r/patches-1.149.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.147.1"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.149.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -40311,8 +39775,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260752",
-      "publishedAt": "2026-12-14T22:15:05Z"
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "instagram-hushgram-clone-v458.0.0.58.163-arm64-v8a.apk": {
       "name": "instagram-hushgram-clone",
@@ -40918,6 +40382,542 @@
       ],
       "originBuild": "260752",
       "publishedAt": "2026-12-14T22:15:05Z"
+    },
+    "brave-browser-heval99-v1.101.63-arm-v7a.apk": {
+      "name": "brave-browser-heval99",
+      "version": "1.101.63",
+      "appKey": "bravebrowser",
+      "appName": "Brave Browser",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.brave.browser",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Brave Origin",
+        "Disable ads",
+        "Disable telemetry",
+        "Hide promotional prompts"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "brave-browser-heval99-v1.101.63-arm64-v8a.apk": {
+      "name": "brave-browser-heval99",
+      "version": "1.101.63",
+      "appKey": "bravebrowser",
+      "appName": "Brave Browser",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.brave.browser",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Brave Origin",
+        "Disable ads",
+        "Disable telemetry",
+        "Hide promotional prompts"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "fairemail-heval99-v1.2344-arm-v7a.apk": {
+      "name": "fairemail-heval99",
+      "version": "1.2344",
+      "appKey": "fairemail",
+      "appName": "FairEmail",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "eu.faircode.email",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Enable Pro"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "fairemail-heval99-v1.2344-arm64-v8a.apk": {
+      "name": "fairemail-heval99",
+      "version": "1.2344",
+      "appKey": "fairemail",
+      "appName": "FairEmail",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "eu.faircode.email",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Enable Pro"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "myfitnesspal-heval99-v26.49.0-arm64-v8a.apk": {
+      "name": "myfitnesspal-heval99",
+      "version": "26.49.0",
+      "appKey": "myfitnesspal",
+      "appName": "MyFitnessPal",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.myfitnesspal.android",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Disable ads",
+        "Disable telemetry",
+        "Enable Premium+"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "myfitnesspal-heval99-v26.49.0-arm-v7a.apk": {
+      "name": "myfitnesspal-heval99",
+      "version": "26.49.0",
+      "appKey": "myfitnesspal",
+      "appName": "MyFitnessPal",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.myfitnesspal.android",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Disable ads",
+        "Disable telemetry",
+        "Enable Premium+"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "proton-mail-hxreborn-v7.12.14-arm64-v8a.apk": {
+      "name": "proton-mail-hxreborn",
+      "version": "7.12.14",
+      "appKey": "protonmail",
+      "appName": "Proton Mail",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonmail.android",
+      "patchSources": [
+        "hxreborn/patches-1.105.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Per-account notifications",
+        "Remove 'Sent from' signature",
+        "Remove free accounts limit",
+        "Scheduled Trash and Spam deletion",
+        "Swipe to switch accounts",
+        "Unlock custom time picker"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "proton-mail-hxreborn-v7.12.14-arm-v7a.apk": {
+      "name": "proton-mail-hxreborn",
+      "version": "7.12.14",
+      "appKey": "protonmail",
+      "appName": "Proton Mail",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonmail.android",
+      "patchSources": [
+        "hxreborn/patches-1.105.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Per-account notifications",
+        "Remove 'Sent from' signature",
+        "Remove free accounts limit",
+        "Scheduled Trash and Spam deletion",
+        "Swipe to switch accounts",
+        "Unlock custom time picker"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "sofascore-heval99-v26.11.30-arm-v7a.apk": {
+      "name": "sofascore-heval99",
+      "version": "26.11.30",
+      "appKey": "sofascore",
+      "appName": "Sofascore",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.sofascore.results",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Block marketing notifications",
+        "Clean shared links",
+        "Disable Facebook SDK",
+        "Disable ads",
+        "Disable rating prompts",
+        "Disable screenshot prompt",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Hide promo pop-ups",
+        "Skip tips",
+        "Spoiler-free mode",
+        "Spoof signature",
+        "Patch settings"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "sofascore-heval99-v26.11.30-arm64-v8a.apk": {
+      "name": "sofascore-heval99",
+      "version": "26.11.30",
+      "appKey": "sofascore",
+      "appName": "Sofascore",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.sofascore.results",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Block marketing notifications",
+        "Clean shared links",
+        "Disable Facebook SDK",
+        "Disable ads",
+        "Disable rating prompts",
+        "Disable screenshot prompt",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Hide promo pop-ups",
+        "Skip tips",
+        "Spoiler-free mode",
+        "Spoof signature",
+        "Patch settings"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "truecaller-heval99-module-v26.48.7-arm64-v8a.zip": {
+      "name": "truecaller-heval99",
+      "version": "26.48.7",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Wear OS settings",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "truecaller-heval99-v26.48.7-arm64-v8a.apk": {
+      "name": "truecaller-heval99",
+      "version": "26.48.7",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "GmsCore support",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Wear OS settings",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "truecaller-heval99-v26.48.7-arm-v7a.apk": {
+      "name": "truecaller-heval99",
+      "version": "26.48.7",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "GmsCore support",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Wear OS settings",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "truecaller-heval99-module-v26.48.7-arm-v7a.zip": {
+      "name": "truecaller-heval99",
+      "version": "26.48.7",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.4.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Wear OS settings",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260753",
+      "publishedAt": "2026-12-15T05:20:39Z"
     }
   }
 }
