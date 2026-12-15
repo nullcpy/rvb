@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-15T05:21:38Z"
+    "publishedAt": "2026-12-15T10:43:58Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -21851,54 +21851,6 @@
       "originBuild": "260652",
       "publishedAt": "2026-11-30T21:32:35Z"
     },
-    "fairemail-heval99-v1.2341-arm64-v8a.apk": {
-      "name": "fairemail-heval99",
-      "version": "1.2341",
-      "appKey": "fairemail",
-      "appName": "FairEmail",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "eu.faircode.email",
-      "patchSources": [
-        "heval99/patches-3.1.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.1.0"
-      ],
-      "appliedPatches": [
-        "Enable Pro"
-      ],
-      "originBuild": "260592",
-      "publishedAt": "2026-11-22T19:26:57Z"
-    },
-    "fairemail-heval99-v1.2341-arm-v7a.apk": {
-      "name": "fairemail-heval99",
-      "version": "1.2341",
-      "appKey": "fairemail",
-      "appName": "FairEmail",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "eu.faircode.email",
-      "patchSources": [
-        "heval99/patches-3.1.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.1.0"
-      ],
-      "appliedPatches": [
-        "Enable Pro"
-      ],
-      "originBuild": "260592",
-      "publishedAt": "2026-11-22T19:26:57Z"
-    },
     "jiohotstar-paresh-v26.04.27.10-all.apk": {
       "name": "jiohotstar-paresh",
       "version": "26.04.27.10",
@@ -23272,308 +23224,6 @@
       ],
       "originBuild": "260621",
       "publishedAt": "2026-11-26T08:25:03Z"
-    },
-    "myfitnesspal-heval99-v26.46.0-arm-v7a.apk": {
-      "name": "myfitnesspal-heval99",
-      "version": "26.46.0",
-      "appKey": "myfitnesspal",
-      "appName": "MyFitnessPal",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.myfitnesspal.android",
-      "patchSources": [
-        "heval99/patches-3.1.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.1.0"
-      ],
-      "appliedPatches": [
-        "Disable Datadog telemetry",
-        "Enable Premium+"
-      ],
-      "originBuild": "260592",
-      "publishedAt": "2026-11-22T19:26:57Z"
-    },
-    "myfitnesspal-heval99-v26.46.0-arm64-v8a.apk": {
-      "name": "myfitnesspal-heval99",
-      "version": "26.46.0",
-      "appKey": "myfitnesspal",
-      "appName": "MyFitnessPal",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.myfitnesspal.android",
-      "patchSources": [
-        "heval99/patches-3.1.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.1.0"
-      ],
-      "appliedPatches": [
-        "Disable Datadog telemetry",
-        "Enable Premium+"
-      ],
-      "originBuild": "260592",
-      "publishedAt": "2026-11-22T19:26:57Z"
-    },
-    "sofascore-heval99-v26.11.09-arm-v7a.apk": {
-      "name": "sofascore-heval99",
-      "version": "26.11.09",
-      "appKey": "sofascore",
-      "appName": "Sofascore",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.sofascore.results",
-      "patchSources": [
-        "heval99/patches-3.2.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0"
-      ],
-      "appliedPatches": [
-        "Block marketing notifications",
-        "Clean shared links",
-        "Disable Facebook SDK",
-        "Disable ads",
-        "Disable rating prompts",
-        "Disable screenshot prompt",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Hide promo pop-ups",
-        "Spoiler-free mode",
-        "Patch settings"
-      ],
-      "originBuild": "260595",
-      "publishedAt": "2026-11-22T22:02:35Z"
-    },
-    "sofascore-heval99-v26.11.09-arm64-v8a.apk": {
-      "name": "sofascore-heval99",
-      "version": "26.11.09",
-      "appKey": "sofascore",
-      "appName": "Sofascore",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.sofascore.results",
-      "patchSources": [
-        "heval99/patches-3.2.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0"
-      ],
-      "appliedPatches": [
-        "Block marketing notifications",
-        "Clean shared links",
-        "Disable Facebook SDK",
-        "Disable ads",
-        "Disable rating prompts",
-        "Disable screenshot prompt",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Hide promo pop-ups",
-        "Spoiler-free mode",
-        "Patch settings"
-      ],
-      "originBuild": "260595",
-      "publishedAt": "2026-11-22T22:02:35Z"
-    },
-    "truecaller-heval99-module-v26.45.5-arm-v7a.zip": {
-      "name": "truecaller-heval99",
-      "version": "26.45.5",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm",
-      "fileType": "Module",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.2.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Fix T9 contact search",
-        "Hide Assistant tab",
-        "Hide Blocking tab",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Show caller number in call log",
-        "Spoof signature",
-        "Turn off Ad Campaign Analytics",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260595",
-      "publishedAt": "2026-11-22T22:02:35Z"
-    },
-    "truecaller-heval99-v26.45.5-arm-v7a.apk": {
-      "name": "truecaller-heval99",
-      "version": "26.45.5",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.2.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Fix T9 contact search",
-        "GmsCore support",
-        "Hide Assistant tab",
-        "Hide Blocking tab",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Show caller number in call log",
-        "Spoof signature",
-        "Turn off Ad Campaign Analytics",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260595",
-      "publishedAt": "2026-11-22T22:02:35Z"
-    },
-    "truecaller-heval99-v26.45.5-arm64-v8a.apk": {
-      "name": "truecaller-heval99",
-      "version": "26.45.5",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.2.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Fix T9 contact search",
-        "GmsCore support",
-        "Hide Assistant tab",
-        "Hide Blocking tab",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Show caller number in call log",
-        "Spoof signature",
-        "Turn off Ad Campaign Analytics",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260595",
-      "publishedAt": "2026-11-22T22:02:35Z"
-    },
-    "truecaller-heval99-module-v26.45.5-arm64-v8a.zip": {
-      "name": "truecaller-heval99",
-      "version": "26.45.5",
-      "appKey": "truecaller",
-      "appName": "Truecaller",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.truecaller",
-      "patchSources": [
-        "heval99/patches-3.2.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0"
-      ],
-      "appliedPatches": [
-        "Disable ads",
-        "Disable auto-launch",
-        "Disable contact upload",
-        "Disable nags",
-        "Disable telemetry",
-        "Disable update prompts",
-        "Enable Premium",
-        "Fix T9 contact search",
-        "Hide Assistant tab",
-        "Hide Blocking tab",
-        "Hide Premium tab",
-        "Hide Scam feed",
-        "Hide Wear OS settings",
-        "Hide family button",
-        "Hide promotions",
-        "Hide surveys",
-        "Privacy defaults",
-        "Show caller number in call log",
-        "Spoof signature",
-        "Turn off Ad Campaign Analytics",
-        "Use SMS for verification codes",
-        "Patch settings"
-      ],
-      "originBuild": "260595",
-      "publishedAt": "2026-11-22T22:02:35Z"
     },
     "facebook-hushfacebook-material-you-v588.0.0.42.55-arm-v7a.apk": {
       "name": "facebook-hushfacebook-material-you",
@@ -25772,76 +25422,6 @@
       "originBuild": "260702",
       "publishedAt": "2026-12-08T02:55:23Z"
     },
-    "proton-mail-hxreborn-v7.12.11-arm-v7a.apk": {
-      "name": "proton-mail-hxreborn",
-      "version": "7.12.11",
-      "appKey": "protonmail",
-      "appName": "Proton Mail",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonmail.android",
-      "patchSources": [
-        "hxreborn/patches-1.100.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.100.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide upgrade promotions",
-        "M3E loading indicator",
-        "Material 3 switches",
-        "Per-account notifications",
-        "Remove 'Sent from' signature",
-        "Remove free accounts limit",
-        "Scheduled Trash and Spam deletion",
-        "Swipe to switch accounts",
-        "Unlock custom time picker"
-      ],
-      "originBuild": "260706",
-      "publishedAt": "2026-12-08T16:30:40Z"
-    },
-    "proton-mail-hxreborn-v7.12.11-arm64-v8a.apk": {
-      "name": "proton-mail-hxreborn",
-      "version": "7.12.11",
-      "appKey": "protonmail",
-      "appName": "Proton Mail",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonmail.android",
-      "patchSources": [
-        "hxreborn/patches-1.100.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.100.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Hide layout components",
-        "Hide upgrade promotions",
-        "M3E loading indicator",
-        "Material 3 switches",
-        "Per-account notifications",
-        "Remove 'Sent from' signature",
-        "Remove free accounts limit",
-        "Scheduled Trash and Spam deletion",
-        "Swipe to switch accounts",
-        "Unlock custom time picker"
-      ],
-      "originBuild": "260706",
-      "publishedAt": "2026-12-08T16:30:40Z"
-    },
     "proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
       "name": "proton-pass-hxreborn",
       "version": "1.43.0",
@@ -26988,60 +26568,6 @@
       ],
       "originBuild": "260743",
       "publishedAt": "2026-12-13T19:56:20Z"
-    },
-    "brave-browser-heval99-v1.100.58-arm64-v8a.apk": {
-      "name": "brave-browser-heval99",
-      "version": "1.100.58",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.brave.browser",
-      "patchSources": [
-        "heval99/patches-3.2.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin",
-        "Disable ads",
-        "Disable telemetry",
-        "Hide promotional prompts"
-      ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
-    },
-    "brave-browser-heval99-v1.100.58-arm-v7a.apk": {
-      "name": "brave-browser-heval99",
-      "version": "1.100.58",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "heval99",
-      "brandName": "heval99",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.brave.browser",
-      "patchSources": [
-        "heval99/patches-3.2.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.2.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin",
-        "Disable ads",
-        "Disable telemetry",
-        "Hide promotional prompts"
-      ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
     },
     "chess-com-quwis-v4.10.27-googleplay-arm-v7a.apk": {
       "name": "chess-com-quwis",
@@ -39681,10 +39207,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.149.0.mpp"
+        "k4z3x0r/patches-1.152.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.149.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.152.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -39720,8 +39246,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260753",
-      "publishedAt": "2026-12-15T05:20:39Z"
+      "originBuild": "260755",
+      "publishedAt": "2026-12-15T10:43:25Z"
     },
     "google-photos-k4z3x0r-v8.3.0.1035852144-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -39736,10 +39262,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.149.0.mpp"
+        "k4z3x0r/patches-1.152.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.149.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.152.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -39775,8 +39301,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260753",
-      "publishedAt": "2026-12-15T05:20:39Z"
+      "originBuild": "260755",
+      "publishedAt": "2026-12-15T10:43:25Z"
     },
     "instagram-hushgram-clone-v458.0.0.58.163-arm64-v8a.apk": {
       "name": "instagram-hushgram-clone",
@@ -40918,6 +40444,42 @@
       ],
       "originBuild": "260753",
       "publishedAt": "2026-12-15T05:20:39Z"
+    },
+    "facer-watch-faces-amfakh-v7.0.85_11173083_mobile_receiver.phone-all.apk": {
+      "name": "facer-watch-faces-amfakh",
+      "version": "7.0.85_11173083_mobile_receiver.phone",
+      "appKey": "facerwatchfaces",
+      "appName": "Facer Watch Faces",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "amfakh",
+      "brandName": "amfakh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.jeremysteckling.facerrel",
+      "patchSources": [
+        "amfakh/patches-2.31.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/amfakh/fakh-patches/releases/tag/v2.31.0"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable analytics",
+        "GmsCore support",
+        "Hide Looks like tip",
+        "Hide category header emoji",
+        "Hide hero carousel",
+        "Hide promo popups",
+        "Hide storefront pill icons",
+        "Hide welcome card",
+        "Premium unlock",
+        "Stop Featured Looks autoplay",
+        "Stop video autoplay",
+        "Themed icon"
+      ],
+      "originBuild": "260755",
+      "publishedAt": "2026-12-15T10:43:25Z"
     }
   }
 }
