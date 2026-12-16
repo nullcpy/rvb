@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-16T01:12:22Z"
+    "publishedAt": "2026-12-16T03:52:12Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -1507,17 +1507,17 @@
       "subVariant": null,
       "packageName": "com.wbd.hbomax",
       "patchSources": [
-        "ajstrick81/patches-1.69.0.mpp"
+        "ajstrick81/patches-1.69.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
       ],
       "appliedPatches": [
         "HBO Max - Disable Ads",
         "HBO Max - Prefer Ad-Free Stream"
       ],
-      "originBuild": "260747",
-      "publishedAt": "2026-12-14T04:18:34Z"
+      "originBuild": "260763",
+      "publishedAt": "2026-12-16T03:51:40Z"
     },
     "disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all.apk": {
       "name": "disney-ajstrick81-android-tv",
@@ -2472,18 +2472,18 @@
       "subVariant": null,
       "packageName": "tv.pluto.android",
       "patchSources": [
-        "ajstrick81/patches-1.69.0.mpp"
+        "ajstrick81/patches-1.69.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Mask live ad breaks (black screen + mute)",
         "Skip ads"
       ],
-      "originBuild": "260747",
-      "publishedAt": "2026-12-14T04:18:34Z"
+      "originBuild": "260763",
+      "publishedAt": "2026-12-16T03:51:40Z"
     },
     "twitch-ajstrick81-android-tv-v13.0.0.2-all.apk": {
       "name": "twitch-ajstrick81-android-tv",
@@ -2498,16 +2498,16 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "ajstrick81/patches-1.69.0.mpp"
+        "ajstrick81/patches-1.69.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
       ],
       "appliedPatches": [
         "Block TV ads"
       ],
-      "originBuild": "260747",
-      "publishedAt": "2026-12-14T04:18:34Z"
+      "originBuild": "260763",
+      "publishedAt": "2026-12-16T03:51:40Z"
     },
     "facebook-andrewliang25-v577.0.0.50.72-arm-v7a.apk": {
       "name": "facebook-andrewliang25",
@@ -11570,17 +11570,17 @@
       "subVariant": null,
       "packageName": "com.peacocktv.peacockandroid",
       "patchSources": [
-        "ajstrick81/patches-1.69.0.mpp"
+        "ajstrick81/patches-1.69.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Skip ads"
       ],
-      "originBuild": "260747",
-      "publishedAt": "2026-12-14T04:18:34Z"
+      "originBuild": "260763",
+      "publishedAt": "2026-12-16T03:51:40Z"
     },
     "tubi-ajstrick81-android-tv-v10.36.5000-all.apk": {
       "name": "tubi-ajstrick81-android-tv",
@@ -20277,17 +20277,17 @@
       "subVariant": null,
       "packageName": "com.univision.prendetv",
       "patchSources": [
-        "ajstrick81/patches-1.69.0.mpp"
+        "ajstrick81/patches-1.69.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
       ],
       "appliedPatches": [
         "Override certificate pinning",
         "Skip ads"
       ],
-      "originBuild": "260747",
-      "publishedAt": "2026-12-14T04:18:34Z"
+      "originBuild": "260763",
+      "publishedAt": "2026-12-16T03:51:40Z"
     },
     "trakt-tv-proteus-v3.26.1-arm-v7a.apk": {
       "name": "trakt-tv-proteus",
@@ -23403,10 +23403,10 @@
       "subVariant": null,
       "packageName": "com.amazon.amazonvideo.livingroom",
       "patchSources": [
-        "ajstrick81/patches-1.69.0.mpp"
+        "ajstrick81/patches-1.69.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -23415,8 +23415,8 @@
         "Prime Video extension",
         "Skip ads"
       ],
-      "originBuild": "260747",
-      "publishedAt": "2026-12-14T04:18:34Z"
+      "originBuild": "260763",
+      "publishedAt": "2026-12-16T03:51:40Z"
     },
     "instagram-instafel-clone-v457.0.0.55.73-arm-v7a.apk": {
       "name": "instagram-instafel-clone",
@@ -32463,94 +32463,6 @@
       "originBuild": "260750",
       "publishedAt": "2026-12-14T15:16:21Z"
     },
-    "discord-rain-v357.13-Stable-arm64-v8a.apk": {
-      "name": "discord-rain",
-      "version": "357.13-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "rain",
-      "brandName": "rain",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "raincord/app-release.apk"
-      ],
-      "changelogs": [
-        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260700",
-      "publishedAt": "2026-12-07T22:01:52Z"
-    },
-    "discord-rain-v357.13-Stable-arm-v7a.apk": {
-      "name": "discord-rain",
-      "version": "357.13-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "rain",
-      "brandName": "rain",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "raincord/app-release.apk"
-      ],
-      "changelogs": [
-        "https://codeberg.org/raincord/rainXposed/releases/tag/1130"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260700",
-      "publishedAt": "2026-12-07T22:01:52Z"
-    },
-    "discord-revenge-v357.13-Stable-arm-v7a.apk": {
-      "name": "discord-revenge",
-      "version": "357.13-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "revenge",
-      "brandName": "revenge",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "revenge-mod/app-release.apk"
-      ],
-      "changelogs": [
-        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260700",
-      "publishedAt": "2026-12-07T22:01:52Z"
-    },
-    "discord-revenge-v357.13-Stable-arm64-v8a.apk": {
-      "name": "discord-revenge",
-      "version": "357.13-Stable",
-      "appKey": "discord",
-      "appName": "Discord",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "revenge",
-      "brandName": "revenge",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.discord",
-      "patchSources": [
-        "revenge-mod/app-release.apk"
-      ],
-      "changelogs": [
-        "https://github.com/revenge-mod/revenge-xposed/releases/tag/1904"
-      ],
-      "appliedPatches": [],
-      "originBuild": "260700",
-      "publishedAt": "2026-12-07T22:01:52Z"
-    },
     "youtube-morphe-experimental-v21.47.483-all.apk": {
       "name": "youtube-morphe-experimental",
       "version": "21.47.483",
@@ -34572,10 +34484,10 @@
       "subVariant": "Clone",
       "packageName": "com.amazon.amazonvideo.livingroom.mod",
       "patchSources": [
-        "ajstrick81/patches-1.69.0.mpp"
+        "ajstrick81/patches-1.69.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -34585,8 +34497,8 @@
         "Skip ads",
         "Clone Prime Video"
       ],
-      "originBuild": "260747",
-      "publishedAt": "2026-12-14T04:18:34Z"
+      "originBuild": "260763",
+      "publishedAt": "2026-12-16T03:51:40Z"
     },
     "aliexpress-hxreborn-v8.180.6-arm-v7a.apk": {
       "name": "aliexpress-hxreborn",
@@ -39542,10 +39454,10 @@
       "subVariant": null,
       "packageName": "com.jeremysteckling.facerrel",
       "patchSources": [
-        "amfakh/patches-2.31.0.mpp"
+        "amfakh/patches-2.32.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/amfakh/fakh-patches/releases/tag/v2.31.0"
+        "https://github.com/amfakh/fakh-patches/releases/tag/v2.32.1"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -39562,8 +39474,8 @@
         "Stop video autoplay",
         "Themed icon"
       ],
-      "originBuild": "260755",
-      "publishedAt": "2026-12-15T10:43:25Z"
+      "originBuild": "260763",
+      "publishedAt": "2026-12-16T03:51:40Z"
     },
     "instagram-hushgram-clone-v459.0.0.47.68-arm-v7a.apk": {
       "name": "instagram-hushgram-clone",
