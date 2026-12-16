@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-16T19:10:35Z"
+    "publishedAt": "2026-12-16T21:43:50Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -13967,64 +13967,6 @@
       ],
       "originBuild": "260768",
       "publishedAt": "2026-12-16T19:09:04Z"
-    },
-    "google-photos-rushiranpise-v7.97.0.997578476-arm-v7a.apk": {
-      "name": "google-photos-rushiranpise",
-      "version": "7.97.0.997578476",
-      "appKey": "googlephotos",
-      "appName": "Google Photos",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "rushiranpise",
-      "brandName": "rushiranpise",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "app.morphe.android.apps.photos",
-      "patchSources": [
-        "rushiranpise/patches-1.23.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Change package name",
-        "Enable DCIM folders backup control",
-        "Fix DCIM folder classification",
-        "GmsCore support",
-        "Spoof features"
-      ],
-      "originBuild": "260277",
-      "publishedAt": "2026-10-14T20:47:54Z"
-    },
-    "google-photos-rushiranpise-v7.97.0.997578476-arm64-v8a.apk": {
-      "name": "google-photos-rushiranpise",
-      "version": "7.97.0.997578476",
-      "appKey": "googlephotos",
-      "appName": "Google Photos",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "rushiranpise",
-      "brandName": "rushiranpise",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "app.morphe.android.apps.photos",
-      "patchSources": [
-        "rushiranpise/patches-1.23.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.23.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Change package name",
-        "Enable DCIM folders backup control",
-        "Fix DCIM folder classification",
-        "GmsCore support",
-        "Spoof features"
-      ],
-      "originBuild": "260277",
-      "publishedAt": "2026-10-14T20:47:54Z"
     },
     "termius-rushiranpise-v7.11.2-arm64-v8a.apk": {
       "name": "termius-rushiranpise",
@@ -36505,10 +36447,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.69.2.mpp"
+        "lavinhoque33/patches-1.70.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.2"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -36516,11 +36458,13 @@
         "Bypass URL redirects",
         "Bypass image region restrictions",
         "Captions",
+        "Casting",
         "Change form factor",
         "Change player flyout menu toggles",
         "Change share sheet",
         "Change start page",
         "Channel search",
+        "Classic channel header",
         "Continue watching on startup",
         "Copy text",
         "Custom DPI",
@@ -36552,6 +36496,7 @@
         "Gemini",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "GmsCore support",
         "Hide Shorts dimming",
         "Hide action buttons",
@@ -36625,8 +36570,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260756",
-      "publishedAt": "2026-12-15T13:06:58Z"
+      "originBuild": "260770",
+      "publishedAt": "2026-12-16T21:42:13Z"
     },
     "youtube-lavinhoque33-module-v21.49.128-all.zip": {
       "name": "youtube-lavinhoque33",
@@ -36641,10 +36586,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.69.2.mpp"
+        "lavinhoque33/patches-1.70.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.2"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -36652,11 +36597,13 @@
         "Bypass URL redirects",
         "Bypass image region restrictions",
         "Captions",
+        "Casting",
         "Change form factor",
         "Change player flyout menu toggles",
         "Change share sheet",
         "Change start page",
         "Channel search",
+        "Classic channel header",
         "Continue watching on startup",
         "Copy text",
         "Custom DPI",
@@ -36688,6 +36635,7 @@
         "Gemini",
         "Ghost mode",
         "Glass menus",
+        "Glass thumbnail badges",
         "Hide Shorts dimming",
         "Hide action buttons",
         "Hide ads",
@@ -36760,8 +36708,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260756",
-      "publishedAt": "2026-12-15T13:06:58Z"
+      "originBuild": "260770",
+      "publishedAt": "2026-12-16T21:42:13Z"
     },
     "youtube-music-lavinhoque33-module-v9.50.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -36776,10 +36724,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.69.2.mpp"
+        "lavinhoque33/patches-1.70.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.2"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -36788,6 +36736,7 @@
         "A–B repeat",
         "Bitrate default value",
         "Bypass image region restrictions",
+        "Casting",
         "Certificate spoof",
         "Change share sheet",
         "Change start page",
@@ -36796,6 +36745,7 @@
         "Disable audio ducking",
         "Disable dislike redirection",
         "Disable forced auto captions",
+        "Disable music video in album",
         "Discord Rich Presence",
         "Enable audio/video switch",
         "Enable debug logging",
@@ -36849,8 +36799,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260756",
-      "publishedAt": "2026-12-15T13:06:58Z"
+      "originBuild": "260770",
+      "publishedAt": "2026-12-16T21:42:13Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -36865,10 +36815,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.69.2.mpp"
+        "lavinhoque33/patches-1.70.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.69.2"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -36877,6 +36827,7 @@
         "A–B repeat",
         "Bitrate default value",
         "Bypass image region restrictions",
+        "Casting",
         "Certificate spoof",
         "Change share sheet",
         "Change start page",
@@ -36885,6 +36836,7 @@
         "Disable audio ducking",
         "Disable dislike redirection",
         "Disable forced auto captions",
+        "Disable music video in album",
         "Discord Rich Presence",
         "Enable audio/video switch",
         "Enable debug logging",
@@ -36939,8 +36891,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260756",
-      "publishedAt": "2026-12-15T13:06:58Z"
+      "originBuild": "260770",
+      "publishedAt": "2026-12-16T21:42:13Z"
     },
     "action-notch-rimixyz-v1.7.3-all.apk": {
       "name": "action-notch-rimixyz",
@@ -40918,6 +40870,189 @@
       ],
       "originBuild": "260768",
       "publishedAt": "2026-12-16T19:09:04Z"
+    },
+    "youtube-music-lavinhoque33-module-v9.50.51-arm-v7a.zip": {
+      "name": "youtube-music-lavinhoque33",
+      "version": "9.50.51",
+      "appKey": "youtubemusic",
+      "appName": "YouTube Music",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube.music",
+      "patchSources": [
+        "lavinhoque33/patches-1.70.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
+      ],
+      "appliedPatches": [
+        "Add to queue in tap order",
+        "Android Auto",
+        "App refresh rate",
+        "A–B repeat",
+        "Bitrate default value",
+        "Bypass image region restrictions",
+        "Casting",
+        "Certificate spoof",
+        "Change share sheet",
+        "Change start page",
+        "Disable Cairo splash animation",
+        "Disable QUIC protocol",
+        "Disable audio ducking",
+        "Disable dislike redirection",
+        "Disable forced auto captions",
+        "Disable music video in album",
+        "Discord Rich Presence",
+        "Enable audio/video switch",
+        "Enable debug logging",
+        "Enable exclusive audio playback",
+        "Enable landscape mode",
+        "Fade in and fade out",
+        "Flyout menu components",
+        "Force original audio",
+        "Force portrait orientation",
+        "Glass menus",
+        "Glass player and navigation bar",
+        "Hide account components",
+        "Hide action bar components",
+        "Hide ads",
+        "Hide layout components",
+        "Hide overlay filter",
+        "Hide player overlay filter",
+        "Jam queue sharing",
+        "Media notification controls",
+        "Navigation bar components",
+        "Patches update notice",
+        "Play albums songs",
+        "Player components",
+        "Playlist track tap action",
+        "PoToken provider",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore old style library shelf",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Scrobbling",
+        "Settings menu filter",
+        "Settings sections",
+        "Settings shortcut",
+        "Skip silence",
+        "Smart Shuffle",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof app version for lyrics",
+        "Spoof video streams",
+        "Third-party lyrics",
+        "Track crossfade",
+        "Video effects",
+        "Video playback",
+        "Visual preferences icons for YouTube Music",
+        "Watch history",
+        "Translations for YouTube Music",
+        "Theme",
+        "Downloads",
+        "Custom branding for YouTube Music",
+        "Settings for YouTube Music"
+      ],
+      "originBuild": "260770",
+      "publishedAt": "2026-12-16T21:42:13Z"
+    },
+    "youtube-music-lavinhoque33-v9.50.51-arm-v7a.apk": {
+      "name": "youtube-music-lavinhoque33",
+      "version": "9.50.51",
+      "appKey": "youtubemusic",
+      "appName": "YouTube Music",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lavinhoque33",
+      "brandName": "lavinhoque33",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "anddea.youtube.music",
+      "patchSources": [
+        "lavinhoque33/patches-1.70.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
+      ],
+      "appliedPatches": [
+        "Add to queue in tap order",
+        "Android Auto",
+        "App refresh rate",
+        "A–B repeat",
+        "Bitrate default value",
+        "Bypass image region restrictions",
+        "Casting",
+        "Certificate spoof",
+        "Change share sheet",
+        "Change start page",
+        "Disable Cairo splash animation",
+        "Disable QUIC protocol",
+        "Disable audio ducking",
+        "Disable dislike redirection",
+        "Disable forced auto captions",
+        "Disable music video in album",
+        "Discord Rich Presence",
+        "Enable audio/video switch",
+        "Enable debug logging",
+        "Enable exclusive audio playback",
+        "Enable landscape mode",
+        "Fade in and fade out",
+        "Flyout menu components",
+        "Force original audio",
+        "Force portrait orientation",
+        "Glass menus",
+        "Glass player and navigation bar",
+        "GmsCore support",
+        "Hide account components",
+        "Hide action bar components",
+        "Hide ads",
+        "Hide layout components",
+        "Hide overlay filter",
+        "Hide player overlay filter",
+        "Jam queue sharing",
+        "Media notification controls",
+        "Navigation bar components",
+        "Patches update notice",
+        "Play albums songs",
+        "Player components",
+        "Playlist track tap action",
+        "PoToken provider",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Restore old style library shelf",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Sanitize sharing links",
+        "Scrobbling",
+        "Settings menu filter",
+        "Settings sections",
+        "Settings shortcut",
+        "Skip silence",
+        "Smart Shuffle",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof app version for lyrics",
+        "Spoof video streams",
+        "Third-party lyrics",
+        "Track crossfade",
+        "Video effects",
+        "Video playback",
+        "Visual preferences icons for YouTube Music",
+        "Watch history",
+        "Translations for YouTube Music",
+        "Theme",
+        "Downloads",
+        "Custom branding for YouTube Music",
+        "Settings for YouTube Music"
+      ],
+      "originBuild": "260770",
+      "publishedAt": "2026-12-16T21:42:13Z"
     }
   }
 }
