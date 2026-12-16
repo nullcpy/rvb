@@ -1,0 +1,626 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260766",
+    "channel": "stable",
+    "publishedAt": "2026-12-16T09:43:04Z"
+  },
+  "files": {
+    "aliexpress-hxreborn-v8.180.6-arm64-v8a.apk": {
+      "name": "aliexpress-hxreborn",
+      "version": "8.180.6",
+      "appKey": "aliexpress",
+      "appName": "AliExpress",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.alibaba.aliexpresshd",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "Claim GoGo Match check-in",
+        "Collect daily coins",
+        "Disable analytics",
+        "Disable update prompts",
+        "Enable image saving",
+        "Fix dark mode",
+        "GmsCore support",
+        "Hide navigation buttons",
+        "Remove bundle deals",
+        "Remove promotional popups",
+        "Remove sponsored items",
+        "Skip splash promotions",
+        "Spoof signature",
+        "Use daily spin"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "aliexpress-hxreborn-v8.180.6-arm-v7a.apk": {
+      "name": "aliexpress-hxreborn",
+      "version": "8.180.6",
+      "appKey": "aliexpress",
+      "appName": "AliExpress",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.alibaba.aliexpresshd",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "Claim GoGo Match check-in",
+        "Collect daily coins",
+        "Disable analytics",
+        "Disable update prompts",
+        "Enable image saving",
+        "Fix dark mode",
+        "GmsCore support",
+        "Hide navigation buttons",
+        "Remove bundle deals",
+        "Remove promotional popups",
+        "Remove sponsored items",
+        "Skip splash promotions",
+        "Spoof signature",
+        "Use daily spin"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "google-photos-k4z3x0r-clone-v8.3.0.1035852144-arm64-v8a.apk": {
+      "name": "google-photos-k4z3x0r-clone",
+      "version": "8.3.0.1035852144",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos.x0r",
+      "patchSources": [
+        "k4z3x0r/patches-1.152.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.152.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich & WebDAV local NAS backup bridge",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "Install beside stock Photos (Clone)",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "google-photos-k4z3x0r-clone-v8.3.0.1035852144-arm-v7a.apk": {
+      "name": "google-photos-k4z3x0r-clone",
+      "version": "8.3.0.1035852144",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos.x0r",
+      "patchSources": [
+        "k4z3x0r/patches-1.152.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.152.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich & WebDAV local NAS backup bridge",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "Install beside stock Photos (Clone)",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "proton-mail-hxreborn-v7.12.14-arm64-v8a.apk": {
+      "name": "proton-mail-hxreborn",
+      "version": "7.12.14",
+      "appKey": "protonmail",
+      "appName": "Proton Mail",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonmail.android",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Per-account notifications",
+        "Remove 'Sent from' signature",
+        "Remove free accounts limit",
+        "Scheduled Trash and Spam deletion",
+        "Swipe to switch accounts",
+        "Unlock custom time picker"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "proton-mail-hxreborn-v7.12.14-arm-v7a.apk": {
+      "name": "proton-mail-hxreborn",
+      "version": "7.12.14",
+      "appKey": "protonmail",
+      "appName": "Proton Mail",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonmail.android",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Per-account notifications",
+        "Remove 'Sent from' signature",
+        "Remove free accounts limit",
+        "Scheduled Trash and Spam deletion",
+        "Swipe to switch accounts",
+        "Unlock custom time picker"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
+      "name": "proton-pass-hxreborn",
+      "version": "1.43.0",
+      "appKey": "protonpass",
+      "appName": "Proton Pass",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "proton.android.pass",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide navigation bar on scroll",
+        "Hide promotional messages",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Remove free accounts limit",
+        "Skip autofill confirmation",
+        "Floating navigation bar"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
+      "name": "proton-pass-hxreborn",
+      "version": "1.43.0",
+      "appKey": "protonpass",
+      "appName": "Proton Pass",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "proton.android.pass",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide navigation bar on scroll",
+        "Hide promotional messages",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Remove free accounts limit",
+        "Skip autofill confirmation",
+        "Floating navigation bar"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm-v7a.apk": {
+      "name": "proton-vpn-hxreborn",
+      "version": "5.22.3.0",
+      "appKey": "protonvpn",
+      "appName": "Proton VPN",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonvpn.android",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Disable telemetry",
+        "Hide upgrade promotions",
+        "Material 3 switches",
+        "Pause VPN",
+        "Remove server change delay",
+        "Show free server locations",
+        "Split tunneling rules",
+        "Unlock LAN connections",
+        "Unlock NetShield",
+        "Unlock connection preferences",
+        "Unlock custom DNS",
+        "Unlock profiles",
+        "Unlock split tunneling"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
+      "name": "proton-vpn-hxreborn",
+      "version": "5.22.3.0",
+      "appKey": "protonvpn",
+      "appName": "Proton VPN",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "ch.protonvpn.android",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Disable telemetry",
+        "Hide upgrade promotions",
+        "Material 3 switches",
+        "Pause VPN",
+        "Remove server change delay",
+        "Show free server locations",
+        "Split tunneling rules",
+        "Unlock LAN connections",
+        "Unlock NetShield",
+        "Unlock connection preferences",
+        "Unlock custom DNS",
+        "Unlock profiles",
+        "Unlock split tunneling"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "readera-hxreborn-v26.11.06+2360-all.apk": {
+      "name": "readera-hxreborn",
+      "version": "26.11.06+2360",
+      "appKey": "readera",
+      "appName": "ReadEra",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "org.readera",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "Accent color",
+        "App theme",
+        "Background listening",
+        "Clock and battery page indicators",
+        "Colored quotes",
+        "Copy with source",
+        "Custom fonts",
+        "Dictionary section",
+        "Dictionary word colors",
+        "Full book descriptions",
+        "Library full screen",
+        "Library view modes",
+        "Lock screen on Read chapter aloud",
+        "Material 3 controls",
+        "More sleep timer choices",
+        "Omit words and symbols",
+        "Page counter in long chapters",
+        "Page thumbnails",
+        "Quotes and notes section",
+        "Read aloud from selection",
+        "Read aloud notification controls",
+        "Read chapter aloud",
+        "Read footnotes aloud",
+        "Remove nags",
+        "Search bookmarks and quotes",
+        "Search selection in book",
+        "Skip headers and footers",
+        "Speech pitch slider",
+        "Speech rate slider",
+        "Spoken sentence highlight color",
+        "Stop Read aloud at book end"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "showly-hxreborn-v3.73.0-arm-v7a.apk": {
+      "name": "showly-hxreborn",
+      "version": "3.73.0",
+      "appKey": "showly",
+      "appName": "Showly",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.michaldrabik.showly2",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Disable analytics",
+        "Floating navigation bar",
+        "Unlock premium"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "showly-hxreborn-v3.73.0-arm64-v8a.apk": {
+      "name": "showly-hxreborn",
+      "version": "3.73.0",
+      "appKey": "showly",
+      "appName": "Showly",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.michaldrabik.showly2",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Disable analytics",
+        "Floating navigation bar",
+        "Unlock premium"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "terabox-hxreborn-v4.30.0-arm-v7a.apk": {
+      "name": "terabox-hxreborn",
+      "version": "4.30.0",
+      "appKey": "terabox",
+      "appName": "TeraBox",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.dubox.drive",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "Download generated files",
+        "Fix transfers over VPN",
+        "Hide ads",
+        "Hide consent form",
+        "Hide home shortcuts",
+        "Hide pending backup card",
+        "Hide promotions",
+        "Hide video recommendations",
+        "Remove recent panel",
+        "Show backup count",
+        "Sort by original date",
+        "Start page",
+        "Unlock Premium Plus",
+        "GmsCore support"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "terabox-hxreborn-v4.30.5-arm64-v8a.apk": {
+      "name": "terabox-hxreborn",
+      "version": "4.30.5",
+      "appKey": "terabox",
+      "appName": "TeraBox",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.dubox.drive",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "Download generated files",
+        "Fix transfers over VPN",
+        "Hide ads",
+        "Hide consent form",
+        "Hide home shortcuts",
+        "Hide pending backup card",
+        "Hide promotions",
+        "Hide video recommendations",
+        "Remove recent panel",
+        "Show backup count",
+        "Sort by original date",
+        "Start page",
+        "Unlock Premium Plus",
+        "GmsCore support"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    },
+    "tradingview-hxreborn-v1.20.87.2.1002610-all.apk": {
+      "name": "tradingview-hxreborn",
+      "version": "1.20.87.2.1002610",
+      "appKey": "tradingview",
+      "appName": "TradingView",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.tradingview.tradingviewapp",
+      "patchSources": [
+        "hxreborn/patches-1.106.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.106.0"
+      ],
+      "appliedPatches": [
+        "Disable analytics",
+        "Fix Google sign-in",
+        "Hide ads",
+        "Hide broker UI",
+        "Hide referral and rating rows",
+        "Hide upgrade promotions",
+        "Skip chart tour",
+        "Skip sign-up screen",
+        "Spoof signature",
+        "Unlock chart features"
+      ],
+      "originBuild": "260766",
+      "publishedAt": "2026-12-16T09:43:04Z"
+    }
+  }
+}
