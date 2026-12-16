@@ -4242,6 +4242,22 @@
         "arch": "auto",
         "build-mode": "apk"
       }
+    },
+    "GooglePhotos-k4z3x0r-Clone": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "k4z3x0r/kazexor-patches",
+        "brand": "k4z3x0r",
+        "variant": "Clone",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "included-patches": "'Install beside stock Photos (Clone)'",
+        "arch": "both",
+        "build-mode": "apk"
+      }
     }
   },
   "beta": {
