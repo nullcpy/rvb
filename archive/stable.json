@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-16T03:52:12Z"
+    "publishedAt": "2026-12-16T06:14:53Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -18623,20 +18623,18 @@
       "subVariant": null,
       "packageName": "com.instantbits.cast.webvideo",
       "patchSources": [
-        "mwbra130/patches-1.75.0.mpp"
+        "mwbra130/patches-0.0.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v1.75.0"
+        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v0.0.4"
       ],
       "appliedPatches": [
-        "Bypass PairIP application checks",
-        "Bypass PairIP license check",
-        "Bypass PairIP signature check",
-        "Disable PairIP license activity",
+        "Disable PairIP license check",
+        "Hide subscription error banner",
         "Unlock premium"
       ],
-      "originBuild": "260544",
-      "publishedAt": "2026-11-15T19:20:49Z"
+      "originBuild": "260764",
+      "publishedAt": "2026-12-16T06:14:32Z"
     },
     "messenger-devanced-v586.0.0.55.92-arm64-v8a.apk": {
       "name": "messenger-devanced",
