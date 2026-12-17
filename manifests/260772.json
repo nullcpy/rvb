@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260772",
+    "channel": "stable",
+    "publishedAt": "2026-12-17T05:46:09Z"
+  },
+  "files": {
+    "tumblr-hooman-v45.8.0.110-arm64-v8a.apk": {
+      "name": "tumblr-hooman",
+      "version": "45.8.0.110",
+      "appKey": "tumblr",
+      "appName": "Tumblr",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hooman",
+      "brandName": "hooman",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.tumblr",
+      "patchSources": [
+        "arandomhooman/patches-1.54.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0"
+      ],
+      "appliedPatches": [
+        "Disable Tumblr TV",
+        "Disable ad-free banner",
+        "Disable blog notification reminder",
+        "Disable gift message popup",
+        "Disable in-app update",
+        "Disable screenshot sharing",
+        "Enable premium UI",
+        "Remove ads"
+      ],
+      "originBuild": "260772",
+      "publishedAt": "2026-12-17T05:46:09Z"
+    },
+    "tumblr-hooman-v45.8.0.110-arm-v7a.apk": {
+      "name": "tumblr-hooman",
+      "version": "45.8.0.110",
+      "appKey": "tumblr",
+      "appName": "Tumblr",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hooman",
+      "brandName": "hooman",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.tumblr",
+      "patchSources": [
+        "arandomhooman/patches-1.54.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0"
+      ],
+      "appliedPatches": [
+        "Disable Tumblr TV",
+        "Disable ad-free banner",
+        "Disable blog notification reminder",
+        "Disable gift message popup",
+        "Disable in-app update",
+        "Disable screenshot sharing",
+        "Enable premium UI",
+        "Remove ads"
+      ],
+      "originBuild": "260772",
+      "publishedAt": "2026-12-17T05:46:09Z"
+    },
+    "twitch-hooman-v30.7.2-arm-v7a.apk": {
+      "name": "twitch-hooman",
+      "version": "30.7.2",
+      "appKey": "twitch",
+      "appName": "Twitch",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hooman",
+      "brandName": "hooman",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.twitch.android.app",
+      "patchSources": [
+        "arandomhooman/patches-1.54.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0"
+      ],
+      "appliedPatches": [
+        "7TV and BTTV emotes",
+        "Auto claim channel points",
+        "Block live ads",
+        "Fix login",
+        "Fix notifications",
+        "Hide display ads",
+        "Show deleted messages"
+      ],
+      "originBuild": "260772",
+      "publishedAt": "2026-12-17T05:46:09Z"
+    },
+    "twitch-hooman-v30.7.2-arm64-v8a.apk": {
+      "name": "twitch-hooman",
+      "version": "30.7.2",
+      "appKey": "twitch",
+      "appName": "Twitch",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hooman",
+      "brandName": "hooman",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.twitch.android.app",
+      "patchSources": [
+        "arandomhooman/patches-1.54.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0"
+      ],
+      "appliedPatches": [
+        "7TV and BTTV emotes",
+        "Auto claim channel points",
+        "Block live ads",
+        "Fix login",
+        "Fix notifications",
+        "Hide display ads",
+        "Show deleted messages"
+      ],
+      "originBuild": "260772",
+      "publishedAt": "2026-12-17T05:46:09Z"
+    }
+  }
+}
