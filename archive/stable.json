@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-17T15:37:43Z"
+    "publishedAt": "2026-12-17T18:18:29Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -32986,104 +32986,6 @@
       "originBuild": "260708",
       "publishedAt": "2026-12-08T20:35:35Z"
     },
-    "instagram-instafel-clone-v458.0.0.58.163-arm64-v8a.apk": {
-      "name": "instagram-instafel-clone",
-      "version": "458.0.0.58.163",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "instafel",
-      "brandName": "Instafel",
-      "variant": "Clone",
-      "subVariant": null,
-      "packageName": "com.instafel.android",
-      "patchSources": [
-        "instafel/ifl-patcher-core-f443c43.jar"
-      ],
-      "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/f443c43-4.7.0"
-      ],
-      "appliedPatches": [
-        "Unlock Developer Options",
-        "Remove Snooze Warning",
-        "Remove Ads",
-        "AMOLED Theme",
-        "Get Generation Info",
-        "Copy Instafel Sources",
-        "Add Initialize Instafel",
-        "Change Home Long Click",
-        "Add App Trigger",
-        "Clone General",
-        "Replace Instagram Strings"
-      ],
-      "originBuild": "260711",
-      "publishedAt": "2026-12-09T02:29:37Z"
-    },
-    "instagram-instafel-v458.0.0.58.163-arm64-v8a.apk": {
-      "name": "instagram-instafel",
-      "version": "458.0.0.58.163",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "instafel",
-      "brandName": "Instafel",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.instagram.android",
-      "patchSources": [
-        "instafel/ifl-patcher-core-f443c43.jar"
-      ],
-      "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/f443c43-4.7.0"
-      ],
-      "appliedPatches": [
-        "Unlock Developer Options",
-        "Remove Snooze Warning",
-        "Remove Ads",
-        "AMOLED Theme",
-        "Get Generation Info",
-        "Copy Instafel Sources",
-        "Add Initialize Instafel",
-        "Change Home Long Click",
-        "Add App Trigger"
-      ],
-      "originBuild": "260711",
-      "publishedAt": "2026-12-09T02:29:37Z"
-    },
-    "instagram-instafel-v458.0.0.58.163-arm-v7a.apk": {
-      "name": "instagram-instafel",
-      "version": "458.0.0.58.163",
-      "appKey": "instagram",
-      "appName": "Instagram",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "instafel",
-      "brandName": "Instafel",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.instagram.android",
-      "patchSources": [
-        "instafel/ifl-patcher-core-f443c43.jar"
-      ],
-      "changelogs": [
-        "https://github.com/instafel/pc-rel/releases/tag/f443c43-4.7.0"
-      ],
-      "appliedPatches": [
-        "Unlock Developer Options",
-        "Remove Snooze Warning",
-        "Remove Ads",
-        "AMOLED Theme",
-        "Get Generation Info",
-        "Copy Instafel Sources",
-        "Add Initialize Instafel",
-        "Change Home Long Click",
-        "Add App Trigger"
-      ],
-      "originBuild": "260711",
-      "publishedAt": "2026-12-09T02:29:37Z"
-    },
     "google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994-clone",
       "version": "18.8.3.1022711984-release-arm64-v8a",
@@ -39311,10 +39213,10 @@
       "subVariant": null,
       "packageName": "com.jeremysteckling.facerrel",
       "patchSources": [
-        "amfakh/patches-2.32.1.mpp"
+        "amfakh/patches-2.32.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/amfakh/fakh-patches/releases/tag/v2.32.1"
+        "https://github.com/amfakh/fakh-patches/releases/tag/v2.32.2"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -39331,8 +39233,8 @@
         "Stop video autoplay",
         "Themed icon"
       ],
-      "originBuild": "260763",
-      "publishedAt": "2026-12-16T03:51:40Z"
+      "originBuild": "260777",
+      "publishedAt": "2026-12-17T18:17:24Z"
     },
     "instagram-hushgram-clone-v459.0.0.47.68-arm-v7a.apk": {
       "name": "instagram-hushgram-clone",
