@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-16T23:17:07Z"
+    "publishedAt": "2026-12-17T11:31:02Z"
   },
   "files": {
     "google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
@@ -2996,10 +2996,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3098,8 +3098,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "reddit-morphe-module-v2026.40.0-arm-v7a.zip": {
       "name": "reddit-morphe",
@@ -3114,10 +3114,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3216,8 +3216,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "reddit-morphe-v2026.40.0-arm64-v8a.apk": {
       "name": "reddit-morphe",
@@ -3232,10 +3232,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3334,8 +3334,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "reddit-morphe-v2026.40.0-arm-v7a.apk": {
       "name": "reddit-morphe",
@@ -3350,10 +3350,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3452,8 +3452,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "google-keyboard-jasonwu1994-clone-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994-clone",
@@ -6607,10 +6607,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6674,6 +6674,7 @@
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
+        "Share links of other music services",
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
@@ -6686,8 +6687,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -6702,10 +6703,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6768,6 +6769,7 @@
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
+        "Share links of other music services",
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
@@ -6780,8 +6782,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -6796,10 +6798,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6863,6 +6865,7 @@
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
+        "Share links of other music services",
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
@@ -6875,8 +6878,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -6891,10 +6894,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6957,6 +6960,7 @@
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
+        "Share links of other music services",
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
@@ -6969,8 +6973,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "reddit-morphe-experimental-v2026.49.0-arm64-v8a.apk": {
       "name": "reddit-morphe-experimental",
@@ -8994,10 +8998,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -9057,6 +9061,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass player control buttons",
         "Glass thumbnail badges",
         "Hide Shorts components",
         "Hide ads",
@@ -9140,8 +9145,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "youtube-morphe-v21.35.448-all.apk": {
       "name": "youtube-morphe",
@@ -9156,10 +9161,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -9219,6 +9224,7 @@
         "Fullscreen video scale",
         "Ghost mode",
         "Glass menus",
+        "Glass player control buttons",
         "Glass thumbnail badges",
         "GmsCore support",
         "Hide Shorts components",
@@ -9303,8 +9309,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "youtube-morphe-experimental-module-v21.49.127-SECONDARY-all.zip": {
       "name": "youtube-morphe-experimental",
@@ -10002,10 +10008,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -10104,8 +10110,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "reddit-morphe-experimental-v2026.50.0-arm-v7a.apk": {
       "name": "reddit-morphe-experimental",
@@ -10120,10 +10126,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -10222,8 +10228,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "reddit-morphe-experimental-module-v2026.50.0-arm64-v8a.zip": {
       "name": "reddit-morphe-experimental",
@@ -10238,10 +10244,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -10340,8 +10346,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "reddit-morphe-experimental-module-v2026.50.0-arm-v7a.zip": {
       "name": "reddit-morphe-experimental",
@@ -10356,10 +10362,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -10458,8 +10464,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "truecaller-heval99-module-v26.48.7-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -11205,10 +11211,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -11271,6 +11277,7 @@
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
+        "Share links of other music services",
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
@@ -11283,8 +11290,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "youtube-music-morphe-experimental-v9.50.51-arm64-v8a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -11299,10 +11306,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -11366,6 +11373,7 @@
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
+        "Share links of other music services",
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
@@ -11378,8 +11386,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "instagram-piko-clone-v458.0.0.58.163-arm64-v8a.apk": {
       "name": "instagram-piko-clone",
@@ -11747,10 +11755,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -11813,6 +11821,7 @@
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
+        "Share links of other music services",
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
@@ -11825,8 +11834,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     },
     "youtube-music-morphe-experimental-v9.50.51-arm-v7a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -11841,10 +11850,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.7.0-dev.4.mpp"
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -11908,6 +11917,7 @@
         "Scrobbling",
         "Settings assistant",
         "Settings menu filter",
+        "Share links of other music services",
         "Shuffle only unplayed album tracks",
         "Skip silence",
         "Smart downloads",
@@ -11920,8 +11930,335 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260765",
-      "publishedAt": "2026-12-16T09:23:01Z"
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
+    },
+    "youtube-morphe-experimental-module-v21.50.522-all.zip": {
+      "name": "youtube-morphe-experimental",
+      "version": "21.50.522",
+      "appKey": "youtube",
+      "appName": "YouTube",
+      "arch": "all",
+      "fileType": "Module",
+      "brandKey": "morphe",
+      "brandName": "Morphe",
+      "variant": "Experimental",
+      "subVariant": null,
+      "packageName": "app.morphe.android.youtube",
+      "patchSources": [
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
+      ],
+      "appliedPatches": [
+        "AI channel filter",
+        "Add to queue",
+        "Ambient mode",
+        "App refresh rate",
+        "Ask flyout menu",
+        "Autoplay control",
+        "Bypass image region restrictions",
+        "Bypass link redirects",
+        "Captions",
+        "Casting",
+        "Change form factor",
+        "Change header",
+        "Change picture-in-picture actions",
+        "Change start page",
+        "Channel search",
+        "Channel whitelist",
+        "Check watch history domain name resolution",
+        "Comment search",
+        "Copy text",
+        "Copy video link",
+        "Custom branding",
+        "Custom font",
+        "Custom player overlay opacity",
+        "Daily video limit",
+        "DeArrow",
+        "Disable DRC audio",
+        "Disable QUIC protocol",
+        "Disable Shorts resuming on startup",
+        "Disable auto feed refresh",
+        "Disable continue watching prompt",
+        "Disable double tap actions",
+        "Disable fullscreen gestures",
+        "Disable haptic feedback",
+        "Disable layout updates",
+        "Disable player popup panels",
+        "Disable playlist autoplay",
+        "Disable post history",
+        "Disable rolling number animations",
+        "Disable scrolling speed limit",
+        "Disable sign in to TV popup",
+        "Disable video codecs",
+        "Discord Rich Presence",
+        "Double tap to seek",
+        "Download post images",
+        "Downloads",
+        "Enable Shorts scrolling in incognito",
+        "Exit fullscreen mode",
+        "Feed card layout",
+        "Feed video actions",
+        "Feed view count",
+        "Force animations",
+        "Force fullscreen landscape",
+        "Force original audio",
+        "Fullscreen playlist panel",
+        "Fullscreen video scale",
+        "Ghost mode",
+        "Glass menus",
+        "Glass player control buttons",
+        "Glass thumbnail badges",
+        "Hide Shorts components",
+        "Hide ads",
+        "Hide autoplay preview",
+        "Hide end screen cards",
+        "Hide end screen suggested video",
+        "Hide info cards",
+        "Hide layout components",
+        "Hide music playlists",
+        "Hide player flyout menu components",
+        "Hide player overlay buttons",
+        "Hide related video overlay",
+        "Hide related videos",
+        "Hide status bar",
+        "Hide timestamp",
+        "Hide video action buttons",
+        "Hold gesture",
+        "Loop count",
+        "Loop video",
+        "Mark as watched",
+        "Media notification controls",
+        "Miniplayer",
+        "Mute button",
+        "Niconico comments",
+        "On-the-go player",
+        "Open Shorts in regular player",
+        "Open channel of live avatar",
+        "Open links externally",
+        "Open post images in fullscreen",
+        "Open system share sheet",
+        "Open videos fullscreen",
+        "Override YouTube Music buttons",
+        "Picture-in-picture button",
+        "Play all",
+        "Playback buffer",
+        "Playback in feeds",
+        "Playback speed",
+        "Playlist button",
+        "Playlist cleanup",
+        "Playlist improvements",
+        "Playlist search",
+        "PoToken provider",
+        "Reload video",
+        "Remember live stream playback position",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Replay slower button",
+        "Restore original titles",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Reverse playlist autoplay",
+        "Sanitize sharing links",
+        "Save to Watch later",
+        "Seekbar",
+        "Series tracking",
+        "Settings assistant",
+        "Settings menu filter",
+        "Shorts action buttons",
+        "Shorts autoplay",
+        "Skip silence",
+        "Sleep timer button",
+        "Snackbar",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof device dimensions",
+        "Spoof video streams",
+        "Swipe controls",
+        "Theme",
+        "Translate live chat",
+        "Translate posts",
+        "Ungroup notifications",
+        "Video bookmarks",
+        "Video delay",
+        "Video effects",
+        "Video quality",
+        "Voice over translation",
+        "Wide search bar",
+        "Shorts icon style",
+        "Player icon style",
+        "Navigation bar",
+        "Enable debugging",
+        "Android Auto parked app mode"
+      ],
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
+    },
+    "youtube-morphe-experimental-v21.50.522-all.apk": {
+      "name": "youtube-morphe-experimental",
+      "version": "21.50.522",
+      "appKey": "youtube",
+      "appName": "YouTube",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "morphe",
+      "brandName": "Morphe",
+      "variant": "Experimental",
+      "subVariant": null,
+      "packageName": "app.morphe.android.youtube",
+      "patchSources": [
+        "MorpheApp/patches-2.7.0-dev.5.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5"
+      ],
+      "appliedPatches": [
+        "AI channel filter",
+        "Add to queue",
+        "Ambient mode",
+        "App refresh rate",
+        "Ask flyout menu",
+        "Autoplay control",
+        "Bypass image region restrictions",
+        "Bypass link redirects",
+        "Captions",
+        "Casting",
+        "Change form factor",
+        "Change header",
+        "Change picture-in-picture actions",
+        "Change start page",
+        "Channel search",
+        "Channel whitelist",
+        "Check watch history domain name resolution",
+        "Comment search",
+        "Copy text",
+        "Copy video link",
+        "Custom branding",
+        "Custom font",
+        "Custom player overlay opacity",
+        "Daily video limit",
+        "DeArrow",
+        "Disable DRC audio",
+        "Disable QUIC protocol",
+        "Disable Shorts resuming on startup",
+        "Disable auto feed refresh",
+        "Disable continue watching prompt",
+        "Disable double tap actions",
+        "Disable fullscreen gestures",
+        "Disable haptic feedback",
+        "Disable layout updates",
+        "Disable player popup panels",
+        "Disable playlist autoplay",
+        "Disable post history",
+        "Disable rolling number animations",
+        "Disable scrolling speed limit",
+        "Disable sign in to TV popup",
+        "Disable video codecs",
+        "Discord Rich Presence",
+        "Double tap to seek",
+        "Download post images",
+        "Downloads",
+        "Enable Shorts scrolling in incognito",
+        "Exit fullscreen mode",
+        "Feed card layout",
+        "Feed video actions",
+        "Feed view count",
+        "Force animations",
+        "Force fullscreen landscape",
+        "Force original audio",
+        "Fullscreen playlist panel",
+        "Fullscreen video scale",
+        "Ghost mode",
+        "Glass menus",
+        "Glass player control buttons",
+        "Glass thumbnail badges",
+        "GmsCore support",
+        "Hide Shorts components",
+        "Hide ads",
+        "Hide autoplay preview",
+        "Hide end screen cards",
+        "Hide end screen suggested video",
+        "Hide info cards",
+        "Hide layout components",
+        "Hide music playlists",
+        "Hide player flyout menu components",
+        "Hide player overlay buttons",
+        "Hide related video overlay",
+        "Hide related videos",
+        "Hide status bar",
+        "Hide timestamp",
+        "Hide video action buttons",
+        "Hold gesture",
+        "Loop count",
+        "Loop video",
+        "Mark as watched",
+        "Media notification controls",
+        "Miniplayer",
+        "Mute button",
+        "Niconico comments",
+        "On-the-go player",
+        "Open Shorts in regular player",
+        "Open channel of live avatar",
+        "Open links externally",
+        "Open post images in fullscreen",
+        "Open system share sheet",
+        "Open videos fullscreen",
+        "Override YouTube Music buttons",
+        "Picture-in-picture button",
+        "Play all",
+        "Playback buffer",
+        "Playback in feeds",
+        "Playback speed",
+        "Playlist button",
+        "Playlist cleanup",
+        "Playlist improvements",
+        "Playlist search",
+        "PoToken provider",
+        "Reload video",
+        "Remember live stream playback position",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Replay slower button",
+        "Restore original titles",
+        "Return YouTube Dislike",
+        "Return YouTube Username",
+        "Reverse playlist autoplay",
+        "Sanitize sharing links",
+        "Save to Watch later",
+        "Seekbar",
+        "Series tracking",
+        "Settings assistant",
+        "Settings menu filter",
+        "Shorts action buttons",
+        "Shorts autoplay",
+        "Skip silence",
+        "Sleep timer button",
+        "Snackbar",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof device dimensions",
+        "Spoof video streams",
+        "Swipe controls",
+        "Theme",
+        "Translate live chat",
+        "Translate posts",
+        "Ungroup notifications",
+        "Video bookmarks",
+        "Video delay",
+        "Video effects",
+        "Video quality",
+        "Voice over translation",
+        "Wide search bar",
+        "Shorts icon style",
+        "Player icon style",
+        "Navigation bar",
+        "Enable debugging",
+        "Android Auto parked app mode"
+      ],
+      "originBuild": "260773",
+      "publishedAt": "2026-12-17T11:29:27Z"
     }
   }
 }
