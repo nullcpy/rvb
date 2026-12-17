@@ -352,7 +352,7 @@
     "apkpure-dlurl": "https://apkpure.com/block-blast/com.block.juggle"
   },
   "BoostForReddit-wchill": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.rubenmayayo.reddit",
     "app-name": "Boost For Reddit",
     "brand": "wchill",
@@ -1208,7 +1208,7 @@
   "Tumblr-hooman": {
     "patches-source": "arandomhooman/hoomans-morphe-patches",
     "brand": "hooman",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.tumblr",
     "app-name": "Tumblr",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/tumblr-inc/tumblr",
@@ -1591,7 +1591,7 @@
     "apkpure-dlurl": "https://apkpure.com/linkedin-network-job-finder/com.linkedin.android"
   },
   "LinkedIn-lokesh": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.linkedin.android",
     "app-name": "LinkedIn",
     "brand": "lokesh",
@@ -2833,7 +2833,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Twitch-hooman": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "tv.twitch.android.app",
     "app-name": "Twitch",
     "patches-source": "arandomhooman/hoomans-morphe-patches",
