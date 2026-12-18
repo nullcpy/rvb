@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-18T11:10:52Z"
+    "publishedAt": "2026-12-18T18:12:15Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -18310,130 +18310,12 @@
       "originBuild": "260455",
       "publishedAt": "2026-11-03T12:49:41Z"
     },
-    "brave-browser-kveld9-v1.98.63-arm-v7a.apk": {
-      "name": "brave-browser-kveld9",
-      "version": "1.98.63",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "kveld9",
-      "brandName": "kveld9",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.brave.browser",
-      "patchSources": [
-        "kveld9/patches-2.10.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/kveld9/kveld-morphe-patches/releases/tag/v2.10.1"
-      ],
-      "appliedPatches": [
-        "Block Motion Sensors",
-        "Block Popups & Ratings",
-        "Block Telemetry",
-        "Brave Origin",
-        "Clean New Tab",
-        "Close Tab In Group Order",
-        "Keep All Tabs Loaded",
-        "Skip Welcome Screens",
-        "Stop Background Wakeups",
-        "Stop Promo Notifications",
-        "Stop Text Sharing with System"
-      ],
-      "originBuild": "260451",
-      "publishedAt": "2026-11-03T04:49:32Z"
-    },
-    "brave-browser-kveld9-v1.98.63-arm64-v8a.apk": {
-      "name": "brave-browser-kveld9",
-      "version": "1.98.63",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "kveld9",
-      "brandName": "kveld9",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.brave.browser",
-      "patchSources": [
-        "kveld9/patches-2.10.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/kveld9/kveld-morphe-patches/releases/tag/v2.10.1"
-      ],
-      "appliedPatches": [
-        "Block Motion Sensors",
-        "Block Popups & Ratings",
-        "Block Telemetry",
-        "Brave Origin",
-        "Clean New Tab",
-        "Close Tab In Group Order",
-        "Keep All Tabs Loaded",
-        "Skip Welcome Screens",
-        "Stop Background Wakeups",
-        "Stop Promo Notifications",
-        "Stop Text Sharing with System"
-      ],
-      "originBuild": "260451",
-      "publishedAt": "2026-11-03T04:49:32Z"
-    },
     "tiktok-kveld9-v47.6.3-arm-v7a.apk": {
       "name": "tiktok-kveld9",
       "version": "47.6.3",
       "appKey": "tiktok",
       "appName": "TikTok",
       "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "kveld9",
-      "brandName": "kveld9",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.zhiliaoapp.musically",
-      "patchSources": [
-        "kveld9/patches-2.10.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/kveld9/kveld-morphe-patches/releases/tag/v2.10.1"
-      ],
-      "appliedPatches": [
-        "Allow Screenshots",
-        "Always Show Publish Date",
-        "Battery & Resource Saver",
-        "Block P2P Video Relay",
-        "Block Popups & Prompts",
-        "Block Trackers",
-        "Block Trackers (Setup)",
-        "Bypass Mandatory Login",
-        "Clean Share Links",
-        "Comment Customizer",
-        "Custom Share Sheet",
-        "Customize Search",
-        "Declutter Navigation Bar",
-        "Device Privacy Guard",
-        "Disable On-Device AI",
-        "Download Without Watermark",
-        "Enable Profile Banner",
-        "Feed Ads & Content Filter",
-        "Force Auto-Scroll",
-        "Friends & Suggestions Filter",
-        "Hide Inbox Promos & Alerts",
-        "In-App Browser Privacy Guard",
-        "Instant Launch",
-        "Login Compatibility Fix",
-        "Offline Video Limit",
-        "Remove Extra Files",
-        "Show Seekbar"
-      ],
-      "originBuild": "260451",
-      "publishedAt": "2026-11-03T04:49:32Z"
-    },
-    "tiktok-kveld9-v47.6.3-arm64-v8a.apk": {
-      "name": "tiktok-kveld9",
-      "version": "47.6.3",
-      "appKey": "tiktok",
-      "appName": "TikTok",
-      "arch": "arm64",
       "fileType": "APK",
       "brandKey": "kveld9",
       "brandName": "kveld9",
@@ -21031,10 +20913,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21071,8 +20953,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
@@ -21087,10 +20969,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21127,8 +21009,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -21143,10 +21025,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21182,8 +21064,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -21198,10 +21080,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21237,8 +21119,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -21253,10 +21135,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21290,8 +21172,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -21306,10 +21188,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21344,8 +21226,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -21360,10 +21242,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21398,8 +21280,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -21414,10 +21296,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21451,8 +21333,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260652",
-      "publishedAt": "2026-11-30T21:32:35Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "brave-browser-kveld9-v1.99.57-arm-v7a.apk": {
       "name": "brave-browser-kveld9",
@@ -38649,10 +38531,10 @@
       "subVariant": null,
       "packageName": "com.sec.android.gallery3d",
       "patchSources": [
-        "bearinmindcat/patches-2.10.4.mpp"
+        "bearinmindcat/patches-2.10.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
       ],
       "appliedPatches": [
         "Disable telemetry",
@@ -38661,8 +38543,8 @@
         "Search by content",
         "Stop remote updates"
       ],
-      "originBuild": "260752",
-      "publishedAt": "2026-12-14T22:15:05Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "brave-browser-heval99-v1.101.63-arm-v7a.apk": {
       "name": "brave-browser-heval99",
@@ -39213,10 +39095,10 @@
       "subVariant": null,
       "packageName": "com.jeremysteckling.facerrel",
       "patchSources": [
-        "amfakh/patches-2.32.2.mpp"
+        "amfakh/patches-2.32.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/amfakh/fakh-patches/releases/tag/v2.32.2"
+        "https://github.com/amfakh/fakh-patches/releases/tag/v2.32.3"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -39233,8 +39115,8 @@
         "Stop video autoplay",
         "Themed icon"
       ],
-      "originBuild": "260777",
-      "publishedAt": "2026-12-17T18:17:24Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "instagram-hushgram-clone-v459.0.0.47.68-arm-v7a.apk": {
       "name": "instagram-hushgram-clone",
@@ -40444,10 +40326,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.158.0.mpp"
+        "k4z3x0r/patches-1.159.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.158.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.159.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -40484,8 +40366,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260780",
-      "publishedAt": "2026-12-18T05:22:34Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r-clone",
@@ -40500,10 +40382,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.158.0.mpp"
+        "k4z3x0r/patches-1.159.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.158.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.159.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -40540,8 +40422,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260780",
-      "publishedAt": "2026-12-18T05:22:34Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -40556,10 +40438,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.158.0.mpp"
+        "k4z3x0r/patches-1.159.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.158.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.159.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -40595,8 +40477,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260780",
-      "publishedAt": "2026-12-18T05:22:34Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -40611,10 +40493,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.158.0.mpp"
+        "k4z3x0r/patches-1.159.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.158.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.159.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -40650,8 +40532,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260780",
-      "publishedAt": "2026-12-18T05:22:34Z"
+      "originBuild": "260784",
+      "publishedAt": "2026-12-18T18:10:55Z"
     },
     "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk": {
       "name": "google-photos-rushiranpise",
