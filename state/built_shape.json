@@ -1450,6 +1450,7 @@
       ],
       "cfg": {
         "patches-source": "kveld9/kveld-morphe-patches",
+        "patches-source-host": "codeberg",
         "brand": "kveld9",
         "app-name": "Brave Browser",
         "pkg-name": "com.brave.browser",
@@ -2563,10 +2564,11 @@
       ],
       "cfg": {
         "patches-source": "kveld9/kveld-morphe-patches",
+        "patches-source-host": "codeberg",
         "brand": "kveld9",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "both",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
