@@ -651,7 +651,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
   },
   "Facebook-andrewliang25": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.facebook.katana",
     "app-name": "Facebook",
     "patches-source": "andrewliang25/morphe-patches",
@@ -699,7 +699,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
   },
   "FacerWatchFaces-amfakh": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.jeremysteckling.facerrel",
     "app-name": "Facer Watch Faces",
     "brand": "amfakh",
@@ -763,7 +763,7 @@
     "apkpure-dlurl": "https://apkpure.com/offline-games-no-wifi-games/com.JindoBlu.OfflineGames"
   },
   "Gmail-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.gm",
     "app-name": "Gmail",
     "brand": "bearinmindcat",
@@ -774,7 +774,7 @@
     "apkpure-dlurl": "https://apkpure.com/gmail/com.google.android.gm"
   },
   "GoogleMaps-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -788,7 +788,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
   },
   "GoogleMaps-bearinmindcat-UnGoogled": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -800,7 +800,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
   },
   "GoogleMaps-bearinmindcat-UnGoogled-MicroG": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -862,7 +862,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-photos/com.google.android.apps.photos"
   },
   "GooglePhotos-k4z3x0r": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "k4z3x0r",
@@ -874,7 +874,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-photos/com.google.android.apps.photos"
   },
   "GooglePhotos-k4z3x0r-Clone": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "k4z3x0r",
@@ -2319,7 +2319,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/samsung-internet/com.sec.android.app.sbrowser"
   },
   "SamsungGallery-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.sec.android.gallery3d",
     "app-name": "Samsung Gallery",
     "brand": "bearinmindcat",
@@ -2916,7 +2916,7 @@
     "apkpure-dlurl": "https://apkpure.com/unified-remote/com.Relmtech.Remote"
   },
   "Waze-bearinmindcat": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.waze",
     "app-name": "Waze",
     "brand": "bearinmindcat",
