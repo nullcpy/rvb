@@ -6,11 +6,22 @@
         "arm-v7a",
         "arm64-v8a"
       ],
+      "attempts": 2,
+      "parked": false,
+      "run": 50410957974,
+      "ts": "2026-12-19T01:37:18Z",
+      "cfg": "8f34ba00046271139b4248f3faef52b6bfcba2c6"
+    },
+    "MyFitnessPal-heval99": {
+      "reason": "retry",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
       "attempts": 1,
       "parked": false,
-      "run": 50383674578,
-      "ts": "2026-12-18T21:42:15Z",
-      "cfg": "8f34ba00046271139b4248f3faef52b6bfcba2c6"
+      "run": 50410957974,
+      "ts": "2026-12-19T01:37:18Z"
     }
   },
   "beta": {}
