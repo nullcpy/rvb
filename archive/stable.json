@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-18T21:44:07Z"
+    "publishedAt": "2026-12-19T01:39:16Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -5462,106 +5462,6 @@
       ],
       "originBuild": "260493",
       "publishedAt": "2026-11-09T06:18:30Z"
-    },
-    "brave-browser-dh6k-beta-v1.97.47-arm64-v8a.apk": {
-      "name": "brave-browser-dh6k-beta",
-      "version": "1.97.47",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "dh6k",
-      "brandName": "dh6k",
-      "variant": "Beta",
-      "subVariant": null,
-      "packageName": "com.brave.browser_beta",
-      "patchSources": [
-        "dh6k/patches-1.7.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/dh6k/morphe-patches/releases/tag/v1.7.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin ",
-        "Brave Startup Performance Optimization "
-      ],
-      "originBuild": "260115",
-      "publishedAt": "2026-09-24T11:18:56Z"
-    },
-    "brave-browser-dh6k-beta-v1.97.47-arm-v7a.apk": {
-      "name": "brave-browser-dh6k-beta",
-      "version": "1.97.47",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "dh6k",
-      "brandName": "dh6k",
-      "variant": "Beta",
-      "subVariant": null,
-      "packageName": "com.brave.browser_beta",
-      "patchSources": [
-        "dh6k/patches-1.7.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/dh6k/morphe-patches/releases/tag/v1.7.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin ",
-        "Brave Startup Performance Optimization "
-      ],
-      "originBuild": "260115",
-      "publishedAt": "2026-09-24T11:18:56Z"
-    },
-    "brave-browser-dh6k-nightly-v1.98.27-arm-v7a.apk": {
-      "name": "brave-browser-dh6k-nightly",
-      "version": "1.98.27",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "dh6k",
-      "brandName": "dh6k",
-      "variant": "Nightly",
-      "subVariant": null,
-      "packageName": "com.brave.browser_nightly",
-      "patchSources": [
-        "dh6k/patches-1.7.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/dh6k/morphe-patches/releases/tag/v1.7.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin ",
-        "Brave Startup Performance Optimization "
-      ],
-      "originBuild": "260115",
-      "publishedAt": "2026-09-24T11:18:56Z"
-    },
-    "brave-browser-dh6k-nightly-v1.98.27-arm64-v8a.apk": {
-      "name": "brave-browser-dh6k-nightly",
-      "version": "1.98.27",
-      "appKey": "bravebrowser",
-      "appName": "Brave Browser",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "dh6k",
-      "brandName": "dh6k",
-      "variant": "Nightly",
-      "subVariant": null,
-      "packageName": "com.brave.browser_nightly",
-      "patchSources": [
-        "dh6k/patches-1.7.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/dh6k/morphe-patches/releases/tag/v1.7.0"
-      ],
-      "appliedPatches": [
-        "Brave Origin ",
-        "Brave Startup Performance Optimization "
-      ],
-      "originBuild": "260115",
-      "publishedAt": "2026-09-24T11:18:56Z"
     },
     "photomath-devanced-v8.48.0-arm-v7a.apk": {
       "name": "photomath-devanced",
@@ -36169,10 +36069,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.70.0.mpp"
+        "lavinhoque33/patches-1.70.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -36292,8 +36192,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260770",
-      "publishedAt": "2026-12-16T21:42:13Z"
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
     },
     "youtube-lavinhoque33-module-v21.49.128-all.zip": {
       "name": "youtube-lavinhoque33",
@@ -36308,10 +36208,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.70.0.mpp"
+        "lavinhoque33/patches-1.70.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -36430,8 +36330,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260770",
-      "publishedAt": "2026-12-16T21:42:13Z"
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
     },
     "youtube-music-lavinhoque33-module-v9.50.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -36446,10 +36346,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.70.0.mpp"
+        "lavinhoque33/patches-1.70.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -36521,8 +36421,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260770",
-      "publishedAt": "2026-12-16T21:42:13Z"
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -36537,10 +36437,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.70.0.mpp"
+        "lavinhoque33/patches-1.70.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -36613,8 +36513,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260770",
-      "publishedAt": "2026-12-16T21:42:13Z"
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
     },
     "action-notch-rimixyz-v1.7.3-all.apk": {
       "name": "action-notch-rimixyz",
@@ -40606,10 +40506,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.70.0.mpp"
+        "lavinhoque33/patches-1.70.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -40681,8 +40581,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260770",
-      "publishedAt": "2026-12-16T21:42:13Z"
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm-v7a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -40697,10 +40597,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.70.0.mpp"
+        "lavinhoque33/patches-1.70.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -40773,8 +40673,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260770",
-      "publishedAt": "2026-12-16T21:42:13Z"
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
     },
     "boost-for-reddit-wchill-v1.14.5-all.apk": {
       "name": "boost-for-reddit-wchill",
@@ -41191,6 +41091,404 @@
       ],
       "originBuild": "260786",
       "publishedAt": "2026-12-18T21:43:21Z"
+    },
+    "brave-browser-heval99-v1.101.66-arm-v7a.apk": {
+      "name": "brave-browser-heval99",
+      "version": "1.101.66",
+      "appKey": "bravebrowser",
+      "appName": "Brave Browser",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.brave.browser",
+      "patchSources": [
+        "heval99/patches-3.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+      ],
+      "appliedPatches": [
+        "Brave Origin",
+        "Disable ads",
+        "Disable telemetry",
+        "Hide promotional prompts"
+      ],
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
+    },
+    "brave-browser-heval99-v1.101.66-arm64-v8a.apk": {
+      "name": "brave-browser-heval99",
+      "version": "1.101.66",
+      "appKey": "bravebrowser",
+      "appName": "Brave Browser",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.brave.browser",
+      "patchSources": [
+        "heval99/patches-3.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+      ],
+      "appliedPatches": [
+        "Brave Origin",
+        "Disable ads",
+        "Disable telemetry",
+        "Hide promotional prompts"
+      ],
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
+    },
+    "sofascore-heval99-v26.12.07-arm-v7a.apk": {
+      "name": "sofascore-heval99",
+      "version": "26.12.07",
+      "appKey": "sofascore",
+      "appName": "Sofascore",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.sofascore.results",
+      "patchSources": [
+        "heval99/patches-3.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+      ],
+      "appliedPatches": [
+        "Block marketing notifications",
+        "Clean shared links",
+        "Disable Facebook SDK",
+        "Disable ads",
+        "Disable rating prompts",
+        "Disable screenshot prompt",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Hide promo pop-ups",
+        "Skip tips",
+        "Spoiler-free mode",
+        "Spoof signature",
+        "Patch settings"
+      ],
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
+    },
+    "sofascore-heval99-v26.12.07-arm64-v8a.apk": {
+      "name": "sofascore-heval99",
+      "version": "26.12.07",
+      "appKey": "sofascore",
+      "appName": "Sofascore",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.sofascore.results",
+      "patchSources": [
+        "heval99/patches-3.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+      ],
+      "appliedPatches": [
+        "Block marketing notifications",
+        "Clean shared links",
+        "Disable Facebook SDK",
+        "Disable ads",
+        "Disable rating prompts",
+        "Disable screenshot prompt",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Hide promo pop-ups",
+        "Skip tips",
+        "Spoiler-free mode",
+        "Spoof signature",
+        "Patch settings"
+      ],
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
+    },
+    "truecaller-heval99-v26.49.9-arm-v7a.apk": {
+      "name": "truecaller-heval99",
+      "version": "26.49.9",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "Floating navigation bar",
+        "GmsCore support",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Search in Truecaller",
+        "Hide Verify on LinkedIn",
+        "Hide Wear OS settings",
+        "Hide You tab",
+        "Hide ad controls in Privacy Center",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide inbox categories",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
+    },
+    "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
+      "name": "truecaller-heval99",
+      "version": "26.49.9",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "Floating navigation bar",
+        "GmsCore support",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Search in Truecaller",
+        "Hide Verify on LinkedIn",
+        "Hide Wear OS settings",
+        "Hide You tab",
+        "Hide ad controls in Privacy Center",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide inbox categories",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
+    },
+    "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
+      "name": "truecaller-heval99",
+      "version": "26.49.9",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "Floating navigation bar",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Search in Truecaller",
+        "Hide Verify on LinkedIn",
+        "Hide Wear OS settings",
+        "Hide You tab",
+        "Hide ad controls in Privacy Center",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide inbox categories",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
+    },
+    "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
+      "name": "truecaller-heval99",
+      "version": "26.49.9",
+      "appKey": "truecaller",
+      "appName": "Truecaller",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.truecaller",
+      "patchSources": [
+        "heval99/patches-3.5.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+      ],
+      "appliedPatches": [
+        "Disable Who viewed me",
+        "Disable ads",
+        "Disable auto-launch",
+        "Disable call button haptics",
+        "Disable contact upload",
+        "Disable nags",
+        "Disable telemetry",
+        "Disable update prompts",
+        "Enable Premium",
+        "Fix T9 contact search",
+        "Floating navigation bar",
+        "Hide Assistant tab",
+        "Hide Blocking tab",
+        "Hide Messages tab",
+        "Hide Premium tab",
+        "Hide Scam feed",
+        "Hide Search in Truecaller",
+        "Hide Verify on LinkedIn",
+        "Hide Wear OS settings",
+        "Hide You tab",
+        "Hide ad controls in Privacy Center",
+        "Hide after-call screen for contacts",
+        "Hide business media",
+        "Hide call log filters",
+        "Hide family button",
+        "Hide frequently called contacts",
+        "Hide important senders",
+        "Hide inbox cards",
+        "Hide inbox categories",
+        "Hide poor network warning",
+        "Hide profile menu items",
+        "Hide promotions",
+        "Hide subscription offers",
+        "Hide surveys",
+        "Privacy defaults",
+        "Restore classic call log",
+        "Return to call log after calls",
+        "Show caller number in call log",
+        "Spoof signature",
+        "Swap call answer and decline buttons",
+        "Tap call history to call",
+        "Turn off Ad Campaign Analytics",
+        "Use SMS for verification codes",
+        "Patch settings"
+      ],
+      "originBuild": "260787",
+      "publishedAt": "2026-12-19T01:38:23Z"
     }
   }
 }
