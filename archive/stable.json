@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-19T21:44:18Z"
+    "publishedAt": "2026-12-19T23:52:45Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -24332,138 +24332,6 @@
       "originBuild": "260635",
       "publishedAt": "2026-11-28T14:04:14Z"
     },
-    "rumble-lurk-v3.24.0-arm-v7a.apk": {
-      "name": "rumble-lurk",
-      "version": "3.24.0",
-      "appKey": "rumble",
-      "appName": "Rumble",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "lurk",
-      "brandName": "Lurk",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.rumble.battles",
-      "patchSources": [
-        "jordanwoodson/patches-1.24.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.24.0"
-      ],
-      "appliedPatches": [
-        "Audio interruptions",
-        "Background audio",
-        "Black theme",
-        "Block ads",
-        "Block update prompts",
-        "Chat filters",
-        "Chat timestamps",
-        "Clean share links",
-        "Default playback speed",
-        "Default video quality",
-        "Disable analytics",
-        "Disable autoplay",
-        "Disable tracking SDKs",
-        "Don't save searches",
-        "Fill screen",
-        "Guest chat",
-        "Hide Create tab",
-        "Hide Home sections",
-        "Hide Join and Shop buttons",
-        "Hide Premium upsells",
-        "Hide Shorts",
-        "Hide chat clutter",
-        "Hide comments and related videos",
-        "Hide cookie notice",
-        "Hide premium-only videos",
-        "Hide tipping and Rants",
-        "Keep screen on while paused",
-        "Local Premium features",
-        "Lurk icon",
-        "Player gestures",
-        "Refresh stream",
-        "Remember playback speed",
-        "Remote control",
-        "Remove tracking permissions",
-        "Resume videos when signed out",
-        "Show deleted messages",
-        "Show exact counts",
-        "Show video stats",
-        "Skip interval",
-        "Sleep timer",
-        "Startup tab",
-        "Tabletop mode",
-        "Video info while paused"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
-    "rumble-lurk-v3.24.0-arm64-v8a.apk": {
-      "name": "rumble-lurk",
-      "version": "3.24.0",
-      "appKey": "rumble",
-      "appName": "Rumble",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "lurk",
-      "brandName": "Lurk",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.rumble.battles",
-      "patchSources": [
-        "jordanwoodson/patches-1.24.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.24.0"
-      ],
-      "appliedPatches": [
-        "Audio interruptions",
-        "Background audio",
-        "Black theme",
-        "Block ads",
-        "Block update prompts",
-        "Chat filters",
-        "Chat timestamps",
-        "Clean share links",
-        "Default playback speed",
-        "Default video quality",
-        "Disable analytics",
-        "Disable autoplay",
-        "Disable tracking SDKs",
-        "Don't save searches",
-        "Fill screen",
-        "Guest chat",
-        "Hide Create tab",
-        "Hide Home sections",
-        "Hide Join and Shop buttons",
-        "Hide Premium upsells",
-        "Hide Shorts",
-        "Hide chat clutter",
-        "Hide comments and related videos",
-        "Hide cookie notice",
-        "Hide premium-only videos",
-        "Hide tipping and Rants",
-        "Keep screen on while paused",
-        "Local Premium features",
-        "Lurk icon",
-        "Player gestures",
-        "Refresh stream",
-        "Remember playback speed",
-        "Remote control",
-        "Remove tracking permissions",
-        "Resume videos when signed out",
-        "Show deleted messages",
-        "Show exact counts",
-        "Show video stats",
-        "Skip interval",
-        "Sleep timer",
-        "Startup tab",
-        "Tabletop mode",
-        "Video info while paused"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
     "projectivy-launcher-hyzor-android-tv-v4.74-all.apk": {
       "name": "projectivy-launcher-hyzor-android-tv",
       "version": "4.74",
@@ -27568,160 +27436,6 @@
         "Theme",
         "Video picture-in-picture",
         "Video playback speed"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
-    "twitch-lurk-v32.3.0-arm-v7a.apk": {
-      "name": "twitch-lurk",
-      "version": "32.3.0",
-      "appKey": "twitch",
-      "appName": "Twitch",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "lurk",
-      "brandName": "Lurk",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "tv.twitch.android.app",
-      "patchSources": [
-        "jordanwoodson/patches-1.24.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.24.0"
-      ],
-      "appliedPatches": [
-        "Auto-claim Drops",
-        "Auto-claim channel points",
-        "Avoid stitched ads",
-        "Background audio",
-        "Black theme",
-        "Block client ads",
-        "Block display ads",
-        "Block update prompts",
-        "Chat appearance",
-        "Chat filters",
-        "Chat overlay",
-        "Chat timestamps",
-        "Clean share links",
-        "Compact chat",
-        "Compact stream info",
-        "Disable analytics",
-        "Disable autoplay",
-        "Disable low latency",
-        "Don't save searches",
-        "Download clips",
-        "Emote and badge info",
-        "Fill screen",
-        "Fix notifications",
-        "Fix startup hangs",
-        "Fix web page errors",
-        "Force ExoPlayer",
-        "Force landscape",
-        "Guest chat",
-        "Hide chat header and input",
-        "Hide content label",
-        "Hide cookie notice",
-        "Hide follow and notification buttons",
-        "Highlight first-time chatters",
-        "Hold backspace",
-        "Hold for 2x speed",
-        "Keep Drops banner",
-        "Latency badge",
-        "Lurk icon",
-        "Mute live ads",
-        "Navigation bar",
-        "Player gestures",
-        "Refresh stream",
-        "Remove tracking permissions",
-        "Show deleted messages",
-        "Show exact counts",
-        "Sleep timer",
-        "Startup tab",
-        "Tablet layout",
-        "Tabletop mode",
-        "Third-party badges",
-        "Third-party emotes",
-        "Use native player",
-        "VOD chapters",
-        "Watch without signing in"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
-    "twitch-lurk-v32.3.0-arm64-v8a.apk": {
-      "name": "twitch-lurk",
-      "version": "32.3.0",
-      "appKey": "twitch",
-      "appName": "Twitch",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "lurk",
-      "brandName": "Lurk",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "tv.twitch.android.app",
-      "patchSources": [
-        "jordanwoodson/patches-1.24.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.24.0"
-      ],
-      "appliedPatches": [
-        "Auto-claim Drops",
-        "Auto-claim channel points",
-        "Avoid stitched ads",
-        "Background audio",
-        "Black theme",
-        "Block client ads",
-        "Block display ads",
-        "Block update prompts",
-        "Chat appearance",
-        "Chat filters",
-        "Chat overlay",
-        "Chat timestamps",
-        "Clean share links",
-        "Compact chat",
-        "Compact stream info",
-        "Disable analytics",
-        "Disable autoplay",
-        "Disable low latency",
-        "Don't save searches",
-        "Download clips",
-        "Emote and badge info",
-        "Fill screen",
-        "Fix notifications",
-        "Fix startup hangs",
-        "Fix web page errors",
-        "Force ExoPlayer",
-        "Force landscape",
-        "Guest chat",
-        "Hide chat header and input",
-        "Hide content label",
-        "Hide cookie notice",
-        "Hide follow and notification buttons",
-        "Highlight first-time chatters",
-        "Hold backspace",
-        "Hold for 2x speed",
-        "Keep Drops banner",
-        "Latency badge",
-        "Lurk icon",
-        "Mute live ads",
-        "Navigation bar",
-        "Player gestures",
-        "Refresh stream",
-        "Remove tracking permissions",
-        "Show deleted messages",
-        "Show exact counts",
-        "Sleep timer",
-        "Startup tab",
-        "Tablet layout",
-        "Tabletop mode",
-        "Third-party badges",
-        "Third-party emotes",
-        "Use native player",
-        "VOD chapters",
-        "Watch without signing in"
       ],
       "originBuild": "260673",
       "publishedAt": "2026-12-04T17:22:31Z"
@@ -35583,10 +35297,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.70.1.mpp"
+        "lavinhoque33/patches-1.71.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.71.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -35706,8 +35420,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260795",
+      "publishedAt": "2026-12-19T23:51:55Z"
     },
     "youtube-lavinhoque33-module-v21.49.128-all.zip": {
       "name": "youtube-lavinhoque33",
@@ -35722,10 +35436,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.70.1.mpp"
+        "lavinhoque33/patches-1.71.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.71.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -35844,8 +35558,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260795",
+      "publishedAt": "2026-12-19T23:51:55Z"
     },
     "youtube-music-lavinhoque33-module-v9.50.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -35860,10 +35574,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.70.1.mpp"
+        "lavinhoque33/patches-1.71.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.71.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -35935,8 +35649,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260795",
+      "publishedAt": "2026-12-19T23:51:55Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -35951,10 +35665,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.70.1.mpp"
+        "lavinhoque33/patches-1.71.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.71.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -36027,8 +35741,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260795",
+      "publishedAt": "2026-12-19T23:51:55Z"
     },
     "action-notch-rimixyz-v1.7.3-all.apk": {
       "name": "action-notch-rimixyz",
@@ -40024,10 +39738,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.70.1.mpp"
+        "lavinhoque33/patches-1.71.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.71.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -40099,8 +39813,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260795",
+      "publishedAt": "2026-12-19T23:51:55Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm-v7a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -40115,10 +39829,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.70.1.mpp"
+        "lavinhoque33/patches-1.71.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.70.1"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.71.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -40191,8 +39905,8 @@
         "Custom branding for YouTube Music",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260795",
+      "publishedAt": "2026-12-19T23:51:55Z"
     },
     "boost-for-reddit-wchill-v1.14.5-all.apk": {
       "name": "boost-for-reddit-wchill",
@@ -41512,6 +41226,132 @@
       ],
       "originBuild": "260793",
       "publishedAt": "2026-12-19T21:43:04Z"
+    },
+    "kick-lurk-v40.35.11-arm-v7a.apk": {
+      "name": "kick-lurk",
+      "version": "40.35.11",
+      "appKey": "kick",
+      "appName": "Kick",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lurk",
+      "brandName": "Lurk",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.kick.mobile",
+      "patchSources": [
+        "jordanwoodson/patches-1.25.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.3"
+      ],
+      "appliedPatches": [
+        "Background audio",
+        "Black theme",
+        "Block update prompts",
+        "Chat filters",
+        "Chat search",
+        "Chat text size",
+        "Chat timestamps",
+        "Clean share links",
+        "Disable analytics",
+        "Disable autoplay",
+        "Disable low latency",
+        "Don't save searches",
+        "Fill screen",
+        "Fix Back on Home",
+        "Fix chat replay",
+        "Guest chat",
+        "Hide Clips",
+        "Hide Home sections",
+        "Hide KICKs tipping",
+        "Hide chat highlights",
+        "Hide mature content warning",
+        "Hide rating prompt",
+        "Hide subscription upsells",
+        "Lurk icon",
+        "Lurk in account menu",
+        "Mute live ads",
+        "Player gestures",
+        "Refresh stream",
+        "Remove tracking permissions",
+        "Show deleted messages",
+        "Show exact counts",
+        "Show video stats",
+        "Skip interval",
+        "Sleep timer",
+        "Startup tab",
+        "Stop host redirects",
+        "System navigation bar",
+        "Tabletop mode",
+        "Third-party badges",
+        "Third-party emotes"
+      ],
+      "originBuild": "260795",
+      "publishedAt": "2026-12-19T23:51:55Z"
+    },
+    "kick-lurk-v40.35.11-arm64-v8a.apk": {
+      "name": "kick-lurk",
+      "version": "40.35.11",
+      "appKey": "kick",
+      "appName": "Kick",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "lurk",
+      "brandName": "Lurk",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.kick.mobile",
+      "patchSources": [
+        "jordanwoodson/patches-1.25.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.3"
+      ],
+      "appliedPatches": [
+        "Background audio",
+        "Black theme",
+        "Block update prompts",
+        "Chat filters",
+        "Chat search",
+        "Chat text size",
+        "Chat timestamps",
+        "Clean share links",
+        "Disable analytics",
+        "Disable autoplay",
+        "Disable low latency",
+        "Don't save searches",
+        "Fill screen",
+        "Fix Back on Home",
+        "Fix chat replay",
+        "Guest chat",
+        "Hide Clips",
+        "Hide Home sections",
+        "Hide KICKs tipping",
+        "Hide chat highlights",
+        "Hide mature content warning",
+        "Hide rating prompt",
+        "Hide subscription upsells",
+        "Lurk icon",
+        "Lurk in account menu",
+        "Mute live ads",
+        "Player gestures",
+        "Refresh stream",
+        "Remove tracking permissions",
+        "Show deleted messages",
+        "Show exact counts",
+        "Show video stats",
+        "Skip interval",
+        "Sleep timer",
+        "Startup tab",
+        "Stop host redirects",
+        "System navigation bar",
+        "Tabletop mode",
+        "Third-party badges",
+        "Third-party emotes"
+      ],
+      "originBuild": "260795",
+      "publishedAt": "2026-12-19T23:51:55Z"
     }
   }
 }
