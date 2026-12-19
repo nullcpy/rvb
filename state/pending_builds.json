@@ -1,6 +1,6 @@
 {
   "stable": {
-    "TitaniumBrowser-dh6k": {
+    "MyFitnessPal-heval99": {
       "reason": "retry",
       "arches": [
         "arm-v7a",
@@ -8,20 +8,8 @@
       ],
       "attempts": 3,
       "parked": true,
-      "run": 50446090747,
-      "ts": "2026-12-19T06:35:12Z",
-      "cfg": "8f34ba00046271139b4248f3faef52b6bfcba2c6"
-    },
-    "MyFitnessPal-heval99": {
-      "reason": "retry",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 2,
-      "parked": false,
-      "run": 50446090747,
-      "ts": "2026-12-19T06:35:12Z",
+      "run": 50475548601,
+      "ts": "2026-12-19T11:18:19Z",
       "cfg": "3a34f655ce2c697ebc3d46e1b84c27ce0bd0c358"
     }
   },
