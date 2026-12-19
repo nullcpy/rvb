@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260792",
+    "channel": "stable",
+    "publishedAt": "2026-12-19T18:21:44Z"
+  },
+  "files": {
+    "autosync-bholeykabhakt-v8.0.12-arm64-v8a.apk": {
+      "name": "autosync-bholeykabhakt",
+      "version": "8.0.12",
+      "appKey": "autosync",
+      "appName": "Autosync",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.ttxapps.autosync",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.18.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.18.0"
+      ],
+      "appliedPatches": [
+        "Unlock Premium"
+      ],
+      "originBuild": "260792",
+      "publishedAt": "2026-12-19T18:21:44Z"
+    },
+    "backdrops-bholeykabhakt-v6.6.2-arm-v7a.apk": {
+      "name": "backdrops-bholeykabhakt",
+      "version": "6.6.2",
+      "appKey": "backdrops",
+      "appName": "Backdrops",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.backdrops.wallpapers",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.18.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.18.0"
+      ],
+      "appliedPatches": [
+        "Unlock Premium"
+      ],
+      "originBuild": "260792",
+      "publishedAt": "2026-12-19T18:21:44Z"
+    },
+    "backdrops-bholeykabhakt-v6.6.2-arm64-v8a.apk": {
+      "name": "backdrops-bholeykabhakt",
+      "version": "6.6.2",
+      "appKey": "backdrops",
+      "appName": "Backdrops",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.backdrops.wallpapers",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.18.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.18.0"
+      ],
+      "appliedPatches": [
+        "Unlock Premium"
+      ],
+      "originBuild": "260792",
+      "publishedAt": "2026-12-19T18:21:44Z"
+    },
+    "speedtest-bholeykabhakt-v7.1.6-arm64-v8a.apk": {
+      "name": "speedtest-bholeykabhakt",
+      "version": "7.1.6",
+      "appKey": "speedtest",
+      "appName": "Speedtest",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "org.zwanoo.android.speedtest",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.18.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.18.0"
+      ],
+      "appliedPatches": [
+        "AdFree Account",
+        "Disable Logging(analytics)",
+        "Hide Main View Cards"
+      ],
+      "originBuild": "260792",
+      "publishedAt": "2026-12-19T18:21:44Z"
+    },
+    "speedtest-bholeykabhakt-v7.1.6-arm-v7a.apk": {
+      "name": "speedtest-bholeykabhakt",
+      "version": "7.1.6",
+      "appKey": "speedtest",
+      "appName": "Speedtest",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "org.zwanoo.android.speedtest",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.18.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.18.0"
+      ],
+      "appliedPatches": [
+        "AdFree Account",
+        "Disable Logging(analytics)",
+        "Hide Main View Cards"
+      ],
+      "originBuild": "260792",
+      "publishedAt": "2026-12-19T18:21:44Z"
+    },
+    "pixiv-piracola-v6.207.0-arm64-v8a.apk": {
+      "name": "pixiv-piracola",
+      "version": "6.207.0",
+      "appKey": "pixiv",
+      "appName": "pixiv",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "piracola",
+      "brandName": "Piracola",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "jp.pxv.android",
+      "patchSources": [
+        "Piracola/patches-1.9.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Piracola/Pixiv-Patched/releases/tag/v1.9.3"
+      ],
+      "appliedPatches": [
+        "Pixiv AI Work Flagger",
+        "Pixiv Adblocker",
+        "Pixiv Bookmark Threshold",
+        "Pixiv Browsing History",
+        "Pixiv Downloader",
+        "Pixiv Enhanced Viewer & Instant Zoom",
+        "Pixiv Novel Text Copy",
+        "Pixiv OLED Dark Theme",
+        "Pixiv Popular Search Trial",
+        "Pixiv Premium Features",
+        "Pixiv Search Ranking",
+        "Pixiv-Patched Drawer Entry"
+      ],
+      "originBuild": "260792",
+      "publishedAt": "2026-12-19T18:21:44Z"
+    },
+    "pixiv-piracola-v6.207.0-arm-v7a.apk": {
+      "name": "pixiv-piracola",
+      "version": "6.207.0",
+      "appKey": "pixiv",
+      "appName": "pixiv",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "piracola",
+      "brandName": "Piracola",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "jp.pxv.android",
+      "patchSources": [
+        "Piracola/patches-1.9.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/Piracola/Pixiv-Patched/releases/tag/v1.9.3"
+      ],
+      "appliedPatches": [
+        "Pixiv AI Work Flagger",
+        "Pixiv Adblocker",
+        "Pixiv Bookmark Threshold",
+        "Pixiv Browsing History",
+        "Pixiv Downloader",
+        "Pixiv Enhanced Viewer & Instant Zoom",
+        "Pixiv Novel Text Copy",
+        "Pixiv OLED Dark Theme",
+        "Pixiv Popular Search Trial",
+        "Pixiv Premium Features",
+        "Pixiv Search Ranking",
+        "Pixiv-Patched Drawer Entry"
+      ],
+      "originBuild": "260792",
+      "publishedAt": "2026-12-19T18:21:44Z"
+    }
+  }
+}
