@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-20T18:37:45Z"
+    "publishedAt": "2026-12-20T21:43:18Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -41204,10 +41204,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.72.2.mpp"
+        "ajstrick81/patches-1.72.3.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.3"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -41215,8 +41215,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260797",
-      "publishedAt": "2026-12-20T05:39:08Z"
+      "originBuild": "260804",
+      "publishedAt": "2026-12-20T21:42:54Z"
     },
     "brave-browser-heval99-v1.101.67-arm64-v8a.apk": {
       "name": "brave-browser-heval99",
@@ -41273,6 +41273,110 @@
       ],
       "originBuild": "260800",
       "publishedAt": "2026-12-20T15:31:40Z"
+    },
+    "nova-launcher-hyzor-v90800-arm64-v8a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90800",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.22.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260804",
+      "publishedAt": "2026-12-20T21:42:54Z"
+    },
+    "nova-launcher-hyzor-module-v90800-arm64-v8a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90800",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.22.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260804",
+      "publishedAt": "2026-12-20T21:42:54Z"
+    },
+    "nova-launcher-hyzor-module-v90800-arm-v7a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90800",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.22.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260804",
+      "publishedAt": "2026-12-20T21:42:54Z"
+    },
+    "nova-launcher-hyzor-v90800-arm-v7a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90800",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.22.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260804",
+      "publishedAt": "2026-12-20T21:42:54Z"
     }
   }
 }
