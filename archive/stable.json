@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-20T05:39:27Z"
+    "publishedAt": "2026-12-20T15:32:26Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -40267,10 +40267,10 @@
       "subVariant": null,
       "packageName": "com.sofascore.results",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Block marketing notifications",
@@ -40288,8 +40288,8 @@
         "Spoof signature",
         "Patch settings"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260800",
+      "publishedAt": "2026-12-20T15:31:40Z"
     },
     "sofascore-heval99-v26.12.07-arm64-v8a.apk": {
       "name": "sofascore-heval99",
@@ -40304,10 +40304,10 @@
       "subVariant": null,
       "packageName": "com.sofascore.results",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Block marketing notifications",
@@ -40325,8 +40325,8 @@
         "Spoof signature",
         "Patch settings"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260800",
+      "publishedAt": "2026-12-20T15:31:40Z"
     },
     "truecaller-heval99-v26.49.9-arm-v7a.apk": {
       "name": "truecaller-heval99",
@@ -40341,10 +40341,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -40382,7 +40382,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
+        "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -40393,8 +40396,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260800",
+      "publishedAt": "2026-12-20T15:31:40Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -40409,10 +40412,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -40450,7 +40453,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
+        "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -40461,8 +40467,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260800",
+      "publishedAt": "2026-12-20T15:31:40Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -40477,10 +40483,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -40517,7 +40523,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
+        "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -40528,8 +40537,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260800",
+      "publishedAt": "2026-12-20T15:31:40Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -40544,10 +40553,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.5.0.mpp"
+        "heval99/patches-3.6.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -40584,7 +40593,10 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Hide typing status",
+        "Plain caller announcement",
         "Privacy defaults",
+        "Private read receipts",
         "Restore classic call log",
         "Return to call log after calls",
         "Show caller number in call log",
@@ -40595,8 +40607,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260787",
-      "publishedAt": "2026-12-19T01:38:23Z"
+      "originBuild": "260800",
+      "publishedAt": "2026-12-20T15:31:40Z"
     },
     "autosync-bholeykabhakt-v8.0.12-arm64-v8a.apk": {
       "name": "autosync-bholeykabhakt",
@@ -41255,6 +41267,62 @@
       ],
       "originBuild": "260797",
       "publishedAt": "2026-12-20T05:39:08Z"
+    },
+    "brave-browser-heval99-v1.101.67-arm64-v8a.apk": {
+      "name": "brave-browser-heval99",
+      "version": "1.101.67",
+      "appKey": "bravebrowser",
+      "appName": "Brave Browser",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.brave.browser",
+      "patchSources": [
+        "heval99/patches-3.6.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
+      ],
+      "appliedPatches": [
+        "Auto-hide toolbar with accessibility services",
+        "Brave Origin",
+        "Disable ads",
+        "Disable telemetry",
+        "Hide promotional prompts"
+      ],
+      "originBuild": "260800",
+      "publishedAt": "2026-12-20T15:31:40Z"
+    },
+    "brave-browser-heval99-v1.101.67-arm-v7a.apk": {
+      "name": "brave-browser-heval99",
+      "version": "1.101.67",
+      "appKey": "bravebrowser",
+      "appName": "Brave Browser",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "heval99",
+      "brandName": "heval99",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.brave.browser",
+      "patchSources": [
+        "heval99/patches-3.6.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
+      ],
+      "appliedPatches": [
+        "Auto-hide toolbar with accessibility services",
+        "Brave Origin",
+        "Disable ads",
+        "Disable telemetry",
+        "Hide promotional prompts"
+      ],
+      "originBuild": "260800",
+      "publishedAt": "2026-12-20T15:31:40Z"
     }
   }
 }
