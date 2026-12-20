@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-20T05:12:35Z"
+    "publishedAt": "2026-12-20T10:50:33Z"
   },
   "files": {
     "google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
@@ -10688,10 +10688,10 @@
       "subVariant": null,
       "packageName": "com.rubenmayayo.reddit",
       "patchSources": [
-        "wchill/patches-2.7.0-dev.1.mpp"
+        "wchill/patches-2.7.1-dev.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/wchill/patcheddit/releases/tag/v2.7.0-dev.1"
+        "https://github.com/wchill/patcheddit/releases/tag/v2.7.1-dev.1"
       ],
       "appliedPatches": [
         "Add Boost Search bottom navigation",
@@ -10739,8 +10739,8 @@
         "Use Reddit for image uploads",
         "Fix broken markdown links"
       ],
-      "originBuild": "260751",
-      "publishedAt": "2026-12-14T21:47:53Z"
+      "originBuild": "260798",
+      "publishedAt": "2026-12-20T10:50:05Z"
     },
     "youtube-music-morphe-experimental-module-v9.50.51-arm-v7a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -11275,10 +11275,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.6.mpp"
+        "heval99/patches-3.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11316,6 +11316,7 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Plain caller announcement",
         "Privacy defaults",
         "Restore classic call log",
         "Return to call log after calls",
@@ -11327,8 +11328,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260796",
-      "publishedAt": "2026-12-20T05:12:06Z"
+      "originBuild": "260798",
+      "publishedAt": "2026-12-20T10:50:05Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -11343,10 +11344,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.6.mpp"
+        "heval99/patches-3.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11384,6 +11385,7 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Plain caller announcement",
         "Privacy defaults",
         "Restore classic call log",
         "Return to call log after calls",
@@ -11395,8 +11397,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260796",
-      "publishedAt": "2026-12-20T05:12:06Z"
+      "originBuild": "260798",
+      "publishedAt": "2026-12-20T10:50:05Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -11411,10 +11413,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.6.mpp"
+        "heval99/patches-3.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11451,6 +11453,7 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Plain caller announcement",
         "Privacy defaults",
         "Restore classic call log",
         "Return to call log after calls",
@@ -11462,8 +11465,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260796",
-      "publishedAt": "2026-12-20T05:12:06Z"
+      "originBuild": "260798",
+      "publishedAt": "2026-12-20T10:50:05Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -11478,10 +11481,10 @@
       "subVariant": null,
       "packageName": "com.truecaller",
       "patchSources": [
-        "heval99/patches-3.6.0-dev.6.mpp"
+        "heval99/patches-3.6.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.6"
+        "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0-dev.7"
       ],
       "appliedPatches": [
         "Disable Who viewed me",
@@ -11518,6 +11521,7 @@
         "Hide promotions",
         "Hide subscription offers",
         "Hide surveys",
+        "Plain caller announcement",
         "Privacy defaults",
         "Restore classic call log",
         "Return to call log after calls",
@@ -11529,8 +11533,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260796",
-      "publishedAt": "2026-12-20T05:12:06Z"
+      "originBuild": "260798",
+      "publishedAt": "2026-12-20T10:50:05Z"
     },
     "youtube-morphe-experimental-v21.50.523-all.apk": {
       "name": "youtube-morphe-experimental",
