@@ -49,6 +49,19 @@ uptodown-dlurl = "https://google-photos.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/google-photos/com.google.android.apps.photos"
 apkcombo-dlurl = "https://apkcombo.com/google-photos/com.google.android.apps.photos"
 
+[GooglePhotos-kasimeka]
+enabled = true
+pkg-name = "com.google.android.apps.photos"
+app-name = "Google Photos"
+brand = "kasimeka"
+arch = "both"
+patches-source = "kasimeka/morphe-patches"
+included-patches = "'Timeline folder filter'"
+apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/photos"
+uptodown-dlurl = "https://google-photos.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/google-photos/com.google.android.apps.photos"
+apkcombo-dlurl = "https://apkcombo.com/google-photos/com.google.android.apps.photos"
+
 [GooglePhotos-AkashSriram]
 enabled = true
 pkg-name = "com.google.android.apps.photos"
