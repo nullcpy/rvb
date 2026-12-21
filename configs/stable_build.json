@@ -699,7 +699,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
   },
   "FacerWatchFaces-amfakh": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.jeremysteckling.facerrel",
     "app-name": "Facer Watch Faces",
     "brand": "amfakh",
@@ -882,6 +882,19 @@
     "arch": "both",
     "patches-source": "k4z3x0r/kazexor-patches",
     "included-patches": "'Install beside stock Photos (Clone)'",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/photos",
+    "uptodown-dlurl": "https://google-photos.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/google-photos/com.google.android.apps.photos",
+    "apkcombo-dlurl": "https://apkcombo.com/google-photos/com.google.android.apps.photos"
+  },
+  "GooglePhotos-kasimeka": {
+    "enabled": true,
+    "pkg-name": "com.google.android.apps.photos",
+    "app-name": "Google Photos",
+    "brand": "kasimeka",
+    "arch": "both",
+    "patches-source": "kasimeka/morphe-patches",
+    "included-patches": "'Timeline folder filter'",
     "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/photos",
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/google-photos/com.google.android.apps.photos",
@@ -3013,7 +3026,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -3060,7 +3073,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",

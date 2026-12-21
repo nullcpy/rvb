@@ -238,8 +238,8 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.truecaller": "e85467d264bb492ba6cb1fa0604c1417",
-      "shared": "a2ee1d90c0e4e900215e0da21f8f6cc8"
+      "com.truecaller": "31d286b3c5d864eb83f65ffab3ed9dfc",
+      "shared": "b30b3b6a2da6264cad33ab1db42b624b"
     },
     "stable": {
       "com.brave.browser": "5ea70b90ba45690f4a23d142165a2949",
@@ -439,6 +439,13 @@
       "shared": "7e12e1add240ce8a942844f81256b8e4"
     }
   },
+  "kasimeka/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.google.android.apps.photos": "569ed9ac22d5e23fd0192cfdcd727e97",
+      "shared": "9beeb4f82d6efc3e2fe020cc32bd062b"
+    }
+  },
   "kinoosaki/kinos-patches": {
     "beta": {},
     "stable": {
@@ -516,10 +523,10 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "dcad47d875c8dbedd9a91fcf37dd447a",
-      "com.google.android.youtube": "48a32fa928727db0332e55a2f78db69e",
-      "com.reddit.frontpage": "9dbb84c8a54a7e2818bde2f0c6ae217b",
-      "shared": "e0ca96b4ad4e0aa343cdfc3916d1438f"
+      "com.google.android.apps.youtube.music": "3acac14c0eb7b3fffc4b9c367f081263",
+      "com.google.android.youtube": "bb0a1edeaf0ecff6b90dadef45e55f87",
+      "com.reddit.frontpage": "5c8f8c4745e62e10fbdd73ce69af510d",
+      "shared": "f073a109dacb5b5ab1a5047ec3cec914"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "952385ddfce56aaddfac859cf80ca18a",
