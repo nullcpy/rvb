@@ -4260,6 +4260,21 @@
         "arch": "both",
         "build-mode": "apk"
       }
+    },
+    "GooglePhotos-kasimeka": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "kasimeka/morphe-patches",
+        "brand": "kasimeka",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "included-patches": "'Timeline folder filter'",
+        "arch": "both",
+        "build-mode": "apk"
+      }
     }
   },
   "beta": {
