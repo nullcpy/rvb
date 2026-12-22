@@ -3,14 +3,6 @@ brand = "ajstrick81"
 variant = "Android TV"
 arch = "all"
 
-[DisneyPlus-ajstrick81-AndroidTV]
-enabled = true
-pkg-name = "com.disney.disneyplus"
-app-name = "Disney+"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/disney/disney-android-tv"
-apkpure-dlurl = "https://apkpure.com/disneyplus-app/com.disney.disneyplus"
-apkcombo-dlurl = "https://apkcombo.com/disney-plus/com.disney.disneyplus"
-
 [PrimeVideo-ajstrick81-AndroidTV]
 enabled = true
 pkg-name = "com.amazon.amazonvideo.livingroom"

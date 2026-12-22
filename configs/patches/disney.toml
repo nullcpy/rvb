@@ -1,0 +1,24 @@
+[DisneyPlus-ajstrick81-AndroidTV]
+enabled = true
+pkg-name = "com.disney.disneyplus"
+app-name = "Disney+"
+brand = "ajstrick81"
+variant = "Android TV"
+arch = "all"
+patches-source = "ajstrick81/morphe-androidtv-patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/disney/disney-android-tv"
+apkpure-dlurl = "https://apkpure.com/disneyplus-app/com.disney.disneyplus"
+apkcombo-dlurl = "https://apkcombo.com/disney-plus/com.disney.disneyplus"
+
+[DisneyPlus-semicoloncolonel-AndroidTV]
+enabled = true
+pkg-name = "com.disney.disneyplus"
+app-name = "Disney+"
+brand = "semicoloncolonel"
+variant = "Android TV"
+arch = "all"
+patches-source = "semicoloncolonel/tv-stream-patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/disney/disney-android-tv"
+apkpure-dlurl = "https://apkpure.com/disneyplus-app/com.disney.disneyplus"
+apkcombo-dlurl = "https://apkcombo.com/disney-plus/com.disney.disneyplus"
+
