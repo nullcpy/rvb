@@ -4275,6 +4275,20 @@
         "arch": "both",
         "build-mode": "apk"
       }
+    },
+    "DisneyPlus-semicoloncolonel-AndroidTV": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "semicoloncolonel/tv-stream-patches",
+        "brand": "semicoloncolonel",
+        "variant": "Android TV",
+        "app-name": "Disney+",
+        "pkg-name": "com.disney.disneyplus",
+        "arch": "all",
+        "build-mode": "apk"
+      }
     }
   },
   "beta": {
