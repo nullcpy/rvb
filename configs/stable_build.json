@@ -62,7 +62,7 @@
   "AppSales-Entree3k": {
     "patches-source": "Entree3k/Morning-Entree-Patches",
     "brand": "Entree3k",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "net.tsapps.appsales",
     "app-name": "AppSales",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/ts-apps/appsales-best-apps-on-sale",
@@ -73,7 +73,7 @@
   "NiagaraLauncher-Entree3k": {
     "patches-source": "Entree3k/Morning-Entree-Patches",
     "brand": "Entree3k",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "bitpit.launcher",
     "app-name": "Niagara Launcher",
     "patch-folder": "niagara",
@@ -155,18 +155,6 @@
     "uptodown-dlurl": "https://imdb-cine-tv.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/imdb-movies-tv-shows-app/com.imdb.mobile",
     "apkcombo-dlurl": "https://apkcombo.com/imdb/com.imdb.mobile"
-  },
-  "DisneyPlus-ajstrick81-AndroidTV": {
-    "patches-source": "ajstrick81/morphe-androidtv-patches",
-    "brand": "ajstrick81",
-    "variant": "Android TV",
-    "arch": "all",
-    "enabled": false,
-    "pkg-name": "com.disney.disneyplus",
-    "app-name": "Disney+",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/disney/disney-android-tv",
-    "apkpure-dlurl": "https://apkpure.com/disneyplus-app/com.disney.disneyplus",
-    "apkcombo-dlurl": "https://apkcombo.com/disney-plus/com.disney.disneyplus"
   },
   "PrimeVideo-ajstrick81-AndroidTV": {
     "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -605,6 +593,30 @@
     "uptodown-dlurl": "https://discord-chat-for-gamers.en.uptodown.com/android",
     "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
   },
+  "DisneyPlus-ajstrick81-AndroidTV": {
+    "enabled": false,
+    "pkg-name": "com.disney.disneyplus",
+    "app-name": "Disney+",
+    "brand": "ajstrick81",
+    "variant": "Android TV",
+    "arch": "all",
+    "patches-source": "ajstrick81/morphe-androidtv-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/disney/disney-android-tv",
+    "apkpure-dlurl": "https://apkpure.com/disneyplus-app/com.disney.disneyplus",
+    "apkcombo-dlurl": "https://apkcombo.com/disney-plus/com.disney.disneyplus"
+  },
+  "DisneyPlus-semicoloncolonel-AndroidTV": {
+    "enabled": true,
+    "pkg-name": "com.disney.disneyplus",
+    "app-name": "Disney+",
+    "brand": "semicoloncolonel",
+    "variant": "Android TV",
+    "arch": "all",
+    "patches-source": "semicoloncolonel/tv-stream-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/disney/disney-android-tv",
+    "apkpure-dlurl": "https://apkpure.com/disneyplus-app/com.disney.disneyplus",
+    "apkcombo-dlurl": "https://apkcombo.com/disney-plus/com.disney.disneyplus"
+  },
   "GoogleNews-docbt": {
     "patches-source": "docbt/patched-up",
     "brand": "docbt",
@@ -699,7 +711,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
   },
   "FacerWatchFaces-amfakh": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.jeremysteckling.facerrel",
     "app-name": "Facer Watch Faces",
     "brand": "amfakh",
@@ -2058,7 +2070,7 @@
     "apkpure-dlurl": "https://apkpure.com/readera-%E2%80%93-book-reader-pdf-epub/org.readera"
   },
   "Reddit-Morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -2071,7 +2083,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.reddit.frontpage"
   },
   "Reddit-Morphe-Experimental": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -2996,7 +3008,7 @@
     "apkpure-dlurl": "https://apkpure.com/xiaomi-screen-recorder-miui/com.miui.screenrecorder"
   },
   "YouTubeMusic-Morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -3010,7 +3022,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-Morphe-Experimental": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -3039,7 +3051,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTube-Morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",
@@ -3055,7 +3067,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-Morphe-Experimental": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",

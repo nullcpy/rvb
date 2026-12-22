@@ -200,9 +200,9 @@
   "entree3k/morning-entree-patches": {
     "beta": {},
     "stable": {
-      "bitpit.launcher": "74ba18ce200014a47922327bf83ca2c9",
+      "bitpit.launcher": "f54c0af763eb981f4e96134197aa5ee2",
       "net.tsapps.appsales": "fd733d614ac279dcff3f7e7397bd9f93",
-      "shared": "196bd967c75f60e7ebbcf509806794b8"
+      "shared": "e625a411beebc54bba63113b9a0095a3"
     }
   },
   "epxec/android-patches": {
@@ -524,15 +524,15 @@
   "morpheapp/morphe-patches": {
     "beta": {
       "com.google.android.apps.youtube.music": "e316d7b82bc54a8e913990e683dc0e26",
-      "com.google.android.youtube": "e18a5d74838c191e7cfbb10aac4c0d64",
+      "com.google.android.youtube": "57217d767f8378782a26ae6ccb536a79",
       "com.reddit.frontpage": "eeb619c6fddf0b6b6e3e4df6e965ddba",
       "shared": "46b86e9c332da054e5614d0ca79c979e"
     },
     "stable": {
-      "com.google.android.apps.youtube.music": "952385ddfce56aaddfac859cf80ca18a",
-      "com.google.android.youtube": "1f5c0104b72c7e046d0a40e126ac8837",
-      "com.reddit.frontpage": "765131cf8a5b3d293ebfe68baadf6b3a",
-      "shared": "a7c6464cd84384c7c30982bc97851bf0"
+      "com.google.android.apps.youtube.music": "0e620e2c9011c52cbcd0d70424d06749",
+      "com.google.android.youtube": "9ba99be8b8058de7cb9791c449415f0e",
+      "com.reddit.frontpage": "eeb619c6fddf0b6b6e3e4df6e965ddba",
+      "shared": "9af8f7c94a6ae647a8405b883c48ac4f"
     }
   },
   "murilosimao/swiftkey-patch": {
@@ -729,6 +729,13 @@
     "stable": {
       "ch.protonmail.android": "9c26d242265cdfddf84ccae458831b1d",
       "shared": "39486aab96007b3d3c5da786ed13a164"
+    }
+  },
+  "semicoloncolonel/tv-stream-patches": {
+    "beta": {},
+    "stable": {
+      "com.disney.disneyplus": "c68b03799c9bc26ab1b6bad8db931308",
+      "shared": "fddc80466c163d7311b876fd38b1ba61"
     }
   },
   "smart123s/morphe-patches": {
