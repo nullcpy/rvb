@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-22T12:47:02Z"
+    "publishedAt": "2026-12-22T16:37:15Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -1507,17 +1507,17 @@
       "subVariant": null,
       "packageName": "com.wbd.hbomax",
       "patchSources": [
-        "ajstrick81/patches-1.69.1.mpp"
+        "ajstrick81/patches-1.72.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.5"
       ],
       "appliedPatches": [
         "HBO Max - Disable Ads",
         "HBO Max - Prefer Ad-Free Stream"
       ],
-      "originBuild": "260763",
-      "publishedAt": "2026-12-16T03:51:40Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all.apk": {
       "name": "disney-ajstrick81-android-tv",
@@ -2472,18 +2472,18 @@
       "subVariant": null,
       "packageName": "tv.pluto.android",
       "patchSources": [
-        "ajstrick81/patches-1.69.1.mpp"
+        "ajstrick81/patches-1.72.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.5"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Mask live ad breaks (black screen + mute)",
         "Skip ads"
       ],
-      "originBuild": "260763",
-      "publishedAt": "2026-12-16T03:51:40Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "twitch-ajstrick81-android-tv-v13.0.0.2-all.apk": {
       "name": "twitch-ajstrick81-android-tv",
@@ -2498,16 +2498,16 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "ajstrick81/patches-1.69.1.mpp"
+        "ajstrick81/patches-1.72.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.5"
       ],
       "appliedPatches": [
         "Block TV ads"
       ],
-      "originBuild": "260763",
-      "publishedAt": "2026-12-16T03:51:40Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "facebook-andrewliang25-v577.0.0.50.72-arm-v7a.apk": {
       "name": "facebook-andrewliang25",
@@ -11348,17 +11348,17 @@
       "subVariant": null,
       "packageName": "com.peacocktv.peacockandroid",
       "patchSources": [
-        "ajstrick81/patches-1.69.1.mpp"
+        "ajstrick81/patches-1.72.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.5"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Skip ads"
       ],
-      "originBuild": "260763",
-      "publishedAt": "2026-12-16T03:51:40Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "tubi-ajstrick81-android-tv-v10.36.5000-all.apk": {
       "name": "tubi-ajstrick81-android-tv",
@@ -19839,17 +19839,17 @@
       "subVariant": null,
       "packageName": "com.univision.prendetv",
       "patchSources": [
-        "ajstrick81/patches-1.69.1.mpp"
+        "ajstrick81/patches-1.72.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.5"
       ],
       "appliedPatches": [
         "Override certificate pinning",
         "Skip ads"
       ],
-      "originBuild": "260763",
-      "publishedAt": "2026-12-16T03:51:40Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "trakt-tv-proteus-v3.26.1-arm-v7a.apk": {
       "name": "trakt-tv-proteus",
@@ -20715,10 +20715,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -20732,6 +20732,7 @@
         "Change app name",
         "Change package name",
         "Customization screen",
+        "Don't duck media for voice guidance",
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
@@ -20755,8 +20756,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260784",
-      "publishedAt": "2026-12-18T18:10:55Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
@@ -20771,10 +20772,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -20788,6 +20789,7 @@
         "Change app name",
         "Change package name",
         "Customization screen",
+        "Don't duck media for voice guidance",
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
@@ -20811,8 +20813,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260784",
-      "publishedAt": "2026-12-18T18:10:55Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -20827,10 +20829,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -20844,6 +20846,7 @@
         "Change app name",
         "Change package name",
         "Customization screen",
+        "Don't duck media for voice guidance",
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
@@ -20866,8 +20869,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260784",
-      "publishedAt": "2026-12-18T18:10:55Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -20882,10 +20885,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -20899,6 +20902,7 @@
         "Change app name",
         "Change package name",
         "Customization screen",
+        "Don't duck media for voice guidance",
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
@@ -20921,8 +20925,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260784",
-      "publishedAt": "2026-12-18T18:10:55Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -20937,10 +20941,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -20952,6 +20956,7 @@
         "Blue pin",
         "Bypass Play Services checks",
         "Customization screen",
+        "Don't duck media for voice guidance",
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
@@ -20974,8 +20979,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260784",
-      "publishedAt": "2026-12-18T18:10:55Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -20990,10 +20995,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21005,6 +21010,7 @@
         "Blue pin",
         "Bypass Play Services checks",
         "Customization screen",
+        "Don't duck media for voice guidance",
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
@@ -21028,8 +21034,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260784",
-      "publishedAt": "2026-12-18T18:10:55Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -21044,10 +21050,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21059,6 +21065,7 @@
         "Blue pin",
         "Bypass Play Services checks",
         "Customization screen",
+        "Don't duck media for voice guidance",
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
@@ -21082,8 +21089,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260784",
-      "publishedAt": "2026-12-18T18:10:55Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -21098,10 +21105,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.5.mpp"
+        "bearinmindcat/patches-2.10.6.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -21113,6 +21120,7 @@
         "Blue pin",
         "Bypass Play Services checks",
         "Customization screen",
+        "Don't duck media for voice guidance",
         "Flock cameras",
         "Follow playing media",
         "Hide ads and clutter",
@@ -21135,8 +21143,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260784",
-      "publishedAt": "2026-12-18T18:10:55Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "brave-browser-kveld9-v1.99.57-arm-v7a.apk": {
       "name": "brave-browser-kveld9",
@@ -22929,10 +22937,10 @@
       "subVariant": null,
       "packageName": "com.amazon.amazonvideo.livingroom",
       "patchSources": [
-        "ajstrick81/patches-1.69.1.mpp"
+        "ajstrick81/patches-1.72.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.5"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -22941,8 +22949,8 @@
         "Prime Video extension",
         "Skip ads"
       ],
-      "originBuild": "260763",
-      "publishedAt": "2026-12-16T03:51:40Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "instagram-instafel-clone-v457.0.0.55.73-arm-v7a.apk": {
       "name": "instagram-instafel-clone",
@@ -23768,175 +23776,6 @@
       ],
       "originBuild": "260673",
       "publishedAt": "2026-12-04T17:22:31Z"
-    },
-    "youtube-music-morphe-experimental-module-v9.46.51-arm-v7a.zip": {
-      "name": "youtube-music-morphe-experimental",
-      "version": "9.46.51",
-      "appKey": "youtubemusic",
-      "appName": "YouTube Music",
-      "arch": "arm",
-      "fileType": "Module",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "app.morphe.android.apps.youtube.music",
-      "patchSources": [
-        "MorpheApp/patches-2.4.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.4.0"
-      ],
-      "appliedPatches": [
-        "A-B loop",
-        "Android Auto",
-        "Android Auto third-party apps",
-        "App refresh rate",
-        "Apple Music animated artwork",
-        "Change header",
-        "Change miniplayer color",
-        "Change start page",
-        "Check watch history domain name resolution",
-        "Crossfade",
-        "Custom branding",
-        "Custom font",
-        "Disable DRC audio",
-        "Disable QUIC protocol",
-        "Disable audio ducking",
-        "Disable auto captions",
-        "Disable dislike redirection",
-        "Disable swipe to change track",
-        "Downloads",
-        "Enable audio/video switch",
-        "Enable debugging",
-        "Enable exclusive audio playback",
-        "Enable forced miniplayer",
-        "Enable swipe to dismiss miniplayer",
-        "Force original audio",
-        "Force portrait orientation",
-        "Glass menus",
-        "Hide ads",
-        "Hide flyout menu components",
-        "Hide layout components",
-        "Hide music action buttons",
-        "Jam queue sharing",
-        "Media notification controls",
-        "Miniplayer previous and next buttons",
-        "Navigation bar",
-        "Open system share sheet",
-        "Pause when muted",
-        "Play album songs",
-        "Playback speed",
-        "Playlist tags",
-        "Playlist track tap action",
-        "PoToken provider",
-        "Queue likes filter",
-        "Remember repeat state",
-        "Remember shuffle state",
-        "Remember video quality",
-        "Remove background playback restrictions",
-        "Remove viewer discretion dialog",
-        "Return YouTube Dislike",
-        "Sanitize sharing links",
-        "Scrobbling",
-        "Settings menu filter",
-        "Skip silence",
-        "Sonos Cast",
-        "SoundProof",
-        "SponsorBlock",
-        "Spoof app version",
-        "Spoof video streams",
-        "Theme",
-        "Video effects",
-        "Third-party lyrics"
-      ],
-      "originBuild": "260622",
-      "publishedAt": "2026-11-26T14:47:31Z"
-    },
-    "youtube-music-morphe-experimental-v9.46.51-arm-v7a.apk": {
-      "name": "youtube-music-morphe-experimental",
-      "version": "9.46.51",
-      "appKey": "youtubemusic",
-      "appName": "YouTube Music",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "app.morphe.android.apps.youtube.music",
-      "patchSources": [
-        "MorpheApp/patches-2.4.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.4.0"
-      ],
-      "appliedPatches": [
-        "A-B loop",
-        "Android Auto",
-        "Android Auto third-party apps",
-        "App refresh rate",
-        "Apple Music animated artwork",
-        "Change header",
-        "Change miniplayer color",
-        "Change start page",
-        "Check watch history domain name resolution",
-        "Crossfade",
-        "Custom branding",
-        "Custom font",
-        "Disable DRC audio",
-        "Disable QUIC protocol",
-        "Disable audio ducking",
-        "Disable auto captions",
-        "Disable dislike redirection",
-        "Disable swipe to change track",
-        "Downloads",
-        "Enable audio/video switch",
-        "Enable debugging",
-        "Enable exclusive audio playback",
-        "Enable forced miniplayer",
-        "Enable swipe to dismiss miniplayer",
-        "Force original audio",
-        "Force portrait orientation",
-        "Glass menus",
-        "GmsCore support",
-        "Hide ads",
-        "Hide flyout menu components",
-        "Hide layout components",
-        "Hide music action buttons",
-        "Jam queue sharing",
-        "Media notification controls",
-        "Miniplayer previous and next buttons",
-        "Navigation bar",
-        "Open system share sheet",
-        "Pause when muted",
-        "Play album songs",
-        "Playback speed",
-        "Playlist tags",
-        "Playlist track tap action",
-        "PoToken provider",
-        "Queue likes filter",
-        "Remember repeat state",
-        "Remember shuffle state",
-        "Remember video quality",
-        "Remove background playback restrictions",
-        "Remove viewer discretion dialog",
-        "Return YouTube Dislike",
-        "Sanitize sharing links",
-        "Scrobbling",
-        "Settings menu filter",
-        "Skip silence",
-        "Sonos Cast",
-        "SoundProof",
-        "SponsorBlock",
-        "Spoof app version",
-        "Spoof video streams",
-        "Theme",
-        "Video effects",
-        "Third-party lyrics"
-      ],
-      "originBuild": "260622",
-      "publishedAt": "2026-11-26T14:47:31Z"
     },
     "spotify-spicetify-v9.2.4.2644-arm64-v8a.apk": {
       "name": "spotify-spicetify",
@@ -26922,426 +26761,6 @@
       "originBuild": "260673",
       "publishedAt": "2026-12-04T17:22:31Z"
     },
-    "reddit-morphe-experimental-v2026.49.0-arm64-v8a.apk": {
-      "name": "reddit-morphe-experimental",
-      "version": "2026.49.0",
-      "appKey": "reddit",
-      "appName": "Reddit",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "com.reddit.frontpage",
-      "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
-      ],
-      "appliedPatches": [
-        "Always show Hide",
-        "App icon",
-        "AutoModerator comments",
-        "Collapse all comments",
-        "Colorize comment indent lines",
-        "Comment emoji reply",
-        "Content-type filter",
-        "Copy text",
-        "Custom Feeds sidebar row",
-        "Custom font",
-        "Customize navigation bar",
-        "Customize post layout",
-        "Default video quality",
-        "Disable bottom bar auto-hide",
-        "Disable home feed auto-refresh",
-        "Disable modern home",
-        "Disable post detail swipe",
-        "Disable refresh on back to exit",
-        "Disable screenshot popup",
-        "Disable trackers",
-        "Double-tap to upvote",
-        "Download all from gallery",
-        "Download location",
-        "Enable debugging",
-        "Feed auto-scroll",
-        "Feed media max height",
-        "Finer text size",
-        "Fix NSFW warnings and unintended reveals",
-        "Flair filters",
-        "Force system font",
-        "Full width feed media",
-        "Full-screen reply",
-        "Hide Answers preview",
-        "Hide Ask button",
-        "Hide People also search for section",
-        "Hide Related Posts section",
-        "Hide Trending shelves",
-        "Hide Videos for you shelf",
-        "Hide ads",
-        "Hide comment flairs and badges",
-        "Hide communities shelf",
-        "Hide community highlights",
-        "Hide community menu badge",
-        "Hide home tabs",
-        "Hide interactive posts",
-        "Hide media viewer components",
-        "Hide navigation buttons",
-        "Hide post buttons",
-        "Hide sidebar components",
-        "Hide suspension banner",
-        "High quality avatars",
-        "High-contrast navigation buttons",
-        "Home feed tabs",
-        "Immersive mode",
-        "Keep feed position",
-        "Keep media viewer in subreddit",
-        "Keyword filters",
-        "Media viewer black background",
-        "Media viewer fade",
-        "Open links directly",
-        "Open links externally",
-        "Open system share sheet",
-        "Permanently disable NSFW content",
-        "Post quick buttons",
-        "Post side panel",
-        "Private browsing mode",
-        "Redgifs audio",
-        "Remember collapsed comments",
-        "Remove subreddit dialog",
-        "Sanitize sharing links",
-        "Search hidden profiles",
-        "See-through status bar",
-        "Settings in sidebar",
-        "Share post content",
-        "Show flairs in home feed",
-        "Spoof signature",
-        "Start as guest",
-        "Swipe up for comments",
-        "Tablet grid feed",
-        "Theme",
-        "Video picture-in-picture",
-        "Video playback speed"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
-    "reddit-morphe-experimental-module-v2026.49.0-arm64-v8a.zip": {
-      "name": "reddit-morphe-experimental",
-      "version": "2026.49.0",
-      "appKey": "reddit",
-      "appName": "Reddit",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "com.reddit.frontpage",
-      "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
-      ],
-      "appliedPatches": [
-        "Always show Hide",
-        "App icon",
-        "AutoModerator comments",
-        "Collapse all comments",
-        "Colorize comment indent lines",
-        "Comment emoji reply",
-        "Content-type filter",
-        "Copy text",
-        "Custom Feeds sidebar row",
-        "Custom font",
-        "Customize navigation bar",
-        "Customize post layout",
-        "Default video quality",
-        "Disable bottom bar auto-hide",
-        "Disable home feed auto-refresh",
-        "Disable modern home",
-        "Disable post detail swipe",
-        "Disable refresh on back to exit",
-        "Disable screenshot popup",
-        "Disable trackers",
-        "Double-tap to upvote",
-        "Download all from gallery",
-        "Download location",
-        "Enable debugging",
-        "Feed auto-scroll",
-        "Feed media max height",
-        "Finer text size",
-        "Fix NSFW warnings and unintended reveals",
-        "Flair filters",
-        "Force system font",
-        "Full width feed media",
-        "Full-screen reply",
-        "Hide Answers preview",
-        "Hide Ask button",
-        "Hide People also search for section",
-        "Hide Related Posts section",
-        "Hide Trending shelves",
-        "Hide Videos for you shelf",
-        "Hide ads",
-        "Hide comment flairs and badges",
-        "Hide communities shelf",
-        "Hide community highlights",
-        "Hide community menu badge",
-        "Hide home tabs",
-        "Hide interactive posts",
-        "Hide media viewer components",
-        "Hide navigation buttons",
-        "Hide post buttons",
-        "Hide sidebar components",
-        "Hide suspension banner",
-        "High quality avatars",
-        "High-contrast navigation buttons",
-        "Home feed tabs",
-        "Immersive mode",
-        "Keep feed position",
-        "Keep media viewer in subreddit",
-        "Keyword filters",
-        "Media viewer black background",
-        "Media viewer fade",
-        "Open links directly",
-        "Open links externally",
-        "Open system share sheet",
-        "Permanently disable NSFW content",
-        "Post quick buttons",
-        "Post side panel",
-        "Private browsing mode",
-        "Redgifs audio",
-        "Remember collapsed comments",
-        "Remove subreddit dialog",
-        "Sanitize sharing links",
-        "Search hidden profiles",
-        "See-through status bar",
-        "Settings in sidebar",
-        "Share post content",
-        "Show flairs in home feed",
-        "Spoof signature",
-        "Start as guest",
-        "Swipe up for comments",
-        "Tablet grid feed",
-        "Theme",
-        "Video picture-in-picture",
-        "Video playback speed"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
-    "reddit-morphe-experimental-module-v2026.49.0-arm-v7a.zip": {
-      "name": "reddit-morphe-experimental",
-      "version": "2026.49.0",
-      "appKey": "reddit",
-      "appName": "Reddit",
-      "arch": "arm",
-      "fileType": "Module",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "com.reddit.frontpage",
-      "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
-      ],
-      "appliedPatches": [
-        "Always show Hide",
-        "App icon",
-        "AutoModerator comments",
-        "Collapse all comments",
-        "Colorize comment indent lines",
-        "Comment emoji reply",
-        "Content-type filter",
-        "Copy text",
-        "Custom Feeds sidebar row",
-        "Custom font",
-        "Customize navigation bar",
-        "Customize post layout",
-        "Default video quality",
-        "Disable bottom bar auto-hide",
-        "Disable home feed auto-refresh",
-        "Disable modern home",
-        "Disable post detail swipe",
-        "Disable refresh on back to exit",
-        "Disable screenshot popup",
-        "Disable trackers",
-        "Double-tap to upvote",
-        "Download all from gallery",
-        "Download location",
-        "Enable debugging",
-        "Feed auto-scroll",
-        "Feed media max height",
-        "Finer text size",
-        "Fix NSFW warnings and unintended reveals",
-        "Flair filters",
-        "Force system font",
-        "Full width feed media",
-        "Full-screen reply",
-        "Hide Answers preview",
-        "Hide Ask button",
-        "Hide People also search for section",
-        "Hide Related Posts section",
-        "Hide Trending shelves",
-        "Hide Videos for you shelf",
-        "Hide ads",
-        "Hide comment flairs and badges",
-        "Hide communities shelf",
-        "Hide community highlights",
-        "Hide community menu badge",
-        "Hide home tabs",
-        "Hide interactive posts",
-        "Hide media viewer components",
-        "Hide navigation buttons",
-        "Hide post buttons",
-        "Hide sidebar components",
-        "Hide suspension banner",
-        "High quality avatars",
-        "High-contrast navigation buttons",
-        "Home feed tabs",
-        "Immersive mode",
-        "Keep feed position",
-        "Keep media viewer in subreddit",
-        "Keyword filters",
-        "Media viewer black background",
-        "Media viewer fade",
-        "Open links directly",
-        "Open links externally",
-        "Open system share sheet",
-        "Permanently disable NSFW content",
-        "Post quick buttons",
-        "Post side panel",
-        "Private browsing mode",
-        "Redgifs audio",
-        "Remember collapsed comments",
-        "Remove subreddit dialog",
-        "Sanitize sharing links",
-        "Search hidden profiles",
-        "See-through status bar",
-        "Settings in sidebar",
-        "Share post content",
-        "Show flairs in home feed",
-        "Spoof signature",
-        "Start as guest",
-        "Swipe up for comments",
-        "Tablet grid feed",
-        "Theme",
-        "Video picture-in-picture",
-        "Video playback speed"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
-    "reddit-morphe-experimental-v2026.49.0-arm-v7a.apk": {
-      "name": "reddit-morphe-experimental",
-      "version": "2026.49.0",
-      "appKey": "reddit",
-      "appName": "Reddit",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "com.reddit.frontpage",
-      "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
-      ],
-      "appliedPatches": [
-        "Always show Hide",
-        "App icon",
-        "AutoModerator comments",
-        "Collapse all comments",
-        "Colorize comment indent lines",
-        "Comment emoji reply",
-        "Content-type filter",
-        "Copy text",
-        "Custom Feeds sidebar row",
-        "Custom font",
-        "Customize navigation bar",
-        "Customize post layout",
-        "Default video quality",
-        "Disable bottom bar auto-hide",
-        "Disable home feed auto-refresh",
-        "Disable modern home",
-        "Disable post detail swipe",
-        "Disable refresh on back to exit",
-        "Disable screenshot popup",
-        "Disable trackers",
-        "Double-tap to upvote",
-        "Download all from gallery",
-        "Download location",
-        "Enable debugging",
-        "Feed auto-scroll",
-        "Feed media max height",
-        "Finer text size",
-        "Fix NSFW warnings and unintended reveals",
-        "Flair filters",
-        "Force system font",
-        "Full width feed media",
-        "Full-screen reply",
-        "Hide Answers preview",
-        "Hide Ask button",
-        "Hide People also search for section",
-        "Hide Related Posts section",
-        "Hide Trending shelves",
-        "Hide Videos for you shelf",
-        "Hide ads",
-        "Hide comment flairs and badges",
-        "Hide communities shelf",
-        "Hide community highlights",
-        "Hide community menu badge",
-        "Hide home tabs",
-        "Hide interactive posts",
-        "Hide media viewer components",
-        "Hide navigation buttons",
-        "Hide post buttons",
-        "Hide sidebar components",
-        "Hide suspension banner",
-        "High quality avatars",
-        "High-contrast navigation buttons",
-        "Home feed tabs",
-        "Immersive mode",
-        "Keep feed position",
-        "Keep media viewer in subreddit",
-        "Keyword filters",
-        "Media viewer black background",
-        "Media viewer fade",
-        "Open links directly",
-        "Open links externally",
-        "Open system share sheet",
-        "Permanently disable NSFW content",
-        "Post quick buttons",
-        "Post side panel",
-        "Private browsing mode",
-        "Redgifs audio",
-        "Remember collapsed comments",
-        "Remove subreddit dialog",
-        "Sanitize sharing links",
-        "Search hidden profiles",
-        "See-through status bar",
-        "Settings in sidebar",
-        "Share post content",
-        "Show flairs in home feed",
-        "Spoof signature",
-        "Start as guest",
-        "Swipe up for comments",
-        "Tablet grid feed",
-        "Theme",
-        "Video picture-in-picture",
-        "Video playback speed"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
       "name": "youtube-morphe",
       "version": "21.35.448",
@@ -28090,179 +27509,6 @@
         "Force portrait orientation",
         "Glass menus",
         "GmsCore support",
-        "Hide ads",
-        "Hide flyout menu components",
-        "Hide layout components",
-        "Hide music action buttons",
-        "Jam queue sharing",
-        "Media notification controls",
-        "Miniplayer previous and next buttons",
-        "Navigation bar",
-        "No automatic mix",
-        "Open system share sheet",
-        "Pause when muted",
-        "Play album songs",
-        "Playback speed",
-        "Playlist tags",
-        "Playlist track tap action",
-        "PoToken provider",
-        "Queue likes filter",
-        "Remember repeat state",
-        "Remember shuffle state",
-        "Remember video quality",
-        "Remove background playback restrictions",
-        "Remove viewer discretion dialog",
-        "Return YouTube Dislike",
-        "Sanitize sharing links",
-        "Scrobbling",
-        "Settings menu filter",
-        "Skip silence",
-        "Sonos Cast",
-        "SoundProof",
-        "SponsorBlock",
-        "Spoof app version",
-        "Spoof video streams",
-        "Theme",
-        "Video effects",
-        "Third-party lyrics"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
-    "youtube-music-morphe-experimental-v9.47.52-arm64-v8a.apk": {
-      "name": "youtube-music-morphe-experimental",
-      "version": "9.47.52",
-      "appKey": "youtubemusic",
-      "appName": "YouTube Music",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "app.morphe.android.apps.youtube.music",
-      "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
-      ],
-      "appliedPatches": [
-        "A-B loop",
-        "Android Auto",
-        "Android Auto third-party apps",
-        "App refresh rate",
-        "Apple Music animated artwork",
-        "Change header",
-        "Change miniplayer color",
-        "Change start page",
-        "Check watch history domain name resolution",
-        "Crossfade",
-        "Custom branding",
-        "Custom font",
-        "Disable DRC audio",
-        "Disable QUIC protocol",
-        "Disable audio ducking",
-        "Disable auto captions",
-        "Disable dislike redirection",
-        "Disable swipe to change track",
-        "Discord Rich Presence",
-        "Downloads",
-        "Enable audio/video switch",
-        "Enable debugging",
-        "Enable exclusive audio playback",
-        "Enable forced miniplayer",
-        "Enable swipe to dismiss miniplayer",
-        "Force original audio",
-        "Force portrait orientation",
-        "Glass menus",
-        "GmsCore support",
-        "Hide ads",
-        "Hide flyout menu components",
-        "Hide layout components",
-        "Hide music action buttons",
-        "Jam queue sharing",
-        "Media notification controls",
-        "Miniplayer previous and next buttons",
-        "Navigation bar",
-        "No automatic mix",
-        "Open system share sheet",
-        "Pause when muted",
-        "Play album songs",
-        "Playback speed",
-        "Playlist tags",
-        "Playlist track tap action",
-        "PoToken provider",
-        "Queue likes filter",
-        "Remember repeat state",
-        "Remember shuffle state",
-        "Remember video quality",
-        "Remove background playback restrictions",
-        "Remove viewer discretion dialog",
-        "Return YouTube Dislike",
-        "Sanitize sharing links",
-        "Scrobbling",
-        "Settings menu filter",
-        "Skip silence",
-        "Sonos Cast",
-        "SoundProof",
-        "SponsorBlock",
-        "Spoof app version",
-        "Spoof video streams",
-        "Theme",
-        "Video effects",
-        "Third-party lyrics"
-      ],
-      "originBuild": "260673",
-      "publishedAt": "2026-12-04T17:22:31Z"
-    },
-    "youtube-music-morphe-experimental-module-v9.47.52-arm64-v8a.zip": {
-      "name": "youtube-music-morphe-experimental",
-      "version": "9.47.52",
-      "appKey": "youtubemusic",
-      "appName": "YouTube Music",
-      "arch": "arm64",
-      "fileType": "Module",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "app.morphe.android.apps.youtube.music",
-      "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
-      ],
-      "appliedPatches": [
-        "A-B loop",
-        "Android Auto",
-        "Android Auto third-party apps",
-        "App refresh rate",
-        "Apple Music animated artwork",
-        "Change header",
-        "Change miniplayer color",
-        "Change start page",
-        "Check watch history domain name resolution",
-        "Crossfade",
-        "Custom branding",
-        "Custom font",
-        "Disable DRC audio",
-        "Disable QUIC protocol",
-        "Disable audio ducking",
-        "Disable auto captions",
-        "Disable dislike redirection",
-        "Disable swipe to change track",
-        "Discord Rich Presence",
-        "Downloads",
-        "Enable audio/video switch",
-        "Enable debugging",
-        "Enable exclusive audio playback",
-        "Enable forced miniplayer",
-        "Enable swipe to dismiss miniplayer",
-        "Force original audio",
-        "Force portrait orientation",
-        "Glass menus",
         "Hide ads",
         "Hide flyout menu components",
         "Hide layout components",
@@ -31156,313 +30402,6 @@
       "originBuild": "260817",
       "publishedAt": "2026-12-22T12:44:43Z"
     },
-    "youtube-morphe-experimental-v21.47.483-all.apk": {
-      "name": "youtube-morphe-experimental",
-      "version": "21.47.483",
-      "appKey": "youtube",
-      "appName": "YouTube",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "app.morphe.android.youtube",
-      "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
-      ],
-      "appliedPatches": [
-        "AI channel filter",
-        "Add to queue",
-        "Ambient mode",
-        "App refresh rate",
-        "Ask flyout menu",
-        "Autoplay control",
-        "Bypass image region restrictions",
-        "Bypass link redirects",
-        "Captions",
-        "Casting",
-        "Change form factor",
-        "Change header",
-        "Change picture-in-picture actions",
-        "Change start page",
-        "Channel search",
-        "Channel whitelist",
-        "Check watch history domain name resolution",
-        "Comment search",
-        "Copy text",
-        "Copy video link",
-        "Custom branding",
-        "Custom font",
-        "Custom player overlay opacity",
-        "DeArrow",
-        "Disable DRC audio",
-        "Disable QUIC protocol",
-        "Disable Shorts resuming on startup",
-        "Disable auto feed refresh",
-        "Disable continue watching prompt",
-        "Disable double tap actions",
-        "Disable fullscreen gestures",
-        "Disable haptic feedback",
-        "Disable layout updates",
-        "Disable player popup panels",
-        "Disable playlist autoplay",
-        "Disable rolling number animations",
-        "Disable scrolling speed limit",
-        "Disable sign in to TV popup",
-        "Disable video codecs",
-        "Double tap to seek",
-        "Download post images",
-        "Downloads",
-        "Enable Shorts scrolling in incognito",
-        "Exit fullscreen mode",
-        "Feed card layout",
-        "Feed video actions",
-        "Feed view count",
-        "Force animations",
-        "Force fullscreen landscape",
-        "Force original audio",
-        "Fullscreen playlist panel",
-        "Fullscreen video scale",
-        "Ghost mode",
-        "Glass menus",
-        "GmsCore support",
-        "Hide Shorts components",
-        "Hide ads",
-        "Hide autoplay preview",
-        "Hide end screen cards",
-        "Hide end screen suggested video",
-        "Hide info cards",
-        "Hide layout components",
-        "Hide player flyout menu components",
-        "Hide player overlay buttons",
-        "Hide related video overlay",
-        "Hide related videos",
-        "Hide status bar",
-        "Hide timestamp",
-        "Hide video action buttons",
-        "Hold gesture",
-        "Loop count",
-        "Loop video",
-        "Mark as watched",
-        "Media notification controls",
-        "Miniplayer",
-        "Mute button",
-        "Niconico comments",
-        "On-the-go player",
-        "Open Shorts in regular player",
-        "Open channel of live avatar",
-        "Open links externally",
-        "Open post images in fullscreen",
-        "Open system share sheet",
-        "Open videos fullscreen",
-        "Override YouTube Music buttons",
-        "Picture-in-picture button",
-        "Play all",
-        "Playback buffer",
-        "Playback in feeds",
-        "Playback speed",
-        "Playlist button",
-        "Playlist improvements",
-        "Playlist search",
-        "PoToken provider",
-        "Reload video",
-        "Remember live stream playback position",
-        "Remove background playback restrictions",
-        "Remove viewer discretion dialog",
-        "Replay slower button",
-        "Restore original titles",
-        "Return YouTube Dislike",
-        "Return YouTube Username",
-        "Reverse playlist autoplay",
-        "Sanitize sharing links",
-        "Save to Watch later",
-        "Seekbar",
-        "Series tracking",
-        "Settings menu filter",
-        "Shorts action buttons",
-        "Shorts autoplay",
-        "Skip silence",
-        "Snackbar",
-        "SponsorBlock",
-        "Spoof app version",
-        "Spoof device dimensions",
-        "Spoof video streams",
-        "Swipe controls",
-        "Theme",
-        "Translate live chat",
-        "Translate posts",
-        "Ungroup notifications",
-        "Video delay",
-        "Video effects",
-        "Video quality",
-        "Voice over translation",
-        "Wide search bar",
-        "Shorts icon style",
-        "Player icon style",
-        "Navigation bar",
-        "Enable debugging",
-        "Android Auto parked app mode"
-      ],
-      "originBuild": "260700",
-      "publishedAt": "2026-12-07T22:01:52Z"
-    },
-    "youtube-morphe-experimental-module-v21.47.483-all.zip": {
-      "name": "youtube-morphe-experimental",
-      "version": "21.47.483",
-      "appKey": "youtube",
-      "appName": "YouTube",
-      "arch": "all",
-      "fileType": "Module",
-      "brandKey": "morphe",
-      "brandName": "Morphe",
-      "variant": "Experimental",
-      "subVariant": null,
-      "packageName": "app.morphe.android.youtube",
-      "patchSources": [
-        "MorpheApp/patches-2.5.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0"
-      ],
-      "appliedPatches": [
-        "AI channel filter",
-        "Add to queue",
-        "Ambient mode",
-        "App refresh rate",
-        "Ask flyout menu",
-        "Autoplay control",
-        "Bypass image region restrictions",
-        "Bypass link redirects",
-        "Captions",
-        "Casting",
-        "Change form factor",
-        "Change header",
-        "Change picture-in-picture actions",
-        "Change start page",
-        "Channel search",
-        "Channel whitelist",
-        "Check watch history domain name resolution",
-        "Comment search",
-        "Copy text",
-        "Copy video link",
-        "Custom branding",
-        "Custom font",
-        "Custom player overlay opacity",
-        "DeArrow",
-        "Disable DRC audio",
-        "Disable QUIC protocol",
-        "Disable Shorts resuming on startup",
-        "Disable auto feed refresh",
-        "Disable continue watching prompt",
-        "Disable double tap actions",
-        "Disable fullscreen gestures",
-        "Disable haptic feedback",
-        "Disable layout updates",
-        "Disable player popup panels",
-        "Disable playlist autoplay",
-        "Disable rolling number animations",
-        "Disable scrolling speed limit",
-        "Disable sign in to TV popup",
-        "Disable video codecs",
-        "Double tap to seek",
-        "Download post images",
-        "Downloads",
-        "Enable Shorts scrolling in incognito",
-        "Exit fullscreen mode",
-        "Feed card layout",
-        "Feed video actions",
-        "Feed view count",
-        "Force animations",
-        "Force fullscreen landscape",
-        "Force original audio",
-        "Fullscreen playlist panel",
-        "Fullscreen video scale",
-        "Ghost mode",
-        "Glass menus",
-        "Hide Shorts components",
-        "Hide ads",
-        "Hide autoplay preview",
-        "Hide end screen cards",
-        "Hide end screen suggested video",
-        "Hide info cards",
-        "Hide layout components",
-        "Hide player flyout menu components",
-        "Hide player overlay buttons",
-        "Hide related video overlay",
-        "Hide related videos",
-        "Hide status bar",
-        "Hide timestamp",
-        "Hide video action buttons",
-        "Hold gesture",
-        "Loop count",
-        "Loop video",
-        "Mark as watched",
-        "Media notification controls",
-        "Miniplayer",
-        "Mute button",
-        "Niconico comments",
-        "On-the-go player",
-        "Open Shorts in regular player",
-        "Open channel of live avatar",
-        "Open links externally",
-        "Open post images in fullscreen",
-        "Open system share sheet",
-        "Open videos fullscreen",
-        "Override YouTube Music buttons",
-        "Picture-in-picture button",
-        "Play all",
-        "Playback buffer",
-        "Playback in feeds",
-        "Playback speed",
-        "Playlist button",
-        "Playlist improvements",
-        "Playlist search",
-        "PoToken provider",
-        "Reload video",
-        "Remember live stream playback position",
-        "Remove background playback restrictions",
-        "Remove viewer discretion dialog",
-        "Replay slower button",
-        "Restore original titles",
-        "Return YouTube Dislike",
-        "Return YouTube Username",
-        "Reverse playlist autoplay",
-        "Sanitize sharing links",
-        "Save to Watch later",
-        "Seekbar",
-        "Series tracking",
-        "Settings menu filter",
-        "Shorts action buttons",
-        "Shorts autoplay",
-        "Skip silence",
-        "Snackbar",
-        "SponsorBlock",
-        "Spoof app version",
-        "Spoof device dimensions",
-        "Spoof video streams",
-        "Swipe controls",
-        "Theme",
-        "Translate live chat",
-        "Translate posts",
-        "Ungroup notifications",
-        "Video delay",
-        "Video effects",
-        "Video quality",
-        "Voice over translation",
-        "Wide search bar",
-        "Shorts icon style",
-        "Player icon style",
-        "Navigation bar",
-        "Enable debugging",
-        "Android Auto parked app mode"
-      ],
-      "originBuild": "260700",
-      "publishedAt": "2026-12-07T22:01:52Z"
-    },
     "youtube-lavinhoque33-v21.39.525-all.apk": {
       "name": "youtube-lavinhoque33",
       "version": "21.39.525",
@@ -33080,10 +32019,10 @@
       "subVariant": "Clone",
       "packageName": "com.amazon.amazonvideo.livingroom.mod",
       "patchSources": [
-        "ajstrick81/patches-1.69.1.mpp"
+        "ajstrick81/patches-1.72.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.69.1"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.5"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -33093,8 +32032,8 @@
         "Skip ads",
         "Clone Prime Video"
       ],
-      "originBuild": "260763",
-      "publishedAt": "2026-12-16T03:51:40Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "aliexpress-hxreborn-v8.180.6-arm-v7a.apk": {
       "name": "aliexpress-hxreborn",
@@ -40856,10 +39795,10 @@
       "subVariant": null,
       "packageName": "sbrowserx.com.sec.android.app.sbrowser",
       "patchSources": [
-        "vortexnode/patches-1.6.3.mpp"
+        "vortexnode/patches-1.6.4.mpp"
       ],
       "changelogs": [
-        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.6.3"
+        "https://github.com/vortexnode/SBrowserX/releases/tag/v1.6.4"
       ],
       "appliedPatches": [
         "AMOLED Black & Bottom Bar Transparency",
@@ -40879,8 +39818,8 @@
         "Unlock Compact Layout",
         "Unlock Debug settings menu"
       ],
-      "originBuild": "260793",
-      "publishedAt": "2026-12-19T21:43:04Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "twitch-lurk-v32.5.0-arm64-v8a.apk": {
       "name": "twitch-lurk",
@@ -41177,10 +40116,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.72.3.mpp"
+        "ajstrick81/patches-1.72.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.3"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.5"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -41188,8 +40127,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260804",
-      "publishedAt": "2026-12-20T21:42:54Z"
+      "originBuild": "260818",
+      "publishedAt": "2026-12-22T16:34:21Z"
     },
     "brave-browser-heval99-v1.101.67-arm64-v8a.apk": {
       "name": "brave-browser-heval99",
