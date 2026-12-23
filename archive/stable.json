@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-22T22:06:12Z"
+    "publishedAt": "2026-12-23T08:02:53Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -28716,13 +28716,14 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "SysAdminDoc/patches-0.28.0.mpp"
+        "SysAdminDoc/patches-0.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.29.0"
       ],
       "appliedPatches": [
         "Allow screenshots",
+        "Appear offline",
         "Ask before a like",
         "Audio delay",
         "Block Instant Games ads",
@@ -28737,7 +28738,9 @@
         "Clean up the story viewer",
         "Comment sheet options",
         "Default comment order",
+        "Default group order",
         "Default playback quality",
+        "Delete your posts",
         "Disable Audience Network",
         "Don't save search history",
         "Don't send reel watch history",
@@ -28828,7 +28831,9 @@
         "Show View profile on Marketplace sellers",
         "Show full post text",
         "Skip location prompts",
+        "Skip sensitive content covers",
         "Skip silent parts",
+        "Sort group search results",
         "Start on x86 devices",
         "Stop Story auto-advance",
         "Stop update prompts",
@@ -28844,6 +28849,7 @@
         "Turn off haptics",
         "Turn off screen transitions",
         "Upload Stories in HD",
+        "Upload photos in HD",
         "Use the phone's emoji",
         "Use the system font",
         "Video buffer",
@@ -28852,8 +28858,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260738",
-      "publishedAt": "2026-12-13T06:40:32Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "facebook-hushfacebook-material-you-v589.0.0.103.55-arm-v7a.apk": {
       "name": "facebook-hushfacebook-material-you",
@@ -28868,13 +28874,14 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "SysAdminDoc/patches-0.28.0.mpp"
+        "SysAdminDoc/patches-0.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.29.0"
       ],
       "appliedPatches": [
         "Allow screenshots",
+        "Appear offline",
         "Ask before a like",
         "Audio delay",
         "Block Instant Games ads",
@@ -28889,7 +28896,9 @@
         "Clean up the story viewer",
         "Comment sheet options",
         "Default comment order",
+        "Default group order",
         "Default playback quality",
+        "Delete your posts",
         "Disable Audience Network",
         "Don't save search history",
         "Don't send reel watch history",
@@ -28980,7 +28989,9 @@
         "Show View profile on Marketplace sellers",
         "Show full post text",
         "Skip location prompts",
+        "Skip sensitive content covers",
         "Skip silent parts",
+        "Sort group search results",
         "Start on x86 devices",
         "Stop Story auto-advance",
         "Stop update prompts",
@@ -28996,6 +29007,7 @@
         "Turn off haptics",
         "Turn off screen transitions",
         "Upload Stories in HD",
+        "Upload photos in HD",
         "Use the phone's emoji",
         "Use the system font",
         "Video buffer",
@@ -29004,8 +29016,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260738",
-      "publishedAt": "2026-12-13T06:40:32Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "facebook-hushfacebook-v589.0.0.103.55-arm-v7a.apk": {
       "name": "facebook-hushfacebook",
@@ -29020,14 +29032,15 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "SysAdminDoc/patches-0.28.0.mpp"
+        "SysAdminDoc/patches-0.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.29.0"
       ],
       "appliedPatches": [
         "AMOLED black theme",
         "Allow screenshots",
+        "Appear offline",
         "Ask before a like",
         "Audio delay",
         "Block Instant Games ads",
@@ -29042,7 +29055,9 @@
         "Clean up the story viewer",
         "Comment sheet options",
         "Default comment order",
+        "Default group order",
         "Default playback quality",
+        "Delete your posts",
         "Disable Audience Network",
         "Don't save search history",
         "Don't send reel watch history",
@@ -29133,7 +29148,9 @@
         "Show View profile on Marketplace sellers",
         "Show full post text",
         "Skip location prompts",
+        "Skip sensitive content covers",
         "Skip silent parts",
+        "Sort group search results",
         "Start on x86 devices",
         "Stop Story auto-advance",
         "Stop update prompts",
@@ -29149,6 +29166,7 @@
         "Turn off haptics",
         "Turn off screen transitions",
         "Upload Stories in HD",
+        "Upload photos in HD",
         "Use the phone's emoji",
         "Use the system font",
         "Video buffer",
@@ -29156,8 +29174,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260738",
-      "publishedAt": "2026-12-13T06:40:32Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "facebook-hushfacebook-v589.0.0.103.55-arm64-v8a.apk": {
       "name": "facebook-hushfacebook",
@@ -29172,14 +29190,15 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "SysAdminDoc/patches-0.28.0.mpp"
+        "SysAdminDoc/patches-0.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0"
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.29.0"
       ],
       "appliedPatches": [
         "AMOLED black theme",
         "Allow screenshots",
+        "Appear offline",
         "Ask before a like",
         "Audio delay",
         "Block Instant Games ads",
@@ -29194,7 +29213,9 @@
         "Clean up the story viewer",
         "Comment sheet options",
         "Default comment order",
+        "Default group order",
         "Default playback quality",
+        "Delete your posts",
         "Disable Audience Network",
         "Don't save search history",
         "Don't send reel watch history",
@@ -29285,7 +29306,9 @@
         "Show View profile on Marketplace sellers",
         "Show full post text",
         "Skip location prompts",
+        "Skip sensitive content covers",
         "Skip silent parts",
+        "Sort group search results",
         "Start on x86 devices",
         "Stop Story auto-advance",
         "Stop update prompts",
@@ -29301,6 +29324,7 @@
         "Turn off haptics",
         "Turn off screen transitions",
         "Upload Stories in HD",
+        "Upload photos in HD",
         "Use the phone's emoji",
         "Use the system font",
         "Video buffer",
@@ -29308,8 +29332,8 @@
         "Badge and logo colors",
         "Accent color"
       ],
-      "originBuild": "260738",
-      "publishedAt": "2026-12-13T06:40:32Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk": {
       "name": "instagram-piko-clone",
@@ -34389,42 +34413,6 @@
       "originBuild": "260750",
       "publishedAt": "2026-12-14T15:16:21Z"
     },
-    "facer-watch-faces-amfakh-v7.0.83_11172773_mobile_receiver.phone-all.apk": {
-      "name": "facer-watch-faces-amfakh",
-      "version": "7.0.83_11172773_mobile_receiver.phone",
-      "appKey": "facerwatchfaces",
-      "appName": "Facer Watch Faces",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "amfakh",
-      "brandName": "amfakh",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.jeremysteckling.facerrel",
-      "patchSources": [
-        "amfakh/patches-2.30.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/amfakh/fakh-patches/releases/tag/v2.30.0"
-      ],
-      "appliedPatches": [
-        "Dark mode",
-        "Disable analytics",
-        "GmsCore support",
-        "Hide Looks like tip",
-        "Hide category header emoji",
-        "Hide hero carousel",
-        "Hide promo popups",
-        "Hide storefront pill icons",
-        "Hide welcome card",
-        "Premium unlock",
-        "Stop Featured Looks autoplay",
-        "Stop video autoplay",
-        "Themed icon"
-      ],
-      "originBuild": "260750",
-      "publishedAt": "2026-12-14T15:16:21Z"
-    },
     "google-photos-k4z3x0r-v8.3.0.1035852144-all.apk": {
       "name": "google-photos-k4z3x0r",
       "version": "8.3.0.1035852144",
@@ -39495,15 +39483,16 @@
       "subVariant": null,
       "packageName": "com.rumble.battles",
       "patchSources": [
-        "jordanwoodson/patches-1.25.2.mpp"
+        "jordanwoodson/patches-1.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.2"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.29.0"
       ],
       "appliedPatches": [
         "Audio interruptions",
         "Background audio",
         "Black theme",
+        "Black video bars",
         "Block ads",
         "Block update prompts",
         "Chat filters",
@@ -39516,6 +39505,7 @@
         "Disable tracking SDKs",
         "Don't save searches",
         "Fill screen",
+        "Force landscape",
         "Guest chat",
         "Hide Create tab",
         "Hide Home sections",
@@ -39526,10 +39516,13 @@
         "Hide comments and related videos",
         "Hide cookie notice",
         "Hide premium-only videos",
+        "Hide streams",
         "Hide tipping and Rants",
+        "Hold for 2x speed",
         "Keep screen on while paused",
         "Local Premium features",
         "Lurk icon",
+        "My Feed list view",
         "Player gestures",
         "Refresh stream",
         "Remember playback speed",
@@ -39545,8 +39538,8 @@
         "Tabletop mode",
         "Video info while paused"
       ],
-      "originBuild": "260793",
-      "publishedAt": "2026-12-19T21:43:04Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "rumble-lurk-v3.26.0-arm-v7a.apk": {
       "name": "rumble-lurk",
@@ -39561,15 +39554,16 @@
       "subVariant": null,
       "packageName": "com.rumble.battles",
       "patchSources": [
-        "jordanwoodson/patches-1.25.2.mpp"
+        "jordanwoodson/patches-1.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.2"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.29.0"
       ],
       "appliedPatches": [
         "Audio interruptions",
         "Background audio",
         "Black theme",
+        "Black video bars",
         "Block ads",
         "Block update prompts",
         "Chat filters",
@@ -39582,6 +39576,7 @@
         "Disable tracking SDKs",
         "Don't save searches",
         "Fill screen",
+        "Force landscape",
         "Guest chat",
         "Hide Create tab",
         "Hide Home sections",
@@ -39592,10 +39587,13 @@
         "Hide comments and related videos",
         "Hide cookie notice",
         "Hide premium-only videos",
+        "Hide streams",
         "Hide tipping and Rants",
+        "Hold for 2x speed",
         "Keep screen on while paused",
         "Local Premium features",
         "Lurk icon",
+        "My Feed list view",
         "Player gestures",
         "Refresh stream",
         "Remember playback speed",
@@ -39611,8 +39609,8 @@
         "Tabletop mode",
         "Video info while paused"
       ],
-      "originBuild": "260793",
-      "publishedAt": "2026-12-19T21:43:04Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "samsung-browser-sbrowserx-v31.0.2.62-arm64-v8a.apk": {
       "name": "samsung-browser-sbrowserx",
@@ -39666,13 +39664,14 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "jordanwoodson/patches-1.25.2.mpp"
+        "jordanwoodson/patches-1.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.2"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.29.0"
       ],
       "appliedPatches": [
         "Audio button in picture-in-picture",
+        "Audio interruptions",
         "Auto-claim Drops",
         "Auto-claim channel points",
         "Avoid stitched ads",
@@ -39688,10 +39687,12 @@
         "Clean share links",
         "Compact chat",
         "Compact stream info",
+        "Default playback speed",
         "Disable analytics",
         "Disable autoplay",
         "Disable low latency",
         "Don't save searches",
+        "Double tap to seek",
         "Download clips",
         "Emote and badge info",
         "Fill screen",
@@ -39700,11 +39701,15 @@
         "Fix web page errors",
         "Force ExoPlayer",
         "Force landscape",
+        "Google sign-in",
         "Guest chat",
+        "Hide Home's tab row",
         "Hide chat header and input",
         "Hide content label",
         "Hide cookie notice",
         "Hide follow and notification buttons",
+        "Hide shared chat label",
+        "Hide streams",
         "Highlight first-time chatters",
         "Hold backspace",
         "Hold for 2x speed",
@@ -39713,23 +39718,28 @@
         "Lurk icon",
         "Mute live ads",
         "Navigation bar",
+        "No automatic feed refresh",
         "Player gestures",
         "Refresh stream",
+        "Reload chat history",
+        "Remember playback speed",
         "Remove tracking permissions",
         "Show deleted messages",
         "Show exact counts",
         "Sleep timer",
         "Startup tab",
+        "Stop raid redirects",
         "Tablet layout",
         "Tabletop mode",
         "Third-party badges",
         "Third-party emotes",
         "Use native player",
+        "Use the camera cutout area",
         "VOD chapters",
         "Watch without signing in"
       ],
-      "originBuild": "260793",
-      "publishedAt": "2026-12-19T21:43:04Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "twitch-lurk-v32.5.0-arm-v7a.apk": {
       "name": "twitch-lurk",
@@ -39744,13 +39754,14 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "jordanwoodson/patches-1.25.2.mpp"
+        "jordanwoodson/patches-1.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.2"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.29.0"
       ],
       "appliedPatches": [
         "Audio button in picture-in-picture",
+        "Audio interruptions",
         "Auto-claim Drops",
         "Auto-claim channel points",
         "Avoid stitched ads",
@@ -39766,10 +39777,12 @@
         "Clean share links",
         "Compact chat",
         "Compact stream info",
+        "Default playback speed",
         "Disable analytics",
         "Disable autoplay",
         "Disable low latency",
         "Don't save searches",
+        "Double tap to seek",
         "Download clips",
         "Emote and badge info",
         "Fill screen",
@@ -39778,11 +39791,15 @@
         "Fix web page errors",
         "Force ExoPlayer",
         "Force landscape",
+        "Google sign-in",
         "Guest chat",
+        "Hide Home's tab row",
         "Hide chat header and input",
         "Hide content label",
         "Hide cookie notice",
         "Hide follow and notification buttons",
+        "Hide shared chat label",
+        "Hide streams",
         "Highlight first-time chatters",
         "Hold backspace",
         "Hold for 2x speed",
@@ -39791,23 +39808,28 @@
         "Lurk icon",
         "Mute live ads",
         "Navigation bar",
+        "No automatic feed refresh",
         "Player gestures",
         "Refresh stream",
+        "Reload chat history",
+        "Remember playback speed",
         "Remove tracking permissions",
         "Show deleted messages",
         "Show exact counts",
         "Sleep timer",
         "Startup tab",
+        "Stop raid redirects",
         "Tablet layout",
         "Tabletop mode",
         "Third-party badges",
         "Third-party emotes",
         "Use native player",
+        "Use the camera cutout area",
         "VOD chapters",
         "Watch without signing in"
       ],
-      "originBuild": "260793",
-      "publishedAt": "2026-12-19T21:43:04Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "kick-lurk-v40.35.11-arm-v7a.apk": {
       "name": "kick-lurk",
@@ -39822,20 +39844,23 @@
       "subVariant": null,
       "packageName": "com.kick.mobile",
       "patchSources": [
-        "jordanwoodson/patches-1.25.3.mpp"
+        "jordanwoodson/patches-1.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.3"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.29.0"
       ],
       "appliedPatches": [
+        "Audio interruptions",
         "Background audio",
         "Black theme",
         "Block update prompts",
         "Chat filters",
+        "Chat font",
         "Chat search",
         "Chat text size",
         "Chat timestamps",
         "Clean share links",
+        "Default playback speed",
         "Disable analytics",
         "Disable autoplay",
         "Disable low latency",
@@ -39843,6 +39868,8 @@
         "Fill screen",
         "Fix Back on Home",
         "Fix chat replay",
+        "Force landscape",
+        "Google sign-in",
         "Guest chat",
         "Hide Clips",
         "Hide Home sections",
@@ -39850,12 +39877,18 @@
         "Hide chat highlights",
         "Hide mature content warning",
         "Hide rating prompt",
+        "Hide streams",
         "Hide subscription upsells",
+        "Hold for 2x speed",
+        "Keep the chosen quality",
         "Lurk icon",
         "Lurk in account menu",
         "Mute live ads",
+        "No automatic feed refresh",
         "Player gestures",
+        "Reconnect after an outage",
         "Refresh stream",
+        "Remember playback speed",
         "Remove tracking permissions",
         "Show deleted messages",
         "Show exact counts",
@@ -39869,8 +39902,8 @@
         "Third-party badges",
         "Third-party emotes"
       ],
-      "originBuild": "260795",
-      "publishedAt": "2026-12-19T23:51:55Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "kick-lurk-v40.35.11-arm64-v8a.apk": {
       "name": "kick-lurk",
@@ -39885,20 +39918,23 @@
       "subVariant": null,
       "packageName": "com.kick.mobile",
       "patchSources": [
-        "jordanwoodson/patches-1.25.3.mpp"
+        "jordanwoodson/patches-1.29.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.25.3"
+        "https://github.com/jordanwoodson/lurk-morphe-patches/releases/tag/v1.29.0"
       ],
       "appliedPatches": [
+        "Audio interruptions",
         "Background audio",
         "Black theme",
         "Block update prompts",
         "Chat filters",
+        "Chat font",
         "Chat search",
         "Chat text size",
         "Chat timestamps",
         "Clean share links",
+        "Default playback speed",
         "Disable analytics",
         "Disable autoplay",
         "Disable low latency",
@@ -39906,6 +39942,8 @@
         "Fill screen",
         "Fix Back on Home",
         "Fix chat replay",
+        "Force landscape",
+        "Google sign-in",
         "Guest chat",
         "Hide Clips",
         "Hide Home sections",
@@ -39913,12 +39951,18 @@
         "Hide chat highlights",
         "Hide mature content warning",
         "Hide rating prompt",
+        "Hide streams",
         "Hide subscription upsells",
+        "Hold for 2x speed",
+        "Keep the chosen quality",
         "Lurk icon",
         "Lurk in account menu",
         "Mute live ads",
+        "No automatic feed refresh",
         "Player gestures",
+        "Reconnect after an outage",
         "Refresh stream",
+        "Remember playback speed",
         "Remove tracking permissions",
         "Show deleted messages",
         "Show exact counts",
@@ -39932,8 +39976,8 @@
         "Third-party badges",
         "Third-party emotes"
       ],
-      "originBuild": "260795",
-      "publishedAt": "2026-12-19T23:51:55Z"
+      "originBuild": "260823",
+      "publishedAt": "2026-12-23T08:01:52Z"
     },
     "netflix-ajstrick81-android-tv-v13.2.2-arm-v7a.apk": {
       "name": "netflix-ajstrick81-android-tv",
