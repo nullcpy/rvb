@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-23T12:16:47Z"
+    "publishedAt": "2026-12-23T16:18:58Z"
   },
   "files": {
     "google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
@@ -2996,10 +2996,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3056,6 +3056,7 @@
         "Hide navigation buttons",
         "Hide pinned posts",
         "Hide post buttons",
+        "Hide search bar logo",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -3103,8 +3104,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "reddit-morphe-module-v2026.40.0-arm-v7a.zip": {
       "name": "reddit-morphe",
@@ -3119,10 +3120,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3179,6 +3180,7 @@
         "Hide navigation buttons",
         "Hide pinned posts",
         "Hide post buttons",
+        "Hide search bar logo",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -3226,8 +3228,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "reddit-morphe-v2026.40.0-arm64-v8a.apk": {
       "name": "reddit-morphe",
@@ -3242,10 +3244,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3302,6 +3304,7 @@
         "Hide navigation buttons",
         "Hide pinned posts",
         "Hide post buttons",
+        "Hide search bar logo",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -3349,8 +3352,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "reddit-morphe-v2026.40.0-arm-v7a.apk": {
       "name": "reddit-morphe",
@@ -3365,10 +3368,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3425,6 +3428,7 @@
         "Hide navigation buttons",
         "Hide pinned posts",
         "Hide post buttons",
+        "Hide search bar logo",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -3472,8 +3476,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "google-keyboard-jasonwu1994-clone-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994-clone",
@@ -6627,10 +6631,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6708,8 +6712,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -6724,10 +6728,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6804,8 +6808,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -6820,10 +6824,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6901,8 +6905,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -6917,10 +6921,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6997,8 +7001,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "google-photos-akashsriram-unclone-v8.2.1.1030301731-arm-v7a.apk": {
       "name": "google-photos-akashsriram-unclone",
@@ -8200,10 +8204,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -8313,6 +8317,7 @@
         "Remove viewer discretion dialog",
         "Replay slower button",
         "Restore home feed",
+        "Restore old YouTube font",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -8349,8 +8354,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-morphe-v21.35.448-all.apk": {
       "name": "youtube-morphe",
@@ -8365,10 +8370,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -8479,6 +8484,7 @@
         "Remove viewer discretion dialog",
         "Replay slower button",
         "Restore home feed",
+        "Restore old YouTube font",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -8515,8 +8521,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "reddit-morphe-experimental-v2026.50.0-arm64-v8a.apk": {
       "name": "reddit-morphe-experimental",
@@ -10923,10 +10929,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -10983,6 +10989,7 @@
         "Hide navigation buttons",
         "Hide pinned posts",
         "Hide post buttons",
+        "Hide search bar logo",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -11030,8 +11037,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "reddit-morphe-experimental-module-v2026.51.0-arm64-v8a.zip": {
       "name": "reddit-morphe-experimental",
@@ -11046,10 +11053,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11106,6 +11113,7 @@
         "Hide navigation buttons",
         "Hide pinned posts",
         "Hide post buttons",
+        "Hide search bar logo",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -11153,8 +11161,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "reddit-morphe-experimental-v2026.51.0-arm-v7a.apk": {
       "name": "reddit-morphe-experimental",
@@ -11169,10 +11177,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11229,6 +11237,7 @@
         "Hide navigation buttons",
         "Hide pinned posts",
         "Hide post buttons",
+        "Hide search bar logo",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -11276,8 +11285,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "reddit-morphe-experimental-module-v2026.51.0-arm-v7a.zip": {
       "name": "reddit-morphe-experimental",
@@ -11292,10 +11301,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11352,6 +11361,7 @@
         "Hide navigation buttons",
         "Hide pinned posts",
         "Hide post buttons",
+        "Hide search bar logo",
         "Hide sidebar components",
         "Hide suspension banner",
         "Hide viewed posts",
@@ -11399,8 +11409,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-morphe-experimental-module-v21.50.524-all.zip": {
       "name": "youtube-morphe-experimental",
@@ -11415,10 +11425,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -11528,6 +11538,7 @@
         "Remove viewer discretion dialog",
         "Replay slower button",
         "Restore home feed",
+        "Restore old YouTube font",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -11564,8 +11575,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-morphe-experimental-v21.50.524-all.apk": {
       "name": "youtube-morphe-experimental",
@@ -11580,10 +11591,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -11694,6 +11705,7 @@
         "Remove viewer discretion dialog",
         "Replay slower button",
         "Restore home feed",
+        "Restore old YouTube font",
         "Restore original titles",
         "Return YouTube Dislike",
         "Return YouTube Username",
@@ -11730,8 +11742,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-music-morphe-experimental-v9.51.51-arm-v7a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -11746,10 +11758,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -11827,8 +11839,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-music-morphe-experimental-module-v9.51.51-arm64-v8a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -11843,10 +11855,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -11923,8 +11935,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-music-morphe-experimental-v9.51.51-arm64-v8a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -11939,10 +11951,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -12020,8 +12032,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     },
     "youtube-music-morphe-experimental-module-v9.51.51-arm-v7a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -12036,10 +12048,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.1.mpp"
+        "MorpheApp/patches-2.8.0-dev.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -12116,8 +12128,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260819",
-      "publishedAt": "2026-12-22T20:15:52Z"
+      "originBuild": "260826",
+      "publishedAt": "2026-12-23T16:15:21Z"
     }
   }
 }
