@@ -711,7 +711,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
   },
   "FacerWatchFaces-amfakh": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.jeremysteckling.facerrel",
     "app-name": "Facer Watch Faces",
     "brand": "amfakh",
@@ -1306,7 +1306,7 @@
     "apkpure-dlurl": "https://apkpure.com/ilovepdf-pdf-editor-scanner/com.ilovepdf.www"
   },
   "ImageVideoDateFixer-WaggBR": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "eu.duong.imagedatefixer",
     "app-name": "Image & Video Date Fixer",
     "brand": "WaggBR",
@@ -1371,7 +1371,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram"
   },
   "Instagram-Piko": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "crimera/piko",
@@ -1382,7 +1382,7 @@
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
   "Instagram-Piko-Clone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "sub-variant": "Clone",
@@ -1828,7 +1828,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/picsart/com.picsart.studio"
   },
   "PicsArt-WaggBR": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.picsart.studio",
     "app-name": "PicsArt",
     "arch": "all",
@@ -1895,7 +1895,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/pixiv/jp.pxv.android"
   },
   "pixiv-Piracola": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "jp.pxv.android",
     "app-name": "pixiv",
     "brand": "Piracola",
@@ -2894,7 +2894,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/twitch/tv.twitch.android.app"
   },
   "Twitter-Piko": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "patches-source": "crimera/piko",
@@ -2905,7 +2905,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Twitter-Piko-MaterialYou": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "variant": "Material You",
@@ -2918,7 +2918,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Twitter-Piko-NewX": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "brand": "Piko",
@@ -2964,7 +2964,7 @@
     "apkpure-dlurl": "https://apkpure.com/web-video-cast-browser-to-tv-app/com.instantbits.cast.webvideo"
   },
   "WhatsApp-MightyMich": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.whatsapp",
     "app-name": "WhatsApp",
     "brand": "MightyMich",
@@ -3038,7 +3038,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -3085,7 +3085,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",
