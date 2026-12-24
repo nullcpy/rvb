@@ -471,7 +471,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/chess/com.chess"
   },
   "ChessDotCom-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.chess",
     "app-name": "Chess.com",
     "brand": "hyzor",
@@ -640,7 +640,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/duolingo/com.duolingo"
   },
   "Duolingo-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.duolingo",
     "app-name": "Duolingo",
     "brand": "hyzor",
@@ -743,7 +743,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/foldersync/dk.tacit.android.foldersync.lite"
   },
   "FolderSync-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "dk.tacit.android.foldersync.lite",
     "app-name": "FolderSync",
     "brand": "hyzor",
@@ -1306,7 +1306,7 @@
     "apkpure-dlurl": "https://apkpure.com/ilovepdf-pdf-editor-scanner/com.ilovepdf.www"
   },
   "ImageVideoDateFixer-WaggBR": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "eu.duong.imagedatefixer",
     "app-name": "Image & Video Date Fixer",
     "brand": "WaggBR",
@@ -1371,7 +1371,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram"
   },
   "Instagram-Piko": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "crimera/piko",
@@ -1382,7 +1382,7 @@
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
   "Instagram-Piko-Clone": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "sub-variant": "Clone",
@@ -1501,7 +1501,7 @@
     "apkpure-dlurl": "https://apkpure.com/kwgt-kustom-widget-maker/org.kustom.widget"
   },
   "Letterboxd-mvaishak": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.letterboxd.letterboxd",
     "app-name": "Letterboxd",
     "brand": "mvaishak",
@@ -1513,7 +1513,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/letterboxd/com.letterboxd.letterboxd"
   },
   "Letterboxd-mvaishak-MaterialYou": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.letterboxd.letterboxd",
     "app-name": "Letterboxd",
     "brand": "mvaishak",
@@ -1726,7 +1726,7 @@
     "apkpure-dlurl": "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
   },
   "NovaLauncher-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.teslacoilsw.launcher",
     "app-name": "Nova Launcher",
     "patch-folder": "nova",
@@ -1828,7 +1828,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/picsart/com.picsart.studio"
   },
   "PicsArt-WaggBR": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.picsart.studio",
     "app-name": "PicsArt",
     "arch": "all",
@@ -1895,7 +1895,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/pixiv/jp.pxv.android"
   },
   "pixiv-Piracola": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "jp.pxv.android",
     "app-name": "pixiv",
     "brand": "Piracola",
@@ -1941,7 +1941,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/projectivy-launcher/com.spocky.projengmenu/"
   },
   "ProjectivyLauncher-hyzor-AndroidTV": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.spocky.projengmenu",
     "app-name": "Projectivy Launcher",
     "variant": "Android TV",
@@ -2815,7 +2815,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/trakt-tv-series-et-films/tv.trakt.trakt"
   },
   "TraktTV-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "tv.trakt.trakt",
     "app-name": "trakt.TV",
     "brand": "hyzor",
@@ -2894,7 +2894,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/twitch/tv.twitch.android.app"
   },
   "Twitter-Piko": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "patches-source": "crimera/piko",
@@ -2905,7 +2905,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Twitter-Piko-MaterialYou": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "variant": "Material You",
@@ -2918,7 +2918,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Twitter-Piko-NewX": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "brand": "Piko",
@@ -3038,7 +3038,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-lavinhoque33": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -3085,7 +3085,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-lavinhoque33": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",
