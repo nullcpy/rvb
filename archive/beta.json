@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-24T12:09:12Z"
+    "publishedAt": "2026-12-24T19:33:30Z"
   },
   "files": {
     "google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
@@ -2996,10 +2996,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.3.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3104,8 +3104,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260829",
-      "publishedAt": "2026-12-23T21:39:14Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "reddit-morphe-module-v2026.40.0-arm-v7a.zip": {
       "name": "reddit-morphe",
@@ -3120,10 +3120,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.3.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3228,8 +3228,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260829",
-      "publishedAt": "2026-12-23T21:39:14Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "reddit-morphe-v2026.40.0-arm64-v8a.apk": {
       "name": "reddit-morphe",
@@ -3244,10 +3244,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.3.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3352,8 +3352,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260829",
-      "publishedAt": "2026-12-23T21:39:14Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "reddit-morphe-v2026.40.0-arm-v7a.apk": {
       "name": "reddit-morphe",
@@ -3368,10 +3368,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.3.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3476,8 +3476,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260829",
-      "publishedAt": "2026-12-23T21:39:14Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "google-keyboard-jasonwu1994-clone-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994-clone",
@@ -6631,10 +6631,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6687,7 +6687,6 @@
         "Player view count",
         "Playlist tags",
         "Playlist track tap action",
-        "PoToken provider",
         "Queue likes filter",
         "Remember repeat state",
         "Remember shuffle state",
@@ -6712,8 +6711,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -6728,10 +6727,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6783,7 +6782,6 @@
         "Player view count",
         "Playlist tags",
         "Playlist track tap action",
-        "PoToken provider",
         "Queue likes filter",
         "Remember repeat state",
         "Remember shuffle state",
@@ -6808,8 +6806,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-music-morphe-v9.35.54-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -6824,10 +6822,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6880,7 +6878,6 @@
         "Player view count",
         "Playlist tags",
         "Playlist track tap action",
-        "PoToken provider",
         "Queue likes filter",
         "Remember repeat state",
         "Remember shuffle state",
@@ -6905,8 +6902,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -6921,10 +6918,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -6976,7 +6973,6 @@
         "Player view count",
         "Playlist tags",
         "Playlist track tap action",
-        "PoToken provider",
         "Queue likes filter",
         "Remember repeat state",
         "Remember shuffle state",
@@ -7001,8 +6997,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "google-photos-akashsriram-unclone-v8.2.1.1030301731-arm-v7a.apk": {
       "name": "google-photos-akashsriram-unclone",
@@ -8207,10 +8203,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -8289,6 +8285,7 @@
         "Hide video action buttons",
         "Hold gesture",
         "Keyboard shortcuts",
+        "Liquid glass",
         "Loop count",
         "Loop video",
         "Mark as watched",
@@ -8313,7 +8310,6 @@
         "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
-        "PoToken provider",
         "Reload video",
         "Remember live stream playback position",
         "Remove background playback restrictions",
@@ -8357,8 +8353,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-morphe-v21.35.448-all.apk": {
       "name": "youtube-morphe",
@@ -8373,10 +8369,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -8456,6 +8452,7 @@
         "Hide video action buttons",
         "Hold gesture",
         "Keyboard shortcuts",
+        "Liquid glass",
         "Loop count",
         "Loop video",
         "Mark as watched",
@@ -8480,7 +8477,6 @@
         "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
-        "PoToken provider",
         "Reload video",
         "Remember live stream playback position",
         "Remove background playback restrictions",
@@ -8524,8 +8520,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "reddit-morphe-experimental-v2026.50.0-arm64-v8a.apk": {
       "name": "reddit-morphe-experimental",
@@ -10940,10 +10936,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.3.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11048,8 +11044,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260829",
-      "publishedAt": "2026-12-23T21:39:14Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "reddit-morphe-experimental-module-v2026.51.0-arm64-v8a.zip": {
       "name": "reddit-morphe-experimental",
@@ -11064,10 +11060,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.3.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11172,8 +11168,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260829",
-      "publishedAt": "2026-12-23T21:39:14Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "reddit-morphe-experimental-v2026.51.0-arm-v7a.apk": {
       "name": "reddit-morphe-experimental",
@@ -11188,10 +11184,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.3.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11296,8 +11292,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260829",
-      "publishedAt": "2026-12-23T21:39:14Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "reddit-morphe-experimental-module-v2026.51.0-arm-v7a.zip": {
       "name": "reddit-morphe-experimental",
@@ -11312,10 +11308,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.3.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11420,8 +11416,8 @@
         "Video playback speed",
         "Volume key navigation"
       ],
-      "originBuild": "260829",
-      "publishedAt": "2026-12-23T21:39:14Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-morphe-experimental-module-v21.50.524-all.zip": {
       "name": "youtube-morphe-experimental",
@@ -11436,10 +11432,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -11518,6 +11514,7 @@
         "Hide video action buttons",
         "Hold gesture",
         "Keyboard shortcuts",
+        "Liquid glass",
         "Loop count",
         "Loop video",
         "Mark as watched",
@@ -11542,7 +11539,6 @@
         "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
-        "PoToken provider",
         "Reload video",
         "Remember live stream playback position",
         "Remove background playback restrictions",
@@ -11586,8 +11582,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-morphe-experimental-v21.50.524-all.apk": {
       "name": "youtube-morphe-experimental",
@@ -11602,10 +11598,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -11685,6 +11681,7 @@
         "Hide video action buttons",
         "Hold gesture",
         "Keyboard shortcuts",
+        "Liquid glass",
         "Loop count",
         "Loop video",
         "Mark as watched",
@@ -11709,7 +11706,6 @@
         "Playlist cleanup",
         "Playlist improvements",
         "Playlist search",
-        "PoToken provider",
         "Reload video",
         "Remember live stream playback position",
         "Remove background playback restrictions",
@@ -11753,8 +11749,8 @@
         "Enable debugging",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-music-morphe-experimental-v9.51.51-arm-v7a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -11769,10 +11765,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -11825,7 +11821,6 @@
         "Player view count",
         "Playlist tags",
         "Playlist track tap action",
-        "PoToken provider",
         "Queue likes filter",
         "Remember repeat state",
         "Remember shuffle state",
@@ -11850,8 +11845,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-music-morphe-experimental-module-v9.51.51-arm64-v8a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -11866,10 +11861,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -11921,7 +11916,6 @@
         "Player view count",
         "Playlist tags",
         "Playlist track tap action",
-        "PoToken provider",
         "Queue likes filter",
         "Remember repeat state",
         "Remember shuffle state",
@@ -11946,8 +11940,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-music-morphe-experimental-v9.51.51-arm64-v8a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -11962,10 +11956,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -12018,7 +12012,6 @@
         "Player view count",
         "Playlist tags",
         "Playlist track tap action",
-        "PoToken provider",
         "Queue likes filter",
         "Remember repeat state",
         "Remember shuffle state",
@@ -12043,8 +12036,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     },
     "youtube-music-morphe-experimental-module-v9.51.51-arm-v7a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -12059,10 +12052,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0-dev.4.mpp"
+        "MorpheApp/patches-2.8.0-dev.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -12114,7 +12107,6 @@
         "Player view count",
         "Playlist tags",
         "Playlist track tap action",
-        "PoToken provider",
         "Queue likes filter",
         "Remember repeat state",
         "Remember shuffle state",
@@ -12139,8 +12131,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260834",
-      "publishedAt": "2026-12-24T12:07:45Z"
+      "originBuild": "260837",
+      "publishedAt": "2026-12-24T19:31:54Z"
     }
   }
 }
