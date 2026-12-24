@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-24T00:23:31Z"
+    "publishedAt": "2026-12-24T06:06:43Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -40991,10 +40991,10 @@
       "subVariant": null,
       "packageName": "com.jeremysteckling.facerrel",
       "patchSources": [
-        "amfakh/patches-2.34.0.mpp"
+        "amfakh/patches-2.35.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/amfakh/fakh-patches/releases/tag/v2.34.0"
+        "https://github.com/amfakh/fakh-patches/releases/tag/v2.35.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -41011,8 +41011,8 @@
         "Stop video autoplay",
         "Themed icon"
       ],
-      "originBuild": "260822",
-      "publishedAt": "2026-12-22T22:05:24Z"
+      "originBuild": "260833",
+      "publishedAt": "2026-12-24T06:05:29Z"
     },
     "google-photos-devanced-v8.2.1.1030128190-arm64-v8a.apk": {
       "name": "google-photos-devanced",
@@ -41704,6 +41704,132 @@
       ],
       "originBuild": "260830",
       "publishedAt": "2026-12-23T21:46:02Z"
+    },
+    "letterboxd-mvaishak-material-you-v3.6.15-arm-v7a.apk": {
+      "name": "letterboxd-mvaishak-material-you",
+      "version": "3.6.15",
+      "appKey": "letterboxd",
+      "appName": "Letterboxd",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "mvaishak",
+      "brandName": "mvaishak",
+      "variant": "Material You",
+      "subVariant": null,
+      "packageName": "com.letterboxd.letterboxd",
+      "patchSources": [
+        "mvaishak/patches-3.2.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0"
+      ],
+      "appliedPatches": [
+        "Appearance",
+        "Custom artwork",
+        "Denser poster grid",
+        "Film release alerts",
+        "Hide ads",
+        "Hide sponsored content",
+        "Letterboxd Mods",
+        "Material You theme",
+        "Where to Watch"
+      ],
+      "originBuild": "260833",
+      "publishedAt": "2026-12-24T06:05:29Z"
+    },
+    "letterboxd-mvaishak-material-you-v3.6.15-arm64-v8a.apk": {
+      "name": "letterboxd-mvaishak-material-you",
+      "version": "3.6.15",
+      "appKey": "letterboxd",
+      "appName": "Letterboxd",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "mvaishak",
+      "brandName": "mvaishak",
+      "variant": "Material You",
+      "subVariant": null,
+      "packageName": "com.letterboxd.letterboxd",
+      "patchSources": [
+        "mvaishak/patches-3.2.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0"
+      ],
+      "appliedPatches": [
+        "Appearance",
+        "Custom artwork",
+        "Denser poster grid",
+        "Film release alerts",
+        "Hide ads",
+        "Hide sponsored content",
+        "Letterboxd Mods",
+        "Material You theme",
+        "Where to Watch"
+      ],
+      "originBuild": "260833",
+      "publishedAt": "2026-12-24T06:05:29Z"
+    },
+    "letterboxd-mvaishak-v3.6.15-arm-v7a.apk": {
+      "name": "letterboxd-mvaishak",
+      "version": "3.6.15",
+      "appKey": "letterboxd",
+      "appName": "Letterboxd",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "mvaishak",
+      "brandName": "mvaishak",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.letterboxd.letterboxd",
+      "patchSources": [
+        "mvaishak/patches-3.2.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0"
+      ],
+      "appliedPatches": [
+        "Appearance",
+        "Custom artwork",
+        "Denser poster grid",
+        "Film release alerts",
+        "Hide ads",
+        "Hide sponsored content",
+        "Letterboxd Mods",
+        "Where to Watch"
+      ],
+      "originBuild": "260833",
+      "publishedAt": "2026-12-24T06:05:29Z"
+    },
+    "letterboxd-mvaishak-v3.6.15-arm64-v8a.apk": {
+      "name": "letterboxd-mvaishak",
+      "version": "3.6.15",
+      "appKey": "letterboxd",
+      "appName": "Letterboxd",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "mvaishak",
+      "brandName": "mvaishak",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.letterboxd.letterboxd",
+      "patchSources": [
+        "mvaishak/patches-3.2.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0"
+      ],
+      "appliedPatches": [
+        "Appearance",
+        "Custom artwork",
+        "Denser poster grid",
+        "Film release alerts",
+        "Hide ads",
+        "Hide sponsored content",
+        "Letterboxd Mods",
+        "Where to Watch"
+      ],
+      "originBuild": "260833",
+      "publishedAt": "2026-12-24T06:05:29Z"
     }
   }
 }
