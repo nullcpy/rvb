@@ -60,15 +60,15 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/tiktok-pte-ltd/tiktok-lite-3"
 uptodown-dlurl = "https://tiktok-lite-musically-go.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/tiktok-lite-app/com.ss.android.ugc.tiktok.lite"
 
-[TikTokLite-hushfeed]
+[TikTokLite-HushFeed]
 enabled = true
-pkg-name = "com.ss.android.ugc.tiktok.lite"
+pkg-name = "com.zhiliaoapp.musically.go"
 app-name = "TikTok Lite"
-brand = "hushfeed"
+brand = "HushFeed"
 arch = "all"
-patches-source = "SysAdminDoc/hushfeed"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/tiktok-pte-ltd/tiktok-lite-3"
-uptodown-dlurl = "https://tiktok-lite-musically-go.en.uptodown.com/android"
-apkpure-dlurl = "https://apkpure.com/tiktok-lite-app/com.ss.android.ugc.tiktok.lite"
-
+patches-source = "SysAdminDoc/HushFeed"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/tiktok-pte-ltd/tiktok-lite-save-data"
+uptodown-dlurl = "https://tiktok-lite-musically-go.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/tiktok-lite-app/com.zhiliaoapp.musically.go"
+apkcombo-dlurl = "https://apkcombo.com/tiktok-lite-2/com.zhiliaoapp.musically.go"
 
