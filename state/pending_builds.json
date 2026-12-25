@@ -5,29 +5,11 @@
       "arches": [
         "arm-v7a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
-      "run": 51734458139,
-      "ts": "2026-12-25T06:12:17Z",
+      "run": 51780295064,
+      "ts": "2026-12-25T12:07:12Z",
       "cfg": "2f581881fa157589443eb614521c6f88d83e0b7b"
-    },
-    "ChatGPT-lokesh": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "70cf8426ad3687f4a3883df2485fe912a30a5570"
-    },
-    "TikTokLite-HushFeed": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "21e442f0f2d189c2530bcc576179d825debb67dd"
     }
   },
   "beta": {}

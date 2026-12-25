@@ -4289,6 +4289,33 @@
         "arch": "all",
         "build-mode": "apk"
       }
+    },
+    "ChatGPT-lokesh": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "lokesh-sparrow/loki-patches",
+        "brand": "lokesh",
+        "app-name": "ChatGPT",
+        "pkg-name": "com.openai.chatgpt",
+        "included-patches": "'Copy answers as plain text' 'Disable Play Store updates' 'Export chats as Markdown' 'Hide ads' 'Hide upgrade prompts' 'Open links in your browser' 'Remove screenshot detection' 'Remove telemetry'",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "TikTokLite-HushFeed": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "SysAdminDoc/HushFeed",
+        "brand": "HushFeed",
+        "app-name": "TikTok Lite",
+        "pkg-name": "com.zhiliaoapp.musically.go",
+        "arch": "all",
+        "build-mode": "apk"
+      }
     }
   },
   "beta": {
