@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260844",
+    "channel": "stable",
+    "publishedAt": "2026-12-25T12:08:09Z"
+  },
+  "files": {
+    "chatgpt-lokesh-v1.2026.349-all.apk": {
+      "name": "chatgpt-lokesh",
+      "version": "1.2026.349",
+      "appKey": "chatgpt",
+      "appName": "ChatGPT",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.openai.chatgpt",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.11.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0"
+      ],
+      "appliedPatches": [
+        "Export chats as Markdown (ChatGPT)",
+        "Hide ads (ChatGPT)",
+        "Hide upgrade prompts (ChatGPT)",
+        "Remove screenshot detection (ChatGPT)",
+        "Remove telemetry (ChatGPT)"
+      ],
+      "originBuild": "260844",
+      "publishedAt": "2026-12-25T12:08:09Z"
+    },
+    "tiktok-lite-hushfeed-v47.8.2-all.apk": {
+      "name": "tiktok-lite-hushfeed",
+      "version": "47.8.2",
+      "appKey": "tiktoklite",
+      "appName": "TikTok Lite",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hushfeed",
+      "brandName": "HushFeed",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.zhiliaoapp.musically.go",
+      "patchSources": [
+        "SysAdminDoc/patches-0.90.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushFeed/releases/tag/v0.90.0"
+      ],
+      "appliedPatches": [
+        "Always show publish date",
+        "Block contact list access",
+        "Block installed app scanning",
+        "Camera and microphone indicator",
+        "Dark mode",
+        "Diagnostic tools",
+        "Disable screen capture detection",
+        "Double-tap controls",
+        "Downloads",
+        "Feed filter",
+        "Feed tab navigation",
+        "Ghost mode",
+        "Hide video overlays",
+        "In-app browser privacy guard",
+        "Keep playing in the background",
+        "Remember clear display",
+        "SIM spoof",
+        "Sanitize sharing links",
+        "Settings",
+        "Show author region"
+      ],
+      "originBuild": "260844",
+      "publishedAt": "2026-12-25T12:08:09Z"
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-25T06:15:59Z"
+    "publishedAt": "2026-12-25T12:08:49Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -17808,33 +17808,6 @@
       "originBuild": "260439",
       "publishedAt": "2026-11-01T20:12:22Z"
     },
-    "proton-lumo-hxreborn-v2.1.5-nogms-all.apk": {
-      "name": "proton-lumo-hxreborn",
-      "version": "2.1.5-nogms",
-      "appKey": "protonlumo",
-      "appName": "Proton Lumo",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "me.proton.android.lumo",
-      "patchSources": [
-        "hxreborn/patches-1.82.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.82.0"
-      ],
-      "appliedPatches": [
-        "Material 3 switches",
-        "Remove tap highlight",
-        "Store encryption key in TEE",
-        "Unlock premium"
-      ],
-      "originBuild": "260566",
-      "publishedAt": "2026-11-18T13:58:09Z"
-    },
     "xiaomi-recorder-bearinmindcat-v7.7.9-all.apk": {
       "name": "xiaomi-recorder-bearinmindcat",
       "version": "7.7.9",
@@ -20784,82 +20757,6 @@
       ],
       "originBuild": "260793",
       "publishedAt": "2026-12-19T21:43:04Z"
-    },
-    "proton-vpn-hxreborn-v5.21.57.0-arm64-v8a.apk": {
-      "name": "proton-vpn-hxreborn",
-      "version": "5.21.57.0",
-      "appKey": "protonvpn",
-      "appName": "Proton VPN",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonvpn.android",
-      "patchSources": [
-        "hxreborn/patches-1.91.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.91.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Disable telemetry",
-        "Floating navigation bar",
-        "Hide upgrade promotions",
-        "Material 3 switches",
-        "Remove server change delay",
-        "Show free server locations",
-        "Split tunneling rules",
-        "Unlock LAN connections",
-        "Unlock NetShield",
-        "Unlock connection preferences",
-        "Unlock custom DNS",
-        "Unlock profiles",
-        "Unlock split tunneling"
-      ],
-      "originBuild": "260643",
-      "publishedAt": "2026-11-29T21:14:32Z"
-    },
-    "proton-vpn-hxreborn-v5.21.57.0-arm-v7a.apk": {
-      "name": "proton-vpn-hxreborn",
-      "version": "5.21.57.0",
-      "appKey": "protonvpn",
-      "appName": "Proton VPN",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "ch.protonvpn.android",
-      "patchSources": [
-        "hxreborn/patches-1.91.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.91.0"
-      ],
-      "appliedPatches": [
-        "AMOLED dark theme",
-        "Custom accent color",
-        "Disable telemetry",
-        "Floating navigation bar",
-        "Hide upgrade promotions",
-        "Material 3 switches",
-        "Remove server change delay",
-        "Show free server locations",
-        "Split tunneling rules",
-        "Unlock LAN connections",
-        "Unlock NetShield",
-        "Unlock connection preferences",
-        "Unlock custom DNS",
-        "Unlock profiles",
-        "Unlock split tunneling"
-      ],
-      "originBuild": "260643",
-      "publishedAt": "2026-11-29T21:14:32Z"
     },
     "ridmik-keyboard-hxreborn-v20.0.0-all.apk": {
       "name": "ridmik-keyboard-hxreborn",
@@ -24752,42 +24649,6 @@
       ],
       "originBuild": "260669",
       "publishedAt": "2026-12-03T18:40:05Z"
-    },
-    "terabox-hxreborn-v4.30.0-arm64-v8a.apk": {
-      "name": "terabox-hxreborn",
-      "version": "4.30.0",
-      "appKey": "terabox",
-      "appName": "TeraBox",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.dubox.drive",
-      "patchSources": [
-        "hxreborn/patches-1.105.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.105.0"
-      ],
-      "appliedPatches": [
-        "Download generated files",
-        "Fix transfers over VPN",
-        "Hide ads",
-        "Hide consent form",
-        "Hide home shortcuts",
-        "Hide promotions",
-        "Hide video recommendations",
-        "Remove recent panel",
-        "Show backup count",
-        "Sort by original date",
-        "Start page",
-        "Unlock Premium Plus",
-        "GmsCore support"
-      ],
-      "originBuild": "260753",
-      "publishedAt": "2026-12-15T05:20:39Z"
     },
     "youtube-lavinhoque33-module-v21.39.525-arm64-v8a.zip": {
       "name": "youtube-lavinhoque33",
@@ -41915,6 +41776,77 @@
       ],
       "originBuild": "260842",
       "publishedAt": "2026-12-25T06:13:39Z"
+    },
+    "chatgpt-lokesh-v1.2026.349-all.apk": {
+      "name": "chatgpt-lokesh",
+      "version": "1.2026.349",
+      "appKey": "chatgpt",
+      "appName": "ChatGPT",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.openai.chatgpt",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.11.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0"
+      ],
+      "appliedPatches": [
+        "Export chats as Markdown (ChatGPT)",
+        "Hide ads (ChatGPT)",
+        "Hide upgrade prompts (ChatGPT)",
+        "Remove screenshot detection (ChatGPT)",
+        "Remove telemetry (ChatGPT)"
+      ],
+      "originBuild": "260844",
+      "publishedAt": "2026-12-25T12:08:09Z"
+    },
+    "tiktok-lite-hushfeed-v47.8.2-all.apk": {
+      "name": "tiktok-lite-hushfeed",
+      "version": "47.8.2",
+      "appKey": "tiktoklite",
+      "appName": "TikTok Lite",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hushfeed",
+      "brandName": "HushFeed",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.zhiliaoapp.musically.go",
+      "patchSources": [
+        "SysAdminDoc/patches-0.90.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushFeed/releases/tag/v0.90.0"
+      ],
+      "appliedPatches": [
+        "Always show publish date",
+        "Block contact list access",
+        "Block installed app scanning",
+        "Camera and microphone indicator",
+        "Dark mode",
+        "Diagnostic tools",
+        "Disable screen capture detection",
+        "Double-tap controls",
+        "Downloads",
+        "Feed filter",
+        "Feed tab navigation",
+        "Ghost mode",
+        "Hide video overlays",
+        "In-app browser privacy guard",
+        "Keep playing in the background",
+        "Remember clear display",
+        "SIM spoof",
+        "Sanitize sharing links",
+        "Settings",
+        "Show author region"
+      ],
+      "originBuild": "260844",
+      "publishedAt": "2026-12-25T12:08:09Z"
     }
   }
 }
