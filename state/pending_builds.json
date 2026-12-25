@@ -1,16 +1,4 @@
 {
-  "stable": {
-    "Terabox-hxreborn": {
-      "reason": "retry",
-      "arches": [
-        "arm-v7a"
-      ],
-      "attempts": 3,
-      "parked": true,
-      "run": 51808297216,
-      "ts": "2026-12-25T15:55:15Z",
-      "cfg": "2f581881fa157589443eb614521c6f88d83e0b7b"
-    }
-  },
+  "stable": {},
   "beta": {}
 }
