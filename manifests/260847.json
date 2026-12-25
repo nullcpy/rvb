@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260847",
+    "channel": "stable",
+    "publishedAt": "2026-12-25T21:31:30Z"
+  },
+  "files": {
+    "block-blast-imnoammm-v11.2.2-all.apk": {
+      "name": "block-blast-imnoammm",
+      "version": "11.2.2",
+      "appKey": "blockblast",
+      "appName": "Block Blast",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "imnoammm",
+      "brandName": "ImNoammm",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.block.juggle",
+      "patchSources": [
+        "ImNoammm/noams-morphe-patches-1.7.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.7.0"
+      ],
+      "appliedPatches": [
+        "Animation theme",
+        "Block ads",
+        "Block themes",
+        "Colour theme",
+        "Disable impossible levels",
+        "Disable revive",
+        "Extra effects",
+        "Fake best score",
+        "Faster game over",
+        "Fresh Classic games",
+        "Hide percent-of-players popups",
+        "Menu theme",
+        "Remove startup credits",
+        "Tidy settings menu",
+        "iOS generation algorithm"
+      ],
+      "originBuild": "260847",
+      "publishedAt": "2026-12-25T21:31:30Z"
+    },
+    "google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk": {
+      "name": "google-photos-kasimeka",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "kasimeka",
+      "brandName": "kasimeka",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "kasimeka/patches-1.3.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.2"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Storage toolkit",
+        "Timeline folder filter",
+        "Unlimited backup",
+        "GmsCore support"
+      ],
+      "originBuild": "260847",
+      "publishedAt": "2026-12-25T21:31:30Z"
+    },
+    "google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk": {
+      "name": "google-photos-kasimeka",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "kasimeka",
+      "brandName": "kasimeka",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "kasimeka/patches-1.3.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.2"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Storage toolkit",
+        "Timeline folder filter",
+        "Unlimited backup",
+        "GmsCore support"
+      ],
+      "originBuild": "260847",
+      "publishedAt": "2026-12-25T21:31:30Z"
+    }
+  }
+}
