@@ -1,0 +1,898 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260840",
+    "channel": "stable",
+    "publishedAt": "2026-12-25T00:22:12Z"
+  },
+  "files": {
+    "chess-com-hyzor-v4.10.38-googleplay-arm64-v8a.apk": {
+      "name": "chess-com-hyzor",
+      "version": "4.10.38-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots",
+        "Unlock all themes",
+        "hyzor's Patches settings"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "chess-com-hyzor-v4.10.38-googleplay-arm-v7a.apk": {
+      "name": "chess-com-hyzor",
+      "version": "4.10.38-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots",
+        "Unlock all themes",
+        "hyzor's Patches settings"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "duolingo-hyzor-v6.110.2-arm-v7a.apk": {
+      "name": "duolingo-hyzor",
+      "version": "6.110.2",
+      "appKey": "duolingo",
+      "appName": "Duolingo",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.duolingo",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Enable Premium"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "duolingo-hyzor-v6.110.2-arm64-v8a.apk": {
+      "name": "duolingo-hyzor",
+      "version": "6.110.2",
+      "appKey": "duolingo",
+      "appName": "Duolingo",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.duolingo",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Enable Premium"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk": {
+      "name": "gmail-bearinmindcat",
+      "version": "2026.11.02.1012472355.Release",
+      "appKey": "gmail",
+      "appName": "Gmail",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.gm",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "Block remote images",
+        "Extra compact list",
+        "Hide AI",
+        "Hide ads",
+        "Hide upsells",
+        "Mark as read in notifications",
+        "Remove telemetry",
+        "Strip link trackers",
+        "Turn off Smart Compose"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk": {
+      "name": "google-maps-bearinmindcat-ungoogled-microg",
+      "version": "26.44.06.1006895251",
+      "appKey": "googlemaps",
+      "appName": "Google Maps",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": "UnGoogled",
+      "subVariant": "MicroG",
+      "packageName": "org.ungoogled.android.apps.maps.microg",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "120 refresh rate",
+        "Account sheet cleanup",
+        "Any media app",
+        "Avoid Flock cameras",
+        "Better offline maps",
+        "Black theme",
+        "Blue pin",
+        "Bypass Play Services checks",
+        "Change app name",
+        "Change package name",
+        "Customization screen",
+        "Don't duck media for voice guidance",
+        "Flock cameras",
+        "Follow playing media",
+        "Hide ads and clutter",
+        "Hide reviews",
+        "Legacy icon",
+        "Light map",
+        "Location provider toggle",
+        "Map region",
+        "Media panel can be closed",
+        "Offline saved places",
+        "Proxy",
+        "Rectangle shapes",
+        "Remove permissions",
+        "Remove sign-in prompts",
+        "Remove telemetry",
+        "Review counts in navigation search",
+        "Speed cameras",
+        "Speeding chime",
+        "Trim account menu",
+        "Waze alerts",
+        "WhatsApp button",
+        "Zoom controls in navigation",
+        "Power saving mode",
+        "Add microG-RE support"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
+      "name": "google-maps-bearinmindcat-ungoogled-microg",
+      "version": "26.44.06.1006895251",
+      "appKey": "googlemaps",
+      "appName": "Google Maps",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": "UnGoogled",
+      "subVariant": "MicroG",
+      "packageName": "org.ungoogled.android.apps.maps.microg",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "120 refresh rate",
+        "Account sheet cleanup",
+        "Any media app",
+        "Avoid Flock cameras",
+        "Better offline maps",
+        "Black theme",
+        "Blue pin",
+        "Bypass Play Services checks",
+        "Change app name",
+        "Change package name",
+        "Customization screen",
+        "Don't duck media for voice guidance",
+        "Flock cameras",
+        "Follow playing media",
+        "Hide ads and clutter",
+        "Hide reviews",
+        "Legacy icon",
+        "Light map",
+        "Location provider toggle",
+        "Map region",
+        "Media panel can be closed",
+        "Offline saved places",
+        "Proxy",
+        "Rectangle shapes",
+        "Remove permissions",
+        "Remove sign-in prompts",
+        "Remove telemetry",
+        "Review counts in navigation search",
+        "Speed cameras",
+        "Speeding chime",
+        "Trim account menu",
+        "Waze alerts",
+        "WhatsApp button",
+        "Zoom controls in navigation",
+        "Power saving mode",
+        "Add microG-RE support"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
+      "name": "google-maps-bearinmindcat-ungoogled",
+      "version": "26.44.06.1006895251",
+      "appKey": "googlemaps",
+      "appName": "Google Maps",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": "UnGoogled",
+      "subVariant": null,
+      "packageName": "org.ungoogled.android.apps.maps",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "120 refresh rate",
+        "Account sheet cleanup",
+        "Any media app",
+        "Avoid Flock cameras",
+        "Better offline maps",
+        "Black theme",
+        "Blue pin",
+        "Bypass Play Services checks",
+        "Change app name",
+        "Change package name",
+        "Customization screen",
+        "Don't duck media for voice guidance",
+        "Flock cameras",
+        "Follow playing media",
+        "Hide ads and clutter",
+        "Hide reviews",
+        "Legacy icon",
+        "Light map",
+        "Location provider toggle",
+        "Map region",
+        "Media panel can be closed",
+        "Offline saved places",
+        "Proxy",
+        "Rectangle shapes",
+        "Remove permissions",
+        "Remove sign-in prompts",
+        "Remove telemetry",
+        "Review counts in navigation search",
+        "Speed cameras",
+        "Speeding chime",
+        "Trim account menu",
+        "Waze alerts",
+        "WhatsApp button",
+        "Zoom controls in navigation",
+        "Power saving mode"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
+      "name": "google-maps-bearinmindcat-ungoogled",
+      "version": "26.44.06.1006895251",
+      "appKey": "googlemaps",
+      "appName": "Google Maps",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": "UnGoogled",
+      "subVariant": null,
+      "packageName": "org.ungoogled.android.apps.maps",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "120 refresh rate",
+        "Account sheet cleanup",
+        "Any media app",
+        "Avoid Flock cameras",
+        "Better offline maps",
+        "Black theme",
+        "Blue pin",
+        "Bypass Play Services checks",
+        "Change app name",
+        "Change package name",
+        "Customization screen",
+        "Don't duck media for voice guidance",
+        "Flock cameras",
+        "Follow playing media",
+        "Hide ads and clutter",
+        "Hide reviews",
+        "Legacy icon",
+        "Light map",
+        "Location provider toggle",
+        "Map region",
+        "Media panel can be closed",
+        "Offline saved places",
+        "Proxy",
+        "Rectangle shapes",
+        "Remove permissions",
+        "Remove sign-in prompts",
+        "Remove telemetry",
+        "Review counts in navigation search",
+        "Speed cameras",
+        "Speeding chime",
+        "Trim account menu",
+        "Waze alerts",
+        "WhatsApp button",
+        "Zoom controls in navigation",
+        "Power saving mode"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
+      "name": "google-maps-bearinmindcat",
+      "version": "26.44.06.1006895251",
+      "appKey": "googlemaps",
+      "appName": "Google Maps",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.maps",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "120 refresh rate",
+        "Account sheet cleanup",
+        "Any media app",
+        "Avoid Flock cameras",
+        "Better offline maps",
+        "Black theme",
+        "Blue pin",
+        "Bypass Play Services checks",
+        "Customization screen",
+        "Don't duck media for voice guidance",
+        "Flock cameras",
+        "Follow playing media",
+        "Hide ads and clutter",
+        "Hide reviews",
+        "Legacy icon",
+        "Light map",
+        "Location provider toggle",
+        "Map region",
+        "Media panel can be closed",
+        "Offline saved places",
+        "Proxy",
+        "Rectangle shapes",
+        "Remove permissions",
+        "Remove sign-in prompts",
+        "Remove telemetry",
+        "Review counts in navigation search",
+        "Speed cameras",
+        "Speeding chime",
+        "Trim account menu",
+        "Waze alerts",
+        "WhatsApp button",
+        "Zoom controls in navigation",
+        "Power saving mode",
+        "Add microG-RE support"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip": {
+      "name": "google-maps-bearinmindcat",
+      "version": "26.44.06.1006895251",
+      "appKey": "googlemaps",
+      "appName": "Google Maps",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.maps",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "120 refresh rate",
+        "Account sheet cleanup",
+        "Any media app",
+        "Avoid Flock cameras",
+        "Better offline maps",
+        "Black theme",
+        "Blue pin",
+        "Bypass Play Services checks",
+        "Customization screen",
+        "Don't duck media for voice guidance",
+        "Flock cameras",
+        "Follow playing media",
+        "Hide ads and clutter",
+        "Hide reviews",
+        "Legacy icon",
+        "Light map",
+        "Location provider toggle",
+        "Map region",
+        "Media panel can be closed",
+        "Offline saved places",
+        "Proxy",
+        "Rectangle shapes",
+        "Remove permissions",
+        "Remove sign-in prompts",
+        "Remove telemetry",
+        "Review counts in navigation search",
+        "Speed cameras",
+        "Speeding chime",
+        "Trim account menu",
+        "Waze alerts",
+        "WhatsApp button",
+        "Zoom controls in navigation",
+        "Power saving mode"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
+      "name": "google-maps-bearinmindcat",
+      "version": "26.44.06.1006895251",
+      "appKey": "googlemaps",
+      "appName": "Google Maps",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.maps",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "120 refresh rate",
+        "Account sheet cleanup",
+        "Any media app",
+        "Avoid Flock cameras",
+        "Better offline maps",
+        "Black theme",
+        "Blue pin",
+        "Bypass Play Services checks",
+        "Customization screen",
+        "Don't duck media for voice guidance",
+        "Flock cameras",
+        "Follow playing media",
+        "Hide ads and clutter",
+        "Hide reviews",
+        "Legacy icon",
+        "Light map",
+        "Location provider toggle",
+        "Map region",
+        "Media panel can be closed",
+        "Offline saved places",
+        "Proxy",
+        "Rectangle shapes",
+        "Remove permissions",
+        "Remove sign-in prompts",
+        "Remove telemetry",
+        "Review counts in navigation search",
+        "Speed cameras",
+        "Speeding chime",
+        "Trim account menu",
+        "Waze alerts",
+        "WhatsApp button",
+        "Zoom controls in navigation",
+        "Power saving mode"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
+      "name": "google-maps-bearinmindcat",
+      "version": "26.44.06.1006895251",
+      "appKey": "googlemaps",
+      "appName": "Google Maps",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.maps",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "120 refresh rate",
+        "Account sheet cleanup",
+        "Any media app",
+        "Avoid Flock cameras",
+        "Better offline maps",
+        "Black theme",
+        "Blue pin",
+        "Bypass Play Services checks",
+        "Customization screen",
+        "Don't duck media for voice guidance",
+        "Flock cameras",
+        "Follow playing media",
+        "Hide ads and clutter",
+        "Hide reviews",
+        "Legacy icon",
+        "Light map",
+        "Location provider toggle",
+        "Map region",
+        "Media panel can be closed",
+        "Offline saved places",
+        "Proxy",
+        "Rectangle shapes",
+        "Remove permissions",
+        "Remove sign-in prompts",
+        "Remove telemetry",
+        "Review counts in navigation search",
+        "Speed cameras",
+        "Speeding chime",
+        "Trim account menu",
+        "Waze alerts",
+        "WhatsApp button",
+        "Zoom controls in navigation",
+        "Power saving mode",
+        "Add microG-RE support"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "nova-launcher-hyzor-v90800-arm64-v8a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90800",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "nova-launcher-hyzor-module-v90800-arm64-v8a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90800",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "nova-launcher-hyzor-module-v90800-arm-v7a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90800",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "nova-launcher-hyzor-v90800-arm-v7a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90800",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "samsung-gallery-bearinmindcat-v15.9.01.7-arm64-v8a.apk": {
+      "name": "samsung-gallery-bearinmindcat",
+      "version": "15.9.01.7",
+      "appKey": "samsunggallery",
+      "appName": "Samsung Gallery",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.sec.android.gallery3d",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable non-One UI ROM support",
+        "Extract text",
+        "Search by content",
+        "Stop remote updates"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "trakt-tv-hyzor-v3.34.1-arm64-v8a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.1",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "trakt-tv-hyzor-v3.34.1-arm-v7a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.1",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.25.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "waze-bearinmindcat-v5.27.5.0-all.apk": {
+      "name": "waze-bearinmindcat",
+      "version": "5.27.5.0",
+      "appKey": "waze",
+      "appName": "Waze",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.waze",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "Alert distances",
+        "All moods",
+        "Any media app",
+        "Average speed zone bar",
+        "Bigger alert pins",
+        "Bigger speedometer",
+        "Change app name",
+        "Flock cameras",
+        "Full black",
+        "Hide Work shortcut",
+        "Hide ads",
+        "Map skin",
+        "Map theme",
+        "Navigation distances",
+        "No AI reporting",
+        "No Google Assistant",
+        "Open without device location",
+        "Patched YouTube Music",
+        "Remove permissions",
+        "Remove sign-in prompts",
+        "Remove telemetry",
+        "Report speed limit",
+        "Share alerts with Maps",
+        "Speed camera alerts",
+        "Speed camera sound at any speed",
+        "Speed cameras everywhere",
+        "Speed limit sign",
+        "Stay awake in the background"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    },
+    "xiaomi-screen-recorder-bearinmindcat-v4.16.2.9.1-arm64-v8a.apk": {
+      "name": "xiaomi-screen-recorder-bearinmindcat",
+      "version": "4.16.2.9.1",
+      "appKey": "xiaomiscreenrecorder",
+      "appName": "Xiaomi Screen Recorder",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.miui.screenrecorder",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.7.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7"
+      ],
+      "appliedPatches": [
+        "Enable non-HyperOS ROM support"
+      ],
+      "originBuild": "260840",
+      "publishedAt": "2026-12-25T00:22:12Z"
+    }
+  }
+}
