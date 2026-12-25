@@ -1,0 +1,12 @@
+[ChatGPT-lokesh]
+enabled = true
+pkg-name = "com.openai.chatgpt"
+app-name = "ChatGPT"
+brand = "lokesh"
+arch = "all"
+patches-source = "lokesh-sparrow/loki-patches"
+included-patches = "'Copy answers as plain text' 'Disable Play Store updates' 'Export chats as Markdown' 'Hide ads' 'Hide upgrade prompts' 'Open links in your browser' 'Remove screenshot detection' 'Remove telemetry'"
+uptodown-dlurl = "https://chatgpt.en.uptodown.com/android"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/openai/chatgpt"
+apkpure-dlurl = "https://apkpure.com/chatgpt/com.openai.chatgpt"
+apkcombo-dlurl = "https://apkcombo.com/chatgpt/com.openai.chatgpt"
