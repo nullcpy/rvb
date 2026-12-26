@@ -3591,6 +3591,7 @@
       ],
       "cfg": {
         "patches-source": "kveld9/kveld-extra-morphe-patches",
+        "patches-source-host": "codeberg",
         "brand": "kveld9",
         "app-name": "SD Maid 2/SE",
         "pkg-name": "eu.darken.sdmse",
@@ -4299,7 +4300,7 @@
         "brand": "lokesh",
         "app-name": "ChatGPT",
         "pkg-name": "com.openai.chatgpt",
-        "included-patches": "'Copy answers as plain text' 'Disable Play Store updates' 'Export chats as Markdown' 'Hide ads' 'Hide upgrade prompts' 'Open links in your browser' 'Remove screenshot detection' 'Remove telemetry'",
+        "included-patches": "'Copy answers as plain text (ChatGPT)' 'Disable Play Store updates (ChatGPT)' 'Export chats as Markdown (ChatGPT)' 'Hide ads (ChatGPT)' 'Hide upgrade prompts (ChatGPT)' 'Open links in your browser (ChatGPT)' 'Remove screenshot detection (ChatGPT)' 'Remove telemetry (ChatGPT)'",
         "arch": "all",
         "build-mode": "apk"
       }

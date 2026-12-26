@@ -1,23 +1,14 @@
 {
   "stable": {
-    "ChatGPT-lokesh": {
-      "reason": "config",
+    "Terabox-hxreborn": {
+      "reason": "retry",
       "arches": [
-        "all"
+        "arm-v7a"
       ],
-      "attempts": 0,
+      "attempts": 1,
       "parked": false,
-      "cfg": "cd05931e9b93977b181adb09fd1cb2f10175f94c"
-    },
-    "SDMaid-kveld9": {
-      "reason": "config",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "6e0a8b0d20840d229dbd0ebe6327df567ae58714"
+      "run": 51904303346,
+      "ts": "2026-12-26T06:01:56Z"
     }
   },
   "beta": {}
