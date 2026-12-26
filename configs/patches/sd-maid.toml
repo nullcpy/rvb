@@ -16,10 +16,9 @@ enabled = true
 pkg-name = "eu.darken.sdmse"
 app-name = "SD Maid 2/SE"
 brand = "kveld9"
+arch = "all"
 patches-source = "kveld9/kveld-extra-morphe-patches"
 patches-source-host = "codeberg"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/darken/sd-maid-2-se-system-cleaner"
-uptodown-dlurl = "https://sd-maid-se.en.uptodown.com/android"
-apkpure-dlurl = "https://apkpure.com/sd-maid-2-se-system-cleaner/eu.darken.sdmse"
-apkcombo-dlurl = "https://apkcombo.com/sd-maid-2-se-system-cleaner/eu.darken.sdmse"
+github-dlurl = "https://github.com/d4rken-org/sdmaid-se"
+
 
