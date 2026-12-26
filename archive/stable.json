@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-25T21:32:31Z"
+    "publishedAt": "2026-12-26T00:01:57Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -14801,44 +14801,6 @@
       ],
       "originBuild": "260793",
       "publishedAt": "2026-12-19T21:43:04Z"
-    },
-    "block-blast-imnoammm-v10.8.1-all.apk": {
-      "name": "block-blast-imnoammm",
-      "version": "10.8.1",
-      "appKey": "blockblast",
-      "appName": "Block Blast",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "imnoammm",
-      "brandName": "ImNoammm",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.block.juggle",
-      "patchSources": [
-        "ImNoammm/noams-morphe-patches-1.6.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.6.0"
-      ],
-      "appliedPatches": [
-        "Animation theme",
-        "Block ads",
-        "Block themes",
-        "Colour theme",
-        "Disable impossible levels",
-        "Disable revive",
-        "Extra effects",
-        "Fake best score",
-        "Faster game over",
-        "Fresh Classic games",
-        "Hide percent-of-players popups",
-        "Menu theme",
-        "Remove startup credits",
-        "Tidy settings menu",
-        "iOS generation algorithm"
-      ],
-      "originBuild": "260626",
-      "publishedAt": "2026-11-27T08:25:45Z"
     },
     "discord-venus-v350.8-Stable-arm-v7a.apk": {
       "name": "discord-venus",
@@ -32550,10 +32512,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.75.0.mpp"
+        "lavinhoque33/patches-1.76.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.75.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -32677,8 +32639,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260842",
-      "publishedAt": "2026-12-25T06:13:39Z"
+      "originBuild": "260848",
+      "publishedAt": "2026-12-26T00:00:56Z"
     },
     "youtube-lavinhoque33-module-v21.49.128-all.zip": {
       "name": "youtube-lavinhoque33",
@@ -32693,10 +32655,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.75.0.mpp"
+        "lavinhoque33/patches-1.76.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.75.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
       ],
       "appliedPatches": [
         "Ambient mode control",
@@ -32819,8 +32781,8 @@
         "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260842",
-      "publishedAt": "2026-12-25T06:13:39Z"
+      "originBuild": "260848",
+      "publishedAt": "2026-12-26T00:00:56Z"
     },
     "youtube-music-lavinhoque33-module-v9.50.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -32835,10 +32797,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.75.0.mpp"
+        "lavinhoque33/patches-1.76.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.75.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -32915,8 +32877,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260842",
-      "publishedAt": "2026-12-25T06:13:39Z"
+      "originBuild": "260848",
+      "publishedAt": "2026-12-26T00:00:56Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -32931,10 +32893,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.75.0.mpp"
+        "lavinhoque33/patches-1.76.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.75.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -33012,8 +32974,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260842",
-      "publishedAt": "2026-12-25T06:13:39Z"
+      "originBuild": "260848",
+      "publishedAt": "2026-12-26T00:00:56Z"
     },
     "action-notch-rimixyz-v1.7.3-all.apk": {
       "name": "action-notch-rimixyz",
@@ -36825,10 +36787,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.75.0.mpp"
+        "lavinhoque33/patches-1.76.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.75.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -36905,8 +36867,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260842",
-      "publishedAt": "2026-12-25T06:13:39Z"
+      "originBuild": "260848",
+      "publishedAt": "2026-12-26T00:00:56Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm-v7a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -36921,10 +36883,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.75.0.mpp"
+        "lavinhoque33/patches-1.76.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.75.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.76.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -37002,8 +36964,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260842",
-      "publishedAt": "2026-12-25T06:13:39Z"
+      "originBuild": "260848",
+      "publishedAt": "2026-12-26T00:00:56Z"
     },
     "boost-for-reddit-wchill-v1.14.5-all.apk": {
       "name": "boost-for-reddit-wchill",
