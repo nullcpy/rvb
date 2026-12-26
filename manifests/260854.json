@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260854",
+    "channel": "stable",
+    "publishedAt": "2026-12-26T16:16:04Z"
+  },
+  "files": {
+    "sd-maid-2-se-kveld9-v2.3.0-rc0-all.apk": {
+      "name": "sd-maid-2-se-kveld9",
+      "version": "2.3.0-rc0",
+      "appKey": "sdmaid2se",
+      "appName": "SD Maid 2/SE",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "kveld9",
+      "brandName": "kveld9",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "eu.darken.sdmse",
+      "patchSources": [
+        "kveld9/patches-1.39.1.mpp"
+      ],
+      "changelogs": [
+        "https://codeberg.org/kveld9/kveld-extra-morphe-patches/releases/tag/v1.39.1"
+      ],
+      "appliedPatches": [
+        "Unlock Pro"
+      ],
+      "originBuild": "260854",
+      "publishedAt": "2026-12-26T16:16:04Z"
+    }
+  }
+}
