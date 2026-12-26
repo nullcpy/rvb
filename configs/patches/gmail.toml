@@ -4,11 +4,22 @@ pkg-name = "com.google.android.gm"
 app-name = "Gmail"
 brand = "bearinmindcat"
 arch = "all"
+included-patches = "'Black theme'"
 patches-source = "bearinmindcat/morphe-patches"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/gmail"
 uptodown-dlurl = "https://gmail.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/gmail/com.google.android.gm"
 
-
-
+[Gmail-bearinmindcat-Clone]
+enabled = true
+pkg-name = "com.google.android.gm"
+app-name = "Gmail"
+brand = "bearinmindcat"
+variant = "Clone"
+arch = "all"
+patches-source = "bearinmindcat/morphe-patches"
+patcher-args = "-e \"Add microG-RE support\" -OkeepIconAndName=\"true\" -e \"Black theme\" -e \"Skip Play Protect screen\""
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/gmail"
+uptodown-dlurl = "https://gmail.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/gmail/com.google.android.gm"
 
