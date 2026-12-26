@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260853",
+    "channel": "stable",
+    "publishedAt": "2026-12-26T15:54:37Z"
+  },
+  "files": {
+    "capcut-kveld9-v20.7.0-all.apk": {
+      "name": "capcut-kveld9",
+      "version": "20.7.0",
+      "appKey": "capcut",
+      "appName": "CapCut",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "kveld9",
+      "brandName": "kveld9",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.lemon.lvoverseas",
+      "patchSources": [
+        "kveld9/patches-1.39.1.mpp"
+      ],
+      "changelogs": [
+        "https://codeberg.org/kveld9/kveld-extra-morphe-patches/releases/tag/v1.39.1"
+      ],
+      "appliedPatches": [
+        "Block Telemetry & Trackers",
+        "Bypass Effects Region Restriction",
+        "Bypass GeoBlock Region Restriction",
+        "Bypass Signature Check",
+        "Remove Watermark",
+        "Skip Unsafe-Package Warning",
+        "Unlock Premium",
+        "Unlock Premium Templates",
+        "Unlock Ultra HD Export",
+        "VPN & Proxy Compatibility"
+      ],
+      "originBuild": "260853",
+      "publishedAt": "2026-12-26T15:54:37Z"
+    },
+    "gmail-bearinmindcat-clone-v2026.11.02.1012472355.Release-all.apk": {
+      "name": "gmail-bearinmindcat-clone",
+      "version": "2026.11.02.1012472355.Release",
+      "appKey": "gmail",
+      "appName": "Gmail",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "org.ungoogled.android.gm.microg",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.8.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+      ],
+      "appliedPatches": [
+        "Black theme",
+        "Block remote images",
+        "Extra compact list",
+        "Hide AI",
+        "Hide ads",
+        "Hide upsells",
+        "Mark as read in notifications",
+        "Open to All inboxes",
+        "Remove telemetry",
+        "Skip Play Protect screen",
+        "Strip link trackers",
+        "Turn off Smart Compose",
+        "Add microG-RE support"
+      ],
+      "originBuild": "260853",
+      "publishedAt": "2026-12-26T15:54:37Z"
+    },
+    "gmail-bearinmindcat-v2026.11.02.1012472355.Release-all.apk": {
+      "name": "gmail-bearinmindcat",
+      "version": "2026.11.02.1012472355.Release",
+      "appKey": "gmail",
+      "appName": "Gmail",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.gm",
+      "patchSources": [
+        "bearinmindcat/patches-2.10.8.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+      ],
+      "appliedPatches": [
+        "Black theme",
+        "Block remote images",
+        "Extra compact list",
+        "Hide AI",
+        "Hide ads",
+        "Hide upsells",
+        "Mark as read in notifications",
+        "Open to All inboxes",
+        "Remove telemetry",
+        "Strip link trackers",
+        "Turn off Smart Compose"
+      ],
+      "originBuild": "260853",
+      "publishedAt": "2026-12-26T15:54:37Z"
+    },
+    "notesnook-hxreborn-v3.4.18-all.apk": {
+      "name": "notesnook-hxreborn",
+      "version": "3.4.18",
+      "appKey": "notesnook",
+      "appName": "Notesnook",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.streetwriters.notesnook",
+      "patchSources": [
+        "hxreborn/patches-1.112.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+      ],
+      "appliedPatches": [
+        "Material You theme",
+        "Unlock pro"
+      ],
+      "originBuild": "260853",
+      "publishedAt": "2026-12-26T15:54:37Z"
+    }
+  }
+}
