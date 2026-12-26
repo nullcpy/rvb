@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-26T06:07:26Z"
+    "publishedAt": "2026-12-26T11:53:54Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -804,10 +804,10 @@
       "subVariant": null,
       "packageName": "com.strava",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Add 'Give Kudos' button to 'Group Activity'",
@@ -821,8 +821,8 @@
         "Overwrite media upload parameters",
         "Unlock subscription features"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "strava-devanced-v477.14-arm-v7a.apk": {
       "name": "strava-devanced",
@@ -837,10 +837,10 @@
       "subVariant": null,
       "packageName": "com.strava",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Add 'Give Kudos' button to 'Group Activity'",
@@ -854,8 +854,8 @@
         "Overwrite media upload parameters",
         "Unlock subscription features"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "viber-devanced-v26.1.2.0-arm64-v8a.apk": {
       "name": "viber-devanced",
@@ -918,17 +918,17 @@
       "subVariant": null,
       "packageName": "com.microsoft.office.officelens",
       "patchSources": [
-        "RookieEnough/patches-1.6.7.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.7"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Hide OneDrive migration",
         "Prevent native JVM invalidation"
       ],
-      "originBuild": "260820",
-      "publishedAt": "2026-12-22T20:33:57Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "microsoft-lens-devanced-v16.0.19628.20008-arm-v7a.apk": {
       "name": "microsoft-lens-devanced",
@@ -5372,18 +5372,18 @@
       "subVariant": null,
       "packageName": "com.microblink.photomath",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Hide update popup",
         "Spoof device ID",
         "Unlock plus"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "photomath-devanced-v8.48.0-arm64-v8a.apk": {
       "name": "photomath-devanced",
@@ -5398,18 +5398,18 @@
       "subVariant": null,
       "packageName": "com.microblink.photomath",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Hide update popup",
         "Spoof device ID",
         "Unlock plus"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk": {
       "name": "telegram-rushiranpise-google-play",
@@ -11799,10 +11799,10 @@
       "subVariant": null,
       "packageName": "com.facebook.katana",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -11821,8 +11821,8 @@
         "Reels 2x speed",
         "Messenger install compatibility"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "messenger-devanced-v573.0.0.44.88-arm64-v8a.apk": {
       "name": "messenger-devanced",
@@ -18070,10 +18070,10 @@
       "subVariant": null,
       "packageName": "com.facebook.orca",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Disable typing indicator",
@@ -18084,8 +18084,8 @@
         "Open links externally",
         "Remove Meta AI"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "messenger-devanced-v586.0.0.55.92-arm-v7a.apk": {
       "name": "messenger-devanced",
@@ -18100,10 +18100,10 @@
       "subVariant": null,
       "packageName": "com.facebook.orca",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Disable typing indicator",
@@ -18114,8 +18114,8 @@
         "Open links externally",
         "Remove Meta AI"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "aliexpress-hxreborn-v8.180.1-arm64-v8a.apk": {
       "name": "aliexpress-hxreborn",
@@ -24400,44 +24400,6 @@
       "originBuild": "260662",
       "publishedAt": "2026-12-02T12:00:37Z"
     },
-    "block-blast-imnoammm-v11.0.8-all.apk": {
-      "name": "block-blast-imnoammm",
-      "version": "11.0.8",
-      "appKey": "blockblast",
-      "appName": "Block Blast",
-      "arch": "all",
-      "fileType": "APK",
-      "brandKey": "imnoammm",
-      "brandName": "ImNoammm",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.block.juggle",
-      "patchSources": [
-        "ImNoammm/noams-morphe-patches-1.6.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.6.1"
-      ],
-      "appliedPatches": [
-        "Animation theme",
-        "Block ads",
-        "Block themes",
-        "Colour theme",
-        "Disable impossible levels",
-        "Disable revive",
-        "Extra effects",
-        "Fake best score",
-        "Faster game over",
-        "Fresh Classic games",
-        "Hide percent-of-players popups",
-        "Menu theme",
-        "Remove startup credits",
-        "Tidy settings menu",
-        "iOS generation algorithm"
-      ],
-      "originBuild": "260668",
-      "publishedAt": "2026-12-03T15:53:50Z"
-    },
     "pinterest-browzomje-v14.46.0-arm-v7a.apk": {
       "name": "pinterest-browzomje",
       "version": "14.46.0",
@@ -29305,10 +29267,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.1.mpp"
+        "jasonwu1994/patches-5.2.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -29346,6 +29308,7 @@
         "Second Toolbar Row",
         "Settings Homepage Override",
         "Shift + Backspace Forward Delete",
+        "Show All Emoji",
         "Simple Calculator",
         "Snippets & Scripts",
         "Swipe Down to Dismiss Keyboard",
@@ -29358,8 +29321,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260814",
-      "publishedAt": "2026-12-22T02:33:22Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -29374,10 +29337,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.1.mpp"
+        "jasonwu1994/patches-5.2.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -29415,6 +29378,7 @@
         "Second Toolbar Row",
         "Settings Homepage Override",
         "Shift + Backspace Forward Delete",
+        "Show All Emoji",
         "Simple Calculator",
         "Snippets & Scripts",
         "Swipe Down to Dismiss Keyboard",
@@ -29426,8 +29390,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260814",
-      "publishedAt": "2026-12-22T02:33:22Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -29442,10 +29406,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.1.1.mpp"
+        "jasonwu1994/patches-5.2.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.2.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -29483,6 +29447,7 @@
         "Second Toolbar Row",
         "Settings Homepage Override",
         "Shift + Backspace Forward Delete",
+        "Show All Emoji",
         "Simple Calculator",
         "Snippets & Scripts",
         "Swipe Down to Dismiss Keyboard",
@@ -29494,8 +29459,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260814",
-      "publishedAt": "2026-12-22T02:33:22Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "pinterest-browzomje-v14.47.0-arm-v7a.apk": {
       "name": "pinterest-browzomje",
@@ -36507,10 +36472,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.163.0.mpp"
+        "k4z3x0r/patches-1.164.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.163.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.164.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -36547,8 +36512,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260839",
-      "publishedAt": "2026-12-24T21:31:27Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r-clone",
@@ -36563,10 +36528,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.163.0.mpp"
+        "k4z3x0r/patches-1.164.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.163.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.164.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -36603,8 +36568,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260839",
-      "publishedAt": "2026-12-24T21:31:27Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -36619,10 +36584,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.163.0.mpp"
+        "k4z3x0r/patches-1.164.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.163.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.164.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -36658,8 +36623,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260839",
-      "publishedAt": "2026-12-24T21:31:27Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -36674,10 +36639,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.163.0.mpp"
+        "k4z3x0r/patches-1.164.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.163.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.164.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -36713,8 +36678,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260839",
-      "publishedAt": "2026-12-24T21:31:27Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk": {
       "name": "google-photos-rushiranpise",
@@ -40190,18 +40155,18 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Fix selected account persistence",
         "MicroG support",
         "Spoof features"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "google-photos-devanced-module-v8.2.1.1030128190-arm64-v8a.zip": {
       "name": "google-photos-devanced",
@@ -40216,17 +40181,17 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Fix selected account persistence",
         "Spoof features"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "google-photos-devanced-module-v8.2.1.1030128190-arm-v7a.zip": {
       "name": "google-photos-devanced",
@@ -40241,17 +40206,17 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Fix selected account persistence",
         "Spoof features"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "google-photos-devanced-v8.2.1.1030128190-arm-v7a.apk": {
       "name": "google-photos-devanced",
@@ -40266,18 +40231,18 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "RookieEnough/patches-1.8.0.mpp"
+        "RookieEnough/patches-2.0.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0"
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0"
       ],
       "appliedPatches": [
         "Fix selected account persistence",
         "MicroG support",
         "Spoof features"
       ],
-      "originBuild": "260845",
-      "publishedAt": "2026-12-25T15:56:32Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     },
     "offline-games-ggyasin-v3.17.1-arm64-v8a.apk": {
       "name": "offline-games-ggyasin",
@@ -41970,18 +41935,976 @@
       "subVariant": null,
       "packageName": "com.disney.disneyplus",
       "patchSources": [
-        "semicoloncolonel/patches-1.3.1.mpp"
+        "semicoloncolonel/patches-1.3.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/semicoloncolonel/tv-stream-patches/releases/tag/v1.3.1"
+        "https://github.com/semicoloncolonel/tv-stream-patches/releases/tag/v1.3.2"
       ],
       "appliedPatches": [
         "Hide rating prompt",
         "Skip ads",
         "Skip launch video"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
+    },
+    "instagram-hushgram-clone-v460.0.0.45.74-arm-v7a.apk": {
+      "name": "instagram-hushgram-clone",
+      "version": "460.0.0.45.74",
+      "appKey": "instagram",
+      "appName": "Instagram",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hushgram",
+      "brandName": "HushGram",
+      "variant": null,
+      "subVariant": "Clone",
+      "packageName": "com.instagram.android.hush",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.27.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushGram/releases/tag/v0.0.27"
+      ],
+      "appliedPatches": [
+        "Accent color",
+        "Allow screenshots",
+        "Ambient light",
+        "App-only proxy",
+        "Ask before a call",
+        "Ask before a follow",
+        "Ask before a like",
+        "Ask before a refresh",
+        "Ask for VP9 instead of AV1",
+        "Auto scroll in Home",
+        "Back closes the comment photo",
+        "Back leaves Home",
+        "Block likes, replies and posts in Ghost mode",
+        "Blur the bars around Reels",
+        "Call blocker",
+        "Carousel arrows",
+        "Center names in chats",
+        "Change the like animation",
+        "Change version code",
+        "Chat bubbles",
+        "Chat history tools",
+        "Chat plus menu",
+        "Clean up Reels",
+        "Clear the media cache",
+        "Control taps and volume on Reels",
+        "Control the reel above comments",
+        "Copy comment",
+        "Copy links from chat buttons",
+        "Data saver",
+        "Default playback quality",
+        "Don't reply on comment tap",
+        "Don't report Blend visits",
+        "Don't report screenshots",
+        "Don't save recent searches",
+        "Don't send feed view history",
+        "Don't send reel watch history",
+        "Double tap to skip on Reels",
+        "Download any reel",
+        "Download any story",
+        "Download any video",
+        "Download voice messages",
+        "Emoji style",
+        "Expand captions",
+        "Explore without personalization",
+        "Find the reel you came from",
+        "Font",
+        "Full resolution photos",
+        "Full screen Reels and Home",
+        "Glass in chats",
+        "Glass tab bar",
+        "GmsCore support",
+        "Group Instagram's notifications",
+        "Hide AI-labeled reels",
+        "Hide Follow on feed posts",
+        "Hide Follow on stories",
+        "Hide Followers and Following on profiles",
+        "Hide GIFs in comments",
+        "Hide Instagram Plus prompts",
+        "Hide Instants",
+        "Hide Made with Edits",
+        "Hide Meta AI",
+        "Hide New message button and suggestions",
+        "Hide Notes on profile pictures",
+        "Hide Reels in the feed",
+        "Hide activity bubbles",
+        "Hide ads",
+        "Hide captions",
+        "Hide comments",
+        "Hide group buttons on the share sheet",
+        "Hide highlights",
+        "Hide lives in Reels",
+        "Hide paid partnership Reels",
+        "Hide posts when you block someone",
+        "Hide profile banners",
+        "Hide profile tabs",
+        "Hide reels by caption words",
+        "Hide reels with few views",
+        "Hide reels you've seen",
+        "Hide rows in Instagram's settings",
+        "Hide suggested accounts in DMs",
+        "Hide suggested accounts in Reels",
+        "Hide suggested people on profiles",
+        "Hide suggested posts",
+        "Hide suggested stories",
+        "Hide that you're typing",
+        "Hide the 2x popup on Reels",
+        "Hide the Community Standards reminder",
+        "Hide the Explore grid",
+        "Hide the Reels tab",
+        "Hide the Repost button",
+        "Hide the Share button",
+        "Hide the Threads button",
+        "Hide the audio icon on posts",
+        "Hide the comment emoji row",
+        "Hide the home feed",
+        "Hide the line under names",
+        "Hide the notes row",
+        "Hide the reply box on stories",
+        "Hide the search bar in Messages",
+        "Hide your active status",
+        "Hold for 2x on feed videos",
+        "Home header text",
+        "HushGram launch screen",
+        "HushGram settings",
+        "Jump a profile's posts to a date",
+        "Keep HDR on photo uploads",
+        "Keep HDR on video uploads",
+        "Keep Home's top bar",
+        "Keep Reels auto scroll on",
+        "Keep a seek bar on Reels",
+        "Keep in chat",
+        "Keep online history",
+        "Keep photo locations from Instagram",
+        "Keep playing in the background",
+        "Keep stories playing while zooming",
+        "Keep story buttons below the story",
+        "Keep story viewers",
+        "Keep the Reels top bar",
+        "Keep the reel speed",
+        "Keep the tab bar on a reel's profile",
+        "Keep the tab bar on reel links",
+        "Keep your place in Home",
+        "Let the screen sleep when a reel stops",
+        "Lock your messages",
+        "Long press to zoom",
+        "Loop a story",
+        "Map button on Search",
+        "Mark one-time photos and videos",
+        "Message box buttons",
+        "Open comment GIFs full screen",
+        "Open comments without the keyboard",
+        "Open links in external browser",
+        "Open reel links on that reel",
+        "Phone layout on big screens",
+        "Pick the app icon",
+        "Pinch to zoom on Reels",
+        "Preview chats",
+        "Primary and General tabs",
+        "Profile posts as a list",
+        "Pure black dark mode",
+        "Read messages without the seen receipt",
+        "Record calls",
+        "Reels on Home below the name",
+        "Remove build expired popup",
+        "Remove the advertising ID",
+        "Remove the empty space at the bottom",
+        "Restore trust on re-signed builds",
+        "Resume long videos",
+        "Rounded post corners",
+        "Run without Play services",
+        "Sanitize sharing links",
+        "Save chat photos and videos",
+        "Save comment photo",
+        "Save in the post menu",
+        "Save profile picture",
+        "Saved on your profile",
+        "Search blocked accounts",
+        "Search comments",
+        "See who a story mentions",
+        "Seek bar on feed videos",
+        "Seek bar on stories",
+        "Select all in Your activity",
+        "Sent follow requests",
+        "Shorter Active now",
+        "Show a post's exact time",
+        "Show a reel's exact time",
+        "Show a story's exact time",
+        "Show all recent searches",
+        "Show hidden like counts",
+        "Show if a profile follows you",
+        "Show when someone was last active",
+        "Skip the ad data reminder",
+        "Skip the collections tray",
+        "Skip the contacts and location popups",
+        "Smooth story opening",
+        "Sort reels on profiles",
+        "Speed button on stories",
+        "Split the notes row",
+        "Spoof location",
+        "Start Home on Following",
+        "Start feed videos with sound",
+        "Start on x86 devices",
+        "Start reels with sound",
+        "Start stories with sound",
+        "Stop Reels scrolling",
+        "Stop Story auto-advance",
+        "Stop background wake-ups",
+        "Stop swipe to create",
+        "Stop swipe up to reply",
+        "Stop swiping between tabs",
+        "Stop videos looping",
+        "Stories priority",
+        "Story ring size",
+        "Story rings on saved posts",
+        "Story text fonts",
+        "Swipe left to open the profile",
+        "Swipe through a chat's photos and posts",
+        "Swipe through a chat's reels",
+        "Swipe through liked reels",
+        "Swipe through saved reels",
+        "Tab bar layout",
+        "Tap a feed video to pause it",
+        "Tap to play",
+        "Thicker story progress bar",
+        "Translate comments automatically",
+        "Turn off HDR brightness boosts",
+        "Turn off double tap to like",
+        "Upload stories at full quality",
+        "Use the highest refresh rate",
+        "View DM photos and videos anonymously",
+        "View live anonymously",
+        "View stories anonymously",
+        "Watch again in the feed",
+        "Zoom comment photos",
+        "iOS look for shared posts",
+        "Three-dot menu items",
+        "Install next to Instagram"
+      ],
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
+    },
+    "instagram-hushgram-clone-v460.0.0.45.74-arm64-v8a.apk": {
+      "name": "instagram-hushgram-clone",
+      "version": "460.0.0.45.74",
+      "appKey": "instagram",
+      "appName": "Instagram",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hushgram",
+      "brandName": "HushGram",
+      "variant": null,
+      "subVariant": "Clone",
+      "packageName": "com.instagram.android.hush",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.27.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushGram/releases/tag/v0.0.27"
+      ],
+      "appliedPatches": [
+        "Accent color",
+        "Allow screenshots",
+        "Ambient light",
+        "App-only proxy",
+        "Ask before a call",
+        "Ask before a follow",
+        "Ask before a like",
+        "Ask before a refresh",
+        "Ask for VP9 instead of AV1",
+        "Auto scroll in Home",
+        "Back closes the comment photo",
+        "Back leaves Home",
+        "Block likes, replies and posts in Ghost mode",
+        "Blur the bars around Reels",
+        "Call blocker",
+        "Carousel arrows",
+        "Center names in chats",
+        "Change the like animation",
+        "Change version code",
+        "Chat bubbles",
+        "Chat history tools",
+        "Chat plus menu",
+        "Clean up Reels",
+        "Clear the media cache",
+        "Control taps and volume on Reels",
+        "Control the reel above comments",
+        "Copy comment",
+        "Copy links from chat buttons",
+        "Data saver",
+        "Default playback quality",
+        "Don't reply on comment tap",
+        "Don't report Blend visits",
+        "Don't report screenshots",
+        "Don't save recent searches",
+        "Don't send feed view history",
+        "Don't send reel watch history",
+        "Double tap to skip on Reels",
+        "Download any reel",
+        "Download any story",
+        "Download any video",
+        "Download voice messages",
+        "Emoji style",
+        "Expand captions",
+        "Explore without personalization",
+        "Find the reel you came from",
+        "Font",
+        "Full resolution photos",
+        "Full screen Reels and Home",
+        "Glass in chats",
+        "Glass tab bar",
+        "GmsCore support",
+        "Group Instagram's notifications",
+        "Hide AI-labeled reels",
+        "Hide Follow on feed posts",
+        "Hide Follow on stories",
+        "Hide Followers and Following on profiles",
+        "Hide GIFs in comments",
+        "Hide Instagram Plus prompts",
+        "Hide Instants",
+        "Hide Made with Edits",
+        "Hide Meta AI",
+        "Hide New message button and suggestions",
+        "Hide Notes on profile pictures",
+        "Hide Reels in the feed",
+        "Hide activity bubbles",
+        "Hide ads",
+        "Hide captions",
+        "Hide comments",
+        "Hide group buttons on the share sheet",
+        "Hide highlights",
+        "Hide lives in Reels",
+        "Hide paid partnership Reels",
+        "Hide posts when you block someone",
+        "Hide profile banners",
+        "Hide profile tabs",
+        "Hide reels by caption words",
+        "Hide reels with few views",
+        "Hide reels you've seen",
+        "Hide rows in Instagram's settings",
+        "Hide suggested accounts in DMs",
+        "Hide suggested accounts in Reels",
+        "Hide suggested people on profiles",
+        "Hide suggested posts",
+        "Hide suggested stories",
+        "Hide that you're typing",
+        "Hide the 2x popup on Reels",
+        "Hide the Community Standards reminder",
+        "Hide the Explore grid",
+        "Hide the Reels tab",
+        "Hide the Repost button",
+        "Hide the Share button",
+        "Hide the Threads button",
+        "Hide the audio icon on posts",
+        "Hide the comment emoji row",
+        "Hide the home feed",
+        "Hide the line under names",
+        "Hide the notes row",
+        "Hide the reply box on stories",
+        "Hide the search bar in Messages",
+        "Hide your active status",
+        "Hold for 2x on feed videos",
+        "Home header text",
+        "HushGram launch screen",
+        "HushGram settings",
+        "Jump a profile's posts to a date",
+        "Keep HDR on photo uploads",
+        "Keep HDR on video uploads",
+        "Keep Home's top bar",
+        "Keep Reels auto scroll on",
+        "Keep a seek bar on Reels",
+        "Keep in chat",
+        "Keep online history",
+        "Keep photo locations from Instagram",
+        "Keep playing in the background",
+        "Keep stories playing while zooming",
+        "Keep story buttons below the story",
+        "Keep story viewers",
+        "Keep the Reels top bar",
+        "Keep the reel speed",
+        "Keep the tab bar on a reel's profile",
+        "Keep the tab bar on reel links",
+        "Keep your place in Home",
+        "Let the screen sleep when a reel stops",
+        "Lock your messages",
+        "Long press to zoom",
+        "Loop a story",
+        "Map button on Search",
+        "Mark one-time photos and videos",
+        "Message box buttons",
+        "Open comment GIFs full screen",
+        "Open comments without the keyboard",
+        "Open links in external browser",
+        "Open reel links on that reel",
+        "Phone layout on big screens",
+        "Pick the app icon",
+        "Pinch to zoom on Reels",
+        "Preview chats",
+        "Primary and General tabs",
+        "Profile posts as a list",
+        "Pure black dark mode",
+        "Read messages without the seen receipt",
+        "Record calls",
+        "Reels on Home below the name",
+        "Remove build expired popup",
+        "Remove the advertising ID",
+        "Remove the empty space at the bottom",
+        "Restore trust on re-signed builds",
+        "Resume long videos",
+        "Rounded post corners",
+        "Run without Play services",
+        "Sanitize sharing links",
+        "Save chat photos and videos",
+        "Save comment photo",
+        "Save in the post menu",
+        "Save profile picture",
+        "Saved on your profile",
+        "Search blocked accounts",
+        "Search comments",
+        "See who a story mentions",
+        "Seek bar on feed videos",
+        "Seek bar on stories",
+        "Select all in Your activity",
+        "Sent follow requests",
+        "Shorter Active now",
+        "Show a post's exact time",
+        "Show a reel's exact time",
+        "Show a story's exact time",
+        "Show all recent searches",
+        "Show hidden like counts",
+        "Show if a profile follows you",
+        "Show when someone was last active",
+        "Skip the ad data reminder",
+        "Skip the collections tray",
+        "Skip the contacts and location popups",
+        "Smooth story opening",
+        "Sort reels on profiles",
+        "Speed button on stories",
+        "Split the notes row",
+        "Spoof location",
+        "Start Home on Following",
+        "Start feed videos with sound",
+        "Start on x86 devices",
+        "Start reels with sound",
+        "Start stories with sound",
+        "Stop Reels scrolling",
+        "Stop Story auto-advance",
+        "Stop background wake-ups",
+        "Stop swipe to create",
+        "Stop swipe up to reply",
+        "Stop swiping between tabs",
+        "Stop videos looping",
+        "Stories priority",
+        "Story ring size",
+        "Story rings on saved posts",
+        "Story text fonts",
+        "Swipe left to open the profile",
+        "Swipe through a chat's photos and posts",
+        "Swipe through a chat's reels",
+        "Swipe through liked reels",
+        "Swipe through saved reels",
+        "Tab bar layout",
+        "Tap a feed video to pause it",
+        "Tap to play",
+        "Thicker story progress bar",
+        "Translate comments automatically",
+        "Turn off HDR brightness boosts",
+        "Turn off double tap to like",
+        "Upload stories at full quality",
+        "Use the highest refresh rate",
+        "View DM photos and videos anonymously",
+        "View live anonymously",
+        "View stories anonymously",
+        "Watch again in the feed",
+        "Zoom comment photos",
+        "iOS look for shared posts",
+        "Three-dot menu items",
+        "Install next to Instagram"
+      ],
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
+    },
+    "instagram-hushgram-v460.0.0.45.74-arm64-v8a.apk": {
+      "name": "instagram-hushgram",
+      "version": "460.0.0.45.74",
+      "appKey": "instagram",
+      "appName": "Instagram",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hushgram",
+      "brandName": "HushGram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.instagram.android",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.27.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushGram/releases/tag/v0.0.27"
+      ],
+      "appliedPatches": [
+        "Accent color",
+        "Allow screenshots",
+        "Ambient light",
+        "App-only proxy",
+        "Ask before a call",
+        "Ask before a follow",
+        "Ask before a like",
+        "Ask before a refresh",
+        "Ask for VP9 instead of AV1",
+        "Auto scroll in Home",
+        "Back closes the comment photo",
+        "Back leaves Home",
+        "Block likes, replies and posts in Ghost mode",
+        "Blur the bars around Reels",
+        "Call blocker",
+        "Carousel arrows",
+        "Center names in chats",
+        "Change the like animation",
+        "Change version code",
+        "Chat bubbles",
+        "Chat history tools",
+        "Chat plus menu",
+        "Clean up Reels",
+        "Clear the media cache",
+        "Control taps and volume on Reels",
+        "Control the reel above comments",
+        "Copy comment",
+        "Copy links from chat buttons",
+        "Data saver",
+        "Default playback quality",
+        "Don't reply on comment tap",
+        "Don't report Blend visits",
+        "Don't report screenshots",
+        "Don't save recent searches",
+        "Don't send feed view history",
+        "Don't send reel watch history",
+        "Double tap to skip on Reels",
+        "Download any reel",
+        "Download any story",
+        "Download any video",
+        "Download voice messages",
+        "Emoji style",
+        "Expand captions",
+        "Explore without personalization",
+        "Find the reel you came from",
+        "Font",
+        "Full resolution photos",
+        "Full screen Reels and Home",
+        "Glass in chats",
+        "Glass tab bar",
+        "GmsCore support",
+        "Group Instagram's notifications",
+        "Hide AI-labeled reels",
+        "Hide Follow on feed posts",
+        "Hide Follow on stories",
+        "Hide Followers and Following on profiles",
+        "Hide GIFs in comments",
+        "Hide Instagram Plus prompts",
+        "Hide Instants",
+        "Hide Made with Edits",
+        "Hide Meta AI",
+        "Hide New message button and suggestions",
+        "Hide Notes on profile pictures",
+        "Hide Reels in the feed",
+        "Hide activity bubbles",
+        "Hide ads",
+        "Hide captions",
+        "Hide comments",
+        "Hide group buttons on the share sheet",
+        "Hide highlights",
+        "Hide lives in Reels",
+        "Hide paid partnership Reels",
+        "Hide posts when you block someone",
+        "Hide profile banners",
+        "Hide profile tabs",
+        "Hide reels by caption words",
+        "Hide reels with few views",
+        "Hide reels you've seen",
+        "Hide rows in Instagram's settings",
+        "Hide suggested accounts in DMs",
+        "Hide suggested accounts in Reels",
+        "Hide suggested people on profiles",
+        "Hide suggested posts",
+        "Hide suggested stories",
+        "Hide that you're typing",
+        "Hide the 2x popup on Reels",
+        "Hide the Community Standards reminder",
+        "Hide the Explore grid",
+        "Hide the Reels tab",
+        "Hide the Repost button",
+        "Hide the Share button",
+        "Hide the Threads button",
+        "Hide the audio icon on posts",
+        "Hide the comment emoji row",
+        "Hide the home feed",
+        "Hide the line under names",
+        "Hide the notes row",
+        "Hide the reply box on stories",
+        "Hide the search bar in Messages",
+        "Hide your active status",
+        "Hold for 2x on feed videos",
+        "Home header text",
+        "HushGram launch screen",
+        "HushGram settings",
+        "Jump a profile's posts to a date",
+        "Keep HDR on photo uploads",
+        "Keep HDR on video uploads",
+        "Keep Home's top bar",
+        "Keep Reels auto scroll on",
+        "Keep a seek bar on Reels",
+        "Keep in chat",
+        "Keep online history",
+        "Keep photo locations from Instagram",
+        "Keep playing in the background",
+        "Keep stories playing while zooming",
+        "Keep story buttons below the story",
+        "Keep story viewers",
+        "Keep the Reels top bar",
+        "Keep the reel speed",
+        "Keep the tab bar on a reel's profile",
+        "Keep the tab bar on reel links",
+        "Keep your place in Home",
+        "Let the screen sleep when a reel stops",
+        "Lock your messages",
+        "Long press to zoom",
+        "Loop a story",
+        "Map button on Search",
+        "Mark one-time photos and videos",
+        "Message box buttons",
+        "Open comment GIFs full screen",
+        "Open comments without the keyboard",
+        "Open links in external browser",
+        "Open reel links on that reel",
+        "Phone layout on big screens",
+        "Pick the app icon",
+        "Pinch to zoom on Reels",
+        "Preview chats",
+        "Primary and General tabs",
+        "Profile posts as a list",
+        "Pure black dark mode",
+        "Read messages without the seen receipt",
+        "Record calls",
+        "Reels on Home below the name",
+        "Remove build expired popup",
+        "Remove the advertising ID",
+        "Remove the empty space at the bottom",
+        "Restore trust on re-signed builds",
+        "Resume long videos",
+        "Rounded post corners",
+        "Run without Play services",
+        "Sanitize sharing links",
+        "Save chat photos and videos",
+        "Save comment photo",
+        "Save in the post menu",
+        "Save profile picture",
+        "Saved on your profile",
+        "Search blocked accounts",
+        "Search comments",
+        "See who a story mentions",
+        "Seek bar on feed videos",
+        "Seek bar on stories",
+        "Select all in Your activity",
+        "Sent follow requests",
+        "Shorter Active now",
+        "Show a post's exact time",
+        "Show a reel's exact time",
+        "Show a story's exact time",
+        "Show all recent searches",
+        "Show hidden like counts",
+        "Show if a profile follows you",
+        "Show when someone was last active",
+        "Skip the ad data reminder",
+        "Skip the collections tray",
+        "Skip the contacts and location popups",
+        "Smooth story opening",
+        "Sort reels on profiles",
+        "Speed button on stories",
+        "Split the notes row",
+        "Spoof location",
+        "Start Home on Following",
+        "Start feed videos with sound",
+        "Start on x86 devices",
+        "Start reels with sound",
+        "Start stories with sound",
+        "Stop Reels scrolling",
+        "Stop Story auto-advance",
+        "Stop background wake-ups",
+        "Stop swipe to create",
+        "Stop swipe up to reply",
+        "Stop swiping between tabs",
+        "Stop videos looping",
+        "Stories priority",
+        "Story ring size",
+        "Story rings on saved posts",
+        "Story text fonts",
+        "Swipe left to open the profile",
+        "Swipe through a chat's photos and posts",
+        "Swipe through a chat's reels",
+        "Swipe through liked reels",
+        "Swipe through saved reels",
+        "Tab bar layout",
+        "Tap a feed video to pause it",
+        "Tap to play",
+        "Thicker story progress bar",
+        "Translate comments automatically",
+        "Turn off HDR brightness boosts",
+        "Turn off double tap to like",
+        "Upload stories at full quality",
+        "Use the highest refresh rate",
+        "View DM photos and videos anonymously",
+        "View live anonymously",
+        "View stories anonymously",
+        "Watch again in the feed",
+        "Zoom comment photos",
+        "iOS look for shared posts",
+        "Three-dot menu items"
+      ],
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
+    },
+    "instagram-hushgram-v460.0.0.45.74-arm-v7a.apk": {
+      "name": "instagram-hushgram",
+      "version": "460.0.0.45.74",
+      "appKey": "instagram",
+      "appName": "Instagram",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hushgram",
+      "brandName": "HushGram",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.instagram.android",
+      "patchSources": [
+        "SysAdminDoc/patches-0.0.27.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushGram/releases/tag/v0.0.27"
+      ],
+      "appliedPatches": [
+        "Accent color",
+        "Allow screenshots",
+        "Ambient light",
+        "App-only proxy",
+        "Ask before a call",
+        "Ask before a follow",
+        "Ask before a like",
+        "Ask before a refresh",
+        "Ask for VP9 instead of AV1",
+        "Auto scroll in Home",
+        "Back closes the comment photo",
+        "Back leaves Home",
+        "Block likes, replies and posts in Ghost mode",
+        "Blur the bars around Reels",
+        "Call blocker",
+        "Carousel arrows",
+        "Center names in chats",
+        "Change the like animation",
+        "Change version code",
+        "Chat bubbles",
+        "Chat history tools",
+        "Chat plus menu",
+        "Clean up Reels",
+        "Clear the media cache",
+        "Control taps and volume on Reels",
+        "Control the reel above comments",
+        "Copy comment",
+        "Copy links from chat buttons",
+        "Data saver",
+        "Default playback quality",
+        "Don't reply on comment tap",
+        "Don't report Blend visits",
+        "Don't report screenshots",
+        "Don't save recent searches",
+        "Don't send feed view history",
+        "Don't send reel watch history",
+        "Double tap to skip on Reels",
+        "Download any reel",
+        "Download any story",
+        "Download any video",
+        "Download voice messages",
+        "Emoji style",
+        "Expand captions",
+        "Explore without personalization",
+        "Find the reel you came from",
+        "Font",
+        "Full resolution photos",
+        "Full screen Reels and Home",
+        "Glass in chats",
+        "Glass tab bar",
+        "GmsCore support",
+        "Group Instagram's notifications",
+        "Hide AI-labeled reels",
+        "Hide Follow on feed posts",
+        "Hide Follow on stories",
+        "Hide Followers and Following on profiles",
+        "Hide GIFs in comments",
+        "Hide Instagram Plus prompts",
+        "Hide Instants",
+        "Hide Made with Edits",
+        "Hide Meta AI",
+        "Hide New message button and suggestions",
+        "Hide Notes on profile pictures",
+        "Hide Reels in the feed",
+        "Hide activity bubbles",
+        "Hide ads",
+        "Hide captions",
+        "Hide comments",
+        "Hide group buttons on the share sheet",
+        "Hide highlights",
+        "Hide lives in Reels",
+        "Hide paid partnership Reels",
+        "Hide posts when you block someone",
+        "Hide profile banners",
+        "Hide profile tabs",
+        "Hide reels by caption words",
+        "Hide reels with few views",
+        "Hide reels you've seen",
+        "Hide rows in Instagram's settings",
+        "Hide suggested accounts in DMs",
+        "Hide suggested accounts in Reels",
+        "Hide suggested people on profiles",
+        "Hide suggested posts",
+        "Hide suggested stories",
+        "Hide that you're typing",
+        "Hide the 2x popup on Reels",
+        "Hide the Community Standards reminder",
+        "Hide the Explore grid",
+        "Hide the Reels tab",
+        "Hide the Repost button",
+        "Hide the Share button",
+        "Hide the Threads button",
+        "Hide the audio icon on posts",
+        "Hide the comment emoji row",
+        "Hide the home feed",
+        "Hide the line under names",
+        "Hide the notes row",
+        "Hide the reply box on stories",
+        "Hide the search bar in Messages",
+        "Hide your active status",
+        "Hold for 2x on feed videos",
+        "Home header text",
+        "HushGram launch screen",
+        "HushGram settings",
+        "Jump a profile's posts to a date",
+        "Keep HDR on photo uploads",
+        "Keep HDR on video uploads",
+        "Keep Home's top bar",
+        "Keep Reels auto scroll on",
+        "Keep a seek bar on Reels",
+        "Keep in chat",
+        "Keep online history",
+        "Keep photo locations from Instagram",
+        "Keep playing in the background",
+        "Keep stories playing while zooming",
+        "Keep story buttons below the story",
+        "Keep story viewers",
+        "Keep the Reels top bar",
+        "Keep the reel speed",
+        "Keep the tab bar on a reel's profile",
+        "Keep the tab bar on reel links",
+        "Keep your place in Home",
+        "Let the screen sleep when a reel stops",
+        "Lock your messages",
+        "Long press to zoom",
+        "Loop a story",
+        "Map button on Search",
+        "Mark one-time photos and videos",
+        "Message box buttons",
+        "Open comment GIFs full screen",
+        "Open comments without the keyboard",
+        "Open links in external browser",
+        "Open reel links on that reel",
+        "Phone layout on big screens",
+        "Pick the app icon",
+        "Pinch to zoom on Reels",
+        "Preview chats",
+        "Primary and General tabs",
+        "Profile posts as a list",
+        "Pure black dark mode",
+        "Read messages without the seen receipt",
+        "Record calls",
+        "Reels on Home below the name",
+        "Remove build expired popup",
+        "Remove the advertising ID",
+        "Remove the empty space at the bottom",
+        "Restore trust on re-signed builds",
+        "Resume long videos",
+        "Rounded post corners",
+        "Run without Play services",
+        "Sanitize sharing links",
+        "Save chat photos and videos",
+        "Save comment photo",
+        "Save in the post menu",
+        "Save profile picture",
+        "Saved on your profile",
+        "Search blocked accounts",
+        "Search comments",
+        "See who a story mentions",
+        "Seek bar on feed videos",
+        "Seek bar on stories",
+        "Select all in Your activity",
+        "Sent follow requests",
+        "Shorter Active now",
+        "Show a post's exact time",
+        "Show a reel's exact time",
+        "Show a story's exact time",
+        "Show all recent searches",
+        "Show hidden like counts",
+        "Show if a profile follows you",
+        "Show when someone was last active",
+        "Skip the ad data reminder",
+        "Skip the collections tray",
+        "Skip the contacts and location popups",
+        "Smooth story opening",
+        "Sort reels on profiles",
+        "Speed button on stories",
+        "Split the notes row",
+        "Spoof location",
+        "Start Home on Following",
+        "Start feed videos with sound",
+        "Start on x86 devices",
+        "Start reels with sound",
+        "Start stories with sound",
+        "Stop Reels scrolling",
+        "Stop Story auto-advance",
+        "Stop background wake-ups",
+        "Stop swipe to create",
+        "Stop swipe up to reply",
+        "Stop swiping between tabs",
+        "Stop videos looping",
+        "Stories priority",
+        "Story ring size",
+        "Story rings on saved posts",
+        "Story text fonts",
+        "Swipe left to open the profile",
+        "Swipe through a chat's photos and posts",
+        "Swipe through a chat's reels",
+        "Swipe through liked reels",
+        "Swipe through saved reels",
+        "Tab bar layout",
+        "Tap a feed video to pause it",
+        "Tap to play",
+        "Thicker story progress bar",
+        "Translate comments automatically",
+        "Turn off HDR brightness boosts",
+        "Turn off double tap to like",
+        "Upload stories at full quality",
+        "Use the highest refresh rate",
+        "View DM photos and videos anonymously",
+        "View live anonymously",
+        "View stories anonymously",
+        "Watch again in the feed",
+        "Zoom comment photos",
+        "iOS look for shared posts",
+        "Three-dot menu items"
+      ],
+      "originBuild": "260851",
+      "publishedAt": "2026-12-26T11:51:58Z"
     }
   }
 }
