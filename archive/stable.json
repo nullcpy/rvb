@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-26T16:16:20Z"
+    "publishedAt": "2026-12-26T18:14:30Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -36557,6 +36557,7 @@
         "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
+        "Change version code",
         "Disable Who viewed me",
         "Disable ads",
         "Disable auto-launch",
@@ -36606,8 +36607,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260800",
-      "publishedAt": "2026-12-20T15:31:40Z"
+      "originBuild": "260856",
+      "publishedAt": "2026-12-26T18:08:29Z"
     },
     "truecaller-heval99-v26.49.9-arm64-v8a.apk": {
       "name": "truecaller-heval99",
@@ -36628,6 +36629,7 @@
         "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
+        "Change version code",
         "Disable Who viewed me",
         "Disable ads",
         "Disable auto-launch",
@@ -36677,8 +36679,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260800",
-      "publishedAt": "2026-12-20T15:31:40Z"
+      "originBuild": "260856",
+      "publishedAt": "2026-12-26T18:08:29Z"
     },
     "truecaller-heval99-module-v26.49.9-arm64-v8a.zip": {
       "name": "truecaller-heval99",
@@ -36699,6 +36701,7 @@
         "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
+        "Change version code",
         "Disable Who viewed me",
         "Disable ads",
         "Disable auto-launch",
@@ -36747,8 +36750,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260800",
-      "publishedAt": "2026-12-20T15:31:40Z"
+      "originBuild": "260856",
+      "publishedAt": "2026-12-26T18:08:29Z"
     },
     "truecaller-heval99-module-v26.49.9-arm-v7a.zip": {
       "name": "truecaller-heval99",
@@ -36769,6 +36772,7 @@
         "https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0"
       ],
       "appliedPatches": [
+        "Change version code",
         "Disable Who viewed me",
         "Disable ads",
         "Disable auto-launch",
@@ -36817,8 +36821,8 @@
         "Use SMS for verification codes",
         "Patch settings"
       ],
-      "originBuild": "260800",
-      "publishedAt": "2026-12-20T15:31:40Z"
+      "originBuild": "260856",
+      "publishedAt": "2026-12-26T18:08:29Z"
     },
     "autosync-bholeykabhakt-v8.0.12-arm64-v8a.apk": {
       "name": "autosync-bholeykabhakt",
@@ -40561,10 +40565,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.11.0.mpp"
+        "lokesh-sparrow/patches-3.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -40588,8 +40592,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260839",
-      "publishedAt": "2026-12-24T21:31:27Z"
+      "originBuild": "260856",
+      "publishedAt": "2026-12-26T18:08:29Z"
     },
     "linkedin-lokesh-v4.1.1288-arm-v7a.apk": {
       "name": "linkedin-lokesh",
@@ -40604,10 +40608,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.11.0.mpp"
+        "lokesh-sparrow/patches-3.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -40631,8 +40635,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260839",
-      "publishedAt": "2026-12-24T21:31:27Z"
+      "originBuild": "260856",
+      "publishedAt": "2026-12-26T18:08:29Z"
     },
     "proton-lumo-hxreborn-v2.2.1-nogms-all.apk": {
       "name": "proton-lumo-hxreborn",
@@ -42085,6 +42089,134 @@
       ],
       "originBuild": "260854",
       "publishedAt": "2026-12-26T16:16:04Z"
+    },
+    "chatgpt-lokesh-v1.2026.356-all.apk": {
+      "name": "chatgpt-lokesh",
+      "version": "1.2026.356",
+      "appKey": "chatgpt",
+      "appName": "ChatGPT",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.openai.chatgpt",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.12.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0"
+      ],
+      "appliedPatches": [
+        "Copy answers as plain text (ChatGPT)",
+        "Disable Play Store updates (ChatGPT)",
+        "Export chats as Markdown (ChatGPT)",
+        "Hide ads (ChatGPT)",
+        "Hide upgrade prompts (ChatGPT)",
+        "Open links in your browser (ChatGPT)",
+        "Remove screenshot detection (ChatGPT)",
+        "Remove telemetry (ChatGPT)"
+      ],
+      "originBuild": "260856",
+      "publishedAt": "2026-12-26T18:08:29Z"
+    },
+    "twitter-larry-v12.19.1-release.0-all.apk": {
+      "name": "twitter-larry",
+      "version": "12.19.1-release.0",
+      "appKey": "twitter",
+      "appName": "Twitter",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "larry",
+      "brandName": "larry",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.twitter.android",
+      "patchSources": [
+        "dunkedtoast/patches-1.0.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/dunkedtoast/larry/releases/tag/v1.0.0"
+      ],
+      "appliedPatches": [
+        "Add ability to copy media link",
+        "Block redirecting to X Lite",
+        "Block update screen",
+        "Change app icon",
+        "Clear tracking params",
+        "Control video auto scroll",
+        "Custom download folder",
+        "Custom emoji font",
+        "Custom font",
+        "Custom share menu",
+        "Custom sharing domain",
+        "Customise post font size",
+        "Customize Inline action Bar items",
+        "Customize Navigation Bar items",
+        "Customize default reply sorting",
+        "Customize explore tabs",
+        "Customize notification tabs",
+        "Customize profile tabs",
+        "Customize search suggestions",
+        "Customize search tab items",
+        "Customize side bar items",
+        "Customize timeline top bar",
+        "Delete from database",
+        "Disable auto timeline scroll on launch",
+        "Disable chirp font",
+        "Download patch",
+        "Enable PiP mode automatically",
+        "Enable Undo Posts",
+        "Enable debug menu for posts",
+        "Enable force HD videos",
+        "Fix 20 photos support",
+        "Force enable translate",
+        "Handle custom twitter links",
+        "Hide Banner",
+        "Hide Community Notes",
+        "Hide FAB",
+        "Hide FAB Menu Buttons",
+        "Hide Live Threads",
+        "Hide Recommended Users",
+        "Hide badges from navigation bar icons",
+        "Hide bookmark icon in timeline",
+        "Hide community badges",
+        "Hide followed by context",
+        "Hide hidden replies",
+        "Hide immersive player",
+        "Hide nudge button",
+        "Hide post metrics",
+        "Hide promote button",
+        "Hide recommendation items",
+        "Hook feature flag",
+        "Import/Export login token",
+        "Legacy share links",
+        "Log server response",
+        "More information on profile",
+        "Native downloader",
+        "Native reader mode",
+        "Native translator",
+        "No shortened URL",
+        "Pause search suggestions",
+        "Remove Ads",
+        "Remove premium upsell",
+        "Remove search suggestions",
+        "Remove view count",
+        "Restore legacy follower lists",
+        "Round off numbers",
+        "Selectable Text",
+        "Share Tweet as Image",
+        "Show changelogs",
+        "Show poll results",
+        "Show post source label",
+        "Show sensitive media",
+        "Spoof client version",
+        "Support external downloader",
+        "Disable Play Store updates"
+      ],
+      "originBuild": "260856",
+      "publishedAt": "2026-12-26T18:08:29Z"
     }
   }
 }
