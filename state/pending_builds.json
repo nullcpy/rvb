@@ -1,60 +1,15 @@
 {
   "stable": {
-    "Terabox-hxreborn": {
+    "SDMaid-kveld9": {
       "reason": "retry",
       "arches": [
-        "arm-v7a"
-      ],
-      "attempts": 3,
-      "parked": true,
-      "run": 51963731254,
-      "ts": "2026-12-26T15:07:50Z",
-      "cfg": "2f581881fa157589443eb614521c6f88d83e0b7b"
-    },
-    "CapCut-kveld9": {
-      "reason": "new",
-      "arches": [
         "all"
       ],
-      "attempts": 0,
+      "attempts": 1,
       "parked": false,
-      "cfg": "a02e621480134d420428445b8c2d7b09823626fe"
-    },
-    "Gmail-bearinmindcat": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "6666861827e7b8b6d6e2e853f79b9ebd5ff94694"
-    },
-    "Gmail-bearinmindcat-Clone": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "eac79aa8606c2f6f7c62102ea3491983c49133a1"
-    },
-    "Notesnook-hxreborn": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "47b6071576857c264c2bea95011b8064399244dd"
-    },
-    "SDMaid-kveld9": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "efbf49719692050384f11d0f603e6bb8912c4965"
+      "cfg": "efbf49719692050384f11d0f603e6bb8912c4965",
+      "run": 51970441207,
+      "ts": "2026-12-26T15:53:28Z"
     }
   },
   "beta": {}

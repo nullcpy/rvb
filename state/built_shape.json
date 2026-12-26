@@ -3924,6 +3924,7 @@
         "brand": "bearinmindcat",
         "app-name": "Gmail",
         "pkg-name": "com.google.android.gm",
+        "included-patches": "'Black theme'",
         "arch": "all",
         "build-mode": "apk"
       }
@@ -4314,6 +4315,48 @@
         "brand": "HushFeed",
         "app-name": "TikTok Lite",
         "pkg-name": "com.zhiliaoapp.musically.go",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "CapCut-kveld9": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "kveld9/kveld-extra-morphe-patches",
+        "patches-source-host": "codeberg",
+        "brand": "kveld9",
+        "app-name": "CapCut",
+        "pkg-name": "com.lemon.lvoverseas",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "Gmail-bearinmindcat-Clone": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "bearinmindcat/morphe-patches",
+        "brand": "bearinmindcat",
+        "variant": "Clone",
+        "app-name": "Gmail",
+        "pkg-name": "com.google.android.gm",
+        "patcher-args": "-e \"Add microG-RE support\" -OkeepIconAndName=\"true\" -e \"Black theme\" -e \"Skip Play Protect screen\"",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "Notesnook-hxreborn": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Notesnook",
+        "pkg-name": "com.streetwriters.notesnook",
         "arch": "all",
         "build-mode": "apk"
       }
