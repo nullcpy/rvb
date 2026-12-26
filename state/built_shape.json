@@ -2611,7 +2611,7 @@
         "brand": "heval99",
         "app-name": "Truecaller",
         "pkg-name": "com.truecaller",
-        "included-patches": "'Fix T9 contact search' 'Hide Assistant tab' 'GmsCore support' 'Hide Premium tab' 'Hide Scam feed' 'Hide family button' 'Spoof signature' 'Use SMS for verification codes' 'Hide Blocking tab' 'Show caller number in call log' 'Turn off Ad Campaign Analytics' 'Disable Who viewed me' 'Disable call button haptics' 'Hide Messages tab' 'Hide after-call screen for contacts' 'Hide business media' 'Hide call log filters' 'Hide frequently called contacts' 'Hide important senders' 'Hide inbox cards' 'Hide poor network warning' 'Hide profile menu items' 'Hide subscription offers' 'Swap call answer and decline buttons' 'Tap call history to call'",
+        "included-patches": "'Fix T9 contact search' 'Hide Assistant tab' 'GmsCore support' 'Hide Premium tab' 'Hide Scam feed' 'Hide family button' 'Spoof signature' 'Use SMS for verification codes' 'Hide Blocking tab' 'Show caller number in call log' 'Turn off Ad Campaign Analytics' 'Disable Who viewed me' 'Disable call button haptics' 'Hide Messages tab' 'Hide after-call screen for contacts' 'Hide business media' 'Hide call log filters' 'Hide frequently called contacts' 'Hide important senders' 'Hide inbox cards' 'Hide poor network warning' 'Hide profile menu items' 'Hide subscription offers' 'Swap call answer and decline buttons' 'Tap call history to call' 'Change version code'",
         "arch": "both",
         "build-mode": "both"
       }
@@ -3586,6 +3586,7 @@
     },
     "SDMaid-kveld9": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -3595,8 +3596,9 @@
         "brand": "kveld9",
         "app-name": "SD Maid 2/SE",
         "pkg-name": "eu.darken.sdmse",
-        "arch": "both",
-        "build-mode": "apk"
+        "arch": "all",
+        "build-mode": "apk",
+        "github-regex": "eu\\.darken\\.sdmse-v{version}-[0-9]+-FOSS-RELEASE\\.apk"
       }
     },
     "SonyMusic-bearinmindcat": {
@@ -4358,6 +4360,19 @@
         "app-name": "Notesnook",
         "pkg-name": "com.streetwriters.notesnook",
         "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "Twitter-larry": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "dunkedtoast/larry",
+        "brand": "larry",
+        "app-name": "Twitter",
+        "pkg-name": "com.twitter.android",
+        "arch": "auto",
         "build-mode": "apk"
       }
     }
