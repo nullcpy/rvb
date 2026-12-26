@@ -475,7 +475,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/id/capcut/com.lemon.lvoverseas"
   },
   "ChatGPT-lokesh": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.openai.chatgpt",
     "app-name": "ChatGPT",
     "brand": "lokesh",
@@ -1659,7 +1659,7 @@
     "apkpure-dlurl": "https://apkpure.com/linkedin-network-job-finder/com.linkedin.android"
   },
   "LinkedIn-lokesh": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.linkedin.android",
     "app-name": "LinkedIn",
     "brand": "lokesh",
@@ -2422,7 +2422,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/sd-maid-2-se-system-cleaner/eu.darken.sdmse"
   },
   "SDMaid-kveld9": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "eu.darken.sdmse",
     "app-name": "SD Maid 2/SE",
     "brand": "kveld9",
@@ -2914,7 +2914,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Truecaller-heval99": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
     "brand": "heval99",
@@ -3001,6 +3001,7 @@
     "patches-source": "dunkedtoast/larry",
     "brand": "larry",
     "arch": "auto",
+    "version": "new",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter",
     "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"

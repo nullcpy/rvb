@@ -1,4 +1,14 @@
 {
-  "stable": {},
+  "stable": {
+    "Twitter-larry": {
+      "reason": "config",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "76a8e017cb1d49741fb1b86037bdab4b35481e41"
+    }
+  },
   "beta": {}
 }
