@@ -7,4 +7,4 @@ arch = "all"
 patches-source = "kveld9/kveld-extra-morphe-patches"
 patches-source-host = "codeberg"
 github-dlurl = "https://github.com/d4rken-org/sdmaid-se"
-github-regex = 'eu\.darken\.sdmse-v\{version\}-[0-9]+-FOSS-RELEASE\.apk'
+github-regex = 'eu\.darken\.sdmse-v{version}-[0-9]+-FOSS-RELEASE\.apk'
