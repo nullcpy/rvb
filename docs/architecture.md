@@ -98,8 +98,10 @@ Two classes, and the distinction is load-bearing:
   highest existing tag/release (`build_resolve_version.sh`).
 - **Archive** (`stable`, `beta`) — two rolling releases that accumulate every
   build's files. Assets are overwritten in place (`--clobber`) and pruned by
-  `cleanup.yml`, which keeps the **two newest versions per app + architecture**
-  (`cleanup-archive-assets.py`). Their title, notes and pre-release badge are
+  `cleanup.yml`, which keeps the **two newest versions per app + architecture**,
+  dropping to the newest only when the release exceeds **800 assets**
+  ([decisions/0021](decisions/0021-archive-retention-tightens-above-800-assets.md)).
+  Their title, notes and pre-release badge are
   **owner-written**: the archive upload step names no metadata at all, so CI
   touches files only → [decisions/0001-release-metadata-ownership.md](decisions/0001-release-metadata-ownership.md).
 
@@ -191,7 +193,8 @@ Cloudflare-bypass sidecar service on `:8000`:
 
 1. `ophub/delete-releases-workflows` deletes old releases/tags, keeping the
    newest 98 and anything matching `stable`/`beta`.
-2. `cleanup-archive-assets.py` prunes archive assets to 2 versions per app+arch.
+2. `cleanup-archive-assets.py` prunes archive assets to 2 versions per app+arch,
+   or 1 when that release holds more than 800 assets.
 3. `cleanup_update_branch.sh` and `cleanup_website_branch.sh` drop pointers and
    manifests whose releases are gone.
 4. A `catalog-updated` `repository_dispatch` pings the website repo, which

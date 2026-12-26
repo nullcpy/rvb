@@ -6,8 +6,8 @@ set -euo pipefail
 #
 # Why this is correctness, not tidying: a duplicate verdict suppresses
 # publishing on the strength of the state entry. If cleanup's asset pruning
-# later deletes that very file (keep-2-newest-per-app+arch, archive exclusions,
-# or a whole app being dropped), a pinned rebuild of the same version would be
+# later deletes that very file (2 newest per app+arch, tightening to 1 above 800
+# assets, archive exclusions, or a whole app being dropped), a pinned rebuild of the same version would be
 # "skipped" as identical to a file nobody can download — the suppression would
 # silently eat the release. The entry may only suppress a build while its file
 # is actually published somewhere.

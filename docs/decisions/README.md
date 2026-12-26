@@ -51,6 +51,7 @@ document.
 | [0018](0018-github-discussions-are-an-additive-build-log.md) | GitHub Discussions are an additive build log | `build.yml`, `build_notify_gh.sh`, `notify_gh.sh`, `build_gh_download_table.py`, `GH_BUILDLOG_CATEGORY`, `Build Log` category |
 | [0019](0019-new-version-keyword-selects-highest-advertised.md) | `new` selects the highest advertised version, not the most-supported one | `version` keyword, `scripts/utils.sh` resolver, `CONFIG.md`, no `-f` / no `-x` |
 | [0020](0020-reseam-signs-with-its-own-ec-key.md) | Reseam signs with its own ECDSA P-256 key, not the shared RSA identity | `RVB_KEYSTORE_RESEAM_P12`, `KEYSTORE_RESEAM_P12_B64`, `install_keystore.sh`, `patch_apk`, `merge_splits` |
+| [0021](0021-archive-retention-tightens-above-800-assets.md) | Archive retention tightens to one version above 800 assets | `cleanup-archive-assets.py`, `stable`/`beta` archive releases, `KEEP_ONE_THRESHOLD` |
 
 Candidates still unwritten, because the reasoning currently lives only in commit
 messages: pinning a patch source's `patches-version` to a tag vs resolving the

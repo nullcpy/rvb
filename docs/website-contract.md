@@ -158,6 +158,6 @@ expressed — the full account is
    exactly what the workflow's report step does. On GitHub: run
    `rebuild-catalog.yml` with `dry_run: true`.
 5. **Remember the pruning coupling.** Archive assets disappear (2 newest versions
-   per app + arch) and their manifest entries drop out at the next merge; module
+   per app + arch, or 1 above 800 assets) and their manifest entries drop out at the next merge; module
    `updateJson` pointers resolve against the *archive* release, so a pruned file
    breaks a pending module update rather than only the catalogue.

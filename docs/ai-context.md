@@ -134,7 +134,7 @@ source and the arch goes unbuilt if none supplies it
 | `dos2unix scripts/utils.sh` before sourcing in CI | defensive against Windows-authored checkouts |
 | Blocked patch sources (`404`/`451`/`403`) are **skipped**, not retried | a repository that is gone cannot be recovered by retrying; the app returns when the source does |
 | `build.md` is copied to `build.tmp` and the changelog step prefers the tmp | so a later append cannot corrupt the recorded changelog |
-| Cleanup keeps 98 numbered releases, 2 archive versions per app+arch, site rebuild retains ≥60% | three different circuit breakers with three different jobs |
+| Cleanup keeps 98 numbered releases, 2 archive versions per app+arch (1 above 800 assets), site rebuild retains ≥60% | three different circuit breakers with three different jobs; threshold is [decisions/0021](decisions/0021-archive-retention-tightens-above-800-assets.md) |
 | Module auto-update silently off for local builds | no published `update` branch to point a phone at |
 | No config sets `cache_repo-dlurl`, yet the cache source always works | `build_rv` synthesises the URL from `UPLOAD_APKS_REPO` + package name → [cache-repo.md](cache-repo.md) |
 | There is no download-concurrency knob and no pre-download phase | a prewarm pool was built and reverted as unmeasured complexity → [decisions/0004](decisions/0004-no-download-prewarm-pass.md); the per `pkg+version` flock already collapses duplicates |

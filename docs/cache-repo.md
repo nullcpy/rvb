@@ -142,7 +142,7 @@ anything still in rotation.
 Net effect: a version CI keeps consuming never ages out, recent versions are
 protected even if unused, and the repo's storage cost tracks *live* demand instead
 of how long the project has existed. This is a different, much more forgiving policy
-than the archive releases' "2 newest versions per app+arch" — those hold patched
+than the archive releases' "2 newest versions per app+arch, 1 above 800 assets" — those hold patched
 output for users, this holds stock input for builds.
 
 ## The usage key is `<pkg>-<version>` — never the version code

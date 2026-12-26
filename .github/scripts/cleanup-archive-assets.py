@@ -4,6 +4,12 @@ import re
 import subprocess
 import sys
 
+# Archive retention normally keeps two versions per app+arch+ext group. Above this
+# many assets in one release it keeps only the newest one: GitHub caps a release at
+# 1000 assets and cleanup runs after the upload. Chosen over 900 for headroom
+# against one build's additions; see docs/decisions/0021-archive-retention-tightens-above-800-assets.md.
+KEEP_ONE_THRESHOLD = 800
+
 def run_cmd(cmd):
     result = subprocess.run(cmd, shell=True, capture_output=True, text=True)
     if result.returncode != 0:
@@ -31,6 +37,9 @@ def cleanup_release(tag):
     except Exception as e:
         print(f"Failed to parse JSON: {e}")
         return
+
+    keep_count = 1 if len(assets) > KEEP_ONE_THRESHOLD else 2
+    print(f"{tag}: {len(assets)} assets; keeping newest {keep_count} version(s) per group")
     
     # regex to match app_name, version, architecture/type, and extension
     # e.g. google-photos-morphe-v7.84.0.949657053-arm-v7a.apk
@@ -57,13 +66,16 @@ def cleanup_release(tag):
         else:
             print(f"Warning: Asset {name} does not match expected pattern, skipping.")
             
+    kept_total = 0
+    deleted_total = 0
+    planned_deletes = 0
     for key, group_assets in groups.items():
         # Sort by created_at descending (newest first)
         group_assets.sort(key=lambda x: x['created_at'], reverse=True)
         
-        keep_count = 2
         to_keep = group_assets[:keep_count]
         to_delete = group_assets[keep_count:]
+        kept_total += len(to_keep)
         
         if to_delete:
             print(f"\nGroup: {key}")
@@ -72,8 +84,11 @@ def cleanup_release(tag):
                 
             for a in to_delete:
                 print(f"  Deleting: {a['name']} ({a['created_at']})")
+                planned_deletes += 1
                 cmd = f'gh api -X DELETE repos/{repo}/releases/assets/{a["id"]}'
-                run_cmd(cmd)
+                if run_cmd(cmd) is not None:
+                    deleted_total += 1
+    print(f"{tag}: kept {kept_total}, deleted {deleted_total}/{planned_deletes} excess asset(s)")
 
 if __name__ == "__main__":
     if not os.environ.get("GITHUB_REPOSITORY"):

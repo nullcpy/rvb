@@ -555,7 +555,7 @@ Releases without a manifest get minimal filename-derived fallback entries.
 
 ### Automated Routine Cleanup (`cleanup.yml`)
 - **Numbered Releases**: Retains the latest 98 numbered releases via `ophub/delete-releases-workflows`. Keeping 98 *is* the catalog's history window — deleted releases vanish from the website, which is correct since their files are gone.
-- **Archive Releases**: Retains rolling `stable` and `beta` releases, keeping up to 2 versions per asset group via `cleanup-archive-assets.py`. Pruned assets drop out of the catalog automatically at the next rebuild.
+- **Archive Releases**: Retains rolling `stable` and `beta` releases, keeping up to 2 versions per asset group via `cleanup-archive-assets.py` — reduced to the newest 1 per group when that release holds more than 800 assets. Pruned assets drop out of the catalog automatically at the next rebuild.
 - **Website Branch**: `cleanup_website_branch.sh` deletes `manifests/<tag>.json` for numbered releases that no longer exist (same pattern as the update branch's changelog pruning).
 - Ends with a fire-and-forget `catalog-updated` dispatch so the website reflects deletions promptly.
 

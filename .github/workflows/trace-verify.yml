@@ -32,6 +32,9 @@ on:
       - ".github/scripts/build_notify_gh.sh"
       - ".github/scripts/notify_gh.sh"
       - ".github/scripts/build_gh_download_table.py"
+      # Archive asset retention is tested by test_cleanup_archive_assets.sh with
+      # a stubbed gh: the 800/801 threshold boundary and keep-1/keep-2 branches.
+      - ".github/scripts/cleanup-archive-assets.py"
       - ".github/scripts/sync_patch_sources.py"
       - ".github/scripts/compile_patch_configs.py"
       - ".github/traces/**"
@@ -71,6 +74,7 @@ jobs:
           bash .github/traces/test_channel_markers.sh
           bash .github/traces/test_archive_mirror.sh
           bash .github/traces/test_archive_pages.sh
+          bash .github/traces/test_cleanup_archive_assets.sh
           bash .github/traces/test_failure_report.sh
           bash .github/traces/test_build_log_gh.sh
           bash .github/traces/test_version_watch.sh

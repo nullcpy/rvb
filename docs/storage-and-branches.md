@@ -169,7 +169,7 @@ CRLF. Nothing reads it except the drain.
 |---|---|---|
 | Tags | `260141`, `260140`, … (`YY` + sequence) | `stable`, `beta` |
 | Lifetime | append-only; newest 98 survive cleanup | permanent (`releases_keep_keyword`) |
-| Contents | this build's APKs + module zips | cumulative, pruned to 2 versions per app+arch |
+| Contents | this build's APKs + module zips | cumulative, pruned to 2 versions per app+arch (1 above 800 assets) |
 | Title/body | generated per build | **owner-written**; CI names no metadata |
 | Pre-release flag | `--prerelease` on beta runs | set once by hand (`beta` only) |
 | `build.json` | no (moved to the `website` branch) | no |

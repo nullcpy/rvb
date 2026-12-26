@@ -213,9 +213,15 @@ asset list: survivor/prune/idempotence/fail-loud cases; Git Bash).
 ## Archive maintenance
 
 ### `cleanup-archive-assets.py`
-Prunes old assets from the archive releases (size caps). The merge script's
-live-asset filter automatically drops manifest entries whose files were
+Prunes old assets from the archive releases. It groups by `<app>-<arch>.<ext>`,
+sorts by `created_at` newest first, and keeps the newest 2 versions per group —
+or the newest 1 when that release's total asset count exceeds 800
+([decisions/0021](../../docs/decisions/0021-archive-retention-tightens-above-800-assets.md)).
+Unmatched assets count toward the threshold but are never deleted. The merge
+script's live-asset filter automatically drops manifest entries whose files were
 pruned, so the cumulative manifest tracks what is actually downloadable.
+Regression test: `.github/traces/test_cleanup_archive_assets.sh` (stubbed `gh`,
+800/801 boundary, both-arch example, per-release independence, negative control).
 
 ### `cleanup_website_branch.sh`
 Runs in `cleanup.yml` after release deletion: removes `manifests/<tag>.json`

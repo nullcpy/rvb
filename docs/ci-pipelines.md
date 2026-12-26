@@ -387,7 +387,9 @@ Step order, with the reason each is where it is:
    **98** and anything matching the keyword `stable`/`beta` — that keyword list is
    the only thing protecting the archive releases from deletion.
 2. `cleanup-archive-assets.py` prunes each archive to the **2 newest versions per
-   app + architecture** (grouping by `<app>-<arch>.<ext>`, newest by `created_at`).
+   app + architecture** (grouping by `<app>-<arch>.<ext>`, newest by `created_at`),
+   or the newest **1** when that release holds more than 800 assets
+   ([decisions/0021](decisions/0021-archive-retention-tightens-above-800-assets.md)).
 3. `cleanup_update_branch.sh` drops update pointers and changelogs whose release is
    gone; `cleanup_website_branch.sh` drops `manifests/<tag>.json` for deleted
    releases.
