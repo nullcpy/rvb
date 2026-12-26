@@ -329,7 +329,7 @@
     "uptodown-dlurl": "https://calcnote-notepad-calculator.en.uptodown.com/android"
   },
   "BlockBlast-ImNoammm": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.block.juggle",
     "app-name": "Block Blast",
     "brand": "ImNoammm",
@@ -447,7 +447,8 @@
     "patches-source": "riky-dev/morphe-patches",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/bytedance-pte-ltd/capcut",
     "uptodown-dlurl": "https://viamaker.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/capcut-video-editor/com.lemon.lvoverseas"
+    "apkpure-dlurl": "https://apkpure.com/capcut-video-editor/com.lemon.lvoverseas",
+    "apkcombo-dlurl": "https://apkcombo.com/id/capcut/com.lemon.lvoverseas"
   },
   "CapCut-durgesh0505": {
     "enabled": false,
@@ -457,7 +458,21 @@
     "patches-source": "durgesh0505/chiggi_morphe_patches",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/bytedance-pte-ltd/capcut",
     "uptodown-dlurl": "https://viamaker.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/capcut-video-editor/com.lemon.lvoverseas"
+    "apkpure-dlurl": "https://apkpure.com/capcut-video-editor/com.lemon.lvoverseas",
+    "apkcombo-dlurl": "https://apkcombo.com/id/capcut/com.lemon.lvoverseas"
+  },
+  "CapCut-kveld9": {
+    "enabled": true,
+    "pkg-name": "com.lemon.lvoverseas",
+    "app-name": "CapCut",
+    "brand": "kveld9",
+    "arch": "all",
+    "patches-source": "kveld9/kveld-extra-morphe-patches",
+    "patches-source-host": "codeberg",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/bytedance-pte-ltd/capcut",
+    "uptodown-dlurl": "https://viamaker.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/capcut-video-editor/com.lemon.lvoverseas",
+    "apkcombo-dlurl": "https://apkcombo.com/id/capcut/com.lemon.lvoverseas"
   },
   "ChatGPT-lokesh": {
     "enabled": false,
@@ -793,13 +808,27 @@
     "app-name": "Gmail",
     "brand": "bearinmindcat",
     "arch": "all",
+    "included-patches": "'Black theme'",
     "patches-source": "bearinmindcat/morphe-patches",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/gmail",
     "uptodown-dlurl": "https://gmail.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/gmail/com.google.android.gm"
   },
-  "GoogleMaps-bearinmindcat": {
+  "Gmail-bearinmindcat-Clone": {
     "enabled": true,
+    "pkg-name": "com.google.android.gm",
+    "app-name": "Gmail",
+    "brand": "bearinmindcat",
+    "variant": "Clone",
+    "arch": "all",
+    "patches-source": "bearinmindcat/morphe-patches",
+    "patcher-args": "-e \"Add microG-RE support\" -OkeepIconAndName=\"true\" -e \"Black theme\" -e \"Skip Play Protect screen\"",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/gmail",
+    "uptodown-dlurl": "https://gmail.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/gmail/com.google.android.gm"
+  },
+  "GoogleMaps-bearinmindcat": {
+    "enabled": false,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -813,7 +842,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
   },
   "GoogleMaps-bearinmindcat-UnGoogled": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -825,7 +854,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
   },
   "GoogleMaps-bearinmindcat-UnGoogled-MicroG": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.maps",
     "app-name": "Google Maps",
     "brand": "bearinmindcat",
@@ -1288,7 +1317,7 @@
   "Terabox-hxreborn": {
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.dubox.drive",
     "app-name": "TeraBox",
     "patch-folder": "terabox",
@@ -1724,6 +1753,17 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/myfitnesspal-inc/calorie-counter-myfitnesspal",
     "uptodown-dlurl": "https://calorie-counter-myfitnesspal.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/myfitnesspal-calorie-counter/com.myfitnesspal.android"
+  },
+  "Notesnook-hxreborn": {
+    "enabled": true,
+    "pkg-name": "com.streetwriters.notesnook",
+    "app-name": "Notesnook",
+    "brand": "hxreborn",
+    "arch": "all",
+    "patches-source": "hxreborn/morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/streetwriters-private-limited/notesnook-private-notes-app",
+    "uptodown-dlurl": "https://notesnook-secure-private-notes.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/notesnook-secure-private-notes/com.streetwriters.notesnook"
   },
   "NovaLauncher-hoodles": {
     "enabled": false,
@@ -2382,16 +2422,14 @@
     "apkcombo-dlurl": "https://apkcombo.com/sd-maid-2-se-system-cleaner/eu.darken.sdmse"
   },
   "SDMaid-kveld9": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "eu.darken.sdmse",
     "app-name": "SD Maid 2/SE",
     "brand": "kveld9",
+    "arch": "all",
     "patches-source": "kveld9/kveld-extra-morphe-patches",
     "patches-source-host": "codeberg",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/darken/sd-maid-2-se-system-cleaner",
-    "uptodown-dlurl": "https://sd-maid-se.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/sd-maid-2-se-system-cleaner/eu.darken.sdmse",
-    "apkcombo-dlurl": "https://apkcombo.com/sd-maid-2-se-system-cleaner/eu.darken.sdmse"
+    "github-dlurl": "https://github.com/d4rken-org/sdmaid-se"
   },
   "KineStop-ShaunTheSheep": {
     "patches-source": "shaun-the-sheep-patches/morphe-patches",
@@ -2967,7 +3005,7 @@
     "apkpure-dlurl": "https://apkpure.com/unified-remote/com.Relmtech.Remote"
   },
   "Waze-bearinmindcat": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.waze",
     "app-name": "Waze",
     "brand": "bearinmindcat",
