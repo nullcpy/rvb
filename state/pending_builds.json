@@ -5,12 +5,42 @@
       "arches": [
         "all"
       ],
-      "attempts": 1,
+      "attempts": 0,
       "parked": false,
-      "cfg": "efbf49719692050384f11d0f603e6bb8912c4965",
+      "cfg": "4ee55ccb5a86940f86093fd64fdc185a2297fef0",
       "run": 51970441207,
       "ts": "2026-12-26T15:53:28Z"
+    },
+    "Truecaller-heval99": {
+      "reason": "config",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "65848b1818f523178321d98d1a614f62c94369cf"
+    },
+    "Twitter-larry": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "2fc92ac84dd026f9b24fe33010a50fa4dc6059ae"
     }
   },
-  "beta": {}
+  "beta": {
+    "Truecaller-heval99": {
+      "reason": "config",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "65848b1818f523178321d98d1a614f62c94369cf"
+    }
+  }
 }

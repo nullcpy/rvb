@@ -462,7 +462,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/id/capcut/com.lemon.lvoverseas"
   },
   "CapCut-kveld9": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.lemon.lvoverseas",
     "app-name": "CapCut",
     "brand": "kveld9",
@@ -475,7 +475,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/id/capcut/com.lemon.lvoverseas"
   },
   "ChatGPT-lokesh": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.openai.chatgpt",
     "app-name": "ChatGPT",
     "brand": "lokesh",
@@ -803,7 +803,7 @@
     "apkpure-dlurl": "https://apkpure.com/offline-games-no-wifi-games/com.JindoBlu.OfflineGames"
   },
   "Gmail-bearinmindcat": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.gm",
     "app-name": "Gmail",
     "brand": "bearinmindcat",
@@ -815,7 +815,7 @@
     "apkpure-dlurl": "https://apkpure.com/gmail/com.google.android.gm"
   },
   "Gmail-bearinmindcat-Clone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.gm",
     "app-name": "Gmail",
     "brand": "bearinmindcat",
@@ -1659,7 +1659,7 @@
     "apkpure-dlurl": "https://apkpure.com/linkedin-network-job-finder/com.linkedin.android"
   },
   "LinkedIn-lokesh": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.linkedin.android",
     "app-name": "LinkedIn",
     "brand": "lokesh",
@@ -1755,7 +1755,7 @@
     "apkpure-dlurl": "https://apkpure.com/myfitnesspal-calorie-counter/com.myfitnesspal.android"
   },
   "Notesnook-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.streetwriters.notesnook",
     "app-name": "Notesnook",
     "brand": "hxreborn",
@@ -2429,7 +2429,8 @@
     "arch": "all",
     "patches-source": "kveld9/kveld-extra-morphe-patches",
     "patches-source-host": "codeberg",
-    "github-dlurl": "https://github.com/d4rken-org/sdmaid-se"
+    "github-dlurl": "https://github.com/d4rken-org/sdmaid-se",
+    "github-regex": "eu\\.darken\\.sdmse-v{version}-[0-9]+-FOSS-RELEASE\\.apk"
   },
   "KineStop-ShaunTheSheep": {
     "patches-source": "shaun-the-sheep-patches/morphe-patches",
@@ -2913,13 +2914,13 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Truecaller-heval99": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
     "brand": "heval99",
     "patches-source": "heval99/Heval-Morphe-Patches",
     "build-mode": "both",
-    "included-patches": "'Fix T9 contact search' 'Hide Assistant tab' 'GmsCore support' 'Hide Premium tab' 'Hide Scam feed' 'Hide family button' 'Spoof signature' 'Use SMS for verification codes' 'Hide Blocking tab' 'Show caller number in call log' 'Turn off Ad Campaign Analytics' 'Disable Who viewed me' 'Disable call button haptics' 'Hide Messages tab' 'Hide after-call screen for contacts' 'Hide business media' 'Hide call log filters' 'Hide frequently called contacts' 'Hide important senders' 'Hide inbox cards' 'Hide poor network warning' 'Hide profile menu items' 'Hide subscription offers' 'Swap call answer and decline buttons' 'Tap call history to call'",
+    "included-patches": "'Fix T9 contact search' 'Hide Assistant tab' 'GmsCore support' 'Hide Premium tab' 'Hide Scam feed' 'Hide family button' 'Spoof signature' 'Use SMS for verification codes' 'Hide Blocking tab' 'Show caller number in call log' 'Turn off Ad Campaign Analytics' 'Disable Who viewed me' 'Disable call button haptics' 'Hide Messages tab' 'Hide after-call screen for contacts' 'Hide business media' 'Hide call log filters' 'Hide frequently called contacts' 'Hide important senders' 'Hide inbox cards' 'Hide poor network warning' 'Hide profile menu items' 'Hide subscription offers' 'Swap call answer and decline buttons' 'Tap call history to call' 'Change version code'",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block",
     "uptodown-dlurl": "https://truecaller.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
@@ -2989,6 +2990,17 @@
     "variant": "NewX",
     "version": "new",
     "patches-source": "crimera/piko",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter",
+    "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
+  },
+  "Twitter-larry": {
+    "enabled": true,
+    "pkg-name": "com.twitter.android",
+    "app-name": "Twitter",
+    "patches-source": "dunkedtoast/larry",
+    "brand": "larry",
+    "arch": "auto",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter",
     "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
