@@ -1,16 +1,10 @@
-[YouTube-Morphe]
+[SDMaid-kveld9]
 enabled = true
-pkg-name = "com.google.android.youtube"
-app-name = "YouTube"
-patches-source = "MorpheApp/morphe-patches"
-patcher-args = "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\""
-brand = "Morphe"
+pkg-name = "eu.darken.sdmse"
+app-name = "SD Maid 2/SE"
+brand = "kveld9"
 arch = "all"
-preferred-format = "apk"
-patches-version = "beta"
-build-mode = "both"
-patch-folder = "youtube"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
-uptodown-dlurl = "https://youtube.en.uptodown.com/android"
-apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
-apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
+patches-source = "kveld9/kveld-extra-morphe-patches"
+patches-source-host = "codeberg"
+github-dlurl = "https://github.com/d4rken-org/sdmaid-se"
+github-regex = 'eu\.darken\.sdmse-v\{version\}-[0-9]+-FOSS-RELEASE\.apk'
