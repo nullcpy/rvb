@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260866",
+    "channel": "stable",
+    "publishedAt": "2026-12-27T20:56:44Z"
+  },
+  "files": {
+    "calorie-counter-kondratjev-v11.11.1.2-arm64-v8a.apk": {
+      "name": "calorie-counter-kondratjev",
+      "version": "11.11.1.2",
+      "appKey": "caloriecounter",
+      "appName": "Calorie Counter",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "kondratjev",
+      "brandName": "kondratjev",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.fatsecret.android",
+      "patchSources": [
+        "kondratjev/patches-1.31.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/kondratjev/morphe-patches/releases/tag/v1.31.0"
+      ],
+      "appliedPatches": [
+        "Disable community tab",
+        "Disable force update dialog",
+        "Unlock Premium"
+      ],
+      "originBuild": "260866",
+      "publishedAt": "2026-12-27T20:56:44Z"
+    },
+    "calorie-counter-kondratjev-v11.11.1.2-arm-v7a.apk": {
+      "name": "calorie-counter-kondratjev",
+      "version": "11.11.1.2",
+      "appKey": "caloriecounter",
+      "appName": "Calorie Counter",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "kondratjev",
+      "brandName": "kondratjev",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.fatsecret.android",
+      "patchSources": [
+        "kondratjev/patches-1.31.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/kondratjev/morphe-patches/releases/tag/v1.31.0"
+      ],
+      "appliedPatches": [
+        "Disable community tab",
+        "Disable force update dialog",
+        "Unlock Premium"
+      ],
+      "originBuild": "260866",
+      "publishedAt": "2026-12-27T20:56:44Z"
+    },
+    "nova-launcher-hyzor-module-v90900-arm64-v8a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90900",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.28.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.3"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove AI and promotions",
+        "Remove internet & tracking permissions",
+        "Remove location permissions"
+      ],
+      "originBuild": "260866",
+      "publishedAt": "2026-12-27T20:56:44Z"
+    },
+    "nova-launcher-hyzor-v90900-arm-v7a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90900",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.28.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.3"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove AI and promotions",
+        "Remove internet & tracking permissions",
+        "Remove location permissions"
+      ],
+      "originBuild": "260866",
+      "publishedAt": "2026-12-27T20:56:44Z"
+    },
+    "nova-launcher-hyzor-module-v90900-arm-v7a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90900",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.28.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.3"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove AI and promotions",
+        "Remove internet & tracking permissions",
+        "Remove location permissions"
+      ],
+      "originBuild": "260866",
+      "publishedAt": "2026-12-27T20:56:44Z"
+    },
+    "nova-launcher-hyzor-v90900-arm64-v8a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90900",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.28.3.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.3"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove AI and promotions",
+        "Remove internet & tracking permissions",
+        "Remove location permissions"
+      ],
+      "originBuild": "260866",
+      "publishedAt": "2026-12-27T20:56:44Z"
+    }
+  }
+}
