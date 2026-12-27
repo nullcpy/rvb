@@ -1235,6 +1235,7 @@
     },
     "Terabox-hxreborn": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -1243,7 +1244,7 @@
         "brand": "hxreborn",
         "app-name": "TeraBox",
         "pkg-name": "com.dubox.drive",
-        "arch": "both",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
