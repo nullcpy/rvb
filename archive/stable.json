@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-27T21:02:09Z"
+    "publishedAt": "2026-12-27T23:47:26Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -21677,10 +21677,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.73.0.mpp"
+        "ajstrick81/patches-1.73.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.1"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -21688,8 +21688,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260846",
-      "publishedAt": "2026-12-25T19:13:40Z"
+      "originBuild": "260867",
+      "publishedAt": "2026-12-27T23:46:40Z"
     },
     "brave-browser-heval99-v1.101.67-arm64-v8a.apk": {
       "name": "brave-browser-heval99",
