@@ -56,7 +56,7 @@
       "com.adobe.reader": "eab937553954116a13d220032965c949",
       "com.camerasideas.instashot": "78c9f84c54e3f8b32ceaf574d2e6c76a",
       "com.google.android.dialer": "58a0ea1c4971e4e705d292cfceef5b3f",
-      "com.maxmpz.audioplayer": "6a3a536a872c6301340d3de994fd13aa",
+      "com.maxmpz.audioplayer": "23879a4a020b04d710f64f9cc8f2272a",
       "com.overdevs.at4k": "aacadc3b9c4bb1abc93ef1fec3d23400",
       "com.paget96.batteryguru": "9fad4e56a6eacf6894b23807c4106137",
       "com.realbyteapps.moneymanagerfree": "b9e5b1df052f0ce024a4baa510b9ea61",
@@ -201,7 +201,8 @@
     "beta": {},
     "stable": {
       "com.instagram.barcelona": "8154ad9811995b4f49bbeea5611f6776",
-      "shared": "17913a7ed506ebb80de04aa98b70bf48"
+      "com.lemon.lvoverseas": "7884c856a0a2292a913786db93abfc74",
+      "shared": "c6cab2141bdab1d2e6f438629f9730a4"
     }
   },
   "entree3k/morning-entree-patches": {
@@ -245,8 +246,8 @@
   },
   "heval99/heval-morphe-patches": {
     "beta": {
-      "com.truecaller": "900126be8fb4887c36981df7348d5d7e",
-      "shared": "6c0fb122b69946a82c09bbe229045c5c"
+      "com.truecaller": "2971e3a6fc7fee4c24d6a7a4b3d9dfab",
+      "shared": "6d1f3746d76fac6c6076ce262dd70839"
     },
     "stable": {
       "com.brave.browser": "5ea70b90ba45690f4a23d142165a2949",
@@ -328,43 +329,44 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "ch.protonmail.android": "2ed0f931182c71266dfecb087fc22b6e",
-      "ch.protonvpn.android": "3d103673887e7d37d4786ecfa4d53517",
-      "com.alibaba.aliexpresshd": "921242401b393589d0b96db146a2914f",
-      "com.athan": "d50c19fec52e2f4f613e3c1b44cfcf85",
-      "com.dubox.drive": "f3bec61310bd4a5dae3b0864da5d49d7",
-      "com.flyersoft.moonreader": "55455790dd5a7599fc1d2982fd736fc0",
-      "com.greenstone.pocketwhip": "4590e8ba68dfdf4f41cf47c918cbb71e",
-      "com.ilovepdf.www": "468292741eaae6faa91e59809cc5616a",
-      "com.internet.speed.meter.lite": "a40c253ede096fb4993d84ca24c6ba99",
-      "com.lonelycatgames.Xplore": "a20965b9b6cad83f8cf7063fd9c3c37a",
-      "com.mchutov.Quranify": "914861c62f80a28440ae3ded9f062500",
-      "com.michaldrabik.showly2": "7b6b97ce449dd54265c5cdc7a5ca553a",
-      "com.thesortdapp.sortd": "a40c253ede096fb4993d84ca24c6ba99",
-      "com.tradingview.tradingviewapp": "530390703a06940417ea61404ecd29bf",
-      "dev.vodik7.atvtools": "81e7fe387857e7619b44257119e32c51",
-      "in.krosbits.castplugin": "bc1f2860f1fc1217592a35b04d88cd6d",
-      "in.krosbits.musicolet": "5a3b8dd9daa8ae2b38de09e6cbfe2cae",
-      "io.yuka.android": "53e127dcd7328b3e3220132eccc39378",
-      "me.proton.android.lumo": "ae4a8612ec5a11cee7d96e952305b251",
-      "org.kustom.widget": "389b23366378ca6426ffb34953e01976",
-      "org.readera": "8f0669976efa12055fce199fb7ff06d8",
-      "org.withouthat.acalendar": "9709fe82435906bf7bea6330910d3ffe",
-      "proton.android.pass": "24cb49ff68e05ea3c5f7c9f08ccdf7ab",
-      "ridmik.keyboard": "c42bac3945f4df964b90570da63b2b13",
-      "shared": "a837a2970b3eab7126bc89faeb80856b"
+      "ch.protonmail.android": "e9cf1be1e293df5b603e498ad9ab4e4d",
+      "ch.protonvpn.android": "889c6a6cf3e3190d7b4e637c5a755e87",
+      "com.alibaba.aliexpresshd": "6d6b5b98105aa2e45b7bb5cf18e84c7e",
+      "com.athan": "32d411abb0ba8d9ddcf2c0f246d69cb2",
+      "com.dubox.drive": "a34feac75a91d94bcb1304be07922103",
+      "com.flyersoft.moonreader": "6949d467332835c07abc577cb44e5c37",
+      "com.greenstone.pocketwhip": "a0fb738efa8d8644fd809f309c066568",
+      "com.ilovepdf.www": "420bf7177738b7613bb1f37dd1233ef1",
+      "com.internet.speed.meter.lite": "9fe775681e02524e36176a07fb0b8f26",
+      "com.lonelycatgames.Xplore": "be52f0a760b7462d16611fcda0966458",
+      "com.mchutov.Quranify": "42819474e4cd72aec87ef64d01c176ec",
+      "com.michaldrabik.showly2": "c93dfdc3d7010b778f8e3a97aa222d2d",
+      "com.streetwriters.notesnook": "08a8fdb62e7718eddad687e38bfac21a",
+      "com.thesortdapp.sortd": "9fe775681e02524e36176a07fb0b8f26",
+      "com.tradingview.tradingviewapp": "7363a89ca2824c40a6aa42ebba2fe6a1",
+      "dev.vodik7.atvtools": "48715692c3d16e3b4ecbd32fb503db7d",
+      "in.krosbits.castplugin": "b3a31d42819cc2d91f2d59c730343d25",
+      "in.krosbits.musicolet": "096b5b8b5e4696d03fc15bd5effb23bf",
+      "io.yuka.android": "7fdd6cedef876a0c23f1d9800db8450e",
+      "me.proton.android.lumo": "a65ab3d1fe6880a48972fbadb9504d9f",
+      "org.kustom.widget": "96d753e949d814e1cc99c4a161ff9b79",
+      "org.readera": "c4db535cc451d91601ce3e261928dc25",
+      "org.withouthat.acalendar": "dd2529d7b34d4c8a9fdf3b311acedfe0",
+      "proton.android.pass": "be69be38e6aede49a0fbb3192ea2e913",
+      "ridmik.keyboard": "286fb84e8d0f9d4828b123497ff425da",
+      "shared": "158d7c9c7feb9409c833d3425e2c0899"
     }
   },
   "hyzor/hyzor-morphe-patches": {
     "beta": {},
     "stable": {
-      "com.chess": "90bedbd6331fb9545adb9ca7d884f003",
-      "com.duolingo": "0a1720479662495dfc11900eb9ba5308",
-      "com.spocky.projengmenu": "3089b24c12f7bf7e5670b49fc2293fc4",
-      "com.teslacoilsw.launcher": "3bcf78a992f0bbd60f63a1bf432e7d8f",
+      "com.chess": "dc46fa0d3d29ae403f8c41085db2ae3d",
+      "com.duolingo": "0284218dd3a9f6de3436e6a03e1e5ca8",
+      "com.spocky.projengmenu": "7ecf304525d41255b475fd3344e67650",
+      "com.teslacoilsw.launcher": "545e6d830b3789f5cbe4df5f74b15c69",
       "dk.tacit.android.foldersync.lite": "36e37b06c4e5d93f0d254f4989a7ff85",
       "shared": "8cc64e1e5f9694668ffd1776cfda4756",
-      "tv.trakt.trakt": "a7a79cfd6f4423a57580aa56ba304de4"
+      "tv.trakt.trakt": "b008e93ed0c1ec58d712bcf704c97fe2"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -411,8 +413,8 @@
   },
   "jasonwu1994/gboard-patches": {
     "beta": {
-      "com.google.android.inputmethod.latin": "ca613343a8c0b4bd4e27a8962a8103a0",
-      "shared": "ca0659e123f0e7aa869eb6a6c911b218"
+      "com.google.android.inputmethod.latin": "05c8ab757ebef5f8e89313724559ac14",
+      "shared": "d46a0d914c977af72612d8ea07091f9f"
     },
     "stable": {
       "com.google.android.inputmethod.latin": "0efd8e46251915f27c980ec1002d3eba",
