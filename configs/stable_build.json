@@ -248,7 +248,7 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "arm-v7a",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.netflix.ninja",
     "app-name": "Netflix",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/netflix-inc/netflix-android-tv",
@@ -668,7 +668,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/duolingo/com.duolingo"
   },
   "Duolingo-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.duolingo",
     "app-name": "Duolingo",
     "brand": "hyzor",
@@ -1524,7 +1524,7 @@
   "CalorieCounter-kondratjev": {
     "patches-source": "kondratjev/morphe-patches",
     "brand": "kondratjev",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.fatsecret.android",
     "app-name": "Calorie Counter",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/fatsecret/calorie-counter-by-fatsecret/",
@@ -1780,7 +1780,7 @@
     "apkpure-dlurl": "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
   },
   "NovaLauncher-hyzor": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.teslacoilsw.launcher",
     "app-name": "Nova Launcher",
     "patch-folder": "nova",
