@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-26T20:21:54Z"
+    "publishedAt": "2026-12-27T06:02:44Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -3382,10 +3382,10 @@
       "subVariant": null,
       "packageName": "com.instagram.barcelona.morphe",
       "patchSources": [
-        "durgesh0505/patches-1.27.4.mpp"
+        "durgesh0505/patches-1.28.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.27.4"
+        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.28.0"
       ],
       "appliedPatches": [
         "Change app name",
@@ -3393,8 +3393,8 @@
         "Remove AD_ID permission",
         "Change package name"
       ],
-      "originBuild": "260493",
-      "publishedAt": "2026-11-09T06:18:30Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "threads-chiggi-v434.0.0.41.74-arm64-v8a.apk": {
       "name": "threads-chiggi",
@@ -3409,17 +3409,17 @@
       "subVariant": null,
       "packageName": "com.instagram.barcelona",
       "patchSources": [
-        "durgesh0505/patches-1.27.4.mpp"
+        "durgesh0505/patches-1.28.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.27.4"
+        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.28.0"
       ],
       "appliedPatches": [
         "Hide ads",
         "Remove AD_ID permission"
       ],
-      "originBuild": "260493",
-      "publishedAt": "2026-11-09T06:18:30Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "photomath-devanced-v8.48.0-arm-v7a.apk": {
       "name": "photomath-devanced",
@@ -12911,17 +12911,17 @@
       "subVariant": null,
       "packageName": "io.yuka.android",
       "patchSources": [
-        "hxreborn/patches-1.108.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.108.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "Hide Search tab",
         "Unlock premium"
       ],
-      "originBuild": "260793",
-      "publishedAt": "2026-12-19T21:43:04Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "youtube-morphe-experimental-v21.47.483-arm-v7a.apk": {
       "name": "youtube-morphe-experimental",
@@ -13726,10 +13726,10 @@
       "subVariant": null,
       "packageName": "org.readera",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "Accent color",
@@ -13764,8 +13764,8 @@
         "Spoken sentence highlight color",
         "Stop Read aloud at book end"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "tasker-kinoosaki-v6.7.8-all.apk": {
       "name": "tasker-kinoosaki",
@@ -13830,10 +13830,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -13848,8 +13848,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
       "name": "proton-pass-hxreborn",
@@ -13864,10 +13864,10 @@
       "subVariant": null,
       "packageName": "proton.android.pass",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -13882,8 +13882,8 @@
         "Skip autofill confirmation",
         "Floating navigation bar"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "ilovepdf-hxreborn-v4.3.0-all.apk": {
       "name": "ilovepdf-hxreborn",
@@ -13898,18 +13898,18 @@
       "subVariant": null,
       "packageName": "com.ilovepdf.www",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "GmsCore support",
         "Remove rating prompts",
         "Unlock premium"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "quranify-hxreborn-v2.4.1-arm64-v8a.apk": {
       "name": "quranify-hxreborn",
@@ -14136,10 +14136,10 @@
       "subVariant": null,
       "packageName": "com.thesortdapp.sortd",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "Enable guest sign-in",
@@ -14147,8 +14147,8 @@
         "Remove bulk import limit",
         "Unlock premium"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "foldersync-hyzor-v4.17.0-arm64-v8a.apk": {
       "name": "foldersync-hyzor",
@@ -17326,10 +17326,10 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -17337,8 +17337,8 @@
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "showly-hxreborn-v3.73.0-arm64-v8a.apk": {
       "name": "showly-hxreborn",
@@ -17353,10 +17353,10 @@
       "subVariant": null,
       "packageName": "com.michaldrabik.showly2",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -17364,8 +17364,8 @@
         "Floating navigation bar",
         "Unlock premium"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "calorie-counter-kondratjev-v11.11.0.1-arm64-v8a.apk": {
       "name": "calorie-counter-kondratjev",
@@ -17585,10 +17585,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "Claim GoGo Match check-in",
@@ -17607,8 +17607,8 @@
         "Spoof signature",
         "Use daily spin"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "aliexpress-hxreborn-v8.180.6-arm64-v8a.apk": {
       "name": "aliexpress-hxreborn",
@@ -17623,10 +17623,10 @@
       "subVariant": null,
       "packageName": "com.alibaba.aliexpresshd",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "Claim GoGo Match check-in",
@@ -17645,8 +17645,8 @@
         "Spoof signature",
         "Use daily spin"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "google-photos-akashsriram-unclone-v8.3.0.1032258758-arm64-v8a.apk": {
       "name": "google-photos-akashsriram-unclone",
@@ -19689,17 +19689,17 @@
       "subVariant": null,
       "packageName": "org.kustom.widget",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "GmsCore support",
         "Unlock Pro"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "samsung-gallery-bearinmindcat-v15.9.01.7-all.apk": {
       "name": "samsung-gallery-bearinmindcat",
@@ -19742,10 +19742,10 @@
       "subVariant": null,
       "packageName": "com.tradingview.tradingviewapp",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "Disable analytics",
@@ -19765,8 +19765,8 @@
         "Spoof signature",
         "Unlock chart features"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "action-notch-rimixyz-v1.7.3-arm64-v8a.apk": {
       "name": "action-notch-rimixyz",
@@ -19934,10 +19934,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -19954,8 +19954,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "proton-mail-hxreborn-v7.12.14-arm-v7a.apk": {
       "name": "proton-mail-hxreborn",
@@ -19970,10 +19970,10 @@
       "subVariant": null,
       "packageName": "ch.protonmail.android",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -19990,8 +19990,8 @@
         "Swipe to switch accounts",
         "Unlock custom time picker"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk": {
       "name": "google-photos-k4z3x0r-clone",
@@ -24740,16 +24740,17 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Custom accent color",
         "Disable telemetry",
         "Enable guest mode",
+        "Hide update and feedback prompts",
         "Hide upgrade promotions",
         "Material 3 switches",
         "Pause VPN",
@@ -24763,8 +24764,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "proton-vpn-hxreborn-v5.22.38.0-arm-v7a.apk": {
       "name": "proton-vpn-hxreborn",
@@ -24779,16 +24780,17 @@
       "subVariant": null,
       "packageName": "ch.protonvpn.android",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
         "Custom accent color",
         "Disable telemetry",
         "Enable guest mode",
+        "Hide update and feedback prompts",
         "Hide upgrade promotions",
         "Material 3 switches",
         "Pause VPN",
@@ -24802,8 +24804,8 @@
         "Unlock profiles",
         "Unlock split tunneling"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "terabox-hxreborn-v4.31.0-arm64-v8a.apk": {
       "name": "terabox-hxreborn",
@@ -24818,10 +24820,10 @@
       "subVariant": null,
       "packageName": "com.dubox.drive",
       "patchSources": [
-        "hxreborn/patches-1.112.0.mpp"
+        "hxreborn/patches-1.113.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.112.0"
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0"
       ],
       "appliedPatches": [
         "Download generated files",
@@ -24840,8 +24842,8 @@
         "Start page",
         "Unlock Premium Plus"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     },
     "tiktok-lite-hushfeed-v47.8.2-all.apk": {
       "name": "tiktok-lite-hushfeed",
@@ -26189,6 +26191,330 @@
       ],
       "originBuild": "260858",
       "publishedAt": "2026-12-26T20:21:12Z"
+    },
+    "capcut-durgesh0505-v20.7.0-arm64-v8a.apk": {
+      "name": "capcut-durgesh0505",
+      "version": "20.7.0",
+      "appKey": "capcut",
+      "appName": "CapCut",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "durgesh0505",
+      "brandName": "durgesh0505",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.lemon.lvoverseas",
+      "patchSources": [
+        "durgesh0505/patches-1.28.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.28.0"
+      ],
+      "appliedPatches": [
+        "Allow Functional Network Hosts",
+        "Block All Login Screens",
+        "Block Telemetry & Trackers",
+        "Bypass Effects Region Restriction",
+        "Bypass GeoBlock Region Restriction",
+        "Bypass Signature Check",
+        "Bypass Unsafe Package Modal",
+        "Disable Forced Update",
+        "Hide VPN and Proxy Flags",
+        "Neutralize Play Billing",
+        "Remove Ads",
+        "Remove Login Prompts",
+        "Remove Watermark",
+        "Spoof Region to USA",
+        "Unlock Premium Templates",
+        "Unlock Ultra HD Export",
+        "Unlock Ultra Plan"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
+    },
+    "capcut-durgesh0505-v20.7.0-arm-v7a.apk": {
+      "name": "capcut-durgesh0505",
+      "version": "20.7.0",
+      "appKey": "capcut",
+      "appName": "CapCut",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "durgesh0505",
+      "brandName": "durgesh0505",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.lemon.lvoverseas",
+      "patchSources": [
+        "durgesh0505/patches-1.28.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.28.0"
+      ],
+      "appliedPatches": [
+        "Allow Functional Network Hosts",
+        "Block All Login Screens",
+        "Block Telemetry & Trackers",
+        "Bypass Effects Region Restriction",
+        "Bypass GeoBlock Region Restriction",
+        "Bypass Signature Check",
+        "Bypass Unsafe Package Modal",
+        "Disable Forced Update",
+        "Hide VPN and Proxy Flags",
+        "Neutralize Play Billing",
+        "Remove Ads",
+        "Remove Login Prompts",
+        "Remove Watermark",
+        "Spoof Region to USA",
+        "Unlock Premium Templates",
+        "Unlock Ultra HD Export",
+        "Unlock Ultra Plan"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
+    },
+    "chess-com-hyzor-v4.10.40-googleplay-arm-v7a.apk": {
+      "name": "chess-com-hyzor",
+      "version": "4.10.40-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "hyzor/patches-1.27.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.27.0"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Disable tracking",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots",
+        "Unlock all themes",
+        "hyzor's Patches settings"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
+    },
+    "chess-com-hyzor-v4.10.40-googleplay-arm64-v8a.apk": {
+      "name": "chess-com-hyzor",
+      "version": "4.10.40-googleplay",
+      "appKey": "chesscom",
+      "appName": "Chess.com",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.chess",
+      "patchSources": [
+        "hyzor/patches-1.27.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.27.0"
+      ],
+      "appliedPatches": [
+        "AMOLED black",
+        "Accent color",
+        "Arcade animations",
+        "Arrows in games",
+        "Board colors",
+        "Customize Home screen",
+        "Customize bottom bar",
+        "Disable tracking",
+        "Hide Premium-only content",
+        "Lichess Puzzles",
+        "Limits as toasts",
+        "No ads",
+        "No rating prompts",
+        "Stockfish analysis",
+        "Time controls under a minute",
+        "Unlimited Game Review",
+        "Unlimited Play Coach",
+        "Unlock Premium content",
+        "Unlock all bots",
+        "Unlock all themes",
+        "hyzor's Patches settings"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
+    },
+    "nova-launcher-hyzor-module-v90900-arm64-v8a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90900",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.27.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.27.0"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
+    },
+    "nova-launcher-hyzor-v90900-arm-v7a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90900",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.27.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.27.0"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
+    },
+    "nova-launcher-hyzor-module-v90900-arm-v7a.zip": {
+      "name": "nova-launcher-hyzor",
+      "version": "90900",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.27.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.27.0"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
+    },
+    "nova-launcher-hyzor-v90900-arm64-v8a.apk": {
+      "name": "nova-launcher-hyzor",
+      "version": "90900",
+      "appKey": "novalauncher",
+      "appName": "Nova Launcher",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.teslacoilsw.launcher",
+      "patchSources": [
+        "hyzor/patches-1.27.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.27.0"
+      ],
+      "appliedPatches": [
+        "Disable telemetry",
+        "Enable Prime",
+        "Remove internet & tracking permissions"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
+    },
+    "trakt-tv-hyzor-v3.34.2-arm64-v8a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.2",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.27.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.27.0"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
+    },
+    "trakt-tv-hyzor-v3.34.2-arm-v7a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.2",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.27.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.27.0"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260861",
+      "publishedAt": "2026-12-27T06:00:36Z"
     }
   }
 }
