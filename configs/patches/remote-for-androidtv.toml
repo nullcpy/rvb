@@ -7,3 +7,12 @@ arch = "all"
 patches-source = "XBadFellaX/BadFella-Patches"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/simha-software/remote-for-android-tv"
 apkpure-dlurl = "https://apkpure.com/remote-for-android-tv/tech.simha.androidtvremote"
+
+[TickTick-XBadFellaX]
+enabled = true
+pkg-name = "com.ticktick.task"
+app-name = "TickTick"
+brand = "XBadFellaX"
+patches-source = "XBadFellaX/BadFella-Patches"
+preferred-format = "xapk apkm apks apk"
+uptodown-dlurl = "https://ticktick.en.uptodown.com/android"
