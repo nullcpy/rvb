@@ -1,0 +1,794 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260869",
+    "channel": "stable",
+    "publishedAt": "2026-12-28T06:36:04Z"
+  },
+  "files": {
+    "amazon-india-rushiranpise-v32.19.0.300-arm-v7a.apk": {
+      "name": "amazon-india-rushiranpise",
+      "version": "32.19.0.300",
+      "appKey": "amazonindia",
+      "appName": "Amazon India",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "in.amazon.mShop.android.shopping",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable search suggestions tracking",
+        "Disable video autoplay",
+        "Fix Amazon manifest conflicts",
+        "Hide Rufus tab",
+        "Open links in browser",
+        "Price history charts",
+        "Remove ads"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "amazon-india-rushiranpise-v32.19.0.300-arm64-v8a.apk": {
+      "name": "amazon-india-rushiranpise",
+      "version": "32.19.0.300",
+      "appKey": "amazonindia",
+      "appName": "Amazon India",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "in.amazon.mShop.android.shopping",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable search suggestions tracking",
+        "Disable video autoplay",
+        "Fix Amazon manifest conflicts",
+        "Hide Rufus tab",
+        "Open links in browser",
+        "Price history charts",
+        "Remove ads"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "amazon-shopping-rushiranpise-v32.19.0.100-arm64-v8a.apk": {
+      "name": "amazon-shopping-rushiranpise",
+      "version": "32.19.0.100",
+      "appKey": "amazonshopping",
+      "appName": "Amazon Shopping",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.amazon.mShop.android.shopping",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable search suggestions tracking",
+        "Disable video autoplay",
+        "Fix Amazon manifest conflicts",
+        "Hide Rufus tab",
+        "Open links in browser",
+        "Price history charts",
+        "Remove ads"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
+      "name": "amazon-shopping-rushiranpise",
+      "version": "32.19.0.100",
+      "appKey": "amazonshopping",
+      "appName": "Amazon Shopping",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.amazon.mShop.android.shopping",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable search suggestions tracking",
+        "Disable video autoplay",
+        "Fix Amazon manifest conflicts",
+        "Hide Rufus tab",
+        "Open links in browser",
+        "Price history charts",
+        "Remove ads"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "citymapper-rushiranpise-v11.60-arm64-v8a.apk": {
+      "name": "citymapper-rushiranpise",
+      "version": "11.60",
+      "appKey": "citymapper",
+      "appName": "Citymapper",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.citymapper.app.release",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Unlock Club"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "citymapper-rushiranpise-v11.60-arm-v7a.apk": {
+      "name": "citymapper-rushiranpise",
+      "version": "11.60",
+      "appKey": "citymapper",
+      "appName": "Citymapper",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.citymapper.app.release",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Unlock Club"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "facer-watch-faces-amfakh-v7.0.86_11173253_mobile_receiver.phone-all.apk": {
+      "name": "facer-watch-faces-amfakh",
+      "version": "7.0.86_11173253_mobile_receiver.phone",
+      "appKey": "facerwatchfaces",
+      "appName": "Facer Watch Faces",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "amfakh",
+      "brandName": "amfakh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.jeremysteckling.facerrel",
+      "patchSources": [
+        "amfakh/patches-2.36.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/amfakh/fakh-patches/releases/tag/v2.36.1"
+      ],
+      "appliedPatches": [
+        "Dark mode",
+        "Disable analytics",
+        "GmsCore support",
+        "Hide Looks like tip",
+        "Hide category header emoji",
+        "Hide hero carousel",
+        "Hide promo popups",
+        "Hide storefront pill icons",
+        "Hide welcome card",
+        "Premium unlock",
+        "Stop Featured Looks autoplay",
+        "Stop video autoplay",
+        "Themed icon"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk": {
+      "name": "google-photos-k4z3x0r-clone",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos.x0r",
+      "patchSources": [
+        "k4z3x0r/patches-1.166.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.166.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "Install beside stock Photos (Clone)",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk": {
+      "name": "google-photos-k4z3x0r-clone",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos.x0r",
+      "patchSources": [
+        "k4z3x0r/patches-1.166.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.166.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "Install beside stock Photos (Clone)",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk": {
+      "name": "google-photos-k4z3x0r",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos",
+      "patchSources": [
+        "k4z3x0r/patches-1.166.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.166.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk": {
+      "name": "google-photos-k4z3x0r",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos",
+      "patchSources": [
+        "k4z3x0r/patches-1.166.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.166.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "google-photos-rushiranpise-v7.98.0.1007591100-arm64-v8a.apk": {
+      "name": "google-photos-rushiranpise",
+      "version": "7.98.0.1007591100",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Change package name",
+        "Enable DCIM folders backup control",
+        "Fix DCIM folder classification",
+        "MicroG support",
+        "Spoof features"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk": {
+      "name": "google-photos-rushiranpise",
+      "version": "7.98.0.1007591100",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Change package name",
+        "Enable DCIM folders backup control",
+        "Fix DCIM folder classification",
+        "MicroG support",
+        "Spoof features"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "macrodroid-rushiranpise-v5.66.9-arm64-v8a.apk": {
+      "name": "macrodroid-rushiranpise",
+      "version": "5.66.9",
+      "appKey": "macrodroid",
+      "appName": "MacroDroid",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.arlosoft.macrodroid",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Unlock Pro"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk": {
+      "name": "messenger-rushiranpise",
+      "version": "576.0.0.47.92",
+      "appKey": "messenger",
+      "appName": "Messenger",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.messenger.orca",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Allow screen capture",
+        "Block screenshot detection",
+        "Change package name",
+        "Disable media transcoding",
+        "Disable typing indicator",
+        "Enable chat heads",
+        "Hide inbox ads",
+        "Open links externally"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk": {
+      "name": "messenger-rushiranpise",
+      "version": "576.0.0.47.92",
+      "appKey": "messenger",
+      "appName": "Messenger",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.messenger.orca",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Allow screen capture",
+        "Block screenshot detection",
+        "Change package name",
+        "Disable media transcoding",
+        "Disable typing indicator",
+        "Enable chat heads",
+        "Hide inbox ads",
+        "Open links externally"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "microsoft-word-rushiranpise-v16.0.20228.20090-arm64-v8a.apk": {
+      "name": "microsoft-word-rushiranpise",
+      "version": "16.0.20228.20090",
+      "appKey": "microsoftword",
+      "appName": "Microsoft Word",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.microsoft.office.word",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Unlock Word"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "netflix-ajstrick81-android-tv-v13.2.2-arm-v7a.apk": {
+      "name": "netflix-ajstrick81-android-tv",
+      "version": "13.2.2",
+      "appKey": "netflix",
+      "appName": "Netflix",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.netflix.ninja.clone",
+      "patchSources": [
+        "ajstrick81/patches-1.73.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.2"
+      ],
+      "appliedPatches": [
+        "Disable Netflix CertCheck",
+        "Remove Netflix ads (bundle engine)",
+        "Remove Netflix ads (loader)",
+        "Clone Netflix"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "picsart-waggbr-v31.2.6-all.apk": {
+      "name": "picsart-waggbr",
+      "version": "31.2.6",
+      "appKey": "picsart",
+      "appName": "PicsArt",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "waggbr",
+      "brandName": "WaggBR",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.picsart.studio",
+      "patchSources": [
+        "WaggBR/patches-1.4.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.4.1"
+      ],
+      "appliedPatches": [
+        "Enable dark mode",
+        "Hide Try PRO button",
+        "Remove Ads",
+        "Skip onboarding and login",
+        "Unlock Premium"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "picsart-rushiranpise-v30.7.8-all.apk": {
+      "name": "picsart-rushiranpise",
+      "version": "30.7.8",
+      "appKey": "picsart",
+      "appName": "PicsArt",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.picsart.studio",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Remove Ads",
+        "Remove Watermark",
+        "Unlock Premium"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk": {
+      "name": "telegram-rushiranpise-google-play",
+      "version": "12.10.1",
+      "appKey": "telegram",
+      "appName": "Telegram",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": "Google Play",
+      "subVariant": null,
+      "packageName": "org.telegram.messenger",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Anti-delete messages",
+        "Anti-disappearing media",
+        "Anti-screenshot notification",
+        "Bypass channel restrictions",
+        "Bypass content restrictions",
+        "Bypass integrity check",
+        "Disable auto-update",
+        "Disable channel switching",
+        "Download speed boost",
+        "Hide typing indicator",
+        "Remove ads",
+        "Unlock Premium",
+        "Use normal paste",
+        "Voice to music"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk": {
+      "name": "telegram-rushiranpise-google-play",
+      "version": "12.10.1",
+      "appKey": "telegram",
+      "appName": "Telegram",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "rushiranpise",
+      "brandName": "rushiranpise",
+      "variant": "Google Play",
+      "subVariant": null,
+      "packageName": "org.telegram.messenger",
+      "patchSources": [
+        "rushiranpise/patches-1.25.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0"
+      ],
+      "appliedPatches": [
+        "Anti-delete messages",
+        "Anti-disappearing media",
+        "Anti-screenshot notification",
+        "Bypass channel restrictions",
+        "Bypass content restrictions",
+        "Bypass integrity check",
+        "Disable auto-update",
+        "Disable channel switching",
+        "Download speed boost",
+        "Hide typing indicator",
+        "Remove ads",
+        "Unlock Premium",
+        "Use normal paste",
+        "Voice to music"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    },
+    "web-video-cast-mwbra130-v6.1.0-all.apk": {
+      "name": "web-video-cast-mwbra130",
+      "version": "6.1.0",
+      "appKey": "webvideocast",
+      "appName": "Web Video Cast",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "mwbra130",
+      "brandName": "mwbra130",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.instantbits.cast.webvideo",
+      "patchSources": [
+        "mwbra130/patches-0.0.8.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v0.0.8"
+      ],
+      "appliedPatches": [
+        "Disable PairIP license check",
+        "Hide subscription error banner",
+        "Unlock premium"
+      ],
+      "originBuild": "260869",
+      "publishedAt": "2026-12-28T06:36:04Z"
+    }
+  }
+}
