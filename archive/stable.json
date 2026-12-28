@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-28T14:49:13Z"
+    "publishedAt": "2026-12-28T19:18:35Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -11756,10 +11756,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -11794,6 +11794,7 @@
         "Review counts in navigation search",
         "Speed cameras",
         "Speeding chime",
+        "Swipe to switch media app",
         "Trim account menu",
         "Waze alerts",
         "WhatsApp button",
@@ -11801,8 +11802,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260852",
-      "publishedAt": "2026-12-26T15:08:44Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
@@ -11817,10 +11818,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -11855,6 +11856,7 @@
         "Review counts in navigation search",
         "Speed cameras",
         "Speeding chime",
+        "Swipe to switch media app",
         "Trim account menu",
         "Waze alerts",
         "WhatsApp button",
@@ -11862,8 +11864,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260852",
-      "publishedAt": "2026-12-26T15:08:44Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -11878,10 +11880,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -11916,14 +11918,15 @@
         "Review counts in navigation search",
         "Speed cameras",
         "Speeding chime",
+        "Swipe to switch media app",
         "Trim account menu",
         "Waze alerts",
         "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260852",
-      "publishedAt": "2026-12-26T15:08:44Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -11938,10 +11941,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -11976,14 +11979,15 @@
         "Review counts in navigation search",
         "Speed cameras",
         "Speeding chime",
+        "Swipe to switch media app",
         "Trim account menu",
         "Waze alerts",
         "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260852",
-      "publishedAt": "2026-12-26T15:08:44Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -11998,10 +12002,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -12034,14 +12038,15 @@
         "Review counts in navigation search",
         "Speed cameras",
         "Speeding chime",
+        "Swipe to switch media app",
         "Trim account menu",
         "Waze alerts",
         "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260852",
-      "publishedAt": "2026-12-26T15:08:44Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -12056,10 +12061,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -12092,6 +12097,7 @@
         "Review counts in navigation search",
         "Speed cameras",
         "Speeding chime",
+        "Swipe to switch media app",
         "Trim account menu",
         "Waze alerts",
         "WhatsApp button",
@@ -12099,8 +12105,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260852",
-      "publishedAt": "2026-12-26T15:08:44Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -12115,10 +12121,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -12151,6 +12157,7 @@
         "Review counts in navigation search",
         "Speed cameras",
         "Speeding chime",
+        "Swipe to switch media app",
         "Trim account menu",
         "Waze alerts",
         "WhatsApp button",
@@ -12158,8 +12165,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260852",
-      "publishedAt": "2026-12-26T15:08:44Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -12174,10 +12181,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -12210,14 +12217,15 @@
         "Review counts in navigation search",
         "Speed cameras",
         "Speeding chime",
+        "Swipe to switch media app",
         "Trim account menu",
         "Waze alerts",
         "WhatsApp button",
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260852",
-      "publishedAt": "2026-12-26T15:08:44Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "tiktok-kveld9-v47.7.3-arm-v7a.apk": {
       "name": "tiktok-kveld9",
@@ -12284,10 +12292,10 @@
       "subVariant": null,
       "packageName": "com.waze",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "Alert distances",
@@ -12319,8 +12327,8 @@
         "Speed limit sign",
         "Stay awake in the background"
       ],
-      "originBuild": "260852",
-      "publishedAt": "2026-12-26T15:08:44Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "jiohotstar-paresh-v26.04.27.10-all.apk": {
       "name": "jiohotstar-paresh",
@@ -13692,17 +13700,19 @@
       "subVariant": null,
       "packageName": "com.google.android.gm",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "Black theme",
         "Block remote images",
         "Extra compact list",
         "Hide AI",
+        "Hide Compose button",
         "Hide ads",
+        "Hide sender pictures",
         "Hide upsells",
         "Mark as read in notifications",
         "Open to All inboxes",
@@ -13710,8 +13720,8 @@
         "Strip link trackers",
         "Turn off Smart Compose"
       ],
-      "originBuild": "260853",
-      "publishedAt": "2026-12-26T15:54:37Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "readera-hxreborn-v26.11.06+2360-all.apk": {
       "name": "readera-hxreborn",
@@ -24644,10 +24654,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.0.mpp"
+        "lokesh-sparrow/patches-3.12.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24671,8 +24681,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260856",
-      "publishedAt": "2026-12-26T18:08:29Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "linkedin-lokesh-v4.1.1288-arm-v7a.apk": {
       "name": "linkedin-lokesh",
@@ -24687,10 +24697,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.0.mpp"
+        "lokesh-sparrow/patches-3.12.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24714,8 +24724,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260856",
-      "publishedAt": "2026-12-26T18:08:29Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "proton-lumo-hxreborn-v2.2.1-nogms-all.apk": {
       "name": "proton-lumo-hxreborn",
@@ -26030,17 +26040,19 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.gm.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.8.mpp"
+        "bearinmindcat/patches-2.10.9.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
       ],
       "appliedPatches": [
         "Black theme",
         "Block remote images",
         "Extra compact list",
         "Hide AI",
+        "Hide Compose button",
         "Hide ads",
+        "Hide sender pictures",
         "Hide upsells",
         "Mark as read in notifications",
         "Open to All inboxes",
@@ -26050,8 +26062,8 @@
         "Turn off Smart Compose",
         "Add microG-RE support"
       ],
-      "originBuild": "260853",
-      "publishedAt": "2026-12-26T15:54:37Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "notesnook-hxreborn-v3.4.18-all.apk": {
       "name": "notesnook-hxreborn",
@@ -26115,10 +26127,10 @@
       "subVariant": null,
       "packageName": "com.openai.chatgpt",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.0.mpp"
+        "lokesh-sparrow/patches-3.12.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1"
       ],
       "appliedPatches": [
         "Copy answers as plain text (ChatGPT)",
@@ -26130,8 +26142,8 @@
         "Remove screenshot detection (ChatGPT)",
         "Remove telemetry (ChatGPT)"
       ],
-      "originBuild": "260856",
-      "publishedAt": "2026-12-26T18:08:29Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "twitter-larry-v12.54.3-prod.01-all.apk": {
       "name": "twitter-larry",
@@ -26562,12 +26574,13 @@
       "subVariant": null,
       "packageName": "com.lemon.lvoverseas",
       "patchSources": [
-        "kveld9/patches-1.39.2.mpp"
+        "kveld9/patches-1.41.0.mpp"
       ],
       "changelogs": [
-        "https://codeberg.org/kveld9/kveld-extra-morphe-patches/releases/tag/v1.39.2"
+        "https://codeberg.org/kveld9/kveld-extra-morphe-patches/releases/tag/v1.41.0"
       ],
       "appliedPatches": [
+        "Allow Asset Hosts",
         "Block Telemetry & Trackers",
         "Bypass GeoBlock Region Restriction",
         "Remove Watermark",
@@ -26579,8 +26592,8 @@
         "Unlock Ultra HD Export",
         "VPN & Proxy Compatibility"
       ],
-      "originBuild": "260865",
-      "publishedAt": "2026-12-27T15:59:38Z"
+      "originBuild": "260872",
+      "publishedAt": "2026-12-28T19:11:24Z"
     },
     "terabox-hxreborn-v4.31.0-all.apk": {
       "name": "terabox-hxreborn",
