@@ -20,7 +20,7 @@ enabled = true
 pkg-name = "com.google.android.youtube"
 app-name = "YouTube"
 patches-source = "MorpheApp/morphe-patches"
-patcher-args = "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\""
+patcher-args = "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\" -OdeclareAsGame=true"
 brand = "Morphe"
 patches-version = "both"
 build-mode = "both"
