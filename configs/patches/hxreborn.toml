@@ -47,3 +47,11 @@ apkpure-dlurl = "https://apkpure.com/password-manager-proton-pass/proton.android
 
 
 
+
+[NetworkAnalyzer-hxreborn]
+enabled = true
+pkg-name = "net.techet.netanalyzerlite.an"
+app-name = "Network Analyzer"
+brand = "hxreborn"
+patches-source = "hxreborn/morphe-patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/jiri-techet/network-analyzer"
