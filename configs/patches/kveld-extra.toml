@@ -1,0 +1,10 @@
+[Moovit-kveld9]
+enabled = true
+pkg-name = "com.tranzmate"
+app-name = "Moovit"
+brand = "kveld9"
+patches-source = "'kveld9/kveld-extra-morphe-patches' 'kveld9/kveld-morphe-patches'"
+patches-source-host = "https://git.kvkdns.org"
+arch = "arm64-v8a"
+preferred-format = "apkm xapk apks apk"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/moovit/moovit-bus-train-live-info"
