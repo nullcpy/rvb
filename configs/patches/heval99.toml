@@ -22,3 +22,30 @@ apkpure-dlurl = "https://apkpure.com/sofascore-sports-live-scores/com.sofascore.
 
 
 
+
+[FXFileExplorer-heval99]
+enabled = true
+pkg-name = "nextapp.fx"
+app-name = "FX File Explorer"
+brand = "heval99"
+patches-source = "heval99/Heval-Morphe-Patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/nextapp-inc/fx-file-explorer"
+
+[Shazam-heval99]
+enabled = true
+pkg-name = "com.shazam.android"
+app-name = "Shazam"
+brand = "heval99"
+patches-source = "heval99/Heval-Morphe-Patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/apple-inc/shazam"
+apkpure-dlurl = "https://apkpure.net/shazam-music-discovery-app/com.shazam.android"
+preferred-format = "xapk apkm apks apk"
+
+[CamScanner-heval99]
+enabled = true
+pkg-name = "com.intsig.camscanner"
+app-name = "CamScanner"
+brand = "heval99"
+patches-source = "heval99/Heval-Morphe-Patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator"
+preferred-format = "apkm xapk apks apk"
