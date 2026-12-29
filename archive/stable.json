@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-28T23:17:31Z"
+    "publishedAt": "2026-12-29T03:00:19Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -26686,6 +26686,32 @@
       ],
       "originBuild": "260866",
       "publishedAt": "2026-12-27T20:56:44Z"
+    },
+    "swamp-attack-byehi98-v5.0.2.0-all.apk": {
+      "name": "swamp-attack-byehi98",
+      "version": "5.0.2.0",
+      "appKey": "swampattack",
+      "appName": "Swamp Attack",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "byehi98",
+      "brandName": "byehi98",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.outfit7.movingeye.swampattack",
+      "patchSources": [
+        "byehi98/patches-1.59.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.59.0"
+      ],
+      "appliedPatches": [
+        "Free Store",
+        "Instant Rewards",
+        "Remove Ads"
+      ],
+      "originBuild": "260875",
+      "publishedAt": "2026-12-29T02:59:17Z"
     }
   }
 }
