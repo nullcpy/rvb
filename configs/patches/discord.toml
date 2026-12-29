@@ -35,3 +35,13 @@ apkcombo-dlurl = "https://apkcombo.com/discord/com.discord"
 
 
 
+[Discord-Bettercord]
+enabled = true
+pkg-name = "com.discord"
+app-name = "Discord"
+brand = "Bettercord"
+arch = "all"
+patches-source = "Kevz-ozz/Bettercord-Patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/discord/discord-chat-for-gamers"
+uptodown-dlurl = "https://discord-chat-for-gamers.en.uptodown.com/android"
+apkcombo-dlurl = "https://apkcombo.com/discord/com.discord"
