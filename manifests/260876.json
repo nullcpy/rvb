@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260876",
+    "channel": "stable",
+    "publishedAt": "2026-12-29T07:03:40Z"
+  },
+  "files": {
+    "chatgpt-lokesh-v1.2026.356-all.apk": {
+      "name": "chatgpt-lokesh",
+      "version": "1.2026.356",
+      "appKey": "chatgpt",
+      "appName": "ChatGPT",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.openai.chatgpt",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.12.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
+      ],
+      "appliedPatches": [
+        "Copy answers as plain text (ChatGPT)",
+        "Disable Play Store updates (ChatGPT)",
+        "Export chats as Markdown (ChatGPT)",
+        "Hide ads (ChatGPT)",
+        "Hide upgrade prompts (ChatGPT)",
+        "Open links in your browser (ChatGPT)",
+        "Remove screenshot detection (ChatGPT)",
+        "Remove telemetry (ChatGPT)"
+      ],
+      "originBuild": "260876",
+      "publishedAt": "2026-12-29T07:03:40Z"
+    },
+    "linkedin-lokesh-v4.1.1288-arm64-v8a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1288",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.12.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "260876",
+      "publishedAt": "2026-12-29T07:03:40Z"
+    },
+    "linkedin-lokesh-v4.1.1288-arm-v7a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1288",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.12.2.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "260876",
+      "publishedAt": "2026-12-29T07:03:40Z"
+    }
+  }
+}

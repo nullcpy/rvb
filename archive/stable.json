@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-29T03:00:19Z"
+    "publishedAt": "2026-12-29T07:04:51Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -24655,10 +24655,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.1.mpp"
+        "lokesh-sparrow/patches-3.12.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24682,8 +24682,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "260876",
+      "publishedAt": "2026-12-29T07:03:40Z"
     },
     "linkedin-lokesh-v4.1.1288-arm-v7a.apk": {
       "name": "linkedin-lokesh",
@@ -24698,10 +24698,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.1.mpp"
+        "lokesh-sparrow/patches-3.12.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24725,8 +24725,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "260876",
+      "publishedAt": "2026-12-29T07:03:40Z"
     },
     "proton-lumo-hxreborn-v2.2.1-nogms-all.apk": {
       "name": "proton-lumo-hxreborn",
@@ -26129,10 +26129,10 @@
       "subVariant": null,
       "packageName": "com.openai.chatgpt",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.1.mpp"
+        "lokesh-sparrow/patches-3.12.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
       ],
       "appliedPatches": [
         "Copy answers as plain text (ChatGPT)",
@@ -26144,8 +26144,8 @@
         "Remove screenshot detection (ChatGPT)",
         "Remove telemetry (ChatGPT)"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "260876",
+      "publishedAt": "2026-12-29T07:03:40Z"
     },
     "twitter-larry-v12.54.3-prod.01-all.apk": {
       "name": "twitter-larry",
