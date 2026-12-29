@@ -153,3 +153,14 @@ apkpure-dlurl = "https://apkpure.com/termius-modern-ssh-client/com.server.audito
 
 
 
+
+[AdobeAcrobat-rushiranpise]
+enabled = true
+pkg-name = "com.adobe.reader"
+app-name = "Adobe Acrobat"
+brand = "rushiranpise"
+patches-source = "rushiranpise/morphe-patches"
+patch-folder = "acrobat"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/adobe/adobe-acrobat"
+preferred-format = "apks xapk apkm apk"
