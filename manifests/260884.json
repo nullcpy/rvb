@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260884",
+    "channel": "stable",
+    "publishedAt": "2026-12-30T12:43:18Z"
+  },
+  "files": {
+    "brave-browser-kveld9-v1.101.68-arm-v7a.apk": {
+      "name": "brave-browser-kveld9",
+      "version": "1.101.68",
+      "appKey": "bravebrowser",
+      "appName": "Brave Browser",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "kveld9",
+      "brandName": "kveld9",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.brave.browser",
+      "patchSources": [
+        "kveld9/patches-2.15.0.mpp"
+      ],
+      "changelogs": [
+        "https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0"
+      ],
+      "appliedPatches": [
+        "Block Device Sensors",
+        "Block Telemetry",
+        "Brave Origin",
+        "Brave Privacy Permissions",
+        "Clean New Tab",
+        "Close Tab in Group Order",
+        "Disable Background Sync",
+        "Disable Inactivity Screen",
+        "Disable System Text Capture",
+        "Skip Welcome Screens",
+        "Stop Promo Notifications",
+        "Suppress Promo Dialogs & Ratings"
+      ],
+      "originBuild": "260884",
+      "publishedAt": "2026-12-30T12:43:18Z"
+    },
+    "brave-browser-kveld9-v1.101.68-arm64-v8a.apk": {
+      "name": "brave-browser-kveld9",
+      "version": "1.101.68",
+      "appKey": "bravebrowser",
+      "appName": "Brave Browser",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "kveld9",
+      "brandName": "kveld9",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.brave.browser",
+      "patchSources": [
+        "kveld9/patches-2.15.0.mpp"
+      ],
+      "changelogs": [
+        "https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0"
+      ],
+      "appliedPatches": [
+        "Block Device Sensors",
+        "Block Telemetry",
+        "Brave Origin",
+        "Brave Privacy Permissions",
+        "Clean New Tab",
+        "Close Tab in Group Order",
+        "Disable Background Sync",
+        "Disable Inactivity Screen",
+        "Disable System Text Capture",
+        "Skip Welcome Screens",
+        "Stop Promo Notifications",
+        "Suppress Promo Dialogs & Ratings"
+      ],
+      "originBuild": "260884",
+      "publishedAt": "2026-12-30T12:43:18Z"
+    },
+    "tiktok-kveld9-v48.4.2-arm64-v8a.apk": {
+      "name": "tiktok-kveld9",
+      "version": "48.4.2",
+      "appKey": "tiktok",
+      "appName": "TikTok",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "kveld9",
+      "brandName": "kveld9",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.zhiliaoapp.musically",
+      "patchSources": [
+        "kveld9/patches-2.15.0.mpp"
+      ],
+      "changelogs": [
+        "https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0"
+      ],
+      "appliedPatches": [
+        "Allow Screenshots",
+        "Always Show Publish Date",
+        "Battery & Data Saver",
+        "Block Device Access",
+        "Block Popups & Prompts",
+        "Block Trackers",
+        "Block Trackers (Setup)",
+        "Bypass Mandatory Login",
+        "Clean Share Links",
+        "Comment Customizer",
+        "Custom Share Sheet",
+        "Customize Search",
+        "Disable On-Device AI",
+        "Download Without Watermark",
+        "Enable Profile Banner",
+        "Faster Cold Start",
+        "Filter Feed Videos",
+        "Force Auto-Scroll",
+        "Friends & Suggestions Filter",
+        "Hide Feed Ads",
+        "Hide Inbox Promos & Alerts",
+        "Hide Navigation Tabs & Feed Search",
+        "Hide Sponsored Posts",
+        "In-App Browser Privacy Guard",
+        "Login Compatibility Fix",
+        "Offline Video Limit",
+        "Remove Extra Files",
+        "Remove P2P Video Libraries",
+        "Remove TikTok Minis",
+        "Show Seekbar & Thumbnail Preview"
+      ],
+      "originBuild": "260884",
+      "publishedAt": "2026-12-30T12:43:18Z"
+    }
+  }
+}
