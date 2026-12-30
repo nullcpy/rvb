@@ -82,7 +82,7 @@
     "stable": {
       "com.android.soundrecorder": "1c735904bcf29bd7fba766c4c4ab7d28",
       "com.google.android.apps.maps": "fbe7e7e1e6a2f19a7ff1aee6de8f6337",
-      "com.google.android.gm": "9f1b5bee96690f95de23da3d129dc6a8",
+      "com.google.android.gm": "45a49354c2bb71802d2daaf1ae41aa43",
       "com.miui.screenrecorder": "cf0edf1768aa3f207fe63547067bf3e1",
       "com.sec.android.gallery3d": "90475bf390d205d6ab4bb31061d02fd6",
       "com.sonyericsson.music": "0708582858c9ce095cecc46b5642a0f5",
@@ -142,9 +142,9 @@
   },
   "crimera/piko": {
     "beta": {
-      "com.instagram.android": "90acb1123df16fba174b8482506e6c91",
-      "com.twitter.android": "7f5a0cc298962645575ab7c94843db93",
-      "shared": "9f90b3ad2fba5fdd990795c89548a2ae"
+      "com.instagram.android": "814973988f73949077141edd97d02b12",
+      "com.twitter.android": "fe5f5c231a328b7b0a9513222cbdd185",
+      "shared": "50118ec002b9a5782e8881c61cee0afd"
     },
     "stable": {
       "com.instagram.android": "90acb1123df16fba174b8482506e6c91",
@@ -329,32 +329,32 @@
   "hxreborn/morphe-patches": {
     "beta": {},
     "stable": {
-      "ch.protonmail.android": "a2a03e73f2763f33e9bfcd891920b138",
-      "ch.protonvpn.android": "b2729670b89562c50410c0495e27a298",
-      "com.alibaba.aliexpresshd": "ce5fdf32114017ac307e60e03b341250",
-      "com.athan": "1b3829de2f9e0595bb8def54d0cde8cd",
-      "com.dubox.drive": "197cdad7d18ba5173b95fe2a58b87e46",
-      "com.flyersoft.moonreader": "a24af0dfe2fe45929b2dfa99cecd071c",
-      "com.greenstone.pocketwhip": "3c29db78ceb49609737152be5c5b15df",
-      "com.ilovepdf.www": "9b8a9fbef353ed090f03a5fbc1963997",
-      "com.internet.speed.meter.lite": "84deebac4b325cdffe61c72b52f73857",
-      "com.lonelycatgames.Xplore": "bfed24bda56138452e17f3321a2fd67d",
-      "com.mchutov.Quranify": "d605bc91fa02fb182919a66c0b628da1",
-      "com.michaldrabik.showly2": "6cd8180fbacd88aec18e653b1afaa48e",
-      "com.streetwriters.notesnook": "d506b782176d59d79294b1207809c95c",
-      "com.thesortdapp.sortd": "84deebac4b325cdffe61c72b52f73857",
-      "com.tradingview.tradingviewapp": "5b3dc2e96ff17ce2ca71168d10698f21",
-      "dev.vodik7.atvtools": "4982a855bc4440746b0904b795e4bece",
-      "in.krosbits.castplugin": "35f07ce16a7679aba9d3cfeb47e4f623",
-      "in.krosbits.musicolet": "1e6b525adc4bf781884678a520b52fd7",
-      "io.yuka.android": "41413cc0ced5cc0353f9c5a4aa409908",
-      "me.proton.android.lumo": "90f312ba539614291ed45b26449020a3",
-      "org.kustom.widget": "18e78947eb2cfd6208b14ff9021ab2ed",
-      "org.readera": "15c7b12f061709d65b5747ba7adce3ee",
-      "org.withouthat.acalendar": "be0f4341b16bf895f6b17ef08b88efba",
-      "proton.android.pass": "79338f28286fd4a1f2203d2d95ed6a67",
-      "ridmik.keyboard": "e1f5486c07cd852c5b2b3f5056798962",
-      "shared": "c59532f408508ebd22afce4e3a8f5c56"
+      "ch.protonmail.android": "e42f1a0c485f299b41ff08466474df2e",
+      "ch.protonvpn.android": "bc03d6ff0dc2fe2f0352e0c7114404a0",
+      "com.alibaba.aliexpresshd": "9060fff0365bbb2bd4609f5a038a3cb2",
+      "com.athan": "3296b2fcdfeced4ccf1878ca775b7e4e",
+      "com.dubox.drive": "30b7896655b45bfed4177605881cacea",
+      "com.flyersoft.moonreader": "3b67a5d0f3c074b2ff6764d020f22ac8",
+      "com.greenstone.pocketwhip": "5aabafcdb43f2381a330232c398bcf36",
+      "com.ilovepdf.www": "16d16a2d53f4f2637b6dfffb50f5799c",
+      "com.internet.speed.meter.lite": "294c968f07e3dd3133c8f7215eb3f89b",
+      "com.lonelycatgames.Xplore": "ef0895555bd0e4b995b40a7f9eeb32d8",
+      "com.mchutov.Quranify": "dc5bbd0569b605423b2cd82e99b8bc3b",
+      "com.michaldrabik.showly2": "457ec148ebcb6c8e50fbdd3376562ce8",
+      "com.streetwriters.notesnook": "beef260562eaa194e2711ae3d7b48ba5",
+      "com.thesortdapp.sortd": "294c968f07e3dd3133c8f7215eb3f89b",
+      "com.tradingview.tradingviewapp": "8a53aff49c1f7e39a3e29511c60d2c92",
+      "dev.vodik7.atvtools": "7aa0cfb1264fb6f80cfc75b35d2e6402",
+      "in.krosbits.castplugin": "1499c42f4c192378e1cc72039c8a50fc",
+      "in.krosbits.musicolet": "56f0f2f9917baffcc501284e75522b36",
+      "io.yuka.android": "6ce43c66b520cecf80aa37d61d4d4aa8",
+      "me.proton.android.lumo": "90ede1d2555f9aaf6cc35b04d5d9e615",
+      "org.kustom.widget": "e3882d0a5c74cca4f869e6f1873d01b9",
+      "org.readera": "4c1e743a1ceaa3d84eb93a56ad94ab53",
+      "org.withouthat.acalendar": "b43beb26d49d8ac26f7870b17a75c4dd",
+      "proton.android.pass": "27e067602667484c9852c11b4dab532f",
+      "ridmik.keyboard": "97f93603128fb5e49dd5fbf6d407350d",
+      "shared": "206623fa19606ad1e981e0bcae004361"
     }
   },
   "hyzor/hyzor-morphe-patches": {
@@ -667,8 +667,8 @@
   },
   "rookieenough/de-vanced": {
     "beta": {
-      "com.google.android.apps.photos": "25c61f6f01034b3818f8f17fff1a41c4",
-      "shared": "5bd32538016c586bd6ff2e59c4521725"
+      "com.google.android.apps.photos": "37a65cf870370685960f45198ccd4945",
+      "shared": "e92e3e868ee3a1a0ddd7f6ebb9f08fe6"
     },
     "stable": {
       "com.facebook.katana": "4222e4fff4416a9ae5a05f6590233ef1",
