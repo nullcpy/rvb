@@ -4,7 +4,7 @@
   "meta": {
     "build": "beta",
     "channel": "beta",
-    "publishedAt": "2026-12-30T06:10:52Z"
+    "publishedAt": "2026-12-30T12:38:04Z"
   },
   "files": {
     "google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
@@ -2996,10 +2996,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3109,8 +3109,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "reddit-morphe-module-v2026.40.0-arm-v7a.zip": {
       "name": "reddit-morphe",
@@ -3125,10 +3125,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3238,8 +3238,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "reddit-morphe-v2026.40.0-arm64-v8a.apk": {
       "name": "reddit-morphe",
@@ -3254,10 +3254,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3367,8 +3367,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "reddit-morphe-v2026.40.0-arm-v7a.apk": {
       "name": "reddit-morphe",
@@ -3383,10 +3383,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -3496,8 +3496,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "google-keyboard-jasonwu1994-clone-v18.5.4.993608717-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994-clone",
@@ -10530,10 +10530,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -10573,7 +10573,9 @@
         "Hide flyout menu components",
         "Hide layout components",
         "Hide music action buttons",
+        "Ignore audio focus",
         "Jam queue sharing",
+        "Liquid glass",
         "Media notification controls",
         "MicroG support",
         "Miniplayer previous and next buttons",
@@ -10614,8 +10616,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-music-morphe-experimental-module-v9.51.51-arm64-v8a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -10630,10 +10632,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -10673,7 +10675,9 @@
         "Hide flyout menu components",
         "Hide layout components",
         "Hide music action buttons",
+        "Ignore audio focus",
         "Jam queue sharing",
+        "Liquid glass",
         "Media notification controls",
         "Miniplayer previous and next buttons",
         "Miniplayer top progress bar",
@@ -10713,8 +10717,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-music-morphe-experimental-v9.51.51-arm64-v8a.apk": {
       "name": "youtube-music-morphe-experimental",
@@ -10729,10 +10733,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -10772,7 +10776,9 @@
         "Hide flyout menu components",
         "Hide layout components",
         "Hide music action buttons",
+        "Ignore audio focus",
         "Jam queue sharing",
+        "Liquid glass",
         "Media notification controls",
         "MicroG support",
         "Miniplayer previous and next buttons",
@@ -10813,8 +10819,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-music-morphe-experimental-module-v9.51.51-arm-v7a.zip": {
       "name": "youtube-music-morphe-experimental",
@@ -10829,10 +10835,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -10872,7 +10878,9 @@
         "Hide flyout menu components",
         "Hide layout components",
         "Hide music action buttons",
+        "Ignore audio focus",
         "Jam queue sharing",
+        "Liquid glass",
         "Media notification controls",
         "Miniplayer previous and next buttons",
         "Miniplayer top progress bar",
@@ -10912,8 +10920,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "reddit-morphe-experimental-v2026.52.0-arm-v7a.apk": {
       "name": "reddit-morphe-experimental",
@@ -10928,10 +10936,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11041,8 +11049,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "reddit-morphe-experimental-module-v2026.52.0-arm64-v8a.zip": {
       "name": "reddit-morphe-experimental",
@@ -11057,10 +11065,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11170,8 +11178,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "reddit-morphe-experimental-module-v2026.52.0-arm-v7a.zip": {
       "name": "reddit-morphe-experimental",
@@ -11186,10 +11194,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11299,8 +11307,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "reddit-morphe-experimental-v2026.52.0-arm64-v8a.apk": {
       "name": "reddit-morphe-experimental",
@@ -11315,10 +11323,10 @@
       "subVariant": null,
       "packageName": "com.reddit.frontpage",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "Always show Hide",
@@ -11428,8 +11436,8 @@
         "Post card style",
         "Feed follows swiped posts"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-morphe-experimental-module-v21.51.370-all.zip": {
       "name": "youtube-morphe-experimental",
@@ -11444,10 +11452,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -11507,6 +11515,7 @@
         "Ghost mode",
         "Glass menus",
         "Glass player control buttons",
+        "Glass refresh indicator",
         "Glass thumbnail badges",
         "Glass top bar",
         "Hide Shorts components",
@@ -11525,6 +11534,7 @@
         "Hide timestamp",
         "Hide video action buttons",
         "Hold gesture",
+        "Ignore audio focus",
         "Keyboard shortcuts",
         "Liquid glass",
         "Live stream calendar",
@@ -11537,6 +11547,7 @@
         "Niconico comments",
         "On-the-go player",
         "Open Shorts in regular player",
+        "Open channel from feed menu",
         "Open channel of live avatar",
         "Open links externally",
         "Open post images in fullscreen",
@@ -11599,8 +11610,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-morphe-experimental-v21.51.370-all.apk": {
       "name": "youtube-morphe-experimental",
@@ -11615,10 +11626,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -11678,6 +11689,7 @@
         "Ghost mode",
         "Glass menus",
         "Glass player control buttons",
+        "Glass refresh indicator",
         "Glass thumbnail badges",
         "Glass top bar",
         "Hide Shorts components",
@@ -11696,6 +11708,7 @@
         "Hide timestamp",
         "Hide video action buttons",
         "Hold gesture",
+        "Ignore audio focus",
         "Keyboard shortcuts",
         "Liquid glass",
         "Live stream calendar",
@@ -11709,6 +11722,7 @@
         "Niconico comments",
         "On-the-go player",
         "Open Shorts in regular player",
+        "Open channel from feed menu",
         "Open channel of live avatar",
         "Open links externally",
         "Open post images in fullscreen",
@@ -11771,8 +11785,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-morphe-module-v21.40.166-all.zip": {
       "name": "youtube-morphe",
@@ -11787,10 +11801,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -11850,6 +11864,7 @@
         "Ghost mode",
         "Glass menus",
         "Glass player control buttons",
+        "Glass refresh indicator",
         "Glass thumbnail badges",
         "Glass top bar",
         "Hide Shorts components",
@@ -11868,6 +11883,7 @@
         "Hide timestamp",
         "Hide video action buttons",
         "Hold gesture",
+        "Ignore audio focus",
         "Keyboard shortcuts",
         "Liquid glass",
         "Live stream calendar",
@@ -11880,6 +11896,7 @@
         "Niconico comments",
         "On-the-go player",
         "Open Shorts in regular player",
+        "Open channel from feed menu",
         "Open channel of live avatar",
         "Open links externally",
         "Open post images in fullscreen",
@@ -11942,8 +11959,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-morphe-v21.40.166-all.apk": {
       "name": "youtube-morphe",
@@ -11958,10 +11975,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.youtube",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "AI channel filter",
@@ -12021,6 +12038,7 @@
         "Ghost mode",
         "Glass menus",
         "Glass player control buttons",
+        "Glass refresh indicator",
         "Glass thumbnail badges",
         "Glass top bar",
         "Hide Shorts components",
@@ -12039,6 +12057,7 @@
         "Hide timestamp",
         "Hide video action buttons",
         "Hold gesture",
+        "Ignore audio focus",
         "Keyboard shortcuts",
         "Liquid glass",
         "Live stream calendar",
@@ -12052,6 +12071,7 @@
         "Niconico comments",
         "On-the-go player",
         "Open Shorts in regular player",
+        "Open channel from feed menu",
         "Open channel of live avatar",
         "Open links externally",
         "Open post images in fullscreen",
@@ -12114,8 +12134,8 @@
         "Casting",
         "Android Auto parked app mode"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-music-morphe-v9.40.51-arm-v7a.apk": {
       "name": "youtube-music-morphe",
@@ -12130,10 +12150,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -12173,7 +12193,9 @@
         "Hide flyout menu components",
         "Hide layout components",
         "Hide music action buttons",
+        "Ignore audio focus",
         "Jam queue sharing",
+        "Liquid glass",
         "Media notification controls",
         "MicroG support",
         "Miniplayer previous and next buttons",
@@ -12214,8 +12236,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-music-morphe-v9.40.51-arm64-v8a.apk": {
       "name": "youtube-music-morphe",
@@ -12230,10 +12252,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -12273,7 +12295,9 @@
         "Hide flyout menu components",
         "Hide layout components",
         "Hide music action buttons",
+        "Ignore audio focus",
         "Jam queue sharing",
+        "Liquid glass",
         "Media notification controls",
         "MicroG support",
         "Miniplayer previous and next buttons",
@@ -12314,8 +12338,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-music-morphe-module-v9.40.51-arm64-v8a.zip": {
       "name": "youtube-music-morphe",
@@ -12330,10 +12354,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -12373,7 +12397,9 @@
         "Hide flyout menu components",
         "Hide layout components",
         "Hide music action buttons",
+        "Ignore audio focus",
         "Jam queue sharing",
+        "Liquid glass",
         "Media notification controls",
         "Miniplayer previous and next buttons",
         "Miniplayer top progress bar",
@@ -12413,8 +12439,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "youtube-music-morphe-module-v9.40.51-arm-v7a.zip": {
       "name": "youtube-music-morphe",
@@ -12429,10 +12455,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.9.0-dev.6.mpp"
+        "MorpheApp/patches-2.9.0-dev.7.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -12472,7 +12498,9 @@
         "Hide flyout menu components",
         "Hide layout components",
         "Hide music action buttons",
+        "Ignore audio focus",
         "Jam queue sharing",
+        "Liquid glass",
         "Media notification controls",
         "Miniplayer previous and next buttons",
         "Miniplayer top progress bar",
@@ -12512,8 +12540,8 @@
         "Video effects",
         "Third-party lyrics"
       ],
-      "originBuild": "260877",
-      "publishedAt": "2026-12-29T13:18:52Z"
+      "originBuild": "260883",
+      "publishedAt": "2026-12-30T12:33:51Z"
     },
     "twitter-piko-newx-v12.54.3-prod.01-arm-v7a.apk": {
       "name": "twitter-piko-newx",
