@@ -1207,6 +1207,7 @@
     },
     "AtvTools-hxreborn": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -1215,7 +1216,7 @@
         "brand": "hxreborn",
         "app-name": "atvTools",
         "pkg-name": "dev.vodik7.atvtools",
-        "arch": "both",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
