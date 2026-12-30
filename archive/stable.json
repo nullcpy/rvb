@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-30T12:47:42Z"
+    "publishedAt": "2026-12-30T16:15:24Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -20051,10 +20051,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.166.2.mpp"
+        "k4z3x0r/patches-1.167.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.166.2"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20092,8 +20092,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     },
     "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r-clone",
@@ -20108,10 +20108,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.166.2.mpp"
+        "k4z3x0r/patches-1.167.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.166.2"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20149,8 +20149,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -20165,10 +20165,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.166.2.mpp"
+        "k4z3x0r/patches-1.167.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.166.2"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20205,8 +20205,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -20221,10 +20221,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.166.2.mpp"
+        "k4z3x0r/patches-1.167.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.166.2"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20261,8 +20261,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     },
     "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk": {
       "name": "google-photos-rushiranpise",
@@ -21744,10 +21744,10 @@
       "subVariant": null,
       "packageName": "com.netflix.ninja.clone",
       "patchSources": [
-        "ajstrick81/patches-1.73.2.mpp"
+        "ajstrick81/patches-1.74.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.2"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.74.1"
       ],
       "appliedPatches": [
         "Disable Netflix CertCheck",
@@ -21755,8 +21755,8 @@
         "Remove Netflix ads (loader)",
         "Clone Netflix"
       ],
-      "originBuild": "260869",
-      "publishedAt": "2026-12-28T06:36:04Z"
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     },
     "brave-browser-heval99-v1.101.67-arm64-v8a.apk": {
       "name": "brave-browser-heval99",
@@ -24693,10 +24693,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.2.mpp"
+        "lokesh-sparrow/patches-3.13.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.13.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24720,8 +24720,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260876",
-      "publishedAt": "2026-12-29T07:03:40Z"
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     },
     "linkedin-lokesh-v4.1.1288-arm-v7a.apk": {
       "name": "linkedin-lokesh",
@@ -24736,10 +24736,10 @@
       "subVariant": null,
       "packageName": "com.linkedin.android",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.2.mpp"
+        "lokesh-sparrow/patches-3.13.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.13.0"
       ],
       "appliedPatches": [
         "Anonymous profile viewing",
@@ -24763,8 +24763,8 @@
         "Swipe between feeds",
         "Tap to hide in viewers"
       ],
-      "originBuild": "260876",
-      "publishedAt": "2026-12-29T07:03:40Z"
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     },
     "proton-lumo-hxreborn-v2.2.1-nogms-all.apk": {
       "name": "proton-lumo-hxreborn",
@@ -24935,10 +24935,10 @@
       "subVariant": null,
       "packageName": "com.zhiliaoapp.musically.go",
       "patchSources": [
-        "SysAdminDoc/patches-0.90.0.mpp"
+        "SysAdminDoc/patches-0.91.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/SysAdminDoc/HushFeed/releases/tag/v0.90.0"
+        "https://github.com/SysAdminDoc/HushFeed/releases/tag/v0.91.0"
       ],
       "appliedPatches": [
         "Always show publish date",
@@ -24962,8 +24962,8 @@
         "Settings",
         "Show author region"
       ],
-      "originBuild": "260844",
-      "publishedAt": "2026-12-25T12:08:09Z"
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     },
     "google-photos-kasimeka-v8.4.0.1038368332-arm-v7a.apk": {
       "name": "google-photos-kasimeka",
@@ -26177,10 +26177,10 @@
       "subVariant": null,
       "packageName": "com.openai.chatgpt",
       "patchSources": [
-        "lokesh-sparrow/patches-3.12.2.mpp"
+        "lokesh-sparrow/patches-3.13.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.2"
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.13.0"
       ],
       "appliedPatches": [
         "Copy answers as plain text (ChatGPT)",
@@ -26192,8 +26192,8 @@
         "Remove screenshot detection (ChatGPT)",
         "Remove telemetry (ChatGPT)"
       ],
-      "originBuild": "260876",
-      "publishedAt": "2026-12-29T07:03:40Z"
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     },
     "twitter-larry-v12.54.3-prod.01-all.apk": {
       "name": "twitter-larry",
@@ -27785,6 +27785,58 @@
       ],
       "originBuild": "260884",
       "publishedAt": "2026-12-30T12:43:18Z"
+    },
+    "trakt-tv-hyzor-v3.34.3-arm-v7a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.3",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.28.4.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.4"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "trakt-tv-hyzor-v3.34.3-arm64-v8a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.3",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.28.4.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.4"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
     }
   }
 }

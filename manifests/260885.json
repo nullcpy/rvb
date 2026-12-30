@@ -1,0 +1,476 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260885",
+    "channel": "stable",
+    "publishedAt": "2026-12-30T16:11:44Z"
+  },
+  "files": {
+    "chatgpt-lokesh-v1.2026.356-all.apk": {
+      "name": "chatgpt-lokesh",
+      "version": "1.2026.356",
+      "appKey": "chatgpt",
+      "appName": "ChatGPT",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.openai.chatgpt",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.13.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.13.0"
+      ],
+      "appliedPatches": [
+        "Copy answers as plain text (ChatGPT)",
+        "Disable Play Store updates (ChatGPT)",
+        "Export chats as Markdown (ChatGPT)",
+        "Hide ads (ChatGPT)",
+        "Hide upgrade prompts (ChatGPT)",
+        "Open links in your browser (ChatGPT)",
+        "Remove screenshot detection (ChatGPT)",
+        "Remove telemetry (ChatGPT)"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk": {
+      "name": "google-photos-k4z3x0r-clone",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos.x0r",
+      "patchSources": [
+        "k4z3x0r/patches-1.167.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "Install beside stock Photos (Clone)",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk": {
+      "name": "google-photos-k4z3x0r-clone",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos.x0r",
+      "patchSources": [
+        "k4z3x0r/patches-1.167.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "Install beside stock Photos (Clone)",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk": {
+      "name": "google-photos-k4z3x0r",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos",
+      "patchSources": [
+        "k4z3x0r/patches-1.167.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk": {
+      "name": "google-photos-k4z3x0r",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos",
+      "patchSources": [
+        "k4z3x0r/patches-1.167.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.0"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "linkedin-lokesh-v4.1.1288-arm64-v8a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1288",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.13.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.13.0"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "linkedin-lokesh-v4.1.1288-arm-v7a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1288",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.13.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.13.0"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "netflix-ajstrick81-android-tv-v13.2.2-arm-v7a.apk": {
+      "name": "netflix-ajstrick81-android-tv",
+      "version": "13.2.2",
+      "appKey": "netflix",
+      "appName": "Netflix",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.netflix.ninja.clone",
+      "patchSources": [
+        "ajstrick81/patches-1.74.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.74.1"
+      ],
+      "appliedPatches": [
+        "Disable Netflix CertCheck",
+        "Remove Netflix ads (bundle engine)",
+        "Remove Netflix ads (loader)",
+        "Clone Netflix"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "tiktok-lite-hushfeed-v47.8.2-all.apk": {
+      "name": "tiktok-lite-hushfeed",
+      "version": "47.8.2",
+      "appKey": "tiktoklite",
+      "appName": "TikTok Lite",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "hushfeed",
+      "brandName": "HushFeed",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.zhiliaoapp.musically.go",
+      "patchSources": [
+        "SysAdminDoc/patches-0.91.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushFeed/releases/tag/v0.91.0"
+      ],
+      "appliedPatches": [
+        "Always show publish date",
+        "Block contact list access",
+        "Block installed app scanning",
+        "Camera and microphone indicator",
+        "Dark mode",
+        "Diagnostic tools",
+        "Disable screen capture detection",
+        "Double-tap controls",
+        "Downloads",
+        "Feed filter",
+        "Feed tab navigation",
+        "Ghost mode",
+        "Hide video overlays",
+        "In-app browser privacy guard",
+        "Keep playing in the background",
+        "Remember clear display",
+        "SIM spoof",
+        "Sanitize sharing links",
+        "Settings",
+        "Show author region"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "trakt-tv-hyzor-v3.34.3-arm-v7a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.3",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.28.4.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.4"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    },
+    "trakt-tv-hyzor-v3.34.3-arm64-v8a.apk": {
+      "name": "trakt-tv-hyzor",
+      "version": "3.34.3",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hyzor",
+      "brandName": "hyzor",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "hyzor/patches-1.28.4.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.4"
+      ],
+      "appliedPatches": [
+        "Disable tracking",
+        "Fix sign-in",
+        "Unlock VIP"
+      ],
+      "originBuild": "260885",
+      "publishedAt": "2026-12-30T16:11:44Z"
+    }
+  }
+}
