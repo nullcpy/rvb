@@ -7,3 +7,12 @@ arch = "all"
 patches-source = "rushiforai/morphe-patches"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/dworks/anexplorer-share-file-manager"
 uptodown-dlurl = "https://anexplorer.en.uptodown.com/android"
+
+[Flightradar24-rushiforai]
+enabled = true
+pkg-name = "com.flightradar24free"
+app-name = "Flightradar24"
+brand = "rushiforai"
+patches-source = "rushiforai/morphe-patches"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/flightradar24-ab/flightradar24-flight-tracker-2"
