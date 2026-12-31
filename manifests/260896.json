@@ -1,0 +1,393 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260896",
+    "channel": "stable",
+    "publishedAt": "2026-12-31T20:24:24Z"
+  },
+  "files": {
+    "hbo-max-ajstrick81-android-tv-v7.9.0.61-all.apk": {
+      "name": "hbo-max-ajstrick81-android-tv",
+      "version": "7.9.0.61",
+      "appKey": "hbomax",
+      "appName": "HBO Max",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.wbd.hbomax",
+      "patchSources": [
+        "ajstrick81/patches-1.75.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
+      ],
+      "appliedPatches": [
+        "HBO Max - Disable Ads",
+        "HBO Max - Prefer Ad-Free Stream"
+      ],
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
+    },
+    "peacock-ajstrick81-android-tv-v7.10.102-all.apk": {
+      "name": "peacock-ajstrick81-android-tv",
+      "version": "7.10.102",
+      "appKey": "peacock",
+      "appName": "Peacock",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.peacocktv.peacockandroid",
+      "patchSources": [
+        "ajstrick81/patches-1.75.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
+      ],
+      "appliedPatches": [
+        "Disable auto-updates",
+        "Skip ads"
+      ],
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
+    },
+    "plutotv-ajstrick81-android-tv-v5.66.0-leanback-all.apk": {
+      "name": "plutotv-ajstrick81-android-tv",
+      "version": "5.66.0-leanback",
+      "appKey": "plutotv",
+      "appName": "PlutoTV",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "tv.pluto.android",
+      "patchSources": [
+        "ajstrick81/patches-1.75.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
+      ],
+      "appliedPatches": [
+        "Disable auto-updates",
+        "Mask live ad breaks (black screen + mute)",
+        "Skip ads"
+      ],
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
+    },
+    "prime-video-ajstrick81-android-tv-clone-v6.24.15+v16.0.1.422-allAbis-arm-v7a.apk": {
+      "name": "prime-video-ajstrick81-android-tv-clone",
+      "version": "6.24.15+v16.0.1.422-allAbis",
+      "appKey": "primevideo",
+      "appName": "Prime Video",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": "Clone",
+      "packageName": "com.amazon.amazonvideo.livingroom.mod",
+      "patchSources": [
+        "ajstrick81/patches-1.75.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
+      ],
+      "appliedPatches": [
+        "Bundle native ad-strip hook",
+        "Disable auto-updates",
+        "Load native ad-strip hook",
+        "Prime Video extension",
+        "Skip ads",
+        "Clone Prime Video"
+      ],
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
+    },
+    "prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a.apk": {
+      "name": "prime-video-ajstrick81-android-tv",
+      "version": "6.24.7+v16.0.0.332-allAbis",
+      "appKey": "primevideo",
+      "appName": "Prime Video",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.amazon.amazonvideo.livingroom",
+      "patchSources": [
+        "ajstrick81/patches-1.75.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
+      ],
+      "appliedPatches": [
+        "Bundle native ad-strip hook",
+        "Disable auto-updates",
+        "Load native ad-strip hook",
+        "Prime Video extension",
+        "Skip ads"
+      ],
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
+    },
+    "twitch-ajstrick81-android-tv-v13.0.0.2-all.apk": {
+      "name": "twitch-ajstrick81-android-tv",
+      "version": "13.0.0.2",
+      "appKey": "twitch",
+      "appName": "Twitch",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "tv.twitch.android.app",
+      "patchSources": [
+        "ajstrick81/patches-1.75.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
+      ],
+      "appliedPatches": [
+        "Block TV ads"
+      ],
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
+    },
+    "vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
+      "name": "vix-ajstrick81-android-tv",
+      "version": "4.52.0_tv",
+      "appKey": "vix",
+      "appName": "ViX",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "ajstrick81",
+      "brandName": "ajstrick81",
+      "variant": "Android TV",
+      "subVariant": null,
+      "packageName": "com.univision.prendetv",
+      "patchSources": [
+        "ajstrick81/patches-1.75.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
+      ],
+      "appliedPatches": [
+        "Override certificate pinning",
+        "Skip ads"
+      ],
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
+    },
+    "youtube-music-southstar21-experimental-v9.51.51-arm64-v8a.apk": {
+      "name": "youtube-music-southstar21-experimental",
+      "version": "9.51.51",
+      "appKey": "youtubemusic",
+      "appName": "YouTube Music",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "southstar21",
+      "brandName": "southstar21",
+      "variant": "Experimental",
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.youtube.music",
+      "patchSources": [
+        "MorpheApp/patches-2.8.0.mpp",
+        "southstar21dev/patches-1.9.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0",
+        "https://github.com/southstar21dev/southstar21-patches/releases/tag/v1.9.1"
+      ],
+      "appliedPatches": [
+        "A-B loop",
+        "Android Auto",
+        "Android Auto third-party apps",
+        "Animated artwork",
+        "App refresh rate",
+        "Apple Music player",
+        "Ask Music",
+        "Casting",
+        "Change header",
+        "Change miniplayer color",
+        "Change start page",
+        "Check watch history domain name resolution",
+        "Community",
+        "Crossfade",
+        "Custom branding",
+        "Custom font",
+        "Disable DRC audio",
+        "Disable QUIC protocol",
+        "Disable audio ducking",
+        "Disable auto captions",
+        "Disable dislike redirection",
+        "Disable swipe to change track",
+        "Discord Rich Presence",
+        "Downloads",
+        "Enable audio/video switch",
+        "Enable debugging",
+        "Enable exclusive audio playback",
+        "Enable forced miniplayer",
+        "Enable swipe to dismiss miniplayer",
+        "Force original audio",
+        "Force portrait orientation",
+        "Gemini support for Android Auto",
+        "Glass menus",
+        "Gradient effects",
+        "Hide ads",
+        "Hide flyout menu components",
+        "Hide layout components",
+        "Hide music action buttons",
+        "Jam queue sharing",
+        "Media notification controls",
+        "MicroG support",
+        "Miniplayer previous and next buttons",
+        "Navigation bar",
+        "No automatic mix",
+        "Open system share sheet",
+        "Pause when muted",
+        "Play album songs",
+        "Playback speed",
+        "Player view count",
+        "Playlist tags",
+        "Playlist track tap action",
+        "Queue likes filter",
+        "Remember repeat state",
+        "Remember shuffle state",
+        "Remember video quality",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Return YouTube Dislike",
+        "Sanitize sharing links",
+        "Save start time",
+        "Scrobbling",
+        "Settings assistant",
+        "Settings menu filter",
+        "Share links of other music services",
+        "Shuffle only unplayed album tracks",
+        "Skip silence",
+        "Smart downloads",
+        "SoundProof",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof video streams",
+        "Theme",
+        "Video effects",
+        "Third-party lyrics",
+        "Liquid Glass navigation bar"
+      ],
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
+    },
+    "youtube-music-southstar21-experimental-v9.51.51-arm-v7a.apk": {
+      "name": "youtube-music-southstar21-experimental",
+      "version": "9.51.51",
+      "appKey": "youtubemusic",
+      "appName": "YouTube Music",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "southstar21",
+      "brandName": "southstar21",
+      "variant": "Experimental",
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.youtube.music",
+      "patchSources": [
+        "MorpheApp/patches-2.8.0.mpp",
+        "southstar21dev/patches-1.9.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0",
+        "https://github.com/southstar21dev/southstar21-patches/releases/tag/v1.9.1"
+      ],
+      "appliedPatches": [
+        "A-B loop",
+        "Android Auto",
+        "Android Auto third-party apps",
+        "Animated artwork",
+        "App refresh rate",
+        "Apple Music player",
+        "Ask Music",
+        "Casting",
+        "Change header",
+        "Change miniplayer color",
+        "Change start page",
+        "Check watch history domain name resolution",
+        "Community",
+        "Crossfade",
+        "Custom branding",
+        "Custom font",
+        "Disable DRC audio",
+        "Disable QUIC protocol",
+        "Disable audio ducking",
+        "Disable auto captions",
+        "Disable dislike redirection",
+        "Disable swipe to change track",
+        "Discord Rich Presence",
+        "Downloads",
+        "Enable audio/video switch",
+        "Enable debugging",
+        "Enable exclusive audio playback",
+        "Enable forced miniplayer",
+        "Enable swipe to dismiss miniplayer",
+        "Force original audio",
+        "Force portrait orientation",
+        "Gemini support for Android Auto",
+        "Glass menus",
+        "Gradient effects",
+        "Hide ads",
+        "Hide flyout menu components",
+        "Hide layout components",
+        "Hide music action buttons",
+        "Jam queue sharing",
+        "Media notification controls",
+        "MicroG support",
+        "Miniplayer previous and next buttons",
+        "Navigation bar",
+        "No automatic mix",
+        "Open system share sheet",
+        "Pause when muted",
+        "Play album songs",
+        "Playback speed",
+        "Player view count",
+        "Playlist tags",
+        "Playlist track tap action",
+        "Queue likes filter",
+        "Remember repeat state",
+        "Remember shuffle state",
+        "Remember video quality",
+        "Remove background playback restrictions",
+        "Remove viewer discretion dialog",
+        "Return YouTube Dislike",
+        "Sanitize sharing links",
+        "Save start time",
+        "Scrobbling",
+        "Settings assistant",
+        "Settings menu filter",
+        "Share links of other music services",
+        "Shuffle only unplayed album tracks",
+        "Skip silence",
+        "Smart downloads",
+        "SoundProof",
+        "SponsorBlock",
+        "Spoof app version",
+        "Spoof video streams",
+        "Theme",
+        "Video effects",
+        "Third-party lyrics",
+        "Liquid Glass navigation bar"
+      ],
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
+    }
+  }
+}

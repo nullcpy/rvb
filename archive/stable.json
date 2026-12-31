@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-31T17:00:15Z"
+    "publishedAt": "2026-12-31T20:25:26Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -1301,17 +1301,17 @@
       "subVariant": null,
       "packageName": "com.wbd.hbomax",
       "patchSources": [
-        "ajstrick81/patches-1.73.0.mpp"
+        "ajstrick81/patches-1.75.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
       ],
       "appliedPatches": [
         "HBO Max - Disable Ads",
         "HBO Max - Prefer Ad-Free Stream"
       ],
-      "originBuild": "260846",
-      "publishedAt": "2026-12-25T19:13:40Z"
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
     },
     "disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all.apk": {
       "name": "disney-ajstrick81-android-tv",
@@ -1966,18 +1966,18 @@
       "subVariant": null,
       "packageName": "tv.pluto.android",
       "patchSources": [
-        "ajstrick81/patches-1.73.0.mpp"
+        "ajstrick81/patches-1.75.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Mask live ad breaks (black screen + mute)",
         "Skip ads"
       ],
-      "originBuild": "260846",
-      "publishedAt": "2026-12-25T19:13:40Z"
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
     },
     "twitch-ajstrick81-android-tv-v13.0.0.2-all.apk": {
       "name": "twitch-ajstrick81-android-tv",
@@ -1992,16 +1992,16 @@
       "subVariant": null,
       "packageName": "tv.twitch.android.app",
       "patchSources": [
-        "ajstrick81/patches-1.73.0.mpp"
+        "ajstrick81/patches-1.75.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
       ],
       "appliedPatches": [
         "Block TV ads"
       ],
-      "originBuild": "260846",
-      "publishedAt": "2026-12-25T19:13:40Z"
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
     },
     "facebook-andrewliang25-v577.0.0.50.72-arm-v7a.apk": {
       "name": "facebook-andrewliang25",
@@ -7782,17 +7782,17 @@
       "subVariant": null,
       "packageName": "com.peacocktv.peacockandroid",
       "patchSources": [
-        "ajstrick81/patches-1.73.0.mpp"
+        "ajstrick81/patches-1.75.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
       ],
       "appliedPatches": [
         "Disable auto-updates",
         "Skip ads"
       ],
-      "originBuild": "260846",
-      "publishedAt": "2026-12-25T19:13:40Z"
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
     },
     "adguard-hoodles-module-v4.14.2-arm64-v8a.zip": {
       "name": "adguard-hoodles",
@@ -11444,17 +11444,17 @@
       "subVariant": null,
       "packageName": "com.univision.prendetv",
       "patchSources": [
-        "ajstrick81/patches-1.73.0.mpp"
+        "ajstrick81/patches-1.75.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
       ],
       "appliedPatches": [
         "Override certificate pinning",
         "Skip ads"
       ],
-      "originBuild": "260846",
-      "publishedAt": "2026-12-25T19:13:40Z"
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
     },
     "trakt-tv-proteus-v3.26.1-arm-v7a.apk": {
       "name": "trakt-tv-proteus",
@@ -12732,10 +12732,10 @@
       "subVariant": null,
       "packageName": "com.amazon.amazonvideo.livingroom",
       "patchSources": [
-        "ajstrick81/patches-1.73.0.mpp"
+        "ajstrick81/patches-1.75.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -12744,8 +12744,8 @@
         "Prime Video extension",
         "Skip ads"
       ],
-      "originBuild": "260846",
-      "publishedAt": "2026-12-25T19:13:40Z"
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
     },
     "instagram-instafel-clone-v457.0.0.55.73-arm-v7a.apk": {
       "name": "instagram-instafel-clone",
@@ -17581,10 +17581,10 @@
       "subVariant": "Clone",
       "packageName": "com.amazon.amazonvideo.livingroom.mod",
       "patchSources": [
-        "ajstrick81/patches-1.73.0.mpp"
+        "ajstrick81/patches-1.75.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0"
+        "https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.75.0"
       ],
       "appliedPatches": [
         "Bundle native ad-strip hook",
@@ -17594,8 +17594,8 @@
         "Skip ads",
         "Clone Prime Video"
       ],
-      "originBuild": "260846",
-      "publishedAt": "2026-12-25T19:13:40Z"
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
     },
     "aliexpress-hxreborn-v8.180.6-arm-v7a.apk": {
       "name": "aliexpress-hxreborn",
@@ -28648,10 +28648,12 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0.mpp"
+        "MorpheApp/patches-2.8.0.mpp",
+        "southstar21dev/patches-1.9.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0",
+        "https://github.com/southstar21dev/southstar21-patches/releases/tag/v1.9.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -28666,6 +28668,7 @@
         "Change miniplayer color",
         "Change start page",
         "Check watch history domain name resolution",
+        "Community",
         "Crossfade",
         "Custom branding",
         "Custom font",
@@ -28726,10 +28729,11 @@
         "Spoof video streams",
         "Theme",
         "Video effects",
-        "Third-party lyrics"
+        "Third-party lyrics",
+        "Liquid Glass navigation bar"
       ],
-      "originBuild": "260895",
-      "publishedAt": "2026-12-31T16:56:37Z"
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
     },
     "youtube-music-southstar21-experimental-v9.51.51-arm64-v8a.apk": {
       "name": "youtube-music-southstar21-experimental",
@@ -28744,10 +28748,12 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.youtube.music",
       "patchSources": [
-        "MorpheApp/patches-2.8.0.mpp"
+        "MorpheApp/patches-2.8.0.mpp",
+        "southstar21dev/patches-1.9.1.mpp"
       ],
       "changelogs": [
-        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0"
+        "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0",
+        "https://github.com/southstar21dev/southstar21-patches/releases/tag/v1.9.1"
       ],
       "appliedPatches": [
         "A-B loop",
@@ -28762,6 +28768,7 @@
         "Change miniplayer color",
         "Change start page",
         "Check watch history domain name resolution",
+        "Community",
         "Crossfade",
         "Custom branding",
         "Custom font",
@@ -28822,10 +28829,11 @@
         "Spoof video streams",
         "Theme",
         "Video effects",
-        "Third-party lyrics"
+        "Third-party lyrics",
+        "Liquid Glass navigation bar"
       ],
-      "originBuild": "260895",
-      "publishedAt": "2026-12-31T16:56:37Z"
+      "originBuild": "260896",
+      "publishedAt": "2026-12-31T20:24:24Z"
     }
   }
 }
