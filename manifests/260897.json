@@ -1,0 +1,551 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "260897",
+    "channel": "stable",
+    "publishedAt": "2026-12-31T22:15:11Z"
+  },
+  "files": {
+    "facebook-devanced-v580.0.0.51.74-arm64-v8a.apk": {
+      "name": "facebook-devanced",
+      "version": "580.0.0.51.74",
+      "appKey": "facebook",
+      "appName": "Facebook",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.facebook.katana",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Clean Home feed",
+        "De-Vanced Settings",
+        "Disable all ads",
+        "Disable analytics and telemetry",
+        "Disable auto refresh",
+        "Download Media",
+        "Facebook signature compatibility",
+        "Material You theme",
+        "Media quality controls",
+        "Open Marketplace on launch",
+        "Optimize Facebook",
+        "Picture-in-picture",
+        "Reels 2x speed",
+        "Messenger install compatibility"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "google-photos-devanced-v8.2.1.1030128190-arm-v7a.apk": {
+      "name": "google-photos-devanced",
+      "version": "8.2.1.1030128190",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "MicroG support",
+        "Spoof features"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "google-photos-devanced-module-v8.2.1.1030128190-arm-v7a.zip": {
+      "name": "google-photos-devanced",
+      "version": "8.2.1.1030128190",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "Spoof features"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "google-photos-devanced-module-v8.2.1.1030128190-arm64-v8a.zip": {
+      "name": "google-photos-devanced",
+      "version": "8.2.1.1030128190",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "Spoof features"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "google-photos-devanced-v8.2.1.1030128190-arm64-v8a.apk": {
+      "name": "google-photos-devanced",
+      "version": "8.2.1.1030128190",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "app.morphe.android.apps.photos",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "MicroG support",
+        "Spoof features"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm-v7a.apk": {
+      "name": "google-photos-k4z3x0r-clone",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos.x0r",
+      "patchSources": [
+        "k4z3x0r/patches-1.167.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.1"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "Install beside stock Photos (Clone)",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk": {
+      "name": "google-photos-k4z3x0r-clone",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos.x0r",
+      "patchSources": [
+        "k4z3x0r/patches-1.167.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.1"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "Install beside stock Photos (Clone)",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk": {
+      "name": "google-photos-k4z3x0r",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos",
+      "patchSources": [
+        "k4z3x0r/patches-1.167.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.1"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk": {
+      "name": "google-photos-k4z3x0r",
+      "version": "8.4.0.1038368332",
+      "appKey": "googlephotos",
+      "appName": "Google Photos",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "k4z3x0r",
+      "brandName": "k4z3x0r",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.photos",
+      "patchSources": [
+        "k4z3x0r/patches-1.167.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.1"
+      ],
+      "appliedPatches": [
+        "120Hz gallery refresh & keep viewer awake",
+        "AMOLED pure black dark theme",
+        "Biometric & PBKDF2 PIN app lock",
+        "Clean share, EXIF scrub, link sanitizer & profiles",
+        "Customize bottom nav, floating dock & Story fonts",
+        "DCIM Camera roll & per-folder backup control",
+        "Fix wallpaper & permission crashes",
+        "Hide AI & Gemini tools",
+        "Hide Google One, storage & print store promos",
+        "Hide Memories nags & top stories carousel",
+        "Immich and WebDAV Configuration Preview",
+        "Lift 200 MiB media cap to 10 GiB (4K)",
+        "Live EXIF & camera info viewer HUD",
+        "Local face clustering & private album filters",
+        "Local, SD card & USB OTG media scanner",
+        "MX-style edge brightness & volume viewer gestures",
+        "Photos Aurora Settings Hub",
+        "Photos Phenotype & Dynamic Flag Lab",
+        "Photos zero-telemetry privacy shield",
+        "Pro AI video boost, stabilization & relighting",
+        "Proactive on-device AI & MDD prefetcher",
+        "RAW retention & Locked Folder readiness",
+        "Recents thumbnail & capture privacy shield",
+        "Restore Creations & Made-for-You archive",
+        "Safe Delete & Cloud-Sync 2-tap warning guard",
+        "Smart 4K upload cap, grace window & power guard",
+        "Spoof Pixel device profile",
+        "Storage hygiene, cache & screenshot auto-expiry",
+        "TV Cast 2-tap guard & double-back exit",
+        "Timeline folder filter & filename EXIF date restorer",
+        "Video speed, loop, autoplay & grid preview guard",
+        "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
+        "GmsCore / MicroG-RE support"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "messenger-devanced-v586.0.0.55.92-arm64-v8a.apk": {
+      "name": "messenger-devanced",
+      "version": "586.0.0.55.92",
+      "appKey": "messenger",
+      "appName": "Messenger",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.facebook.orca",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "Disable typing indicator",
+        "Hide Facebook buttons",
+        "Hide inbox ads",
+        "Hide inbox stories and notes tray",
+        "Hide inbox subtabs",
+        "Open links externally",
+        "Remove Meta AI"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "messenger-devanced-v586.0.0.55.92-arm-v7a.apk": {
+      "name": "messenger-devanced",
+      "version": "586.0.0.55.92",
+      "appKey": "messenger",
+      "appName": "Messenger",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.facebook.orca",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "Disable typing indicator",
+        "Hide Facebook buttons",
+        "Hide inbox ads",
+        "Hide inbox stories and notes tray",
+        "Hide inbox subtabs",
+        "Open links externally",
+        "Remove Meta AI"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "photomath-devanced-v8.48.0-arm-v7a.apk": {
+      "name": "photomath-devanced",
+      "version": "8.48.0",
+      "appKey": "photomath",
+      "appName": "Photomath",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.microblink.photomath",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "Hide update popup",
+        "Spoof device ID",
+        "Unlock plus"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "photomath-devanced-v8.48.0-arm64-v8a.apk": {
+      "name": "photomath-devanced",
+      "version": "8.48.0",
+      "appKey": "photomath",
+      "appName": "Photomath",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.microblink.photomath",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "Hide update popup",
+        "Spoof device ID",
+        "Unlock plus"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "strava-devanced-v477.14-arm-v7a.apk": {
+      "name": "strava-devanced",
+      "version": "477.14",
+      "appKey": "strava",
+      "appName": "Strava",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.strava",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "Add 'Give Kudos' button to 'Group Activity'",
+        "Add activity export",
+        "Add media download",
+        "Add route export",
+        "Block Snowplow tracking",
+        "Disable Quick Edit",
+        "Enable password login",
+        "Hide distractions",
+        "Overwrite media upload parameters",
+        "Unlock subscription features"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    },
+    "strava-devanced-v477.14-arm64-v8a.apk": {
+      "name": "strava-devanced",
+      "version": "477.14",
+      "appKey": "strava",
+      "appName": "Strava",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.strava",
+      "patchSources": [
+        "RookieEnough/patches-2.0.1.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1"
+      ],
+      "appliedPatches": [
+        "Add 'Give Kudos' button to 'Group Activity'",
+        "Add activity export",
+        "Add media download",
+        "Add route export",
+        "Block Snowplow tracking",
+        "Disable Quick Edit",
+        "Enable password login",
+        "Hide distractions",
+        "Overwrite media upload parameters",
+        "Unlock subscription features"
+      ],
+      "originBuild": "260897",
+      "publishedAt": "2026-12-31T22:15:11Z"
+    }
+  }
+}
