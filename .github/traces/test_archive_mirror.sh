@@ -249,4 +249,90 @@ have "$t4/curl.log" 'nullcpy/rvb'
 hasnt "$t4/curl.log" 'nullcpy/archive'
 echo "PASS: build_notify_telegram NOTES_FILE override"
 
+# ---------------------------------------------------------------------------
+# (e) build_upload_release.sh — release creation retries a transient API error
+# ---------------------------------------------------------------------------
+t5=$(mktemp -d)
+trap 'rm -rf "$t" "$t2" "$t3" "$t4" "$t5"' EXIT
+mkdir -p "$t5/bin" "$t5/build"
+: > "$t5/build/one.apk"
+cat > "$t5/bin/gh" <<'STUB'
+#!/usr/bin/env bash
+printf '%s\n' "$*" >> "$GH_LOG"
+if [ "${1:-}" = "release" ] && [ "${2:-}" = "view" ]; then
+	[ -n "${GH_LANDED:-}" ] && [ -f "$GH_LANDED" ] && exit 0
+	exit 1
+fi
+if [ "${1:-}" = "release" ] && [ "${2:-}" = "create" ]; then
+	n=$(cat "$GH_FAIL_COUNT" 2>/dev/null || echo 0)
+	n=$((n + 1))
+	echo "$n" > "$GH_FAIL_COUNT"
+	echo "HTTP 500 (https://api.github.com/repos/nullcpy/rvb/releases)" >&2
+	# GH_LAND_ON=<n> models a 500 that arrived after the release was created.
+	if [ -n "${GH_LANDED:-}" ] && [ "$n" -ge "${GH_LAND_ON:-999}" ]; then
+		: > "$GH_LANDED"
+	fi
+	[ "$n" -le "${GH_FAIL_TIMES:-0}" ] && exit 1
+fi
+exit 0
+STUB
+chmod +x "$t5/bin/gh"
+# The retry sleeps 5s between attempts; stub sleep so the trace suite stays fast.
+cat > "$t5/bin/sleep" <<'STUB'
+#!/usr/bin/env bash
+exit 0
+STUB
+chmod +x "$t5/bin/sleep"
+(
+	cd "$t5" || exit 1
+	export PATH="$t5/bin:$PATH" GH_LOG="$t5/gh.log" GH_FAIL_COUNT="$t5/fail-count"
+	export GH_FAIL_TIMES=1
+	export GH_TOKEN=fake GITHUB_REPOSITORY=nullcpy/rvb
+	export RELEASE_TAG=260999 RELEASE_TITLE="Build No. 260999"
+	export UPLOAD_FILES="./build/*"
+	bash "$ROOT/.github/scripts/build_upload_release.sh" > "$t5/out" 2>&1 \
+		|| fail "release create retry did not recover from a single HTTP 500: $(cat "$t5/out")"
+	# Two create attempts: the 500, then the retry that succeeded.
+	[ "$(grep -cE 'release create 260999' gh.log)" = 2 ] \
+		|| fail "expected 2 create attempts (1 failed + 1 retry), got $(grep -cE 'release create 260999' gh.log)"
+	have "$t5/out" '::warning::Attempt 1/3 failed'
+	have gh.log "release upload 260999 ./build/one.apk --clobber"
+) || fail "transient 500 must be recovered by retry"
+# Negative control: a persistent failure still fails the step after the retries,
+# rather than being swallowed.
+(
+	cd "$t5" || exit 1
+	: > "$t5/gh.log"
+	: > "$t5/fail-count"
+	export PATH="$t5/bin:$PATH" GH_LOG="$t5/gh.log" GH_FAIL_COUNT="$t5/fail-count"
+	export GH_FAIL_TIMES=9
+	export GH_TOKEN=fake GITHUB_REPOSITORY=nullcpy/rvb
+	export RELEASE_TAG=260999 RELEASE_TITLE="Build No. 260999"
+	export UPLOAD_FILES="./build/*"
+	rc=0
+	bash "$ROOT/.github/scripts/build_upload_release.sh" > "$t5/out2" 2>&1 || rc=$?
+	[ "$rc" != 0 ] || fail "persistent create failure must still exit non-zero"
+	[ "$(grep -cE 'release create 260999' gh.log)" = 3 ] \
+		|| fail "expected 3 create attempts before giving up, got $(grep -cE 'release create 260999' gh.log)"
+) || fail "persistent create failure must still fail loudly"
+# A 500 can also arrive after the release was actually created: the retry must
+# notice it exists instead of re-POSTing and failing on "already exists".
+(
+	cd "$t5" || exit 1
+	: > "$t5/gh.log"
+	: > "$t5/fail-count"
+	rm -f "$t5/landed"
+	export PATH="$t5/bin:$PATH" GH_LOG="$t5/gh.log" GH_FAIL_COUNT="$t5/fail-count"
+	export GH_LANDED="$t5/landed" GH_LAND_ON=1 GH_FAIL_TIMES=9
+	export GH_TOKEN=fake GITHUB_REPOSITORY=nullcpy/rvb
+	export RELEASE_TAG=260999 RELEASE_TITLE="Build No. 260999"
+	export UPLOAD_FILES="./build/*"
+	bash "$ROOT/.github/scripts/build_upload_release.sh" > "$t5/out3" 2>&1 \
+		|| fail "a 500 after the release landed must not fail the step: $(cat "$t5/out3")"
+	[ "$(grep -cE 'release create 260999' gh.log)" = 1 ] \
+		|| fail "must not re-POST a release that already exists, got $(grep -cE 'release create 260999' gh.log)"
+	have "$t5/out3" 'reported an error but the release now exists'
+) || fail "a 500 after creation must be recognised as success"
+echo "PASS: build_upload_release retries release creation"
+
 

@@ -31,7 +31,11 @@ Env: `NEXT_VER_CODE` (release tag), `IS_PRERELEASE` (→ channel `beta`/`stable`
 
 ### `build_upload_release.sh`
 Unified uploader (native `gh`, per-file retry, `--clobber`). Used for the
-numbered release (build outputs) and the archive releases. Note: `gh` names
+numbered release (build outputs) and the archive releases. Release creation and
+metadata edit retry too (3 attempts, 5s exponential backoff): a transient GitHub
+500 on `gh release create` used to kill the whole run before any asset uploaded.
+A create retry first checks `gh release view`, because a 500 can arrive after
+the release was actually created. Note: `gh` names
 an uploaded asset after the **local file's basename** — always stage files
 under their intended asset name.
 

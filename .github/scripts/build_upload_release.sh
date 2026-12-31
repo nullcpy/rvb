@@ -77,14 +77,34 @@ case ${IS_PRERELEASE,,} in
         ;;
 esac
 
-# 2. Ensure release exists or create it
+# 2. Ensure release exists or create it (with retry for transient API errors)
+gh_retry_with_backoff() {
+    local attempts=3
+    local delay=5
+    local attempt=0
+    local cmd="$*"
+    while [ $attempt -lt $attempts ]; do
+        attempt=$((attempt + 1))
+        if "$@"; then
+            return 0
+        fi
+        if [ $attempt -lt $attempts ]; then
+            echo "::warning::Attempt $attempt/$attempts failed for '$cmd', retrying in ${delay}s..."
+            sleep "$delay"
+            delay=$((delay * 2))
+        fi
+    done
+    echo "::error::Failed after $attempts attempts: $cmd"
+    return 1
+}
+
 if gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
     # gh release edit replaces the whole body, so send only the named fields in one
     # call - and when nothing was named, there is no call to make.
     EDIT_ARG=("${TITLE_ARG[@]}" "${NOTES_ARG[@]}" "${PRERELEASE_EDIT_ARG[@]}")
     if [ ${#EDIT_ARG[@]} -gt 0 ]; then
         echo "Release $TAG already exists, updating metadata: ${EDIT_ARG[*]}"
-        gh release edit "$TAG" "${EDIT_ARG[@]}" -R "$REPO" || true
+        gh_retry_with_backoff gh release edit "$TAG" "${EDIT_ARG[@]}" -R "$REPO" || true
     else
         echo "Release $TAG already exists and no metadata was named - leaving it as-is."
     fi
@@ -95,7 +115,27 @@ else
     else
         echo "Creating release $TAG with gh's defaults (name = tag, empty body)."
     fi
-    gh release create "$TAG" "${CREATE_ARG[@]}" -R "$REPO"
+    # A 500 from POST /releases can arrive after the release was actually created,
+    # so a retry first re-checks for it: re-POSTing an existing tag only fails.
+    attempt=0
+    delay=5
+    while :; do
+        attempt=$((attempt + 1))
+        if gh release create "$TAG" "${CREATE_ARG[@]}" -R "$REPO"; then
+            break
+        fi
+        if gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
+            echo "::warning::Creating release $TAG reported an error but the release now exists - continuing."
+            break
+        fi
+        if [ $attempt -ge 3 ]; then
+            echo "::error::Failed after $attempt attempts: gh release create $TAG"
+            exit 1
+        fi
+        echo "::warning::Attempt $attempt/3 failed for 'gh release create $TAG', retrying in ${delay}s..."
+        sleep "$delay"
+        delay=$((delay * 2))
+    done
 fi
 
 # 3. Collect files to upload

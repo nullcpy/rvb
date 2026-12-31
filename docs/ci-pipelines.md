@@ -287,7 +287,9 @@ Step order, with the reason each is where it is:
    append does not corrupt it).
 10. `build_make_manifest.py` → `temp/manifest/build.json`.
 11. **Upload to release** (numbered): title `Build No. <code>`, body from
-    `build.md`, `--prerelease` for beta.
+    `build.md`, `--prerelease` for beta. Release create/edit retry 3 times (5s,
+    10s backoff) against transient API errors; a create retry first re-checks
+    whether the tag exists, since a 500 can arrive after the release landed.
 11b. **Upload to archive repo (per-build mirror)** (`build_upload_release.sh`
     unchanged, `if: HAS_NEW_FILES && vars.ARCHIVE_REPO != ''`, `continue-on-error`,
     `id: archive_mirror`): mirrors the whole `./build/*` into `nullcpy/archive` under
