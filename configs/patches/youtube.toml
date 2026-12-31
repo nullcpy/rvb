@@ -89,6 +89,21 @@ uptodown-dlurl = "https://youtube.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
 apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
 
-
+[YouTube-southstar21-Experimental]
+enabled = true
+pkg-name = "com.google.android.youtube"
+app-name = "YouTube"
+brand = "southstar21"
+variant = "Experimental"
+arch = "all"
+version = "exp"
+preferred-format = "apk"
+patch-folder = "youtube"
+patches-source = "'MorpheApp/morphe-patches' 'southstar21dev/southstar21-patches'"
+patcher-args = "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\""
+apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
+apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
 
 

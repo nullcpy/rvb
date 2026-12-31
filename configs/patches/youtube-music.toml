@@ -81,4 +81,19 @@ uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music"
 apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
 
+[YouTubeMusic-southstar21-Experimental]
+enabled = true
+pkg-name = "com.google.android.apps.youtube.music"
+app-name = "YouTube Music"
+brand = "southstar21"
+variant = "Experimental"
+version = "exp"
+patch-folder = "music"
+patches-source = "MorpheApp/morphe-patches"
+patcher-args = "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original"
+apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
+uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music"
+apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
+
 
