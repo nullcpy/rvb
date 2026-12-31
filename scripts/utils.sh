@@ -5765,6 +5765,35 @@ _cache_arch_key() { # $1=artifact  $2=arch_f this build asked for
 	printf '%s' "$2"
 }
 
+# The arch a build about to patch $1 should carry, given the arch it asked for.
+#
+# Only a catch-all request (all/universal/auto) can be relabelled. Such a request
+# accepts whatever single ABI the store happened to serve (_abis_satisfies), so the
+# BUILD must take the bytes' own key or its output - named, stripped and catalogued
+# from arch_f - would be labelled for an ABI it does not contain (docs/decisions/0007;
+# run 52691384634 built AtvTools 1.3.2's arm-v7a fetch as "-all").
+#
+# A concrete request is left exactly as it was: the download loop's arch-honesty gate
+# already rejects a wrong single ABI, so the only artifact that can reach here is one
+# that satisfies the request, and relabelling it would mint an artifact nobody asked
+# for - a "-arm64" module id (build.sh) over a shared "-arm64-v8a" label. Universal
+# bytes keep the requested label too: they carry every ABI, so "arm64-v8a" over them
+# is honest. Unreadable keeps the request - the conservative key, matching
+# _cache_arch_key.
+_adopt_artifact_arch() { # $1=artifact  $2=requested arch
+	case "$2" in
+	all | universal | auto) ;;
+	*) printf '%s' "$2"; return 0 ;;
+	esac
+	local key
+	key=$(_cache_arch_key "$1" "$2")
+	if isoneof "$key" arm64-v8a arm-v7a x86_64 x86; then
+		printf '%s' "$key"
+		return 0
+	fi
+	printf '%s' "$2"
+}
+
 # Does a list of ABIs satisfy a build arch? $1=ABI tokens (space or newline
 # separated), $2=build arch token. An arch-agnostic artifact (empty list) and the
 # catch-all arches (all/universal/auto) satisfy everything; otherwise the list has
@@ -6836,6 +6865,22 @@ build_rv() {
 		return 0
 	fi
 
+	# The build label follows the bytes, not the request: a catch-all arch request
+	# (all/universal/auto) accepted whatever single ABI the store served, and the
+	# artifact's own cache key already states it, so the build adopts it. Output
+	# name, --striplibs keep-list, module arch, dedup key and catalog metadata all
+	# derive from arch_f - leaving the request in place built AtvTools 1.3.2's
+	# arm-v7a fetch as "<prefix>-v1.3.2-all.apk" (run 52691384634,
+	# docs/decisions/0007). A concrete request is untouched: its gate already
+	# rejects a wrong ABI before this point, so relabelling could only mint an
+	# artifact nobody asked for.
+	local _adopted_arch
+	_adopted_arch=$(_adopt_artifact_arch "$stock_apk" "$arch_f")
+	if [ "$_adopted_arch" != "$arch_f" ]; then
+		pr "Artifact for '$table' carries '$_adopted_arch' but '${arch_f}' was requested; building under the arch its bytes prove"
+		arch_f="$_adopted_arch"
+	fi
+
 	# Ensure the mtime is set to now so newly downloaded APKs with old server timestamps aren't purged
 	touch "$stock_apk" 2>/dev/null || true
 	[ -f "${stock_apk%.apk}.apkm" ] && touch "${stock_apk%.apk}.apkm" 2>/dev/null || true
@@ -7154,7 +7199,7 @@ build_rv() {
 		local upj
 		upj=$(update_json_path "${args[module_prop_name]}" "${DEF_AUTHOR_NAME:-nullcpy}")
 
-		module_config "$base_template" "$final_pkg_name" "$version_f" "$arch"
+		module_config "$base_template" "$final_pkg_name" "$version_f" "$arch_f"
 
 		local patches_ver
 		patches_ver="${patches_jar%% *}"; patches_ver="${patches_ver##*-}"
@@ -7203,13 +7248,13 @@ build_rv() {
 					epr "Cannot include as 'split' because stock apk of $table_name is not a bundle"
 					return 0
 				fi
-				if [ "$arch" = "arm64-v8a" ]; then
+				if [ "$arch_f" = "arm64-v8a" ]; then
 					unzip -j "$_split_src" '*.apk' -x '*x86_64.apk' -x '*x86.apk' -x '*armeabi_v7a.apk' -d "${base_template}/stock/" >/dev/null 2>&1
-				elif [ "$arch" = "arm-v7a" ]; then
+				elif [ "$arch_f" = "arm-v7a" ]; then
 					unzip -j "$_split_src" '*.apk' -x '*x86_64.apk' -x '*x86.apk' -x '*arm64_v8a.apk' -d "${base_template}/stock/" >/dev/null 2>&1
-				elif [ "$arch" = "x86" ]; then
+				elif [ "$arch_f" = "x86" ]; then
 					unzip -j "$_split_src" '*.apk' -x '*x86_64.apk' -x '*arm64_v8a.apk' -x '*armeabi_v7a.apk' -d "${base_template}/stock/" >/dev/null 2>&1
-				elif [ "$arch" = "x86_64" ]; then
+				elif [ "$arch_f" = "x86_64" ]; then
 					unzip -j "$_split_src" '*.apk' -x '*x86.apk' -x '*arm64_v8a.apk' -x '*armeabi_v7a.apk' -d "${base_template}/stock/" >/dev/null 2>&1
 				else
 					unzip -j "$_split_src" '*.apk' -x '*x86_64.apk' -x '*x86.apk' -d "${base_template}/stock/" >/dev/null 2>&1

@@ -56,6 +56,10 @@ arch = "both"        # 'both', 'auto', 'all', 'arm64-v8a', 'arm-v7a', 'x86_64', 
 # channel is simply not built - never shipped under another arch's name. So an
 # arm64-only app publishes only its arm64 artifact and no arm-v7a file, and the
 # reverse. Universal bundles serve both channels from one fetch.
+# The catch-all arches ('all'/'universal'/'auto') accept whatever single ABI the
+# store served, and the build then carries that ABI's name (the bytes always decide
+# the label, never the request): a v7a-only artifact fetched for 'all' publishes as
+# '-arm-v7a', never as a fabricated '-all'. A concrete arch is never relabelled.
 
 # 'auto' picks the version the most patches advertise (the tested compatibility guarantee)
 # 'new' picks the highest version the patches advertise, ignoring how many patches support it

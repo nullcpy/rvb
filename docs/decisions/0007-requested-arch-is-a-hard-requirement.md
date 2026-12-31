@@ -69,6 +69,15 @@ v7a-only app produces no `arm64-v8a` artifact.
 - Catalog coverage shrinks for apps that publish a single ABI with no universal
   bundle: the absent channel simply has no artifact. `write_build_info` records only
   what was built, and the website catalog already tolerates a missing arch per app.
+- For the catch-all arches (`all`/`universal`/`auto`) the gate accepts whatever
+  single ABI the store served; the build then carries that ABI's name, never the
+  catch-all token. `build_rv` adopts the artifact's own arch key
+  (`_adopt_artifact_arch`) before building, so the output filename, `--striplibs`
+  keep-list, module arch and catalog metadata all match the bytes — a v7a-only fetch
+  publishes as `-arm-v7a`, not as a fabricated `-all`. Universal bytes still build
+  under the requested label (they contain that ABI). A **concrete** request is never
+  relabelled: the download gate already rejects a wrong ABI for it, so adoption
+  there could only mint an artifact nobody asked for.
 - `temp/urlindex/` is a per-run scratch store; it is wiped in the same `rm -rf` as
   the other lock/stage dirs and never enters `apk_cache_dir`'s cache manifest.
 - Recovery if a genuinely-universal app is misread as single-ABI: fix
@@ -77,7 +86,9 @@ v7a-only app produces no `arm64-v8a` artifact.
 ## Verification
 
 - `bash .github/traces/test_bundle_helpers.sh` — pins `_artifact_abis`,
-  `_abis_satisfies`, `_artifact_satisfies_arch`, and the index adopt/reject paths,
+  `_abis_satisfies`, `_artifact_satisfies_arch`, `_adopt_artifact_arch` (a single-ABI
+  artifact under a catch-all request adopts its own arch; universal bytes keep the
+  requested label; unreadable keeps the request), and the index adopt/reject paths,
   including the negative controls (unknown link is never refused; a stale blob reads
   as unknown; arm64-only does not satisfy arm-v7a; universal satisfies both).
 - `bash .github/traces/test_cache_helpers.sh` — the per-arch cache key rule (a

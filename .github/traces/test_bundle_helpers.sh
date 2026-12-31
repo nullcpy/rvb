@@ -3,7 +3,8 @@
 # scripts/utils.sh (_bundle_ext_of/_bundle_extract_base/_trim_bundle_for_arch/
 # bundle cache probe+touch). The trace goldens don't cover this section.
 set -u
-cd "$(dirname "${BASH_SOURCE[0]}")/../.."
+RVB_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+cd "$RVB_ROOT"
 # shellcheck disable=SC1091
 source scripts/utils.sh >/dev/null 2>&1
 t=$(mktemp -d); trap 'rm -rf "$t"' EXIT
@@ -120,9 +121,47 @@ _artifact_satisfies_arch baseonly.apkm arm-v7a \
 [[ "$(_cache_arch_key basenoarch.apkm arm-v7a)" == "all" ]] || fail "no-ABI-anywhere bundle should stay all"
 # Negative control: an unreadable file fails, it is never evidence of "no ABI".
 printf 'not a zip at all\n' > junk.apkm
+
+# Build-label adoption (_adopt_artifact_arch): a catch-all request accepts whatever
+# single ABI the store served, so the BUILD must take the arch its bytes prove — the
+# output name, --striplibs keep-list and catalog metadata all follow arch_f, and
+# leaving the request in place built AtvTools 1.3.2's arm-v7a fetch as "-all"
+# (run 52691384634). Universal bytes keep the requested label (they carry every
+# ABI); unreadable keeps the request (it can only ever be served to itself).
 _artifact_abis junk.apkm && fail "a corrupt bundle must fail, not read as arch-agnostic"
 [ -z "$(find "$t" -maxdepth 1 -name 'artifact_abis_*' 2> /dev/null)" ] \
 	|| fail "the base.apk probe left a temp file behind"
+
+[[ "$(_adopt_artifact_arch arm64only.xapk all)" == "arm64-v8a" ]] || fail "adopt: catch-all request takes the artifact's single ABI"
+[[ "$(_adopt_artifact_arch arm64only.xapk auto)" == "arm64-v8a" ]] || fail "adopt: auto request takes the artifact's single ABI"
+[[ "$(_adopt_artifact_arch vendor.xapk all)" == "all" ]] || fail "adopt: universal bytes keep the catch-all label"
+[[ "$(_adopt_artifact_arch noarch.apk all)" == "all" ]] || fail "adopt: arch-agnostic bytes keep the catch-all label"
+# A concrete request is never relabelled: its download gate already rejects a wrong
+# ABI, and adoption firing here would mint an artifact nobody asked for — e.g. an
+# "-arm" module id over an "-arm64-v8a" label, from a mislabeled cache entry that the
+# cache-hit path (which runs no arch gate) handed over.
+[[ "$(_adopt_artifact_arch arm64only.xapk arm-v7a)" == "arm-v7a" ]] || fail "adopt: concrete request must NOT be relabelled by a different ABI"
+[[ "$(_adopt_artifact_arch arm64only.xapk arm64-v8a)" == "arm64-v8a" ]] || fail "adopt: matching concrete request unchanged"
+[[ "$(_adopt_artifact_arch baseonly.apkm arm-v7a)" == "arm-v7a" ]] || fail "adopt: concrete request unchanged for a base.apk-only mis-serve"
+[[ "$(_adopt_artifact_arch vendor.xapk arm64-v8a)" == "arm64-v8a" ]] || fail "adopt: universal bytes keep a concrete label"
+[[ "$(_adopt_artifact_arch junk.apkm arm-v7a)" == "arm-v7a" ]] || fail "adopt: unreadable keeps the request (never a guess)"
+
+# Wiring: the decision is only worth anything if build_rv takes it and the module branch
+# reads it. A helper nothing calls is the partial fix this section exists to prevent -
+# run 52691384634 had the right arch in the cache name and the wrong one on the artifact.
+W_BRV=$(sed -n '/^build_rv() {/,/^}/p' "$RVB_ROOT/scripts/utils.sh")
+[ -n "$W_BRV" ] || fail "could not read build_rv out of scripts/utils.sh"
+grep -q '_adopt_artifact_arch "\$stock_apk" "\$arch_f"' <<<"$W_BRV" \
+	|| fail "build_rv no longer adopts the stock artifact's arch"
+grep -q 'arch_f="\$_adopted_arch"' <<<"$W_BRV" \
+	|| fail "build_rv computes the adopted arch but never assigns it to arch_f"
+grep -q 'module_config "\$base_template" "\$final_pkg_name" "\$version_f" "\$arch_f"' <<<"$W_BRV" \
+	|| fail "module_config no longer follows the adopted arch_f"
+# Negative control: those three patterns must not be matching something else in the body.
+grep -q '_adopt_artifact_arch "\$stock_apk" "\$arch"' <<<"$W_BRV" \
+	&& fail "the adoption call dropped arch_f (it would adopt the request against itself)"
+grep -q 'module_config "\$base_template" "\$final_pkg_name" "\$version_f" "\$arch"' <<<"$W_BRV" \
+	&& fail "module_config still reads the raw requested arch"
 
 # Learned link index: fetch-once-then-adopt, refuse-without-refetch only on evidence.
 export TEMP_DIR="$t/tmpidx"

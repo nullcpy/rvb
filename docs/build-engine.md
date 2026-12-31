@@ -288,7 +288,11 @@ for adding surface without a measured gain
    `_publish_stock_artifact` reads the arch token off the artifact — bundle or plain APK
    alike — so a universal file takes the shared `-all` key that both arch jobs then reuse
    from that single fetch, and an arch-specific file can never be adopted by somebody
-   else's build.
+   else's build. The build label follows the same bytes: a catch-all request
+   (`all`/`universal`/`auto`) accepts whatever single ABI the store served, so
+   `build_rv` adopts that ABI as the build arch (`_adopt_artifact_arch`) — the output
+   name, `--striplibs` keep-list, module arch and catalog metadata all derive from it,
+   and none of them may claim an ABI the artifact does not carry.
 5. **Arch trimming** — one keep-list (`_striplibs_keep_of_arch`) and **one decision about
    who applies it** (`_patcher_strips_libs`). Bundles go through `_trim_bundle_for_arch`,
    which drops whole foreign-ABI `config.*` members — a bundle member is never rewritten,
