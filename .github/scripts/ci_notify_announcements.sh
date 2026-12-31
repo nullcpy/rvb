@@ -168,25 +168,30 @@ if [ "${new_count:-0}" -gt 0 ]; then
 		[ -f "$cfg" ] || cfg="config.stable.json"
 		pkg=$(jqx -r --arg k "$key" '.[$k]["pkg-name"] // empty' "$cfg")
 
-		# Flatten patches-source: strip quotes, collapse whitespace, output one
-		# source per line.  Handles "single" , "A" "B" , and ["A","B"].
-		psrcs=$(jqx -r --arg k "$key" '(.[$k]["patches-source"] // "morpheapp/morphe-patches") | if type == "array" then .[] else . end' "$cfg" |
-			tr -d "\"'" |
-			tr -s ' ' |
-			grep -v '^$' || true)
-		phost=$(jqx -r --arg k "$key" '.[$k]["patches-source-host"] // "github"' "$cfg" | head -n1 | awk '{print $1}')
+		# Flatten patches-source into individual sources: strip quotes, then turn
+		# any whitespace into a newline so the TOML list form ("'A' 'B'") yields
+		# two tokens. Handles "single", "A" "B", and ["A","B"].
+		mapfile -t psrc_arr < <(jqx -r --arg k "$key" '(.[$k]["patches-source"] // "morpheapp/morphe-patches") | if type == "array" then .[] else . end' "$cfg" |
+			tr -d "\"'" | tr -s '[:space:]' '\n' | sed '/^$/d' || true)
+		# Same shape for hosts; a single/missing host applies to every source.
+		mapfile -t phost_arr < <(jqx -r --arg k "$key" '.[$k]["patches-source-host"] // "github"' "$cfg" |
+			tr -d "\"'" | tr -s '[:space:]' '\n' | sed '/^$/d' || true)
 
 		arch=$(retry_effective_arch "$cfg" "$key" | tr -s '[:space:]' '\n' | LC_ALL=C sort -u | sed '/^$/d' | paste -sd ',' - | sed 's/,/, /g')
 
 		# Parenthetical = every identity part that exists, joined by " • " — via the
 		# same app_head the config-change section uses, so the two can never disagree.
 		block=$(app_head "$key")
-		if [ -n "$psrcs" ]; then
-			while IFS= read -r psrc; do
-				[ -z "$psrc" ] && continue
-				block+="${NL}  ╰ Patches: [$(md_clean "$psrc")]($(host_base "$phost")$(md_clean "$psrc"))"
-			done <<<"$psrcs"
-		fi
+		# One Patches line, links comma-separated — the same convention the release
+		# notes use for a multi-source app.
+		plinks=""
+		for i in "${!psrc_arr[@]}"; do
+			psrc=${psrc_arr[$i]}
+			[ -z "$psrc" ] && continue
+			phost=${phost_arr[$i]:-${phost_arr[0]:-github}}
+			plinks+="${plinks:+, }[$(md_clean "$psrc")]($(host_base "$phost")$(md_clean "$psrc"))"
+		done
+		if [ -n "$plinks" ]; then block+="${NL}  ╰ Patches: ${plinks}"; fi
 		if [ -n "$pkg" ]; then block+="${NL}  ╰ Package: \`${pkg}\`"; fi
 		block+="${NL}  ╰ Arch: ${arch:-arm-v7a, arm64-v8a} · Channel: ${ch}"
 		new_blocks+="${block}${NL}${NL}"
