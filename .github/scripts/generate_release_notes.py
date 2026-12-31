@@ -9,6 +9,11 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from naming import extract_arch, extract_version, normalize_arch  # noqa: E402
 
+# GitHub/Codeberg/Forgejo `/releases/tag/<tag>`, GitLab `/-/releases/<tag>`.
+CHANGELOG_URL_RE = re.compile(
+    r"^https?://[^/]+/(?P<repo>[^/]+/[^/]+)(?:/-/releases/|/releases/tag/)(?P<tag>.+?)/?$"
+)
+
 def load_json(path, default=None):
     if os.path.exists(path):
         try:
@@ -38,6 +43,83 @@ def _version_sort_key(v):
     parts = re.split(r"[.\-]+", str(v))
     return [(0, int(p)) if p.isdigit() else (1, p) for p in parts]
 
+
+def _tag_from_ref(ref):
+    """Best-effort tag from a resolved bundle filename ("patches-1.9.1.mpp")."""
+    ref_part = re.sub(r"\.(mpp|jar|rvp|apk|zip)$", "", ref, flags=re.IGNORECASE)
+    tag_match = re.search(r"v?\d+(\.\d+)+([.-][a-zA-Z0-9]+)*", ref_part)
+    if not tag_match:
+        return ""
+    matched = tag_match.group(0)
+    return matched if matched.startswith("v") else f"v{matched}"
+
+
+def resolve_patch_sources(info):
+    """Every patch source an app was built from, in configured order.
+
+    `patches_source` in build.json holds only the FIRST source (frozen meaning),
+    so reading it alone silently drops the rest of a multi-source app. The full
+    set is recoverable from the two aggregated fields: `changelog` holds one
+    release URL per source (GitHub/Codeberg/Forgejo `/releases/tag/<tag>`,
+    GitLab `/-/releases/<tag>`), `patches` holds one `<owner>/<bundle>` ref per
+    source whether or not that source got a web URL. Refs are matched on owner
+    so a source whose host had no URL keeps its own (linkless) entry instead of
+    vanishing, and `patches_source` supplies the repo name for those.
+    """
+    urls = (info.get("changelog") or "").split()
+    refs = (info.get("patches") or "").split()
+    named = {}
+    for token in (info.get("patches_source") or "").split():
+        named.setdefault(token.split("/")[0].lower(), token)
+
+    entries = []
+    for url in urls:
+        match = CHANGELOG_URL_RE.match(url)
+        if not match:
+            # A URL whose shape we cannot read is not a source we can name;
+            # drop it rather than emit a header with a mangled tag.
+            continue
+        entries.append({"source": match.group("repo"), "tag": match.group("tag"), "url": url})
+
+    seen_owners = {entry["source"].split("/")[0].lower() for entry in entries}
+    for ref in refs:
+        owner = ref.split("/")[0]
+        if owner.lower() in seen_owners:
+            continue
+        seen_owners.add(owner.lower())
+        entries.append({
+            "source": named.get(owner.lower(), owner),
+            "tag": _tag_from_ref(ref.split("/")[-1]),
+            "url": "",
+        })
+
+    if not entries:
+        tokens = (info.get("patches_source") or "").split()
+        if tokens:
+            entries = [{"source": token, "tag": "", "url": ""} for token in tokens]
+        elif refs:
+            entries = [{"source": refs[0].split("/")[0] if "/" in refs[0] else "Patched", "tag": "", "url": ""}]
+        else:
+            entries = [{"source": "Patched", "tag": "", "url": ""}]
+    return entries
+
+
+def format_patch_sources(sources):
+    """One heading fragment per source: `owner/repo ([tag](url))`."""
+    parts = []
+    for entry in sources:
+        src, tag, url = entry["source"], entry["tag"], entry["url"]
+        if tag and url:
+            parts.append(f"{src} ([{tag}]({url}))")
+        elif tag:
+            parts.append(f"{src} ({tag})")
+        elif url:
+            parts.append(f"{src} ([changelog]({url}))")
+        else:
+            parts.append(src)
+    return ", ".join(parts)
+
+
 def main():
     next_ver_code = os.environ.get("NEXT_VER_CODE", "").strip()
     github_server = os.environ.get("GITHUB_SERVER_URL", "https://github.com").rstrip("/")
@@ -66,42 +148,19 @@ def main():
     if build_dir.exists():
         built_files = [f.name for f in build_dir.iterdir() if f.is_file() and f.suffix.lower() in [".apk", ".zip"]]
 
-    # Map target keys to patch groups
-    # Group: patch_source -> { "tag": str, "changelog_url": str, "apps": { app_name: { "version": str, "apks": [], "modules": [] } } }
+    # Map target keys to patch groups.
+    # Group: (source, ...) -> { "sources": [ {source, tag, url}, ... ], "apps": { app_name: { "version": str, "apks": [], "modules": [] } } }
+    # The key is the FULL source list: a heading names every source its apps were
+    # built from, and an app built from fewer sources stays in its own group
+    # rather than inheriting a sibling's sources.
     patch_groups = {}
 
     for target_key, info in build_info.items():
-        patches_source = info.get("patches_source") or ""
-        patches_ref = info.get("patches") or ""
-        changelog_url = (info.get("changelog") or "").strip()
-
-        # Extract primary patch source and version tag
-        primary_source = patches_source.split()[0] if patches_source else (patches_ref.split()[0].split("/")[0] if "/" in patches_ref else "Patched")
-        
-        # Determine patch version tag
-        patch_tag = ""
-        if changelog_url:
-            first_url = changelog_url.split()[0]
-            if "/tag/" in first_url:
-                patch_tag = first_url.split("/tag/")[-1].strip("/")
-            elif "/-/releases/" in first_url:
-                patch_tag = first_url.split("/-/releases/")[-1].strip("/")
-            elif "/releases/" in first_url:
-                patch_tag = first_url.split("/releases/")[-1].strip("/")
-
-        if not patch_tag and patches_ref:
-            ref_part = re.sub(r"\.(mpp|jar|rvp|apk|zip)$", "", patches_ref.split()[0], flags=re.IGNORECASE)
-            tag_match = re.search(r"v?\d+(\.\d+)+([.-][a-zA-Z0-9]+)*", ref_part)
-            if tag_match:
-                matched = tag_match.group(0)
-                patch_tag = matched if matched.startswith("v") else f"v{matched}"
-
-        group_key = primary_source
+        sources = resolve_patch_sources(info)
+        group_key = tuple(entry["source"] for entry in sources)
         if group_key not in patch_groups:
             patch_groups[group_key] = {
-                "source": primary_source,
-                "tag": patch_tag,
-                "changelog_url": changelog_url.split()[0] if changelog_url else "",
+                "sources": sources,
                 "apps": {}
             }
 
@@ -201,21 +260,8 @@ def main():
             if not apps:
                 continue
 
-            # Header format: ### 🧩 source ([tag](url))
-            src = group["source"]
-            tag = group["tag"]
-            cl_url = group["changelog_url"]
-
-            if tag and cl_url:
-                tag_str = f" ([{tag}]({cl_url}))"
-            elif tag:
-                tag_str = f" ({tag})"
-            elif cl_url:
-                tag_str = f" ([changelog]({cl_url}))"
-            else:
-                tag_str = ""
-
-            lines.append(f"### 🧩 {src}{tag_str}")
+            # Header format: ### 🧩 source ([tag](url)), other-source ([tag](url))
+            lines.append(f"### 🧩 {format_patch_sources(group['sources'])}")
             lines.append("")
 
             # List apps in this patch group. A single build can publish one arch at a

@@ -5,8 +5,10 @@
 # override and falls back when it is absent; (c) push_archive_manifest.sh publishes
 # manifests/<tag>.json to the mirror repo's website branch idempotently and fails
 # soft; (d) build_upload_release.sh, called with an overridden repository, targets
-# the mirror repo and names title/body/prerelease. Each block has a negative control,
-# because an absence assertion that has nothing to fail against proves nothing.
+# the mirror repo and names title/body/prerelease; (e) release creation retries a
+# transient API error; (f) a multi-source app names every patch source in its
+# release-note heading. Each block has a negative control, because an absence
+# assertion that has nothing to fail against proves nothing.
 set -u
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 ROOT="$PWD"
@@ -334,5 +336,78 @@ chmod +x "$t5/bin/sleep"
 	have "$t5/out3" 'reported an error but the release now exists'
 ) || fail "a 500 after creation must be recognised as success"
 echo "PASS: build_upload_release retries release creation"
+
+# ---------------------------------------------------------------------------
+# (f) generate_release_notes.py — every patch source of a multi-source app
+# ---------------------------------------------------------------------------
+# build.json's `patches_source` holds only the FIRST source of a `patches-source`
+# list, so a mixed-source app (YouTube built from morphe-patches + a second
+# bundle) used to be headed by the first source alone and the rest vanished from
+# the release note and the build-log table. Every source must be named in the
+# heading, with the app listed once.
+t6=$(mktemp -d)
+trap 'rm -rf "$t" "$t2" "$t3" "$t4" "$t5" "$t6"' EXIT
+mkdir -p "$t6/build"
+cat > "$t6/build.json" <<'JSON'
+{
+  "youtube": {
+    "name": "youtube-morphe",
+    "display_name": "YouTube",
+    "version": "20.14.43",
+    "patches_source": "MorpheApp/morphe-patches",
+    "patches": "MorpheApp/patches-2.8.0.mpp southstar21dev/patches-1.9.1.mpp",
+    "changelog": "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0 https://github.com/southstar21dev/southstar21-patches/releases/tag/v1.9.1"
+  },
+  "protonmail": {
+    "name": "protonmail-morphe",
+    "display_name": "Proton Mail",
+    "version": "1.2.3",
+    "patches_source": "MorpheApp/morphe-patches",
+    "patches": "MorpheApp/patches-2.8.0.mpp",
+    "changelog": "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0"
+  },
+  "nourl": {
+    "name": "nourl-morphe",
+    "display_name": "NoUrl App",
+    "version": "3.1.0",
+    "patches_source": "MorpheApp/morphe-patches",
+    "patches": "MorpheApp/patches-2.8.0.mpp someone/patches-3.1.0.mpp",
+    "changelog": "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0"
+  }
+}
+JSON
+: > "$t6/build/youtube-morphe-v20.14.43-all.apk"
+: > "$t6/build/protonmail-morphe-v1.2.3-arm64-v8a.apk"
+: > "$t6/build/nourl-morphe-v3.1.0-arm64-v8a.apk"
+(
+	cd "$t6" || exit 1
+	export NEXT_VER_CODE=260999 GITHUB_REPOSITORY=nullcpy/rvb GITHUB_SERVER_URL=https://github.com
+	export RELEASE_NOTES_DISCORD_LINK="https://discord.gg/x" RELEASE_NOTES_WEBSITE_LINK="https://nullcpy.github.io"
+	unset RELEASE_NOTES_DONATE_LINK
+	python3 "$ROOT/.github/scripts/generate_release_notes.py" >/dev/null
+
+	have build.md '### 🧩 MorpheApp/morphe-patches ([v2.8.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)), southstar21dev/southstar21-patches ([v1.9.1](https://github.com/southstar21dev/southstar21-patches/releases/tag/v1.9.1))'
+	[ "$(grep -cF '* **YouTube**' build.md)" = 1 ] || fail "mixed-source app must be listed once, not per source"
+	# A source with no changelog URL still gets named (its ref carries the bundle
+	# and the tag is read from the filename) instead of disappearing.
+	have build.md '### 🧩 MorpheApp/morphe-patches ([v2.8.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)), someone (v3.1.0)'
+	# Negative control: an app built from one source stays under its own heading —
+	# it must not be merged into the mixed group above.
+	grep -qxF '### 🧩 MorpheApp/morphe-patches ([v2.8.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0))' build.md \
+		|| fail "single-source group lost its own heading"
+	# Negative control: the single-source fixture keeps exactly one heading, naming
+	# that source alone (no comma-joined siblings appear out of nowhere).
+	have "$t/build.md" '### 🧩 MorpheApp/morphe-patches ([v1.2.3](https://github.com/MorpheApp/morphe-patches/releases/tag/v1.2.3))'
+	[ "$(grep -c '^### 🧩' "$t/build.md")" = 1 ] || fail "single-source fixture must keep exactly one heading"
+
+	ARCHIVE_REPO=nullcpy/archive python3 "$ROOT/.github/scripts/generate_release_notes.py" >/dev/null
+	have build.archive.md '### 🧩 MorpheApp/morphe-patches ([v2.8.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)), southstar21dev/southstar21-patches ([v1.9.1](https://github.com/southstar21dev/southstar21-patches/releases/tag/v1.9.1))'
+	# The build-log download table parses the same headings and must keep both
+	# apps under the combined heading instead of dropping the group.
+	python3 "$ROOT/.github/scripts/build_gh_download_table.py" build.archive.md > table.md
+	have table.md '#### 🧩 MorpheApp/morphe-patches ([v2.8.0](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)), southstar21dev/southstar21-patches ([v1.9.1](https://github.com/southstar21dev/southstar21-patches/releases/tag/v1.9.1))'
+	have table.md '| YouTube | `v20.14.43` |'
+)
+echo "PASS: generate_release_notes multi-source heading"
 
 

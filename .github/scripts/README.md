@@ -140,6 +140,15 @@ with `RELEASE_REPO` set to `ARCHIVE_REPO` (a step `env:` cannot shadow the runne
 built-in `GITHUB_REPOSITORY`, so the target is named through a non-reserved variable)
 and `RELEASE_BODY_FILE: build.archive.md`.
 
+An app built from a `patches-source` list is headed by **every** source it was
+built from, comma-joined (`### 🧩 owner/repo ([v1](url)), other/repo ([v2](url))`).
+`patches_source` in `build.json` holds only the first source, so the rest are read
+from `changelog` (one release URL per source) and `patches` (one
+`<owner>/<bundle>` ref per source, used for sources whose host had no web URL).
+The group key is the full source list, so an app built from fewer sources keeps
+its own heading instead of inheriting a sibling's. `build_gh_download_table.py`
+parses the same headings, so the build log's `## 📦 Downloads` table follows.
+
 ## Additive GitHub Discussions build log
 
 ### `build_notify_gh.sh` + `notify_gh.sh` + `build_gh_download_table.py`
