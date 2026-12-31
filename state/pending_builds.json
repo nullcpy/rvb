@@ -1,4 +1,33 @@
 {
-  "stable": {},
+  "stable": {
+    "iLovePDF-hxreborn": {
+      "reason": "config",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "f9ee3187b61d946ecefc9f3002b70bab80e9d31f"
+    },
+    "YouTubeMusic-southstar21-Experimental": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "299776bcde8c2306729d8d684e97be18a3ede9e2"
+    },
+    "YouTube-southstar21-Experimental": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "69b7eebc2441189d94c31f0801b90603558eeddb"
+    }
+  },
   "beta": {}
 }

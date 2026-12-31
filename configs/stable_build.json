@@ -147,7 +147,7 @@
   "IMDb-adobo": {
     "patches-source": "jkennethcarino/adobo",
     "brand": "adobo",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.imdb.mobile",
     "app-name": "IMDb",
     "arch": "all",
@@ -1339,12 +1339,13 @@
     "apkpure-dlurl": "https://apkpure.com/password-manager-proton-pass/proton.android.pass"
   },
   "iLovePDF-hxreborn": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.ilovepdf.www",
     "app-name": "iLovePDF",
     "brand": "hxreborn",
-    "arch": "all",
+    "arch": "auto",
     "patches-source": "hxreborn/morphe-patches",
+    "included-patches": "Disable Play Store updates",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/ilovepdf/ilovepdf-pdf-editor-scanner",
     "uptodown-dlurl": "https://ilovepdf.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/ilovepdf-pdf-editor-scanner/com.ilovepdf.www"
@@ -2152,7 +2153,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/reddit/com.reddit.frontpage"
   },
   "Reddit-adobo": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "jkennethcarino/adobo",
@@ -3130,12 +3131,27 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-southstar21": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "brand": "southstar21",
     "patch-folder": "music",
     "patches-source": "'MorpheApp/morphe-patches' 'southstar21dev/southstar21-patches'",
+    "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube-music",
+    "uptodown-dlurl": "https://youtube-music.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music",
+    "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
+  },
+  "YouTubeMusic-southstar21-Experimental": {
+    "enabled": true,
+    "pkg-name": "com.google.android.apps.youtube.music",
+    "app-name": "YouTube Music",
+    "brand": "southstar21",
+    "variant": "Experimental",
+    "version": "exp",
+    "patch-folder": "music",
+    "patches-source": "MorpheApp/morphe-patches",
     "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
     "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube-music",
     "uptodown-dlurl": "https://youtube-music.en.uptodown.com/android",
@@ -3192,11 +3208,28 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-southstar21": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "brand": "southstar21",
     "arch": "all",
+    "preferred-format": "apk",
+    "patch-folder": "youtube",
+    "patches-source": "'MorpheApp/morphe-patches' 'southstar21dev/southstar21-patches'",
+    "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube",
+    "uptodown-dlurl": "https://youtube.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/youtube-app/com.google.android.youtube",
+    "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
+  },
+  "YouTube-southstar21-Experimental": {
+    "enabled": true,
+    "pkg-name": "com.google.android.youtube",
+    "app-name": "YouTube",
+    "brand": "southstar21",
+    "variant": "Experimental",
+    "arch": "all",
+    "version": "exp",
     "preferred-format": "apk",
     "patch-folder": "youtube",
     "patches-source": "'MorpheApp/morphe-patches' 'southstar21dev/southstar21-patches'",
