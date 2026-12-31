@@ -462,7 +462,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/id/capcut/com.lemon.lvoverseas"
   },
   "CapCut-kveld9": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.lemon.lvoverseas",
     "app-name": "CapCut",
     "brand": "kveld9",
@@ -1903,7 +1903,7 @@
     "apkpure-dlurl": "https://apkpure.com/pinterest/com.pinterest"
   },
   "Pinterest-browzomje": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.pinterest",
     "app-name": "Pinterest",
     "patches-source": "browzomje/browzomje-patches",
@@ -3129,6 +3129,19 @@
     "apkpure-dlurl": "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music",
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
+  "YouTubeMusic-southstar21": {
+    "enabled": true,
+    "pkg-name": "com.google.android.apps.youtube.music",
+    "app-name": "YouTube Music",
+    "brand": "southstar21",
+    "patch-folder": "music",
+    "patches-source": "'MorpheApp/morphe-patches' 'southstar21dev/southstar21-patches'",
+    "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube-music",
+    "uptodown-dlurl": "https://youtube-music.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music",
+    "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
+  },
   "YouTube-Morphe": {
     "enabled": false,
     "pkg-name": "com.google.android.youtube",
@@ -3175,6 +3188,21 @@
     "patch-folder": "youtube",
     "uptodown-dlurl": "https://youtube.en.uptodown.com/android",
     "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube",
+    "apkpure-dlurl": "https://apkpure.com/youtube-app/com.google.android.youtube",
+    "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
+  },
+  "YouTube-southstar21": {
+    "enabled": true,
+    "pkg-name": "com.google.android.youtube",
+    "app-name": "YouTube",
+    "brand": "southstar21",
+    "arch": "all",
+    "preferred-format": "apk",
+    "patch-folder": "youtube",
+    "patches-source": "'MorpheApp/morphe-patches' 'southstar21dev/southstar21-patches'",
+    "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/google-inc/youtube",
+    "uptodown-dlurl": "https://youtube.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/youtube-app/com.google.android.youtube",
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },

@@ -1,4 +1,24 @@
 {
-  "stable": {},
+  "stable": {
+    "YouTubeMusic-southstar21": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "784b3f33b12d8b50c68c79276babd660a2cada93"
+    },
+    "YouTube-southstar21": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e716f098a632a42019d4f55f579444a13f0ddf59"
+    }
+  },
   "beta": {}
 }
