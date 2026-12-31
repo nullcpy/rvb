@@ -4378,6 +4378,35 @@
         "build-mode": "apk",
         "version": "new"
       }
+    },
+    "YouTubeMusic-southstar21": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "'MorpheApp/morphe-patches' 'southstar21dev/southstar21-patches'",
+        "brand": "southstar21",
+        "app-name": "YouTube Music",
+        "pkg-name": "com.google.android.apps.youtube.music",
+        "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "YouTube-southstar21": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "'MorpheApp/morphe-patches' 'southstar21dev/southstar21-patches'",
+        "brand": "southstar21",
+        "app-name": "YouTube",
+        "pkg-name": "com.google.android.youtube",
+        "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
+        "arch": "all",
+        "build-mode": "apk"
+      }
     }
   },
   "beta": {
