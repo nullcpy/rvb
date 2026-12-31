@@ -213,6 +213,39 @@ _publish_stock_artifact "$pub/mismatch.xapk" "$pub" com.mis 3.0.0 -77 arm-v7a ||
 	[ -z "${IFS+set}" ] || exit 1
 ) || fail "parse_arch_mapping needs unset IFS and a set value (run 40476750624)"
 
+# --- a REUSED cache file is judged by its bytes, not by its name --------------------
+# A cache hit skips the whole download loop, and the arch-honesty gate lives inside it,
+# so without this the only thing between a wrong-ABI entry and the patcher is a filename.
+# Names are written from the bytes now (_cache_arch_key), but entries from before that -
+# or from before it learned to read a bundle's base.apk - sit in temp/apks as "-all" over
+# single-ABI contents, and actions/cache keeps them for weeks. A concrete build adopting
+# one would publish the 0007 mislabel straight off disk.
+#
+# The invalidation lives inline in build_rv's cache-check block, so this pins the wiring
+# the way test_arch_strip.sh pins the strip call sites; the predicate it calls is covered
+# behaviourally in test_bundle_helpers.sh.
+W_CACHE=$(sed -n '/if \[ -n "\$check_apk" \]; then/,/if \[ ! -f "\$stock_apk" \]; then/p' scripts/utils.sh)
+[ -n "$W_CACHE" ] || fail "could not read build_rv's cache-check section of scripts/utils.sh"
+grep -q '! _artifact_satisfies_arch "\$stock_apk" "\$arch_f"' <<<"$W_CACHE" ||
+	fail "cache-hit path no longer checks the reused artifact's ABI"
+grep -q 'rm -f "\$stock_apk" "\${stock_apk%.apk}".\*' <<<"$W_CACHE" ||
+	fail "a cached file whose name lies about its ABI is no longer invalidated"
+# Negative control: the reused-file check must sit BEFORE the download guard, because the
+# download branch has its own gate (`$_abi_file`) and a check placed there would leave cache
+# hits unguarded. Measured both ways so the window itself is proven to be the cache block
+# and not a stretch of the download loop.
+grep -q '_artifact_satisfies_arch "\$_abi_file" "\$arch"' <<<"$W_CACHE" &&
+	fail "the cache-check window slid into the download loop"
+grep -q '_artifact_satisfies_arch "\$_abi_file" "\$arch"' <<<"$(sed -n '/if \[ ! -f "\$stock_apk" \]; then/,$p' scripts/utils.sh)" ||
+	fail "the download loop's own arch gate vanished - the control above is void"
+# Behavioural half, in the exact shape that reaches the cache-hit path: a legacy "-all" name
+# over arm64-only bytes. The name is not evidence; the bytes are.
+cp -f "$pub/only64.xapk" "$pub/com.legacy-1.0-55-all.xapk"
+_artifact_satisfies_arch "$pub/com.legacy-1.0-55-all.xapk" arm-v7a &&
+	fail "an -all name over arm64-only bytes passed the arm-v7a gate"
+_artifact_satisfies_arch "$pub/com.legacy-1.0-55-all.xapk" arm64-v8a ||
+	fail "control: those bytes must satisfy the ABI they actually carry"
+
 GITHUB_REPOSITORY="$_gr_saved"
 rm -rf "$pub"
 rm -rf "$apk_cache_dir"

@@ -292,7 +292,13 @@ for adding surface without a measured gain
    (`all`/`universal`/`auto`) accepts whatever single ABI the store served, so
    `build_rv` adopts that ABI as the build arch (`_adopt_artifact_arch`) — the output
    name, `--striplibs` keep-list, module arch and catalog metadata all derive from it,
-   and none of them may claim an ABI the artifact does not carry.
+   and none of them may claim an ABI the artifact does not carry. The same question is
+   asked of a **reused** file: a cache hit skips the download loop (and its gate), so
+   before `build_rv` uses `temp/apks/<pkg>-<ver>[-<vc>]-<arch>.<ext>` its bytes must
+   satisfy the requested arch — a name that lies (an `-all` entry over single-ABI
+   contents, from before `_cache_arch_key` read the bytes or before it read a bundle's
+   `base.apk`) is deleted and the run falls through to a normal download. A catch-all
+   request always passes and is handled by the label adoption above.
 5. **Arch trimming** — one keep-list (`_striplibs_keep_of_arch`) and **one decision about
    who applies it** (`_patcher_strips_libs`). Bundles go through `_trim_bundle_for_arch`,
    which drops whole foreign-ABI `config.*` members — a bundle member is never rewritten,

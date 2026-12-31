@@ -6548,6 +6548,22 @@ build_rv() {
 						all_apk=""
 					fi
 				fi
+				# Arch honesty for a REUSED file, the same question the download loop asks of a
+				# fetched one: a cache hit skips the loop, so the name is all that was standing
+				# between a wrong-ABI entry and the patcher. Names are written from the bytes now
+				# (_cache_arch_key), but entries predating that - or written before it read a
+				# bundle's base.apk - sit in temp/apks as "-all" over single-ABI contents, and
+				# actions/cache keeps them for weeks. A concrete build adopting one publishes the
+				# 0007 mislabel straight from disk: run 52691384634's shape, minus the transfer.
+				# The bytes decide, so a name that lies is deleted rather than trusted twice.
+				# A catch-all request always passes (any ABI satisfies all/universal/auto) and is
+				# left to _adopt_artifact_arch below, which relabels instead of rebuilding.
+				if [ -n "$stock_apk" ] && ! _artifact_satisfies_arch "$stock_apk" "$arch_f"; then
+					pr "Cached file for '$pkg_name' does not carry '$arch_f' (found: $(tr '\n' ' ' <<<"$(_artifact_abis "$stock_apk" 2>/dev/null)")). Cache invalidated."
+					rm -f "$stock_apk" "${stock_apk%.apk}".* "${stock_apk%.*}".*
+					stock_apk=""
+					all_apk=""
+				fi
 			fi
 
 			if [ ! -f "$stock_apk" ]; then

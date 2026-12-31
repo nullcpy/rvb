@@ -75,6 +75,10 @@ else's. "Anywhere" matters: a bundle's native code can sit inside `base.apk` ins
 a `config.<abi>` split (Microsoft Office ships that shape), so the container alone shows
 no ABI and `_artifact_abis` asks `base.apk` before calling the file arch-agnostic —
 otherwise an arm64-only bundle lands under `-all` and any architecture may adopt it.
+A reused file is verified the same way rather than trusted by name: a cache hit skips
+the download loop's arch-honesty gate, so `build_rv` checks the entry's bytes against
+the requested arch before using it and deletes one whose name lies, letting the run
+download normally.
 The write is a temp file plus one rename under the per-pkg+version lock, and a
 destination that already holds a readable archive is adopted rather than rewritten (and
 not uploaded a second time). That lock deliberately keeps the version code out of its
