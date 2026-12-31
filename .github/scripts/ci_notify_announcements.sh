@@ -167,14 +167,26 @@ if [ "${new_count:-0}" -gt 0 ]; then
 		cfg=$(app_cfg "$key")
 		[ -f "$cfg" ] || cfg="config.stable.json"
 		pkg=$(jqx -r --arg k "$key" '.[$k]["pkg-name"] // empty' "$cfg")
-		psrc=$(jqx -r --arg k "$key" '.[$k]["patches-source"] // empty' "$cfg" | tr -d "\"'" | head -n1 | awk '{print $1}')
+
+		# Flatten patches-source: strip quotes, collapse whitespace, output one
+		# source per line.  Handles "single" , "A" "B" , and ["A","B"].
+		psrcs=$(jqx -r --arg k "$key" '(.[$k]["patches-source"] // "morpheapp/morphe-patches") | if type == "array" then .[] else . end' "$cfg" |
+			tr -d "\"'" |
+			tr -s ' ' |
+			grep -v '^$' || true)
 		phost=$(jqx -r --arg k "$key" '.[$k]["patches-source-host"] // "github"' "$cfg" | head -n1 | awk '{print $1}')
+
 		arch=$(retry_effective_arch "$cfg" "$key" | tr -s '[:space:]' '\n' | LC_ALL=C sort -u | sed '/^$/d' | paste -sd ',' - | sed 's/,/, /g')
 
 		# Parenthetical = every identity part that exists, joined by " • " — via the
 		# same app_head the config-change section uses, so the two can never disagree.
 		block=$(app_head "$key")
-		if [ -n "$psrc" ]; then block+="${NL}  ╰ Patches: [$(md_clean "$psrc")]($(host_base "$phost")$(md_clean "$psrc"))"; fi
+		if [ -n "$psrcs" ]; then
+			while IFS= read -r psrc; do
+				[ -z "$psrc" ] && continue
+				block+="${NL}  ╰ Patches: [$(md_clean "$psrc")]($(host_base "$phost")$(md_clean "$psrc"))"
+			done <<<"$psrcs"
+		fi
 		if [ -n "$pkg" ]; then block+="${NL}  ╰ Package: \`${pkg}\`"; fi
 		block+="${NL}  ╰ Arch: ${arch:-arm-v7a, arm64-v8a} · Channel: ${ch}"
 		new_blocks+="${block}${NL}${NL}"

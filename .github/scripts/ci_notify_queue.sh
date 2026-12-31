@@ -186,13 +186,24 @@ for ch in stable beta; do
 		| select(.value | type == "object")
 		| select(.value.enabled != false)
 		| .key as $k | .value as $v
-		| [ $ch, $k,
+		| # Normalise patches-source into a flattened, lowercased array of individual sources.
+		  # Mirrors ci_generate_configs.sh: strip quotes/newlines, collapse whitespace,
+		  # split on spaces, drop empties, lowercased so the watcher lookup always matches.
+		  (($v["patches-source"] // $dsrc) |
+		    if type == "array" then .[]
+		    else . end |
+		    if type == "string" then . else "" end |
+		    gsub("[\"\\n\\r\\t]"; " ") |
+		    gsub("\\s+"; " ") |
+		    split(" ") | .[] | select(length > 0) | ascii_downcase | select(length > 0)
+		  ) as $src |
+		  [ $ch, $k,
 			($v["app-name"] // ""),
 			($v.brand // ""),
 			($v.variant // ""),
 			($v["sub-variant"] // ""),
 			($v["pkg-name"] // ""),
-			($v["patches-source"] // $dsrc),
+			($src // ""),
 			($v["patches-source-host"] // "github"),
 			($v["patches-version"] // $pv),
 			($v.arch // "") ]
