@@ -4415,7 +4415,7 @@
         "arm64-v8a"
       ],
       "cfg": {
-        "patches-source": "MorpheApp/morphe-patches",
+        "patches-source": "'MorpheApp/morphe-patches' 'southstar21dev/southstar21-patches'",
         "brand": "southstar21",
         "variant": "Experimental",
         "app-name": "YouTube Music",
