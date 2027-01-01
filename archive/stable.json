@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2027-01-01T17:01:01Z"
+    "publishedAt": "2027-01-01T20:58:56Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -20072,10 +20072,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.168.0.mpp"
+        "k4z3x0r/patches-1.169.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.168.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20113,8 +20113,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "270004",
-      "publishedAt": "2027-01-01T13:48:20Z"
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
     },
     "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r-clone",
@@ -20129,10 +20129,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.168.0.mpp"
+        "k4z3x0r/patches-1.169.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.168.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20170,8 +20170,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "270004",
-      "publishedAt": "2027-01-01T13:48:20Z"
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -20186,10 +20186,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.168.0.mpp"
+        "k4z3x0r/patches-1.169.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.168.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20226,8 +20226,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "270004",
-      "publishedAt": "2027-01-01T13:48:20Z"
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -20242,10 +20242,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.168.0.mpp"
+        "k4z3x0r/patches-1.169.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.168.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20282,8 +20282,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "270004",
-      "publishedAt": "2027-01-01T13:48:20Z"
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
     },
     "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk": {
       "name": "google-photos-rushiranpise",
@@ -24925,10 +24925,10 @@
       "subVariant": null,
       "packageName": "com.block.juggle",
       "patchSources": [
-        "ImNoammm/noams-morphe-patches-1.8.1.mpp"
+        "ImNoammm/noams-morphe-patches-1.10.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.8.1"
+        "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.10.0"
       ],
       "appliedPatches": [
         "Animation theme",
@@ -24947,8 +24947,8 @@
         "Tidy settings menu",
         "iOS generation algorithm"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
     },
     "disney-semicoloncolonel-android-tv-v26.23.1+rc1-2026.12.17-all.apk": {
       "name": "disney-semicoloncolonel-android-tv",
@@ -29357,6 +29357,317 @@
       ],
       "originBuild": "270004",
       "publishedAt": "2027-01-01T13:48:20Z"
+    },
+    "chatgpt-lokesh-v1.2026.363-all.apk": {
+      "name": "chatgpt-lokesh",
+      "version": "1.2026.363",
+      "appKey": "chatgpt",
+      "appName": "ChatGPT",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.openai.chatgpt",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.14.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.14.0"
+      ],
+      "appliedPatches": [
+        "Copy answers as plain text (ChatGPT)",
+        "Disable Play Store updates (ChatGPT)",
+        "Export chats as Markdown (ChatGPT)",
+        "Hide ads (ChatGPT)",
+        "Hide upgrade prompts (ChatGPT)",
+        "Open links in your browser (ChatGPT)",
+        "Remove screenshot detection (ChatGPT)",
+        "Remove telemetry (ChatGPT)"
+      ],
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
+    },
+    "linkedin-lokesh-v4.1.1289-arm-v7a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1289",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.14.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.14.0"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
+    },
+    "linkedin-lokesh-v4.1.1289-arm64-v8a.apk": {
+      "name": "linkedin-lokesh",
+      "version": "4.1.1289",
+      "appKey": "linkedin",
+      "appName": "LinkedIn",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "lokesh",
+      "brandName": "lokesh",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.linkedin.android",
+      "patchSources": [
+        "lokesh-sparrow/patches-3.14.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.14.0"
+      ],
+      "appliedPatches": [
+        "Anonymous profile viewing",
+        "Block tracking",
+        "Copy text",
+        "Disable double-tap like",
+        "Disable screenshot share sheet",
+        "Download media",
+        "Expand posts",
+        "Feed filters",
+        "Hide Premium upsells",
+        "Hide ads",
+        "Hide bottom tabs",
+        "Hide promoted jobs",
+        "Hide suggested posts",
+        "Keep feed on reopen",
+        "Messaging",
+        "Open links directly",
+        "Post menu items",
+        "Sanitize share links",
+        "Swipe between feeds",
+        "Tap to hide in viewers"
+      ],
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
+    },
+    "twitter-piko-module-v12.19.1-release.0-all.zip": {
+      "name": "twitter-piko",
+      "version": "12.19.1-release.0",
+      "appKey": "twitter",
+      "appName": "Twitter",
+      "arch": "all",
+      "fileType": "Module",
+      "brandKey": "piko",
+      "brandName": "Piko",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.twitter.android",
+      "patchSources": [
+        "crimera/patches-3.13.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/crimera/piko/releases/tag/v3.13.0"
+      ],
+      "appliedPatches": [
+        "Add ability to copy media link",
+        "Block redirecting to X Lite",
+        "Block update screen",
+        "Change app icon",
+        "Clear tracking params",
+        "Control video auto scroll",
+        "Custom download folder",
+        "Custom emoji font",
+        "Custom font",
+        "Custom share menu",
+        "Custom sharing domain",
+        "Customise post font size",
+        "Customize Inline action Bar items",
+        "Customize Navigation Bar items",
+        "Customize default reply sorting",
+        "Customize explore tabs",
+        "Customize notification tabs",
+        "Customize profile tabs",
+        "Customize search suggestions",
+        "Customize search tab items",
+        "Customize side bar items",
+        "Customize timeline top bar",
+        "Delete from database",
+        "Disable auto timeline scroll on launch",
+        "Disable chirp font",
+        "Download patch",
+        "Enable PiP mode automatically",
+        "Enable Undo Posts",
+        "Enable debug menu for posts",
+        "Enable force HD videos",
+        "Fix 20 photos support",
+        "Force enable translate",
+        "Handle custom twitter links",
+        "Hide Banner",
+        "Hide Community Notes",
+        "Hide FAB",
+        "Hide FAB Menu Buttons",
+        "Hide Live Threads",
+        "Hide Recommended Users",
+        "Hide badges from navigation bar icons",
+        "Hide bookmark icon in timeline",
+        "Hide community badges",
+        "Hide followed by context",
+        "Hide hidden replies",
+        "Hide immersive player",
+        "Hide nudge button",
+        "Hide post metrics",
+        "Hide promote button",
+        "Hide recommendation items",
+        "Hook feature flag",
+        "Import/Export login token",
+        "Legacy share links",
+        "Log server response",
+        "More information on profile",
+        "Native downloader",
+        "Native reader mode",
+        "Native translator",
+        "No shortened URL",
+        "Pause search suggestions",
+        "Remove Ads",
+        "Remove premium upsell",
+        "Remove search suggestions",
+        "Remove view count",
+        "Restore legacy follower lists",
+        "Round off numbers",
+        "Selectable Text",
+        "Share Tweet as Image",
+        "Show changelogs",
+        "Show poll results",
+        "Show post source label",
+        "Show sensitive media",
+        "Spoof client version",
+        "Support external downloader",
+        "Disable Play Store updates"
+      ],
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
+    },
+    "twitter-piko-v12.19.1-release.0-all.apk": {
+      "name": "twitter-piko",
+      "version": "12.19.1-release.0",
+      "appKey": "twitter",
+      "appName": "Twitter",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "piko",
+      "brandName": "Piko",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.twitter.android",
+      "patchSources": [
+        "crimera/patches-3.13.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/crimera/piko/releases/tag/v3.13.0"
+      ],
+      "appliedPatches": [
+        "Add ability to copy media link",
+        "Block redirecting to X Lite",
+        "Block update screen",
+        "Change app icon",
+        "Clear tracking params",
+        "Control video auto scroll",
+        "Custom download folder",
+        "Custom emoji font",
+        "Custom font",
+        "Custom share menu",
+        "Custom sharing domain",
+        "Customise post font size",
+        "Customize Inline action Bar items",
+        "Customize Navigation Bar items",
+        "Customize default reply sorting",
+        "Customize explore tabs",
+        "Customize notification tabs",
+        "Customize profile tabs",
+        "Customize search suggestions",
+        "Customize search tab items",
+        "Customize side bar items",
+        "Customize timeline top bar",
+        "Delete from database",
+        "Disable auto timeline scroll on launch",
+        "Disable chirp font",
+        "Download patch",
+        "Enable PiP mode automatically",
+        "Enable Undo Posts",
+        "Enable debug menu for posts",
+        "Enable force HD videos",
+        "Fix 20 photos support",
+        "Force enable translate",
+        "Handle custom twitter links",
+        "Hide Banner",
+        "Hide Community Notes",
+        "Hide FAB",
+        "Hide FAB Menu Buttons",
+        "Hide Live Threads",
+        "Hide Recommended Users",
+        "Hide badges from navigation bar icons",
+        "Hide bookmark icon in timeline",
+        "Hide community badges",
+        "Hide followed by context",
+        "Hide hidden replies",
+        "Hide immersive player",
+        "Hide nudge button",
+        "Hide post metrics",
+        "Hide promote button",
+        "Hide recommendation items",
+        "Hook feature flag",
+        "Import/Export login token",
+        "Legacy share links",
+        "Log server response",
+        "More information on profile",
+        "Native downloader",
+        "Native reader mode",
+        "Native translator",
+        "No shortened URL",
+        "Pause search suggestions",
+        "Remove Ads",
+        "Remove premium upsell",
+        "Remove search suggestions",
+        "Remove view count",
+        "Restore legacy follower lists",
+        "Round off numbers",
+        "Selectable Text",
+        "Share Tweet as Image",
+        "Show changelogs",
+        "Show poll results",
+        "Show post source label",
+        "Show sensitive media",
+        "Spoof client version",
+        "Support external downloader",
+        "Disable Play Store updates"
+      ],
+      "originBuild": "270008",
+      "publishedAt": "2027-01-01T20:57:03Z"
     }
   }
 }
