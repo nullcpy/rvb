@@ -1,4 +1,69 @@
 {
-  "stable": {},
-  "beta": {}
+  "stable": {
+    "MicrosoftLens-DeVanced": {
+      "reason": "config",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "d35fba20cb21309c0aacaa7b845d1a6afeafe230"
+    },
+    "Facebook-DeVanced": {
+      "reason": "config",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "55c34534d01733ae5c8344e56aa19d4223961260"
+    },
+    "TikTok-hushfeed": {
+      "reason": "config",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "58220f084df345a3e7237de0f44dca4db144d85b"
+    },
+    "TikTok-hxreborn": {
+      "reason": "config",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "43e573f2fc737a16ecce2fb3b5909b49385719da"
+    },
+    "TikTok-icysymmetra": {
+      "reason": "config",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "54a68d9af9da204cd28cdb9e13d212856d97bd19"
+    }
+  },
+  "beta": {
+    "TikTok-hxreborn": {
+      "reason": "config",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "43e573f2fc737a16ecce2fb3b5909b49385719da"
+    },
+    "TikTok-icysymmetra": {
+      "reason": "config",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "54a68d9af9da204cd28cdb9e13d212856d97bd19"
+    }
+  }
 }
