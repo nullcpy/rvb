@@ -4612,6 +4612,7 @@
     },
     "TikTok-hxreborn": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -4620,12 +4621,13 @@
         "brand": "hxreborn",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "both",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
     "TikTok-icysymmetra": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -4634,7 +4636,7 @@
         "brand": "icysymmetra",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "both",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
