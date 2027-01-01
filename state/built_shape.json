@@ -457,6 +457,7 @@
     },
     "MicrosoftLens-DeVanced": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -465,7 +466,7 @@
         "brand": "DeVanced",
         "app-name": "Microsoft Lens",
         "pkg-name": "com.microsoft.office.officelens",
-        "arch": "both",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
@@ -663,6 +664,7 @@
     },
     "Facebook-DeVanced": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -671,7 +673,7 @@
         "brand": "DeVanced",
         "app-name": "Facebook",
         "pkg-name": "com.facebook.katana",
-        "arch": "both",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
@@ -2517,6 +2519,7 @@
     },
     "TikTok-hushfeed": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2527,12 +2530,14 @@
         "pkg-name": "com.zhiliaoapp.musically",
         "excluded-patches": "'Remove unused language packs' 'Change app name'",
         "inclusive-patches": "true",
-        "arch": "both",
+        "patcher-args": "'--continue-on-error'",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
     "TikTok-hxreborn": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2541,12 +2546,13 @@
         "brand": "hxreborn",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "both",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
     "TikTok-icysymmetra": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2555,7 +2561,7 @@
         "brand": "icysymmetra",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "both",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
@@ -3417,7 +3423,7 @@
         "brand": "kurageno8156",
         "app-name": "TikTok Lite",
         "pkg-name": "com.ss.android.ugc.tiktok.lite",
-        "arch": "all",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
@@ -4320,7 +4326,7 @@
         "brand": "HushFeed",
         "app-name": "TikTok Lite",
         "pkg-name": "com.zhiliaoapp.musically.go",
-        "arch": "all",
+        "arch": "auto",
         "build-mode": "apk"
       }
     },
