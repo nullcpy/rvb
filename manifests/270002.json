@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "kind": "build",
+  "meta": {
+    "build": "270002",
+    "channel": "stable",
+    "publishedAt": "2027-01-01T06:43:38Z"
+  },
+  "files": {
+    "trakt-tv-imxeren-v3.34.3-arm64-v8a.apk": {
+      "name": "trakt-tv-imxeren",
+      "version": "3.34.3",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "imxeren",
+      "brandName": "IMXEren",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "IMXEren/patches-2.1.0.mpp"
+      ],
+      "changelogs": [
+        "https://gitlab.com/IMXEren/mix-patches/-/releases/v2.1.0"
+      ],
+      "appliedPatches": [
+        "Unlock pro"
+      ],
+      "originBuild": "270002",
+      "publishedAt": "2027-01-01T06:43:38Z"
+    },
+    "trakt-tv-imxeren-v3.34.3-arm-v7a.apk": {
+      "name": "trakt-tv-imxeren",
+      "version": "3.34.3",
+      "appKey": "trakttv",
+      "appName": "trakt.TV",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "imxeren",
+      "brandName": "IMXEren",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "tv.trakt.trakt",
+      "patchSources": [
+        "IMXEren/patches-2.1.0.mpp"
+      ],
+      "changelogs": [
+        "https://gitlab.com/IMXEren/mix-patches/-/releases/v2.1.0"
+      ],
+      "appliedPatches": [
+        "Unlock pro"
+      ],
+      "originBuild": "270002",
+      "publishedAt": "2027-01-01T06:43:38Z"
+    }
+  }
+}
