@@ -25,7 +25,7 @@ uptodown-dlurl = "https://twitter.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/x-formerly-twitter/com.twitter.android"
 
 [Twitter-Piko-NewX]
-enabled = true
+enabled = false
 pkg-name = "com.twitter.android"
 app-name = "Twitter"
 brand = "Piko"
@@ -33,6 +33,20 @@ variant = "NewX"
 version = "new"
 patches-source = "crimera/piko"
 patches-version = "both"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/x-corp/twitter"
+uptodown-dlurl = "https://twitter.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/x-formerly-twitter/com.twitter.android"
+
+[Twitter-Piko-Experimental]
+enabled = true
+pkg-name = "com.twitter.android"
+app-name = "Twitter"
+brand = "Piko"
+variant = "Experimental"
+version = "exp"
+arch = "auto"
+patches-version = "both"
+patches-source = "crimera/piko"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/x-corp/twitter"
 uptodown-dlurl = "https://twitter.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/x-formerly-twitter/com.twitter.android"
