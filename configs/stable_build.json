@@ -329,7 +329,7 @@
     "uptodown-dlurl": "https://calcnote-notepad-calculator.en.uptodown.com/android"
   },
   "BlockBlast-ImNoammm": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.block.juggle",
     "app-name": "Block Blast",
     "brand": "ImNoammm",
@@ -475,7 +475,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/id/capcut/com.lemon.lvoverseas"
   },
   "ChatGPT-lokesh": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.openai.chatgpt",
     "app-name": "ChatGPT",
     "brand": "lokesh",
@@ -918,7 +918,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-photos/com.google.android.apps.photos"
   },
   "GooglePhotos-k4z3x0r": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "k4z3x0r",
@@ -930,7 +930,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-photos/com.google.android.apps.photos"
   },
   "GooglePhotos-k4z3x0r-Clone": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "k4z3x0r",
@@ -944,7 +944,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/google-photos/com.google.android.apps.photos"
   },
   "GooglePhotos-kasimeka": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "kasimeka",
@@ -1664,7 +1664,7 @@
     "apkpure-dlurl": "https://apkpure.com/linkedin-network-job-finder/com.linkedin.android"
   },
   "LinkedIn-lokesh": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.linkedin.android",
     "app-name": "LinkedIn",
     "brand": "lokesh",
@@ -2968,36 +2968,25 @@
     "apkcombo-dlurl": "https://apkcombo.com/twitch/tv.twitch.android.app"
   },
   "Twitter-Piko": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "patches-source": "crimera/piko",
     "build-mode": "both",
     "brand": "Piko",
+    "arch": "auto",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter",
     "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
-  "Twitter-Piko-MaterialYou": {
-    "enabled": false,
-    "pkg-name": "com.twitter.android",
-    "app-name": "Twitter",
-    "variant": "Material You",
-    "patches-source": "crimera/piko",
-    "build-mode": "both",
-    "brand": "Piko",
-    "included-patches": "'Bring back twitter' 'Dynamic color'",
-    "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter/",
-    "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
-    "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
-  },
-  "Twitter-Piko-NewX": {
-    "enabled": false,
+  "Twitter-Piko-Experimental": {
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "brand": "Piko",
-    "variant": "NewX",
-    "version": "new",
+    "variant": "Experimental",
+    "version": "exp",
+    "arch": "auto",
     "patches-source": "crimera/piko",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter",
     "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
@@ -3124,7 +3113,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -3199,7 +3188,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",
