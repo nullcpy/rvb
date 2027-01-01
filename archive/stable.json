@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-31T22:16:43Z"
+    "publishedAt": "2027-01-01T01:28:18Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -16939,10 +16939,10 @@
       "subVariant": null,
       "packageName": "dev.jason.com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.3.0.mpp"
+        "jasonwu1994/patches-5.4.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.3.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.4.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -16993,8 +16993,8 @@
         "Zhuyin Slide Input",
         "Package Rename"
       ],
-      "originBuild": "260873",
-      "publishedAt": "2026-12-28T23:13:38Z"
+      "originBuild": "270001",
+      "publishedAt": "2027-01-01T01:27:18Z"
     },
     "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.apk": {
       "name": "google-keyboard-jasonwu1994",
@@ -17009,10 +17009,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.3.0.mpp"
+        "jasonwu1994/patches-5.4.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.3.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.4.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -17062,8 +17062,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260873",
-      "publishedAt": "2026-12-28T23:13:38Z"
+      "originBuild": "270001",
+      "publishedAt": "2027-01-01T01:27:18Z"
     },
     "google-keyboard-jasonwu1994-module-v18.8.3.1022711984-release-arm64-v8a-arm64-v8a.zip": {
       "name": "google-keyboard-jasonwu1994",
@@ -17078,10 +17078,10 @@
       "subVariant": null,
       "packageName": "com.google.android.inputmethod.latin",
       "patchSources": [
-        "jasonwu1994/patches-5.3.0.mpp"
+        "jasonwu1994/patches-5.4.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.3.0"
+        "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.4.0"
       ],
       "appliedPatches": [
         "AI Writing Tools",
@@ -17131,8 +17131,8 @@
         "Zhuyin Quick Traditional/Simplified Toggle",
         "Zhuyin Slide Input"
       ],
-      "originBuild": "260873",
-      "publishedAt": "2026-12-28T23:13:38Z"
+      "originBuild": "270001",
+      "publishedAt": "2027-01-01T01:27:18Z"
     },
     "pinterest-browzomje-v14.47.0-arm-v7a.apk": {
       "name": "pinterest-browzomje",
@@ -24544,15 +24544,16 @@
       "subVariant": null,
       "packageName": "com.whatsapp",
       "patchSources": [
-        "mich111discord/patches-1.25.0.mpp"
+        "mich111discord/patches-1.25.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/mich111discord/MightyMichs-Patches/releases/tag/v1.25.0"
+        "https://github.com/mich111discord/MightyMichs-Patches/releases/tag/v1.25.2"
       ],
       "appliedPatches": [
         "Bypass software expired / force update",
         "Enable local backup (gates)",
         "Enable local backup (manifest)",
+        "Fix registration / OTP version block",
         "Keep deleted messages",
         "MicroG compatibility",
         "Mods settings resources",
@@ -24562,8 +24563,8 @@
         "Usage data",
         "View once media"
       ],
-      "originBuild": "260836",
-      "publishedAt": "2026-12-24T15:43:54Z"
+      "originBuild": "270001",
+      "publishedAt": "2027-01-01T01:27:18Z"
     },
     "whatsapp-mightymich-v2.26.48.72-arm64-v8a.apk": {
       "name": "whatsapp-mightymich",
@@ -24578,15 +24579,16 @@
       "subVariant": null,
       "packageName": "com.whatsapp",
       "patchSources": [
-        "mich111discord/patches-1.25.0.mpp"
+        "mich111discord/patches-1.25.2.mpp"
       ],
       "changelogs": [
-        "https://github.com/mich111discord/MightyMichs-Patches/releases/tag/v1.25.0"
+        "https://github.com/mich111discord/MightyMichs-Patches/releases/tag/v1.25.2"
       ],
       "appliedPatches": [
         "Bypass software expired / force update",
         "Enable local backup (gates)",
         "Enable local backup (manifest)",
+        "Fix registration / OTP version block",
         "Keep deleted messages",
         "MicroG compatibility",
         "Mods settings resources",
@@ -24596,8 +24598,8 @@
         "Usage data",
         "View once media"
       ],
-      "originBuild": "260836",
-      "publishedAt": "2026-12-24T15:43:54Z"
+      "originBuild": "270001",
+      "publishedAt": "2027-01-01T01:27:18Z"
     },
     "swamp-attack-2-byehi98-v1.5.4-all.apk": {
       "name": "swamp-attack-2-byehi98",
