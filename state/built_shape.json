@@ -4677,6 +4677,7 @@
     },
     "Twitter-Piko": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -4685,7 +4686,7 @@
         "brand": "Piko",
         "app-name": "Twitter",
         "pkg-name": "com.twitter.android",
-        "arch": "both",
+        "arch": "auto",
         "build-mode": "both"
       }
     },
@@ -4919,6 +4920,21 @@
         "arch": "both",
         "build-mode": "apk",
         "version": "new"
+      }
+    },
+    "Twitter-Piko-Experimental": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "crimera/piko",
+        "brand": "Piko",
+        "variant": "Experimental",
+        "app-name": "Twitter",
+        "pkg-name": "com.twitter.android",
+        "arch": "auto",
+        "build-mode": "apk",
+        "version": "exp"
       }
     }
   }

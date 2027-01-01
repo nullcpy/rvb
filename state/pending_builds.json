@@ -19,24 +19,5 @@
       "cfg": "0b0543d0311a3e79a288cc6574eb5ffb38d684fa"
     }
   },
-  "beta": {
-    "Twitter-Piko": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "d0e3c656390be7591d5e9b52f751ac4f9397bf29"
-    },
-    "Twitter-Piko-Experimental": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "0b0543d0311a3e79a288cc6574eb5ffb38d684fa"
-    }
-  }
+  "beta": {}
 }
