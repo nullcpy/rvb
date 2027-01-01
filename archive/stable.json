@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2027-01-01T13:49:57Z"
+    "publishedAt": "2027-01-01T17:01:01Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -19138,12 +19138,13 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.77.0.mpp"
+        "lavinhoque33/patches-1.78.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.78.0"
       ],
       "appliedPatches": [
+        "Add to queue",
         "Ambient mode control",
         "App refresh rate",
         "Bypass URL redirects",
@@ -19187,7 +19188,9 @@
         "Gemini",
         "Ghost mode",
         "Glass menus",
+        "Glass refresh indicator",
         "Glass thumbnail badges",
+        "Glass top bar",
         "GmsCore support",
         "Hide Shorts dimming",
         "Hide action buttons",
@@ -19202,9 +19205,11 @@
         "Hold gesture",
         "Home feed channel names",
         "Hook download actions",
+        "Ignore audio focus",
         "Media notification controls",
         "Miniplayer",
         "Navigation bar components",
+        "Network proxy",
         "Open channel of live avatar",
         "Open links externally",
         "Override YouTube Music buttons",
@@ -19231,9 +19236,11 @@
         "Search comments",
         "Seekbar components",
         "Set transcript cookies",
+        "Settings assistant",
         "Settings menu filter",
         "Settings sections",
         "Shorts components",
+        "Shorts duration",
         "Shorts seekbar position",
         "Skip live Shorts",
         "Skip silence",
@@ -19264,11 +19271,10 @@
         "Overlay buttons",
         "Enable debug logging",
         "Custom branding for YouTube",
-        "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "270006",
+      "publishedAt": "2027-01-01T16:59:46Z"
     },
     "youtube-lavinhoque33-module-v21.49.128-all.zip": {
       "name": "youtube-lavinhoque33",
@@ -19283,12 +19289,13 @@
       "subVariant": null,
       "packageName": "anddea.youtube",
       "patchSources": [
-        "lavinhoque33/patches-1.77.0.mpp"
+        "lavinhoque33/patches-1.78.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.78.0"
       ],
       "appliedPatches": [
+        "Add to queue",
         "Ambient mode control",
         "App refresh rate",
         "Bypass URL redirects",
@@ -19332,7 +19339,9 @@
         "Gemini",
         "Ghost mode",
         "Glass menus",
+        "Glass refresh indicator",
         "Glass thumbnail badges",
+        "Glass top bar",
         "Hide Shorts dimming",
         "Hide action buttons",
         "Hide ads",
@@ -19346,9 +19355,11 @@
         "Hold gesture",
         "Home feed channel names",
         "Hook download actions",
+        "Ignore audio focus",
         "Media notification controls",
         "Miniplayer",
         "Navigation bar components",
+        "Network proxy",
         "Open channel of live avatar",
         "Open links externally",
         "Override YouTube Music buttons",
@@ -19375,9 +19386,11 @@
         "Search comments",
         "Seekbar components",
         "Set transcript cookies",
+        "Settings assistant",
         "Settings menu filter",
         "Settings sections",
         "Shorts components",
+        "Shorts duration",
         "Shorts seekbar position",
         "Skip live Shorts",
         "Skip silence",
@@ -19408,11 +19421,10 @@
         "Overlay buttons",
         "Enable debug logging",
         "Custom branding for YouTube",
-        "Add to queue",
         "Settings for YouTube"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "270006",
+      "publishedAt": "2027-01-01T16:59:46Z"
     },
     "youtube-music-lavinhoque33-module-v9.50.51-arm64-v8a.zip": {
       "name": "youtube-music-lavinhoque33",
@@ -19427,10 +19439,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.77.0.mpp"
+        "lavinhoque33/patches-1.78.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.78.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -19444,6 +19456,7 @@
         "Certificate spoof",
         "Change share sheet",
         "Change start page",
+        "Custom font",
         "Disable Cairo splash animation",
         "Disable QUIC protocol",
         "Disable audio ducking",
@@ -19467,9 +19480,11 @@
         "Hide layout components",
         "Hide overlay filter",
         "Hide player overlay filter",
+        "Ignore audio focus",
         "Jam queue sharing",
         "Media notification controls",
         "Navigation bar components",
+        "Network proxy",
         "Patches update notice",
         "Play albums songs",
         "Player components",
@@ -19484,6 +19499,7 @@
         "Sanitize sharing links",
         "Save start time",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
         "Settings sections",
         "Settings shortcut",
@@ -19508,8 +19524,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "270006",
+      "publishedAt": "2027-01-01T16:59:46Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm64-v8a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -19524,10 +19540,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.77.0.mpp"
+        "lavinhoque33/patches-1.78.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.78.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -19541,6 +19557,7 @@
         "Certificate spoof",
         "Change share sheet",
         "Change start page",
+        "Custom font",
         "Disable Cairo splash animation",
         "Disable QUIC protocol",
         "Disable audio ducking",
@@ -19565,9 +19582,11 @@
         "Hide layout components",
         "Hide overlay filter",
         "Hide player overlay filter",
+        "Ignore audio focus",
         "Jam queue sharing",
         "Media notification controls",
         "Navigation bar components",
+        "Network proxy",
         "Patches update notice",
         "Play albums songs",
         "Player components",
@@ -19582,6 +19601,7 @@
         "Sanitize sharing links",
         "Save start time",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
         "Settings sections",
         "Settings shortcut",
@@ -19606,8 +19626,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "270006",
+      "publishedAt": "2027-01-01T16:59:46Z"
     },
     "action-notch-rimixyz-v1.7.3-all.apk": {
       "name": "action-notch-rimixyz",
@@ -20336,10 +20356,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.77.0.mpp"
+        "lavinhoque33/patches-1.78.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.78.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -20353,6 +20373,7 @@
         "Certificate spoof",
         "Change share sheet",
         "Change start page",
+        "Custom font",
         "Disable Cairo splash animation",
         "Disable QUIC protocol",
         "Disable audio ducking",
@@ -20376,9 +20397,11 @@
         "Hide layout components",
         "Hide overlay filter",
         "Hide player overlay filter",
+        "Ignore audio focus",
         "Jam queue sharing",
         "Media notification controls",
         "Navigation bar components",
+        "Network proxy",
         "Patches update notice",
         "Play albums songs",
         "Player components",
@@ -20393,6 +20416,7 @@
         "Sanitize sharing links",
         "Save start time",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
         "Settings sections",
         "Settings shortcut",
@@ -20417,8 +20441,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "270006",
+      "publishedAt": "2027-01-01T16:59:46Z"
     },
     "youtube-music-lavinhoque33-v9.50.51-arm-v7a.apk": {
       "name": "youtube-music-lavinhoque33",
@@ -20433,10 +20457,10 @@
       "subVariant": null,
       "packageName": "anddea.youtube.music",
       "patchSources": [
-        "lavinhoque33/patches-1.77.0.mpp"
+        "lavinhoque33/patches-1.78.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.77.0"
+        "https://github.com/lavinhoque33/revanced-patches/releases/tag/v1.78.0"
       ],
       "appliedPatches": [
         "Add to queue in tap order",
@@ -20450,6 +20474,7 @@
         "Certificate spoof",
         "Change share sheet",
         "Change start page",
+        "Custom font",
         "Disable Cairo splash animation",
         "Disable QUIC protocol",
         "Disable audio ducking",
@@ -20474,9 +20499,11 @@
         "Hide layout components",
         "Hide overlay filter",
         "Hide player overlay filter",
+        "Ignore audio focus",
         "Jam queue sharing",
         "Media notification controls",
         "Navigation bar components",
+        "Network proxy",
         "Patches update notice",
         "Play albums songs",
         "Player components",
@@ -20491,6 +20518,7 @@
         "Sanitize sharing links",
         "Save start time",
         "Scrobbling",
+        "Settings assistant",
         "Settings menu filter",
         "Settings sections",
         "Settings shortcut",
@@ -20515,8 +20543,8 @@
         "Animated artwork",
         "Settings for YouTube Music"
       ],
-      "originBuild": "260871",
-      "publishedAt": "2026-12-28T14:30:47Z"
+      "originBuild": "270006",
+      "publishedAt": "2027-01-01T16:59:46Z"
     },
     "boost-for-reddit-wchill-v1.14.5-all.apk": {
       "name": "boost-for-reddit-wchill",
@@ -23461,92 +23489,6 @@
       "originBuild": "260838",
       "publishedAt": "2026-12-24T19:40:10Z"
     },
-    "chess-com-hyzor-v4.10.38-googleplay-arm64-v8a.apk": {
-      "name": "chess-com-hyzor",
-      "version": "4.10.38-googleplay",
-      "appKey": "chesscom",
-      "appName": "Chess.com",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hyzor",
-      "brandName": "hyzor",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.chess",
-      "patchSources": [
-        "hyzor/patches-1.25.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
-      ],
-      "appliedPatches": [
-        "AMOLED black",
-        "Accent color",
-        "Arcade animations",
-        "Arrows in games",
-        "Board colors",
-        "Customize Home screen",
-        "Customize bottom bar",
-        "Hide Premium-only content",
-        "Lichess Puzzles",
-        "Limits as toasts",
-        "No ads",
-        "No rating prompts",
-        "Stockfish analysis",
-        "Time controls under a minute",
-        "Unlimited Game Review",
-        "Unlimited Play Coach",
-        "Unlock Premium content",
-        "Unlock all bots",
-        "Unlock all themes",
-        "hyzor's Patches settings"
-      ],
-      "originBuild": "260840",
-      "publishedAt": "2026-12-25T00:22:12Z"
-    },
-    "chess-com-hyzor-v4.10.38-googleplay-arm-v7a.apk": {
-      "name": "chess-com-hyzor",
-      "version": "4.10.38-googleplay",
-      "appKey": "chesscom",
-      "appName": "Chess.com",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hyzor",
-      "brandName": "hyzor",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.chess",
-      "patchSources": [
-        "hyzor/patches-1.25.1.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1"
-      ],
-      "appliedPatches": [
-        "AMOLED black",
-        "Accent color",
-        "Arcade animations",
-        "Arrows in games",
-        "Board colors",
-        "Customize Home screen",
-        "Customize bottom bar",
-        "Hide Premium-only content",
-        "Lichess Puzzles",
-        "Limits as toasts",
-        "No ads",
-        "No rating prompts",
-        "Stockfish analysis",
-        "Time controls under a minute",
-        "Unlimited Game Review",
-        "Unlimited Play Coach",
-        "Unlock Premium content",
-        "Unlock all bots",
-        "Unlock all themes",
-        "hyzor's Patches settings"
-      ],
-      "originBuild": "260840",
-      "publishedAt": "2026-12-25T00:22:12Z"
-    },
     "discord-rain-v359.24-Stable-arm-v7a.apk": {
       "name": "discord-rain",
       "version": "359.24-Stable",
@@ -24927,10 +24869,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "kasimeka/patches-1.3.4.mpp"
+        "kasimeka/patches-1.3.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.4"
+        "https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.5"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -24939,8 +24881,8 @@
         "Unlimited backup",
         "GmsCore support"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "270006",
+      "publishedAt": "2027-01-01T16:59:46Z"
     },
     "google-photos-kasimeka-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-kasimeka",
@@ -24955,10 +24897,10 @@
       "subVariant": null,
       "packageName": "app.morphe.android.apps.photos",
       "patchSources": [
-        "kasimeka/patches-1.3.4.mpp"
+        "kasimeka/patches-1.3.5.mpp"
       ],
       "changelogs": [
-        "https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.4"
+        "https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.5"
       ],
       "appliedPatches": [
         "AMOLED dark theme",
@@ -24967,8 +24909,8 @@
         "Unlimited backup",
         "GmsCore support"
       ],
-      "originBuild": "260849",
-      "publishedAt": "2026-12-26T06:03:28Z"
+      "originBuild": "270006",
+      "publishedAt": "2027-01-01T16:59:46Z"
     },
     "block-blast-imnoammm-v11.2.5-all.apk": {
       "name": "block-blast-imnoammm",
