@@ -3247,6 +3247,75 @@ dl_apkmirror() {
 }
 
 # -------------------- apkpure --------------------
+# Every app version a page names, one per line. APKPure exposes versions in several
+# shapes depending on the page: data-dt-version attributes on version rows/buttons
+# (versions page, app page, download page), a JSON versionName state blob (app and
+# download pages), visible version labels, /download/<version> links, and h2 headings.
+# The data-attribute pass only reads tags whose class names a version row, because the
+# APKPure-app promo tile carries data-dt-version="3.20.8503" under class="dl-ref" and
+# must not enter an app's version list. The href pass excludes the same promo path.
+_apkpure_parse_versions() { # $1=page html
+	local html=${1:-}
+	[ -n "$html" ] || return 0
+	{
+		grep -oE '<[^>]*data-dt-version="[^"]+"[^>]*>' <<<"$html" \
+			| grep -E 'class="[^"]*(ver_download_link|ver-top-down|version-item|normal-download-btn|dt-main-download-btn|dt-secondary-download-btn|down-pos-bottom)[^"]*"' \
+			| grep -oE 'data-dt-version="[^"]+"' | cut -d'"' -f2 || true
+		grep -oE '"(versionName|softwareVersion)"[[:space:]]*:[[:space:]]*"[^"]+"' <<<"$html" \
+			| sed -E 's/.*:[[:space:]]*"([^"]+)"/\1/' || true
+		grep -oP 'class="(?:version one-line|version-name[^"]*|app-version-name|info-version)"[^>]*>\K[^<]+' <<<"$html" \
+			| grep -oP '[0-9]+\.[0-9][0-9A-Za-z._-]*' || true
+		grep -oE '<h2[^>]*>[^<]+' <<<"$html" | sed -E 's/<[^>]*>//g' \
+			| awk 'match($0, /[0-9]+\.[0-9][0-9A-Za-z._-]*/) { print substr($0, RSTART, RLENGTH) }' || true
+		grep -oE 'href="[^"]*/download/[^"/?#]+' <<<"$html" \
+			| grep -v '/apkpure/com\.apkpure\.aegon/' \
+			| sed -E 's#.*/download/##' || true
+	} | sed '/^[[:space:]]*$/d' | sort -u
+}
+
+# Load the versions one page names into _APKPURE_PAGE_VERSIONS, memoised per URL in
+# __DL_RESP_CACHE__ so a second arch (or another table of the same app) reuses the page
+# answer instead of re-fetching it. Call directly, never in $( ): the cache write would
+# be lost in a subshell.
+_apkpure_load_page_versions() { # $1=url
+	local url=$1 key="apkpure_versions_$1" vers=""
+	if [ -n "${__DL_RESP_CACHE__[$key]:-}" ]; then
+		_APKPURE_PAGE_VERSIONS="${__DL_RESP_CACHE__[$key]}"
+		return 0
+	fi
+	_cf_get "$url" >/dev/null 2>&1 || return 1
+	vers=$(_apkpure_parse_versions "$html")
+	_APKPURE_PAGE_VERSIONS="$vers"
+	__DL_RESP_CACHE__["$key"]="$vers"
+	return 0
+}
+
+# Does APKPure actually publish $2 for the app whose base URL is $1? Walks the pages
+# from richest to narrowest: /versions (full history), the main app page (latest plus
+# recent rows), then the caller-supplied download-page HTML. Returns 0 when the version
+# is found, 1 when a page that named versions contradicts it, and 2 when no page exposed
+# a version at all (unknown markup: the caller keeps the old fail-soft path and judges
+# the artifact's bytes instead).
+_apkpure_version_known() { # $1=base url $2=version $3=download-page html (optional)
+	local base=$1 version=$2 dl_html=${3:-} vers="" seen=false url
+	for url in "$base/versions" "$base/"; do
+		_apkpure_load_page_versions "$url" || continue
+		vers="$_APKPURE_PAGE_VERSIONS"
+		[ -n "$vers" ] || continue
+		seen=true
+		if grep -Fxq -- "$version" <<<"$vers"; then return 0; fi
+	done
+	if [ -n "$dl_html" ]; then
+		vers=$(_apkpure_parse_versions "$dl_html")
+		if [ -n "$vers" ]; then
+			seen=true
+			if grep -Fxq -- "$version" <<<"$vers"; then return 0; fi
+		fi
+	fi
+	[ "$seen" = true ] && return 1
+	return 2
+}
+
 get_apkpure_resp() {
 	local url="${1}"
 	if [ -n "${__DL_RESP_CACHE__["apkpure_resp_$url"]:-}" ]; then
@@ -3260,19 +3329,28 @@ get_apkpure_resp() {
 	url="${url%/}"
 	__APKPURE_BASE_URL__="$url"
 	__APKPURE_PKG__=$(echo "$url" | grep -oP '[a-zA-Z][a-zA-Z0-9]*(\.[a-zA-Z][a-zA-Z0-9]*){1,}' | tail -1)
-	local html=""
-	_cf_get "${url}/downloading/" || return 1
-	__APKPURE_RESP__="$html"
+	# The versions page is the richest listing, the app page is the fallback for apps
+	# without one, and the download page is the last resort. The first page that names
+	# at least one version wins; a page that answered but named none is kept only until
+	# a later page can do better, so an app with unfamiliar markup still yields its HTML.
+	local page="" html="" chosen="" vers=""
+	for page in "${url}/versions" "${url}/" "${url}/downloading/"; do
+		html=""
+		if ! _cf_get "$page" >/dev/null 2>&1 || [ -z "$html" ]; then continue; fi
+		vers=$(_apkpure_parse_versions "$html")
+		__DL_RESP_CACHE__["apkpure_versions_$page"]="$vers"
+		if [ -n "$vers" ]; then chosen="$html"; break; fi
+		if [ -z "$chosen" ]; then chosen="$html"; fi
+	done
+	[ -n "$chosen" ] || return 1
+	__APKPURE_RESP__="$chosen"
 	__DL_RESP_CACHE__["apkpure_base_$1"]="$__APKPURE_BASE_URL__"
 	__DL_RESP_CACHE__["apkpure_pkg_$1"]="$__APKPURE_PKG__"
 	__DL_RESP_CACHE__["apkpure_resp_$1"]="$__APKPURE_RESP__"
 }
 
 get_apkpure_vers() {
-	local ver
-	ver=$(echo "$__APKPURE_RESP__" | sed 's/<h2[^>]*>/\n__H2__/g' | grep '__H2__' | sed 's/__H2__//' | grep -oP '[0-9]+\.[0-9][0-9.]*' | head -1) || true
-	[ -z "$ver" ] && ver=$(echo "$__APKPURE_RESP__" | grep -oP '"softwareVersion":"\K[^"]+' | head -1) || true
-	echo "$ver"
+	_apkpure_parse_versions "${__APKPURE_RESP__:-}"
 }
 
 get_apkpure_pkg_name() { echo "$__APKPURE_PKG__"; }
@@ -3463,8 +3541,30 @@ dl_apkpure() {
 
 	_cf_get "$dl_page_url" || return 1
 
+	# A versioned request must be proved to exist on APKPure before any download link is
+	# used. Without this, a missing version's /downloading/<v> redirects to the generic
+	# APK downloader or latest app page, whose links are for whatever version APKPure
+	# currently ships — run 53195957186 asked for 12.58.0-alpha.01 and downloaded
+	# 12.54.4-prod.01 from APKPure even though that APK was already in the cache repo.
+	if [ -n "$version" ]; then
+		local _apv_rc=0 _dl_vers=""
+		_dl_vers=$(_apkpure_parse_versions "$html")
+		if [ -n "$_dl_vers" ] && ! grep -Fxq -- "$version" <<<"$_dl_vers"; then
+			epr "APKPure download page for '${__APKPURE_PKG__}' v${version} lists another version; skipping source"
+			return 1
+		fi
+		_apkpure_version_known "$__APKPURE_BASE_URL__" "$version" "$html" || _apv_rc=$?
+		if [ "$_apv_rc" = 1 ]; then
+			epr "APKPure does not list version '${version}' for '${__APKPURE_PKG__}' (checked versions, app and download pages); skipping source"
+			return 1
+		elif [ "$_apv_rc" = 2 ]; then
+			wpr "APKPure pages named no version for '${__APKPURE_PKG__}'; continuing to the download link and judging the artifact's bytes"
+		fi
+	fi
+
 	if [ -z "$version" ]; then
-		version=$(echo "$html" | sed 's/<h2[^>]*>/\n__H2__/g' | grep '__H2__' | sed 's/__H2__//' | grep -oP '[0-9]+\.[0-9][0-9.]*' | head -1) || true
+		version=$(_apkpure_parse_versions "$html" | get_highest_ver) || true
+		[ -z "$version" ] && version=$(echo "$html" | sed 's/<h2[^>]*>/\n__H2__/g' | grep '__H2__' | sed 's/__H2__//' | grep -oP '[0-9]+\.[0-9][0-9A-Za-z._-]*' | head -1) || true
 		[ -z "$version" ] && version=$(echo "$html" | grep -oP '"softwareVersion":"\K[^"]+' | head -1) || true
 	fi
 
@@ -3487,8 +3587,8 @@ dl_apkpure() {
 	# per ABI for exactly that version (measured on flipkart 9.15: both
 	# versionCode=3240500&nc=arm64-v8a and ...&nc=armeabi-v7a sit on it) and the app's
 	# /download page lists the variants of whatever APKPure calls latest. So ask the page in
-	# hand, then the version's own all-variants page, then latest, and only then fall back -
-	# otherwise an arm64 build silently fetches a 32-bit bundle.
+	# hand, then the version's own all-variants page, and only then fall back - never the
+	# unversioned latest page for a pinned version, because it serves a different release.
 	#
 	# A missing featured link does not stop any of that, and must not: it is server-rendered
 	# markup, and a rendered DOM can lose it. When Cloudflare keeps challenging curl_cffi,
@@ -3505,13 +3605,21 @@ dl_apkpure() {
 		local -a apkpure_pages=()
 		if [ -n "$version" ]; then
 			apkpure_pages+=("${__APKPURE_BASE_URL__}/download/${version}")
+		else
+			apkpure_pages+=("${__APKPURE_BASE_URL__}/download")
 		fi
-		apkpure_pages+=("${__APKPURE_BASE_URL__}/download")
 		local apkpure_page
 		for apkpure_page in "${apkpure_pages[@]}"; do
 			html=""
 			if _cf_get "$apkpure_page" >/dev/null 2>&1; then
 				page_html="$html"
+				if [ -n "$version" ]; then
+					local _pg_vers=""
+					_pg_vers=$(_apkpure_parse_versions "$page_html")
+					if [ -n "$_pg_vers" ] && ! grep -Fxq -- "$version" <<<"$_pg_vers"; then
+						continue
+					fi
+				fi
 				if _apkpure_has_file_links "$page_html"; then links_seen=true; fi
 				variant_url=$(_apkpure_pick_link "$page_html" "$arch" "$featured_url" "$version_code") || true
 			fi
