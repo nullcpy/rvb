@@ -64,7 +64,7 @@ read -r -d '' POOL_PROGRAM <<'JQ' || true
       (if $channel != "beta" then true else
          ($srcs | map(
             . as $src |
-            ($tags | to_entries | map(select(((.value.repo // .key) | ascii_downcase) == $src)) | .[0].value) as $t |
+            ($tags | to_entries | map(select(.value | type == "object")) | map(select(((.value.repo // .key) | ascii_downcase) == $src)) | .[0].value) as $t |
             if $t == null then false
             else (($t.beta_date // "") > ($t.stable_date // "")) end
           ) | any)

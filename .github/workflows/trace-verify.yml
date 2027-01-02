@@ -19,6 +19,10 @@ on:
       # the suite rather than only reach the next scheduled watcher tick.
       - ".github/scripts/ci_fetch_app_versions.sh"
       - ".github/scripts/ci_compare_app_versions.sh"
+      # Shared check-interval implementation for both watchers, plus the commit
+      # flag classifier that persists last_check on quiet runs.
+      - ".github/scripts/check_interval.py"
+      - ".github/scripts/ci_trigger_flags.sh"
       # The effective-trigger resolver is driven by test_config_rearm.sh with per-channel
       # state files, so a change to it must run the suite, not just the next watcher tick.
       - ".github/scripts/ci_resolve_triggers.sh"
@@ -77,6 +81,7 @@ jobs:
           bash .github/traces/test_apkpure_versions.sh
           bash .github/traces/test_version_channels.sh
           bash .github/traces/test_app_prerelease.sh
+          bash .github/traces/test_check_intervals.sh
           bash .github/traces/test_direct_source.sh
           bash .github/traces/test_artifact_identity.sh
           bash .github/traces/test_fdroid_source.sh

@@ -32,8 +32,10 @@ configs/
   stable_build.json           generated: the stable pool for the next build
   beta_build.json             generated: the beta pool
 state/
-  patch_sources.json          per source: host, repo, stable tag+date, beta tag+date, blocked
-  app_versions.json           app: {keys: […], version, include_prerelease?}; "_check_only_listed": true
+  patch_sources.json          per source: host, repo, stable tag+date, beta tag+date, blocked,
+                              last_check, check_interval?; "_check_interval": 12 (hours)
+  app_versions.json           app: {keys: […], version, include_prerelease?, last_check,
+                                  check_interval?}; "_check_only_listed": true; "_check_interval": 8
   patch_file_hashes.json      source → channel → package → bundle content hash
   build_content_hashes.json   channel → built-artifact key → {hash, kinds}: the content
                               md5 and the artifact kinds proven live for that stem

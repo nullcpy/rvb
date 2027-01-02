@@ -31,7 +31,7 @@ MSG_BODY=$(jq -rn --argjson new "$TAGS_NEW" --argjson old "$TAGS_OLD" --argjson 
   # cannot parse and the send fails with no useful error.
   def esc: tostring | gsub("&"; "&amp;") | gsub("<"; "&lt;") | gsub(">"; "&gt;");
   def link($u; $t): "<a href=\"" + ($u | esc) + "\">" + ($t | esc) + "</a>";
-  [ $new | to_entries[] | . as $e
+  [ $new | to_entries[] | select(.value | type == "object") | . as $e
     | ($old[$e.key] // {}) as $o
     | ($e.value.beta // "") as $nb
     | ($o.beta // "") as $ob

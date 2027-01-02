@@ -502,6 +502,7 @@ Patch sources and their release versions in `state/patch_sources.json` are **100
 - **You do not need to manually edit `patch_sources.json`.** Simply add or update `patches-source` in your `.toml` files.
 - The build reads this file to turn a `patches-version = "stable"|"beta"` keyword into a concrete tag, so it is the answer to "what is the current release" for both the watcher and the builder.
 - A `blocked: true` entry is the watcher's record that the repository cannot be reached (404/451/403, on any of the three forges). Its tags are kept as they were, and the build refuses to use them - it skips the app rather than spend a request on a dead repository.
+- **Check intervals.** Each source carries `last_check` (ISO-8601 UTC, written only when the source was actually queried). Healthy sources are checked on every CI run; `blocked: true` sources are re-checked every **24 h** by default. Add `"check_interval": 24` to a source entry to override its cadence, or `"_check_interval": 12` at the top level of `patch_sources.json` to set the interval for every source without a local `check_interval` (local wins over top-level; top-level wins over the defaults). Intervals are positive numbers in hours; any other value is rejected loudly. Skipped runs never advance `last_check`, and timestamp-only updates are committed to `data` without firing builds or notifications.
 
 ## Automatic App Version Checking
 
@@ -520,14 +521,18 @@ The file is a JSON object: a top-level `_check_only_listed` flag plus one entry 
 ```json
 {
   "_check_only_listed": true,
+  "_check_interval": 8,
   "Twitter": {
     "keys": ["Twitter-Piko", "Twitter-Piko-Experimental"],
     "version": "12.54.4-prod.01",
-    "include_prerelease": true
+    "include_prerelease": true,
+    "last_check": "2027-01-02T08:15:00Z",
+    "check_interval": 4
   },
   "Discord": {
     "keys": ["Discord-revenge"],
-    "version": "359.24 - Stable"
+    "version": "359.24 - Stable",
+    "last_check": "2027-01-02T08:15:00Z"
   }
 }
 ```
@@ -535,10 +540,15 @@ The file is a JSON object: a top-level `_check_only_listed` flag plus one entry 
 | Field | Type | Meaning |
 |---|---|---|
 | `_check_only_listed` | boolean, optional (default `false`) | When `true`, the watcher only checks the app groups already present in this file instead of every enabled app in the configs, saving time and resources. |
-| `<group>` | object | The app group name; `keys` lists the config table names (from `configs/patches/*.toml`) that belong to it. The watcher writes the group's `version` here and preserves the other fields. |
+| `_check_interval` | number (hours), optional (default `8`) | Top-level interval for every group without a local `check_interval`. A non-boolean/non-numeric or ≤0 value is rejected loudly. |
+| `<group>` | object | The app group name; `keys` lists the config table names (from `configs/patches/*.toml`) that belong to it. The watcher writes the group's `version` and `last_check` here and preserves the other fields. |
 | `<group>.keys` | array of strings | Config table names whose version belongs to this group (for example `Twitter-Piko-Experimental`). Build tables with an architecture suffix still match their group. |
 | `<group>.version` | string | The last version the watcher recorded for the group. It is also the version the build uses when the patch bundle advertises none. |
 | `<group>.include_prerelease` | boolean, optional (default `false`) | When `true`, this group opts into alpha/beta/preview/rc/pre/dev/exp/secondary releases from the stores instead of filtering them out. Any non-boolean value is rejected loudly (`::error::` in the watcher; the group is skipped) rather than guessed as `false`. |
+| `<group>.last_check` | ISO-8601 UTC string, written by CI | When this group was last actually checked. Missing means due immediately, so existing state needs no migration; skipped runs never advance it. A malformed timestamp is rejected loudly. |
+| `<group>.check_interval` | number (hours), optional | Overrides `_check_interval` (and the 8 h default) for this group. Local key takes precedence over the top-level key. |
+
+**Check cadence.** CI runs roughly every 4 hours. App groups are checked every **8 h** by default; `state/patch_sources.json` re-checks `blocked: true` sources every **24 h** by default and healthy sources on every run. Both files support a local `check_interval` on an entry and a top-level `_check_interval` applying to entries without a local one (local wins). To force an immediate check, remove `last_check` or set it to an older timestamp on the `data` branch; timestamp-only updates are committed to `data` without waking a build or sending notifications.
 
 **Prerelease detection and ordering.** A channel marker is recognised as a delimited token anywhere in the version string (separators `-`, `_`, `.`, whitespace or parentheses), not by a fixed position or a raw substring, because store formats differ: Twitter uses `12.58.0-alpha.01` / `12.54.4-prod.01` / `12.19.1-release.0`, Discord uses `349.9 - Stable`, and Instagram uses bare `460.0.0.45.74`. Stable tokens are `stable`, `prod`, `production`, `release`, `final`, `ga`; no marker also means stable. With `include_prerelease: true`, equal numeric bases order `dev/exp/experimental < alpha/secondary < beta < pre/preview < rc < stable`, so `12.58.0-alpha.01 → 12.58.0-beta.01 → 12.58.0-prod.01` triggers an update while a stable → prerelease move is refused. Without the flag, prerelease versions are filtered out and the historical comparator is unchanged.
 

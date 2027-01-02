@@ -27,6 +27,8 @@ TRIGGER_BETA=${TRIGGER_BETA:-0}
 TRIGGER_BLOCKED=${TRIGGER_BLOCKED:-0}
 TRIGGER_APP_UPDATE=${TRIGGER_APP_UPDATE:-0}
 TRIGGER_CONFIG_CHANGE=${TRIGGER_CONFIG_CHANGE:-0}
+TRIGGER_STATE_TIMESTAMPS_SYNC=${TRIGGER_STATE_TIMESTAMPS_SYNC:-0}
+TRIGGER_STATE_TIMESTAMPS_APPS=${TRIGGER_STATE_TIMESTAMPS_APPS:-0}
 
 sources_changed=0
 anything_changed=0
@@ -43,7 +45,16 @@ if [ "$sources_changed" = "1" ] || [ "$TRIGGER_BLOCKED" = "1" ] || [ "$TRIGGER_A
   anything_changed=1
 fi
 
+# Timestamp-only updates (last_check) must reach the `data` branch even on a
+# quiet run, or the throttling interval would never persist. They deliberately
+# do not count toward ANYTHING_CHANGED, so no builds or notifications fire.
+state_timestamps_changed=0
+if [ "$TRIGGER_STATE_TIMESTAMPS_SYNC" = "1" ] || [ "$TRIGGER_STATE_TIMESTAMPS_APPS" = "1" ]; then
+  state_timestamps_changed=1
+fi
+
 {
   echo "SOURCES_CHANGED=$sources_changed"
   echo "ANYTHING_CHANGED=$anything_changed"
+  echo "STATE_TIMESTAMPS_CHANGED=$state_timestamps_changed"
 } >> "$GITHUB_OUTPUT"

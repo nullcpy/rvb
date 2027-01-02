@@ -19,6 +19,7 @@ import re
 import time
 import urllib.request
 import urllib.parse
+from datetime import timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # Sibling modules, importable only because of the insert above - keep them after
@@ -26,6 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import jsonfmt  # isort:skip  # noqa: E402
 import derive_source_changes  # isort:skip  # noqa: E402
 import channels  # isort:skip  # noqa: E402
+import check_interval  # isort:skip  # noqa: E402
 
 try:
     import tomllib
@@ -39,6 +41,8 @@ except ImportError:
 
 PATCHES_DIR = "configs/patches"
 STATE_FILE = "state/patch_sources.json"
+TOP_LEVEL_INTERVAL_KEY = "_check_interval"
+BLOCKED_CHECK_INTERVAL_HOURS = 24
 
 
 def split_quoted_list(text):
@@ -274,14 +278,65 @@ def main():
             print(
                 f"Warning: Failed to read {STATE_FILE}: {e}", file=sys.stderr)
 
+    # Top-level interval applies to every source without a local check_interval.
+    # It is a global config value, so a malformed one is a hard error instead of
+    # silently falling back to the defaults for every source.
+    top_interval = old_state.get(TOP_LEVEL_INTERVAL_KEY)
+    if top_interval is not None:
+        try:
+            check_interval.validate_interval(top_interval)
+        except ValueError as exc:
+            print(f"::error::Invalid {TOP_LEVEL_INTERVAL_KEY} in {STATE_FILE}: {exc}")
+            sys.exit(1)
+
+    check_now = check_interval.now_iso()
     new_state = {}
+    if top_interval is not None:
+        new_state[TOP_LEVEL_INTERVAL_KEY] = top_interval
+
     trigger_stable = 0
     trigger_beta = 0
     trigger_blocked = 0
+    trigger_state_timestamps = 0
 
     for repo, host in sorted(active_sources.items()):
         print(f"::group::{repo} ({host})")
         old_info = old_state.get(repo, {})
+        if not isinstance(old_info, dict):
+            old_info = {}
+
+        # Precedence: local check_interval > top-level _check_interval > default
+        # (24h while blocked, every CI run when healthy). A skipped source must
+        # never advance its last_check, or it would never become due again.
+        default_interval = (BLOCKED_CHECK_INTERVAL_HOURS
+                            if old_info.get("blocked", False) else 0)
+        try:
+            interval = check_interval.resolve_interval(
+                old_info.get("check_interval"), top_interval, default_interval
+            )
+        except ValueError as exc:
+            print(f"  ::error::{repo}: {exc}; retaining previous state.")
+            new_state[repo] = dict(old_info)
+            print("::endgroup::")
+            continue
+
+        last_check = old_info.get("last_check")
+        if not check_interval.is_due(last_check, interval):
+            due_at = (check_interval.parse_ts(last_check)
+                      + timedelta(hours=interval)
+                      ).strftime("%Y-%m-%dT%H:%M:%SZ")
+            print(f"  Skipping {repo}: last checked {last_check}, interval {interval:g}h (due after {due_at}).")
+            new_state[repo] = dict(old_info)
+            print("::endgroup::")
+            continue
+
+        trigger_state_timestamps = 1
+
+        def with_check_meta(entry):
+            entry["last_check"] = check_now
+            if "check_interval" in old_info:
+                entry["check_interval"] = old_info["check_interval"]
+            return entry
 
         if host == "gitlab":
             releases, blocked = fetch_gitlab_releases(repo)
@@ -296,7 +351,7 @@ def main():
             print(f"  ::warning::Repository access blocked!")
             if not old_info.get("blocked", False):
                 trigger_blocked = 1
-            new_state[repo] = {
+            new_state[repo] = with_check_meta({
                 "repo": repo,
                 "host": host,
                 "stable": old_info.get("stable", ""),
@@ -304,7 +359,7 @@ def main():
                 "beta": old_info.get("beta", ""),
                 "beta_date": old_info.get("beta_date", ""),
                 "blocked": True
-            }
+            })
             print("::endgroup::")
             continue
 
@@ -319,7 +374,7 @@ def main():
             entry.setdefault("beta", "")
             entry.setdefault("beta_date", "")
             entry.setdefault("blocked", False)
-            new_state[repo] = entry
+            new_state[repo] = with_check_meta(entry)
             print("::endgroup::")
             continue
 
@@ -349,7 +404,7 @@ def main():
         else:
             print(f"    Beta:   (none)")
 
-        new_state[repo] = {
+        new_state[repo] = with_check_meta({
             "repo": repo,
             "host": host,
             "stable": stable_tag,
@@ -357,7 +412,7 @@ def main():
             "beta": beta_tag,
             "beta_date": beta_date,
             "blocked": False
-        }
+        })
         print("::endgroup::")
 
     # Save state files
@@ -386,9 +441,10 @@ def main():
             f.write(f"TRIGGER_STABLE={trigger_stable}\n")
             f.write(f"TRIGGER_BETA={trigger_beta}\n")
             f.write(f"TRIGGER_BLOCKED={trigger_blocked}\n")
+            f.write(f"TRIGGER_STATE_TIMESTAMPS={trigger_state_timestamps}\n")
 
     print(
-        f"Patch sources synchronized: {len(new_state)} active sources tracked.")
+        f"Patch sources synchronized: {len(active_sources)} active sources tracked.")
     print(
         f"Triggers: STABLE={trigger_stable}, BETA={trigger_beta}, BLOCKED={trigger_blocked}")
     if not trigger_stable and not trigger_beta and not trigger_blocked:

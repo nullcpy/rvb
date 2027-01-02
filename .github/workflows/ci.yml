@@ -88,6 +88,8 @@ jobs:
           TRIGGER_BLOCKED: ${{ steps.sync_patch_sources.outputs.TRIGGER_BLOCKED || '0' }}
           TRIGGER_APP_UPDATE: ${{ steps.compare_apps.outputs.TRIGGER_APP_UPDATE || '0' }}
           TRIGGER_CONFIG_CHANGE: ${{ steps.detect_changes.outputs.TRIGGER_CONFIG_CHANGE || '0' }}
+          TRIGGER_STATE_TIMESTAMPS_SYNC: ${{ steps.sync_patch_sources.outputs.TRIGGER_STATE_TIMESTAMPS || '0' }}
+          TRIGGER_STATE_TIMESTAMPS_APPS: ${{ steps.fetch_app_versions.outputs.TRIGGER_STATE_TIMESTAMPS || '0' }}
         run: bash .github/scripts/ci_trigger_flags.sh
 
       - name: Check Patch App Updates
@@ -174,7 +176,7 @@ jobs:
         run: bash .github/scripts/ci_notify_announcements.sh
 
       - name: Commit updated patch sources and configs
-        if: ${{ steps.flags.outputs.ANYTHING_CHANGED == '1' }}
+        if: ${{ steps.flags.outputs.ANYTHING_CHANGED == '1' || steps.flags.outputs.STATE_TIMESTAMPS_CHANGED == '1' }}
         # Commits state/*.json + configs/*_build.json to the `data` branch
         # (plumbing-only, keeps main's history human-only; TOMLs are excluded
         # and go through push_data_configs.sh). Counterpart: fetch_data_branch.sh.

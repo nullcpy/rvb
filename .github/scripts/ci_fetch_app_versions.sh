@@ -23,6 +23,20 @@ mkdir -p state
 > fetched_app_versions.jsonl
 CHECK_ONLY_LISTED=$(jq -r '."_check_only_listed" // false' state/app_versions.json)
 
+# One implementation of interval parsing/validation for both watchers. Located
+# next to this script so ${BASH_SOURCE[0]} resolves to the repo copy even when
+# the trace harness runs this script from a sandbox cwd.
+CHECK_INTERVAL_PY="$(dirname "${BASH_SOURCE[0]}")/check_interval.py"
+APP_STATE_FILE="state/app_versions.json"
+TOP_INTERVAL=$(jq -c 'if has("_check_interval") then ._check_interval else null end' "$APP_STATE_FILE")
+if [ "$TOP_INTERVAL" != "null" ]; then
+    if ! python3 "$CHECK_INTERVAL_PY" validate "$TOP_INTERVAL"; then
+        echo "::error::Invalid _check_interval in $APP_STATE_FILE (expected a positive number of hours)."
+        exit 1
+    fi
+fi
+trigger_state_timestamps=0
+
 if [ "$CHECK_ONLY_LISTED" = "true" ]; then
     jq -r 'to_entries | map(select(.key | startswith("_") | not)) | .[] | "\(.key)|\(.value.keys[0])"' state/app_versions.json > check_list.txt
 else
@@ -71,6 +85,42 @@ while IFS='|' read -r group app; do
         continue
     fi
     __AAV__="$include_prerelease"
+
+    # Precedence: local check_interval > top-level _check_interval > 8h default.
+    # A skipped group must not advance last_check, or it would never become due.
+    local_interval=$(jq -c --arg grp "$group" '
+        if (.[$grp] | type == "object") and (.[$grp] | has("check_interval"))
+        then .[$grp].check_interval else null end' "$APP_STATE_FILE")
+    last_check=$(jq -r --arg grp "$group" '
+        if (.[$grp] | type == "object") and (.[$grp] | has("last_check"))
+        then .[$grp].last_check else "" end' "$APP_STATE_FILE")
+    if ! interval=$(python3 "$CHECK_INTERVAL_PY" resolve "$local_interval" "$TOP_INTERVAL" 8); then
+        echo "::error::Invalid check_interval for $group in $APP_STATE_FILE; skipping."
+        echo "::endgroup::"
+        continue
+    fi
+    due_rc=0
+    python3 "$CHECK_INTERVAL_PY" due "$last_check" "$interval" || due_rc=$?
+    if [ "$due_rc" = 2 ]; then
+        echo "::error::Invalid last_check for $group in $APP_STATE_FILE; skipping."
+        echo "::endgroup::"
+        continue
+    fi
+    if [ "$due_rc" = 1 ]; then
+        echo "Skipping $group: last checked $last_check, interval ${interval}h."
+        echo "::endgroup::"
+        continue
+    fi
+
+    # Stamp the check even when every store fails softly: a rate-limited store
+    # must wait for the interval instead of being hit on every schedule tick.
+    check_now=$(python3 "$CHECK_INTERVAL_PY" now)
+    jq --arg grp "$group" --arg app "$app" --arg ts "$check_now" '
+        if .[$grp] | type == "object" then .[$grp].last_check = $ts
+        elif .[$grp] | type == "string" then .[$grp] = { keys: [$app], version: .[$grp], last_check: $ts }
+        else .[$grp] = { keys: [$app], last_check: $ts } end
+    ' "$APP_STATE_FILE" > "$APP_STATE_FILE.tmp" && mv "$APP_STATE_FILE.tmp" "$APP_STATE_FILE"
+    trigger_state_timestamps=1
 
     dlurls=()
     sources=()
@@ -149,5 +199,9 @@ else
 fi
 
 echo "$FETCHED_JSON" > fetched_app_versions.json
+
+if [ -n "${GITHUB_OUTPUT:-}" ]; then
+    echo "TRIGGER_STATE_TIMESTAMPS=$trigger_state_timestamps" >> "$GITHUB_OUTPUT"
+fi
 
 rm -f fetched_app_versions.jsonl check_list.txt
