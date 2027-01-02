@@ -47,7 +47,7 @@
     "beta": {},
     "stable": {
       "com.facebook.katana": "d41d8cd98f00b204e9800998ecf8427e",
-      "shared": "757a92a1e4ef076b041fb7a140fde75e"
+      "shared": "8e8e4d5fde06c52ecfe9d460bbb47df9"
     }
   },
   "arandomhooman/hoomans-morphe-patches": {
@@ -82,11 +82,11 @@
     "stable": {
       "com.android.soundrecorder": "1c735904bcf29bd7fba766c4c4ab7d28",
       "com.google.android.apps.maps": "8b6fd87e7be12aa8e64ba1d8e2af8ccd",
-      "com.google.android.gm": "2cc6ed226da2e98e61ed077dda51e763",
+      "com.google.android.gm": "f6e72b41e7425c43ce09396a8c0912fd",
       "com.miui.screenrecorder": "cf0edf1768aa3f207fe63547067bf3e1",
       "com.sec.android.gallery3d": "90475bf390d205d6ab4bb31061d02fd6",
       "com.sonyericsson.music": "0708582858c9ce095cecc46b5642a0f5",
-      "com.waze": "c7b7a2b2959da16b3343284d64c4ba1d",
+      "com.waze": "e05afc5bfdf2f65c6ee1812b1dc2bd20",
       "shared": "c63f07c314989943536bdb445115d004"
     }
   },
@@ -516,8 +516,8 @@
   "lokesh-sparrow/loki-patches": {
     "beta": {},
     "stable": {
-      "com.linkedin.android": "1792bd49eb213704928f1db955287236",
-      "com.openai.chatgpt": "647275155b4f8fa818965c743cff4d74",
+      "com.linkedin.android": "37c4cd6e25bcbb4e66e5bf49e45fcc42",
+      "com.openai.chatgpt": "3f417d275c92fa50b9a14915901d8aa0",
       "shared": "7679c9b36ccbeee3ea49731b82d2cfe6"
     }
   },
@@ -534,16 +534,16 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "ad9436f1b07187c73985cbf790015b5f",
-      "com.google.android.youtube": "eff2382ae4581fb91abb7df51dfa9e9e",
-      "com.reddit.frontpage": "871cc8e6a2e7875c686511d3d87d08a0",
-      "shared": "5755a512660cc882be7baeb23fe00310"
+      "com.google.android.apps.youtube.music": "f5bd2f5883b07e28222917ca1ce79239",
+      "com.google.android.youtube": "a43dce6beb0ac9f84277f92a184ba2ab",
+      "com.reddit.frontpage": "b6c4b98d0d91874f1334bfd8d3997778",
+      "shared": "723368565c905413960830e6b3d1ce71"
     },
     "stable": {
-      "com.google.android.apps.youtube.music": "24227417b22e8c32da7e43f089fcb800",
-      "com.google.android.youtube": "8a9809b083985909193e3bfa8345d81d",
-      "com.reddit.frontpage": "3bdbdb6da7cb6231fdb828ba67c9a500",
-      "shared": "11a6946451fc1d9c9a185beccea78422"
+      "com.google.android.apps.youtube.music": "f5bd2f5883b07e28222917ca1ce79239",
+      "com.google.android.youtube": "4de618d792eb9187ec0164fd03818515",
+      "com.reddit.frontpage": "df4ffce11d34d80e185fb9cc9914b444",
+      "shared": "db0d1a88d561906d887f27576f235fed"
     }
   },
   "murilosimao/swiftkey-patch": {
