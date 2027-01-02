@@ -2,6 +2,11 @@
 import sys
 import re
 
+try:
+    from version_channel import is_prerelease
+except ImportError:  # imported from another working directory (tests)
+    from scripts.version_channel import is_prerelease
+
 
 def extract_versions(html_content: str, allow_all: bool = False) -> list[str]:
     # Restrict search to primary content / listWidget area to avoid scraping
@@ -31,12 +36,14 @@ def extract_versions(html_content: str, allow_all: bool = False) -> list[str]:
         clean_text = re.sub(r'<[^>]+>', '', text).strip()
         if not clean_text:
             continue
-        lower = clean_text.lower()
-        if not allow_all and any(kw in lower for kw in ("beta", "alpha", "secondary")):
-            continue
 
         m_ver = re.search(r'(\d+\.\d+.*)$', clean_text)
         ver = m_ver.group(1).strip() if m_ver else clean_text.split()[-1]
+        # Classify the extracted version token, not the whole anchor text: the latter
+        # carries the app title too, so an app named "Alpha ..." would be filtered on
+        # every release, and a loose substring check would also claim alphabet/arch.
+        if ver and not allow_all and is_prerelease(ver):
+            continue
         if ver and ver not in seen:
             seen.add(ver)
             versions.append(ver)

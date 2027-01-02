@@ -15,6 +15,11 @@ try:
 except ImportError:
     cffi_requests = None
 
+try:
+    from version_channel import is_prerelease
+except ImportError:  # imported from another working directory (tests)
+    from scripts.version_channel import is_prerelease
+
 API_HOST = "www.uptodown.app"
 AUTH_PATH = "/eapi/auth/token"
 CLIENT_VERSION = "739"
@@ -212,7 +217,7 @@ def get_versions(base_url: str, allow_all: bool = False) -> list[str]:
         vers = []
         for m in re.finditer(r'<span class="version">([^<]+)</span>', main_html):
             v = m.group(1).strip()
-            if not allow_all and any(kw in v.lower() for kw in ("beta", "alpha", "secondary")):
+            if not allow_all and is_prerelease(v):
                 continue
             if v and v not in vers:
                 vers.append(v)
@@ -231,7 +236,7 @@ def get_versions(base_url: str, allow_all: bool = False) -> list[str]:
                 v = str(it.get("version", "")).strip()
                 if not v:
                     continue
-                if not allow_all and any(kw in v.lower() for kw in ("beta", "alpha", "secondary")):
+                if not allow_all and is_prerelease(v):
                     continue
                 if v not in seen:
                     seen.add(v)

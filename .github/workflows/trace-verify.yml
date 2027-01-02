@@ -5,6 +5,9 @@ on:
     paths:
       - "scripts/build.sh"
       - "scripts/utils.sh"
+      # App-version channel classification is shared by the shell helpers, the Python
+      # scrapers and the watcher tests, so a change to either side must run the suite.
+      - "scripts/version_channel.py"
       # The APKMirror picker has its own test step below, so a change to only the
       # python side of it must still run the suite (the bash mirror has to agree).
       - "scripts/apkmirror_search.py"
@@ -72,6 +75,8 @@ jobs:
           bash .github/traces/test_apkmirror_flavor_ranking.sh
           bash .github/traces/test_preferred_format.sh
           bash .github/traces/test_apkpure_versions.sh
+          bash .github/traces/test_version_channels.sh
+          bash .github/traces/test_app_prerelease.sh
           bash .github/traces/test_direct_source.sh
           bash .github/traces/test_artifact_identity.sh
           bash .github/traces/test_fdroid_source.sh

@@ -1185,6 +1185,97 @@ semver_validate() {
 	local ac="${a//[.0-9]/}"
 	[ -n "$a" ] && [ ${#ac} = 0 ]
 }
+
+# App-version channel classification. Mirrors scripts/version_channel.py: a marker
+# token anywhere in the version string, delimited on both sides (separators - _ . space
+# or parens), never a bare substring and never the whole page title. Covers the store
+# formats in the wild: 12.58.0-alpha.01, 12.19.1-release.0, 349.9 - Stable and the
+# bare 460.0.0.45.74. `alpha` must not match `alphabet`, `rc` not `arch`, etc.
+_version_channel_of() { # $1=version -> lowercase marker or empty
+	local v=${1,,} tok=""
+	local re='(^|[-._[:space:](])(experimental|production|preview|secondary|release|stable|alpha|beta|final|prod|dev|exp|pre|rc|ga)([^a-z]|$)'
+	if [[ "$v" =~ $re ]]; then
+		tok="${BASH_REMATCH[2]}"
+	fi
+	printf '%s' "$tok"
+}
+_version_is_prerelease() { # $1=version
+	case "$(_version_channel_of "$1")" in
+		alpha | beta | rc | pre | preview | dev | exp | experimental | secondary) return 0 ;;
+		*) return 1 ;;
+	esac
+}
+_version_channel_rank() { # $1=version -> 0..5 (stable/no marker is 5)
+	local ch
+	ch=$(_version_channel_of "$1")
+	case "$ch" in
+		dev | exp | experimental) printf 0 ;;
+		alpha | secondary) printf 1 ;;
+		beta) printf 2 ;;
+		pre | preview) printf 3 ;;
+		rc) printf 4 ;;
+		*) printf 5 ;;
+	esac
+}
+_version_base_of() { # $1=version -> numeric/base portion before a channel/display suffix
+	local v=${1,,} base
+	local re='^(.*)([-._[:space:](])(experimental|production|preview|secondary|release|stable|alpha|beta|final|prod|dev|exp|pre|rc|ga)([^a-z]|$)'
+	if [[ "$v" =~ $re ]]; then
+		base="${BASH_REMATCH[1]}"
+		base=$(sed -E 's/[[:space:]_.-]+$//' <<<"$base")
+		printf '%s' "$base"
+	else
+		printf '%s' "${v%% *}"
+	fi
+}
+# Is $2 a newer app version than $1? $3=true applies channel ordering when the
+# numeric bases tie (alpha < beta < pre < rc < stable); false keeps the historical
+# comparator exactly, which treats a same-base channel change as the same release.
+_version_newer_than() {
+	local old=$1 new=$2 aware=${3:-false} old_base new_base higher old_ch new_ch old_rank new_rank
+	if [ "$aware" != true ]; then
+		old_base="${old%% *}"
+		new_base="${new%% *}"
+		[ "$old_base" = "$new_base" ] && return 1
+		higher=$(printf '%s\n%s\n' "$old_base" "$new_base" | get_highest_ver)
+		[ "$higher" = "$new_base" ]
+		return $?
+	fi
+	old_base=$(_version_base_of "$old")
+	new_base=$(_version_base_of "$new")
+	if [ "$old_base" != "$new_base" ]; then
+		higher=$(printf '%s\n%s\n' "$old_base" "$new_base" | get_highest_ver)
+		if [ "$higher" = "$new_base" ]; then return 0; fi
+		return 1
+	fi
+	old_ch=$(_version_channel_of "$old")
+	new_ch=$(_version_channel_of "$new")
+	old_rank=$(_version_channel_rank "$old")
+	new_rank=$(_version_channel_rank "$new")
+	if [ "$new_rank" -gt "$old_rank" ]; then return 0; fi
+	if [ "$new_rank" -lt "$old_rank" ]; then return 1; fi
+	if [ "$old_ch" = "$new_ch" ] && [ "$old" != "$new" ]; then
+		higher=$(printf '%s\n%s\n' "$old" "$new" | sort -V | tail -1)
+		if [ "$higher" = "$new" ]; then return 0; fi
+	fi
+	return 1
+}
+# Highest line from stdin under the same rule as _version_newer_than. $1=true ranks
+# equal-base channels alpha < beta < pre < rc < stable; false keeps get_highest_ver's
+# historical tie behaviour.
+_version_highest_of() {
+	local aware=${1:-false} line best=""
+	while IFS= read -r line; do
+		[ -n "$line" ] || continue
+		if [ -z "$best" ]; then best="$line"; continue; fi
+		if [ "$aware" = true ]; then
+			if _version_newer_than "$best" "$line" true; then best="$line"; fi
+		else
+			if [ "$(printf '%s\n%s\n' "$best" "$line" | get_highest_ver)" = "$line" ]; then best="$line"; fi
+		fi
+	done
+	printf '%s' "$best"
+}
 # $9 selects the rule: "auto" (default) ranks by patch count, "new" takes the
 # highest advertised version. Both read the same listing shape; "new" never asks
 # for -x, so experimental versions cannot reach it
@@ -3350,7 +3441,12 @@ get_apkpure_resp() {
 }
 
 get_apkpure_vers() {
-	_apkpure_parse_versions "${__APKPURE_RESP__:-}"
+	local v
+	while IFS= read -r v; do
+		[ -n "$v" ] || continue
+		if [ "${__AAV__:-false}" != true ] && _version_is_prerelease "$v"; then continue; fi
+		printf '%s\n' "$v"
+	done < <(_apkpure_parse_versions "${__APKPURE_RESP__:-}")
 }
 
 get_apkpure_pkg_name() { echo "$__APKPURE_PKG__"; }
@@ -6041,6 +6137,31 @@ _app_versions_json_ver() {
 	jq -r --arg t "$t_pure" 'to_entries | map(select(.key | startswith("_") | not)) | map(select(.value.keys != null and (.value.keys | index($t)))) | .[0].value.version // empty' "$app_versions_file"
 }
 
+# Optional per-group include_prerelease flag from state/app_versions.json. $1 = group
+# name (watcher) or build table name (build_rv; the " (arch)" suffix is stripped).
+# Echoes true/false; returns non-zero when the field exists with a non-boolean value
+# so callers can reject it loudly instead of guessing. Absent = false.
+_app_versions_json_include_prerelease() {
+	local app_versions_file="state/app_versions.json"
+	[ -f "$app_versions_file" ] || { echo false; return 0; }
+	local t_pure="${1% (arm64-v8a)}"
+	t_pure="${t_pure% (arm-v7a)}"
+	local raw
+	raw=$(jq -r --arg t "$t_pure" '
+		(to_entries | map(select(.key | startswith("_") | not))
+		 | map(select(.key == $t or ((.value | type) == "object" and .value.keys != null and (.value.keys | index($t)))))
+		 | .[0].value) as $v
+		| if ($v | type) != "object" then false
+		  elif ($v | has("include_prerelease")) then
+		    if ($v.include_prerelease | type) == "boolean" then $v.include_prerelease else "invalid" end
+		  else false end
+	' "$app_versions_file") || return 1
+	case "$raw" in
+		true | false) echo "$raw" ;;
+		*) return 1 ;;
+	esac
+}
+
 # Shared version-resolution pre-pass used by build_rv's two call sites
 # (early pkg path + post-download path). Operates on the caller's dynamic
 # locals: list_patches, resolved_version, version_mode.
@@ -6482,7 +6603,12 @@ build_rv() {
 			version="$resolved_version"
 			[ -z "$version" ] && get_latest_ver=true
 			if [ $get_latest_ver = true ]; then
-				if [ "$version_mode" = beta ]; then __AAV__="true"; else __AAV__="false"; fi
+				local _include_prerelease=false
+				if ! _include_prerelease=$(_app_versions_json_include_prerelease "$table"); then
+					epr "Invalid include_prerelease for '$table' in state/app_versions.json (expected boolean)"
+					return 1
+				fi
+				if [ "$version_mode" = beta ] || [ "$_include_prerelease" = true ]; then __AAV__="true"; else __AAV__="false"; fi
 				local vers_cache_key="${dl_from}_${args[${dl_from}_dlurl]}_${pkg_name:-default}_${__AAV__}"
 				if [ -n "${__PKG_VERS_CACHE__["$vers_cache_key"]:-}" ]; then
 					pkgvers="${__PKG_VERS_CACHE__["$vers_cache_key"]}"
@@ -6490,7 +6616,7 @@ build_rv() {
 					pkgvers=$(get_"${dl_from}"_vers)
 					__PKG_VERS_CACHE__["$vers_cache_key"]="$pkgvers"
 				fi
-				version=$(get_highest_ver <<<"$pkgvers") || version=$(head -1 <<<"$pkgvers")
+				version=$(_version_highest_of "$_include_prerelease" <<<"$pkgvers") || version=$(head -1 <<<"$pkgvers")
 			fi
 		else
 			pr "Package name of '${table}' is '$pkg_name'"

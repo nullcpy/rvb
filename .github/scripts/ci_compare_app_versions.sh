@@ -29,6 +29,11 @@ TRIGGER_APP_UPDATE=0
 # Compare fetched versions with current versions
 while IFS= read -r group; do
     if [ -z "$group" ]; then continue; fi
+    include_prerelease=false
+    if ! include_prerelease=$(_app_versions_json_include_prerelease "$group"); then
+        echo "::error::Invalid include_prerelease for $group in $CURRENT_VERSIONS (expected boolean); skipping."
+        continue
+    fi
     new_ver=$(echo "$FETCHED_APP_VERSIONS" | jq -r ".\"$group\"")
     old_ver=$(jq -r ".\"$group\".version // empty" "$CURRENT_VERSIONS")
 
@@ -43,21 +48,31 @@ while IFS= read -r group; do
     # every schedule tick. A genuine pull-back stays visible as a warning instead of
     # silently re-recording a version the pool has already moved past.
     if [ -n "$old_ver" ]; then
-        # Compare the release, not the way a store prints it. APKMirror and Uptodown
-        # both append the channel ("349.9 - Stable") while other stores answer bare,
-        # and "349.9" versus "349.9 - Stable" is not a version difference - yet left
-        # to the sorter the padded one wins, so a store that started suffixing its
-        # numbers would re-key the cache name and rebuild an app that had not moved.
-        old_key="${old_ver%% *}"
-        new_key="${new_ver%% *}"
-        if [ "$old_key" = "$new_key" ]; then
-            echo "::warning::Not an update for $group: $new_ver is $old_key, printed differently than the recorded $old_ver. Keeping $old_ver."
-            continue
-        fi
-        higher=$(printf '%s\n%s\n' "$old_key" "$new_key" | get_highest_ver)
-        if [ "$higher" != "$new_key" ]; then
-            echo "::warning::Not an update for $group: store says $new_ver, recorded $old_ver is higher. Keeping $old_ver (the stores disagree; check which one answered)."
-            continue
+        if [ "$include_prerelease" = true ]; then
+            # Channel-aware compare: equal numeric bases order alpha < beta < pre < rc
+            # < stable, so 12.58.0-alpha.01 -> 12.58.0-beta.01 -> 12.58.0-prod.01 wakes
+            # the app while a stable -> alpha/beta pull-back is refused.
+            if ! _version_newer_than "$old_ver" "$new_ver" true; then
+                echo "::warning::Not an update for $group: store says $new_ver, recorded $old_ver is higher or the same release. Keeping $old_ver."
+                continue
+            fi
+        else
+            # Compare the release, not the way a store prints it. APKMirror and Uptodown
+            # both append the channel ("349.9 - Stable") while other stores answer bare,
+            # and "349.9" versus "349.9 - Stable" is not a version difference - yet left
+            # to the sorter the padded one wins, so a store that started suffixing its
+            # numbers would re-key the cache name and rebuild an app that had not moved.
+            old_key="${old_ver%% *}"
+            new_key="${new_ver%% *}"
+            if [ "$old_key" = "$new_key" ]; then
+                echo "::warning::Not an update for $group: $new_ver is $old_key, printed differently than the recorded $old_ver. Keeping $old_ver."
+                continue
+            fi
+            higher=$(printf '%s\n%s\n' "$old_key" "$new_key" | get_highest_ver)
+            if [ "$higher" != "$new_key" ]; then
+                echo "::warning::Not an update for $group: store says $new_ver, recorded $old_ver is higher. Keeping $old_ver (the stores disagree; check which one answered)."
+                continue
+            fi
         fi
     fi
 

@@ -42,6 +42,23 @@ grep -Fxq '12.54.4-prod.01' <<<"$vers" || fail "download page suffix truncated: 
 if grep -Fxq '198.9' <<<"$vers"; then fail "download page h2 size parsed as a version: $vers"; fi
 pass "parser: download page keeps full version suffix" "$(tr '\n' ' ' <<<"$vers")"
 
+# --- prerelease filter follows __AAV__ (per-app include_prerelease) ------------------
+PRE_HTML='<div class="ver_download_link" data-dt-version="12.58.0-prod.01"></div>
+<div class="ver_download_link" data-dt-version="12.58.0-beta.01"></div>
+<div class="ver_download_link" data-dt-version="12.58.0-alpha.01"></div>
+<div class="ver_download_link" data-dt-version="12.54.4-prod.01"></div>'
+__APKPURE_RESP__="$PRE_HTML"
+__AAV__=false
+got=$(get_apkpure_vers)
+grep -Fxq '12.58.0-prod.01' <<<"$got" || fail "stable version dropped by APKPure filter: $got"
+if grep -Eq 'alpha|beta' <<<"$got"; then fail "prerelease leaked without opt-in: $got"; fi
+__AAV__=true
+got=$(get_apkpure_vers)
+grep -Fxq '12.58.0-alpha.01' <<<"$got" || fail "opt-in lost alpha: $got"
+grep -Fxq '12.58.0-beta.01' <<<"$got" || fail "opt-in lost beta: $got"
+__AAV__=false
+pass "get_apkpure_vers: prerelease opt-in filter" "false/true"
+
 # --- arch selection on a versioned download page --------------------------------------
 # Real /download/<version> shape (measured on Twitter 12.54.4): the featured anchor is
 # armeabi-v7a, the per-ABI rows carry the same versionCode with their own nc= spelling.

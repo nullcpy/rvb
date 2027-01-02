@@ -515,6 +515,33 @@ The CI workflow automatically detects when a new version of an app is released o
 App versions are permanently tracked in `state/app_versions.json` (on the `data` branch, see above).
 You can manually update this file if you need to force a specific version state, but the CI will automatically manage it during scheduled runs.
 
+The file is a JSON object: a top-level `_check_only_listed` flag plus one entry per app group:
+
+```json
+{
+  "_check_only_listed": true,
+  "Twitter": {
+    "keys": ["Twitter-Piko", "Twitter-Piko-Experimental"],
+    "version": "12.54.4-prod.01",
+    "include_prerelease": true
+  },
+  "Discord": {
+    "keys": ["Discord-revenge"],
+    "version": "359.24 - Stable"
+  }
+}
+```
+
+| Field | Type | Meaning |
+|---|---|---|
+| `_check_only_listed` | boolean, optional (default `false`) | When `true`, the watcher only checks the app groups already present in this file instead of every enabled app in the configs, saving time and resources. |
+| `<group>` | object | The app group name; `keys` lists the config table names (from `configs/patches/*.toml`) that belong to it. The watcher writes the group's `version` here and preserves the other fields. |
+| `<group>.keys` | array of strings | Config table names whose version belongs to this group (for example `Twitter-Piko-Experimental`). Build tables with an architecture suffix still match their group. |
+| `<group>.version` | string | The last version the watcher recorded for the group. It is also the version the build uses when the patch bundle advertises none. |
+| `<group>.include_prerelease` | boolean, optional (default `false`) | When `true`, this group opts into alpha/beta/preview/rc/pre/dev/exp/secondary releases from the stores instead of filtering them out. Any non-boolean value is rejected loudly (`::error::` in the watcher; the group is skipped) rather than guessed as `false`. |
+
+**Prerelease detection and ordering.** A channel marker is recognised as a delimited token anywhere in the version string (separators `-`, `_`, `.`, whitespace or parentheses), not by a fixed position or a raw substring, because store formats differ: Twitter uses `12.58.0-alpha.01` / `12.54.4-prod.01` / `12.19.1-release.0`, Discord uses `349.9 - Stable`, and Instagram uses bare `460.0.0.45.74`. Stable tokens are `stable`, `prod`, `production`, `release`, `final`, `ga`; no marker also means stable. With `include_prerelease: true`, equal numeric bases order `dev/exp/experimental < alpha/secondary < beta < pre/preview < rc < stable`, so `12.58.0-alpha.01 → 12.58.0-beta.01 → 12.58.0-prod.01` triggers an update while a stable → prerelease move is refused. Without the flag, prerelease versions are filtered out and the historical comparator is unchanged.
+
 **Selective Checking:** If you only want the CI to check specific apps (instead of all enabled apps in your config), you can add `"_check_only_listed": true` to the top level of `app_versions.json`. When this is true, the script will only check for updates for the apps that already exist as keys in the file, saving time and resources.
 
 ## Release Cleanup & Catalog Architecture

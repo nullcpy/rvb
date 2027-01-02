@@ -33,7 +33,7 @@ configs/
   beta_build.json             generated: the beta pool
 state/
   patch_sources.json          per source: host, repo, stable tag+date, beta tag+date, blocked
-  app_versions.json           app: {keys: […], version}; "_check_only_listed": true
+  app_versions.json           app: {keys: […], version, include_prerelease?}; "_check_only_listed": true
   patch_file_hashes.json      source → channel → package → bundle content hash
   build_content_hashes.json   channel → built-artifact key → {hash, kinds}: the content
                               md5 and the artifact kinds proven live for that stem

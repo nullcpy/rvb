@@ -240,7 +240,11 @@ for adding surface without a measured gain
    precedence: explicit `version` from the config (a tag, or
    `new`/`exp`/`latest`/`beta`) → the version the patch bundle advertises under
    `auto` (a tested compatibility guarantee) → `state/app_versions.json` (only
-   when the CLI advertises nothing) → live latest from the source. `new` reads the
+   when the CLI advertises nothing) → live latest from the source. A group with
+   `include_prerelease: true` in `state/app_versions.json` also allows the live-latest
+   path (and the watcher) to list alpha/beta/pre/rc/dev/exp/secondary versions; the
+   channel marker is a delimited token anywhere in the version string, and equal-base
+   channels order `dev/exp < alpha < beta < pre/rc < stable`. `new` reads the
    same advertised table as `auto` but takes the highest version instead of the
    one the most patches support — for a bundle holding both a legacy and a new
    build of one app, that is what selects the new build. It never passes `-x` to

@@ -58,11 +58,19 @@ fi
 #                means downloading it (docs/decisions/0012)
 WATCH_SKIP=("cache_repo" "direct" "archive")
 
-declare -A cached_versions  # dlurl -> "<source>|<version>", so a reused answer says who gave it
+declare -A cached_versions  # "dlurl|include_prerelease" -> "<source>|<version>", so a reused answer says who gave it and cannot leak across flags
 
 while IFS='|' read -r group app; do
     if [ -z "$group" ] || [ -z "$app" ]; then continue; fi
     echo "::group::Fetching version for $group ($app)..."
+
+    include_prerelease=false
+    if ! include_prerelease=$(_app_versions_json_include_prerelease "$group"); then
+        echo "::error::Invalid include_prerelease for $group in state/app_versions.json (expected boolean); skipping."
+        echo "::endgroup::"
+        continue
+    fi
+    __AAV__="$include_prerelease"
 
     dlurls=()
     sources=()
@@ -89,10 +97,11 @@ while IFS='|' read -r group app; do
     for i in "${!dlurls[@]}"; do
         dlurl="${dlurls[$i]}"
         src_name="${sources[$i]}"
-        
-        if [ -n "${cached_versions[$dlurl]:-}" ]; then
-            answered_by="${cached_versions[$dlurl]%%|*}"
-            latest_ver="${cached_versions[$dlurl]#*|}"
+        cache_key="${dlurl}|${include_prerelease}"
+
+        if [ -n "${cached_versions[$cache_key]:-}" ]; then
+            answered_by="${cached_versions[$cache_key]%%|*}"
+            latest_ver="${cached_versions[$cache_key]#*|}"
             echo "::notice::Reusing cached version for $app: $latest_ver ($answered_by)"
             break
         fi
@@ -105,7 +114,7 @@ while IFS='|' read -r group app; do
             echo "::warning::$src_name failed to list versions for $app ($dlurl); trying the next source."
             continue
         fi
-        latest_ver=$(printf '%s\n' "$vers" | get_highest_ver)
+        latest_ver=$(printf '%s\n' "$vers" | _version_highest_of "$include_prerelease")
         if [ -z "$latest_ver" ]; then
             # The page answered and named no version at all. This branch used to be
             # silent, and the silence was the bug: an empty list looked exactly like a
@@ -116,7 +125,7 @@ while IFS='|' read -r group app; do
             continue
         fi
 
-        cached_versions[$dlurl]="${src_name}|${latest_ver}"
+        cached_versions[$cache_key]="${src_name}|${latest_ver}"
         answered_by="$src_name"
         # Sleep to avoid rate limiting only if we actually fetched
         sleep $((RANDOM % 5 + 3))
@@ -131,6 +140,7 @@ while IFS='|' read -r group app; do
     fi
     echo "::endgroup::"
 done < check_list.txt
+__AAV__=false
 
 if [ -s fetched_app_versions.jsonl ]; then
     FETCHED_JSON=$(jq -s 'reduce .[] as $item ({}; . * $item)' fetched_app_versions.jsonl)
