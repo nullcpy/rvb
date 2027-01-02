@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2027-01-01T22:39:09Z"
+    "publishedAt": "2027-01-02T06:23:28Z"
   },
   "files": {
     "twitter-piko-material-you-module-v12.19.1-release.0-arm64-v8a.zip": {
@@ -11759,10 +11759,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -11805,8 +11805,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled-microg",
@@ -11821,10 +11821,10 @@
       "subVariant": "MicroG",
       "packageName": "org.ungoogled.android.apps.maps.microg",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -11867,8 +11867,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -11883,10 +11883,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -11928,8 +11928,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat-ungoogled",
@@ -11944,10 +11944,10 @@
       "subVariant": null,
       "packageName": "org.ungoogled.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -11989,8 +11989,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -12005,10 +12005,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -12048,8 +12048,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -12064,10 +12064,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -12108,8 +12108,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
       "name": "google-maps-bearinmindcat",
@@ -12124,10 +12124,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -12168,8 +12168,8 @@
         "Power saving mode",
         "Add microG-RE support"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-maps-bearinmindcat-module-v26.44.06.1006895251-arm-v7a.zip": {
       "name": "google-maps-bearinmindcat",
@@ -12184,10 +12184,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.maps",
       "patchSources": [
-        "bearinmindcat/patches-2.10.9.mpp"
+        "bearinmindcat/patches-2.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
       ],
       "appliedPatches": [
         "120 refresh rate",
@@ -12227,8 +12227,8 @@
         "Zoom controls in navigation",
         "Power saving mode"
       ],
-      "originBuild": "260872",
-      "publishedAt": "2026-12-28T19:11:24Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "tiktok-kveld9-v47.7.3-arm-v7a.apk": {
       "name": "tiktok-kveld9",
@@ -12295,10 +12295,10 @@
       "subVariant": null,
       "packageName": "com.waze",
       "patchSources": [
-        "bearinmindcat/patches-2.11.0.mpp"
+        "bearinmindcat/patches-2.12.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.11.0"
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
       ],
       "appliedPatches": [
         "Alert distances",
@@ -12330,8 +12330,8 @@
         "Speed limit sign",
         "Stay awake in the background"
       ],
-      "originBuild": "260873",
-      "publishedAt": "2026-12-28T23:13:38Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "jiohotstar-paresh-v26.04.27.10-all.apk": {
       "name": "jiohotstar-paresh",
@@ -17597,88 +17597,6 @@
       "originBuild": "260896",
       "publishedAt": "2026-12-31T20:24:24Z"
     },
-    "aliexpress-hxreborn-v8.180.6-arm-v7a.apk": {
-      "name": "aliexpress-hxreborn",
-      "version": "8.180.6",
-      "appKey": "aliexpress",
-      "appName": "AliExpress",
-      "arch": "arm",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.alibaba.aliexpresshd",
-      "patchSources": [
-        "hxreborn/patches-1.117.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.117.0"
-      ],
-      "appliedPatches": [
-        "Claim GoGo Match check-in",
-        "Collect daily coins",
-        "Disable analytics",
-        "Disable update prompts",
-        "Enable image saving",
-        "Fix back navigation",
-        "Fix dark mode",
-        "Floating navigation bar",
-        "GmsCore support",
-        "Hide navigation buttons",
-        "Remove bundle deals",
-        "Remove promotional notifications",
-        "Remove promotional popups",
-        "Remove sponsored items",
-        "Sanitize sharing links",
-        "Skip splash promotions",
-        "Spoof signature",
-        "Use daily spin"
-      ],
-      "originBuild": "260879",
-      "publishedAt": "2026-12-29T16:46:57Z"
-    },
-    "aliexpress-hxreborn-v8.180.6-arm64-v8a.apk": {
-      "name": "aliexpress-hxreborn",
-      "version": "8.180.6",
-      "appKey": "aliexpress",
-      "appName": "AliExpress",
-      "arch": "arm64",
-      "fileType": "APK",
-      "brandKey": "hxreborn",
-      "brandName": "hxreborn",
-      "variant": null,
-      "subVariant": null,
-      "packageName": "com.alibaba.aliexpresshd",
-      "patchSources": [
-        "hxreborn/patches-1.117.0.mpp"
-      ],
-      "changelogs": [
-        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.117.0"
-      ],
-      "appliedPatches": [
-        "Claim GoGo Match check-in",
-        "Collect daily coins",
-        "Disable analytics",
-        "Disable update prompts",
-        "Enable image saving",
-        "Fix back navigation",
-        "Fix dark mode",
-        "Floating navigation bar",
-        "GmsCore support",
-        "Hide navigation buttons",
-        "Remove bundle deals",
-        "Remove promotional notifications",
-        "Remove promotional popups",
-        "Remove sponsored items",
-        "Sanitize sharing links",
-        "Skip splash promotions",
-        "Spoof signature",
-        "Use daily spin"
-      ],
-      "originBuild": "260879",
-      "publishedAt": "2026-12-29T16:46:57Z"
-    },
     "google-photos-akashsriram-unclone-v8.3.0.1032258758-arm64-v8a.apk": {
       "name": "google-photos-akashsriram-unclone",
       "version": "8.3.0.1032258758",
@@ -20072,10 +19990,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.169.0.mpp"
+        "k4z3x0r/patches-1.170.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.170.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20113,8 +20031,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "270008",
-      "publishedAt": "2027-01-01T20:57:03Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-photos-k4z3x0r-clone-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r-clone",
@@ -20129,10 +20047,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos.x0r",
       "patchSources": [
-        "k4z3x0r/patches-1.169.0.mpp"
+        "k4z3x0r/patches-1.170.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.170.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20170,8 +20088,8 @@
         "Install beside stock Photos (Clone)",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "270008",
-      "publishedAt": "2027-01-01T20:57:03Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm64-v8a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -20186,10 +20104,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.169.0.mpp"
+        "k4z3x0r/patches-1.170.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.170.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20226,8 +20144,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "270008",
-      "publishedAt": "2027-01-01T20:57:03Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-photos-k4z3x0r-v8.4.0.1038368332-arm-v7a.apk": {
       "name": "google-photos-k4z3x0r",
@@ -20242,10 +20160,10 @@
       "subVariant": null,
       "packageName": "com.google.android.apps.photos",
       "patchSources": [
-        "k4z3x0r/patches-1.169.0.mpp"
+        "k4z3x0r/patches-1.170.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0"
+        "https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.170.0"
       ],
       "appliedPatches": [
         "120Hz gallery refresh & keep viewer awake",
@@ -20282,8 +20200,8 @@
         "Viewer brightness, OLED night dimmer & Ultra HDR SDR",
         "GmsCore / MicroG-RE support"
       ],
-      "originBuild": "270008",
-      "publishedAt": "2027-01-01T20:57:03Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-photos-rushiranpise-v7.98.0.1007591100-arm-v7a.apk": {
       "name": "google-photos-rushiranpise",
@@ -23342,10 +23260,10 @@
       "subVariant": null,
       "packageName": "com.jeremysteckling.facerrel",
       "patchSources": [
-        "amfakh/patches-2.36.1.mpp"
+        "amfakh/patches-2.37.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/amfakh/fakh-patches/releases/tag/v2.36.1"
+        "https://github.com/amfakh/fakh-patches/releases/tag/v2.37.0"
       ],
       "appliedPatches": [
         "Dark mode",
@@ -23362,8 +23280,8 @@
         "Stop video autoplay",
         "Themed icon"
       ],
-      "originBuild": "260869",
-      "publishedAt": "2026-12-28T06:36:04Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "google-photos-devanced-v8.2.1.1030128190-arm64-v8a.apk": {
       "name": "google-photos-devanced",
@@ -28838,25 +28756,29 @@
       "subVariant": null,
       "packageName": "com.chess",
       "patchSources": [
-        "hyzor/patches-1.29.1.mpp"
+        "hyzor/patches-1.30.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.29.1"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.30.0"
       ],
       "appliedPatches": [
         "AMOLED black",
         "Accent color",
+        "All-square coordinates",
         "Arcade animations",
         "Arrows in games",
+        "Arrows in reviews",
         "Board colors",
         "Customize Home screen",
         "Customize bottom bar",
+        "Disable FLAG_SECURE",
         "Disable tracking",
         "Hide Premium-only content",
         "Lichess Puzzles",
         "Limits as toasts",
         "No ads",
         "No rating prompts",
+        "Prefer IPv4",
         "Stockfish analysis",
         "Time controls under a minute",
         "Unlimited Game Review",
@@ -28866,8 +28788,8 @@
         "Unlock all themes",
         "hyzor's Patches settings"
       ],
-      "originBuild": "270004",
-      "publishedAt": "2027-01-01T13:48:20Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "chess-com-hyzor-v4.10.42-googleplay-arm64-v8a.apk": {
       "name": "chess-com-hyzor",
@@ -28882,25 +28804,29 @@
       "subVariant": null,
       "packageName": "com.chess",
       "patchSources": [
-        "hyzor/patches-1.29.1.mpp"
+        "hyzor/patches-1.30.0.mpp"
       ],
       "changelogs": [
-        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.29.1"
+        "https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.30.0"
       ],
       "appliedPatches": [
         "AMOLED black",
         "Accent color",
+        "All-square coordinates",
         "Arcade animations",
         "Arrows in games",
+        "Arrows in reviews",
         "Board colors",
         "Customize Home screen",
         "Customize bottom bar",
+        "Disable FLAG_SECURE",
         "Disable tracking",
         "Hide Premium-only content",
         "Lichess Puzzles",
         "Limits as toasts",
         "No ads",
         "No rating prompts",
+        "Prefer IPv4",
         "Stockfish analysis",
         "Time controls under a minute",
         "Unlimited Game Review",
@@ -28910,8 +28836,8 @@
         "Unlock all themes",
         "hyzor's Patches settings"
       ],
-      "originBuild": "270004",
-      "publishedAt": "2027-01-01T13:48:20Z"
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     },
     "projectivy-launcher-hyzor-android-tv-v4.74-arm-v7a.apk": {
       "name": "projectivy-launcher-hyzor-android-tv",
@@ -29916,6 +29842,116 @@
       ],
       "originBuild": "270009",
       "publishedAt": "2027-01-01T22:37:50Z"
+    },
+    "capcut-kveld9-v20.9.0-all.apk": {
+      "name": "capcut-kveld9",
+      "version": "20.9.0",
+      "appKey": "capcut",
+      "appName": "CapCut",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "kveld9",
+      "brandName": "kveld9",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.lemon.lvoverseas",
+      "patchSources": [
+        "kveld9/patches-1.43.0.mpp"
+      ],
+      "changelogs": [
+        "https://codeberg.org/kveld9/kveld-extra-morphe-patches/releases/tag/v1.43.0"
+      ],
+      "appliedPatches": [
+        "Allow Asset Hosts",
+        "Block Telemetry & Trackers",
+        "Bypass GeoBlock Region Restriction",
+        "Remove Watermark",
+        "Skip Unsafe-Package Warning",
+        "Spoof Effects Platform & Device ID",
+        "Spoof Signature & Neutralize Tamper Checks",
+        "Unlock Premium",
+        "Unlock Premium Templates",
+        "Unlock Ultra HD Export",
+        "VPN & Proxy Compatibility"
+      ],
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
+    },
+    "gmail-bearinmindcat-clone-v2026.12.07.1044564123.Release-all.apk": {
+      "name": "gmail-bearinmindcat-clone",
+      "version": "2026.12.07.1044564123.Release",
+      "appKey": "gmail",
+      "appName": "Gmail",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": "Clone",
+      "subVariant": null,
+      "packageName": "org.ungoogled.android.gm.microg",
+      "patchSources": [
+        "bearinmindcat/patches-2.12.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
+      ],
+      "appliedPatches": [
+        "Black theme",
+        "Block remote images",
+        "Block tracking pixels",
+        "Extra compact list",
+        "Hide AI",
+        "Hide Compose button",
+        "Hide ads",
+        "Hide sender pictures",
+        "Hide upsells",
+        "Mark as read in notifications",
+        "Open to All inboxes",
+        "Remove telemetry",
+        "Skip Play Protect screen",
+        "Strip link trackers",
+        "Turn off Smart Compose",
+        "Add microG-RE support"
+      ],
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
+    },
+    "gmail-bearinmindcat-v2026.12.07.1044564123.Release-all.apk": {
+      "name": "gmail-bearinmindcat",
+      "version": "2026.12.07.1044564123.Release",
+      "appKey": "gmail",
+      "appName": "Gmail",
+      "arch": "all",
+      "fileType": "APK",
+      "brandKey": "bearinmindcat",
+      "brandName": "bearinmindcat",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.gm",
+      "patchSources": [
+        "bearinmindcat/patches-2.12.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.0"
+      ],
+      "appliedPatches": [
+        "Black theme",
+        "Block remote images",
+        "Block tracking pixels",
+        "Extra compact list",
+        "Hide AI",
+        "Hide Compose button",
+        "Hide ads",
+        "Hide sender pictures",
+        "Hide upsells",
+        "Mark as read in notifications",
+        "Open to All inboxes",
+        "Remove telemetry",
+        "Strip link trackers",
+        "Turn off Smart Compose"
+      ],
+      "originBuild": "270011",
+      "publishedAt": "2027-01-02T06:21:40Z"
     }
   }
 }
